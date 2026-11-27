@@ -2,12 +2,12 @@
 
 const $ = id => document.getElementById(id);
 const groups = window.GROUPS || [];
-const vectorMaps = window.VECTOR_MAPS || {};
+const wordGraphs = window.WORD_GRAPHS || {};
+const mapLayouts = new Map();
 const svgNamespace = 'http://www.w3.org/2000/svg';
 const progressKey = 'cet6-word-map-current-v1';
 const marksKey = 'cet6-circled-words-v1';
 const dictionary = new Map();
-const textMeasure = document.createElement('canvas').getContext('2d');
 let current = 0;
 let activeWord = -1;
 let anchor = null;
@@ -134,65 +134,76 @@ function activateWord(wordIndex, node) {
   } else reveal(wordIndex, node);
 }
 
+function getMap(group) {
+  if (!mapLayouts.has(group.id)) {
+    mapLayouts.set(group.id, layoutWordMap(group, wordGraphs[group.id]));
+  }
+  return mapLayouts.get(group.id);
+}
+
 function drawMap(group) {
-  const map = vectorMaps[group.id];
+  const map = getMap(group);
   const svg = svgElement('svg', {
-    viewBox: '-14 -14 ' + (map.width + 28) + ' ' + (map.height + 28),
+    viewBox: '0 0 ' + map.width + ' ' + map.height,
     role: 'group',
     'aria-label': group.title + '，点击单词查看释义'
   });
-  const geometry = svgElement('g', { 'aria-hidden': 'true' });
-  for (const path of map.paths) {
-    geometry.append(svgElement('path', { d: path.d, fill: path.fill, 'fill-rule': 'evenodd' }));
+  const connectors = svgElement('g', { 'aria-hidden': 'true', class: 'connectors' });
+  for (const edge of map.edges) {
+    connectors.append(svgElement('path', {
+      d: edge.d, fill: 'none', stroke: edge.color,
+      'stroke-width': edge.width, 'stroke-linecap': 'round'
+    }));
   }
-  for (const label of map.labels) {
-    const text = svgElement('text', {
-      x: label.x, y: label.y,
-      fill: label.fill,
-      'font-size': label.fontSize,
-      'font-family': '"Microsoft YaHei", sans-serif',
-      'text-anchor': label.anchor || 'start'
+  svg.append(connectors);
+  const root = map.root;
+  const topic = svgElement('g', { class: 'topic-node', 'aria-hidden': 'true' });
+  topic.append(svgElement('rect', { x: root.x, y: root.y, width: root.width, height: root.height, rx: 19 }));
+  root.lines.forEach((line, index) => {
+    const label = svgElement('text', {
+      x: root.x + root.width / 2,
+      y: root.y + root.height / 2 - 9 + (index - (root.lines.length - 1) / 2) * 27,
+      'text-anchor': 'middle', 'dominant-baseline': 'central', class: 'topic-title'
     });
-    text.textContent = label.text;
-    geometry.append(text);
-  }
-  svg.append(geometry);
-  group.words.forEach((word, wordIndex) => {
-    const x = word.x * map.width / 100;
-    const y = word.y * map.height / 100;
-    const width = word.w * map.width / 100;
-    const height = word.h * map.height / 100;
-    const fontSize = Math.max(14, Math.min(20, height * .8));
-    let targetHeight = height + 6;
-    for (const neighbor of group.words) {
-      const sharedX = Math.min(word.x + word.w, neighbor.x + neighbor.w) - Math.max(word.x, neighbor.x);
-      const distance = Math.abs(word.y + word.h / 2 - neighbor.y - neighbor.h / 2) * map.height / 100;
-      if (sharedX > 0 && distance > 0) targetHeight = Math.min(targetHeight, distance - 1);
-    }
+    label.textContent = line;
+    topic.append(label);
+  });
+  const count = svgElement('text', {
+    x: root.x + root.width / 2, y: root.y + root.height / 2 + (root.lines.length === 1 ? 19 : 28),
+    'text-anchor': 'middle', 'dominant-baseline': 'central', class: 'topic-count'
+  });
+  count.textContent = group.words.length + ' 个单词';
+  topic.append(count);
+  svg.append(topic);
+  for (const box of map.nodes) {
+    const wordIndex = box.wordIndex;
+    const word = group.words[wordIndex];
     const node = svgElement('g', { class: 'word-node', role: 'button', tabindex: '0' });
     node.dataset.key = wordKey(word.word);
     node.dataset.term = word.word;
     node.dataset.word = wordIndex;
+    node.style.setProperty('--node-ink', box.theme.ink);
+    node.style.setProperty('--node-fill', box.theme.fill);
+    node.style.setProperty('--node-border', box.theme.border);
+    if (box.depth === 0) node.classList.add('branch-head');
     node.append(svgElement('rect', {
-      class: 'hit', x: x - 4, y: y + height / 2 - targetHeight / 2,
-      width: width + 8, height: Math.max(1, targetHeight), rx: 4
+      class: 'node-card', x: box.x, y: box.y,
+      width: box.width, height: box.height, rx: 11
+    }));
+    node.append(svgElement('rect', {
+      class: 'hit', x: box.x - 2, y: box.y - 2,
+      width: box.width + 4, height: box.height + 4, rx: 12
     }));
     const text = svgElement('text', {
-      x: x + width / 2, y: y + height / 2,
-      'dominant-baseline': 'central', 'text-anchor': 'middle',
-      'font-size': fontSize
+      x: box.x + box.width / 2, y: box.y + box.height / 2,
+      'dominant-baseline': 'central', 'text-anchor': 'middle'
     });
-    textMeasure.font = fontSize + 'px Georgia';
-    if (textMeasure.measureText(word.word).width > width) {
-      text.setAttribute('textLength', width);
-      text.setAttribute('lengthAdjust', 'spacingAndGlyphs');
-    }
     text.textContent = word.word;
     node.append(text);
     node.append(svgElement('ellipse', {
-      class: 'word-ring', cx: x + width / 2, cy: y + height / 2,
-      rx: width / 2 + 7, ry: height / 2 + 5,
-      transform: 'rotate(-5 ' + (x + width / 2) + ' ' + (y + height / 2) + ')',
+      class: 'word-ring', cx: box.x + box.width / 2, cy: box.y + box.height / 2,
+      rx: box.width / 2 + 7, ry: box.height / 2 + 5,
+      transform: 'rotate(-3 ' + (box.x + box.width / 2) + ' ' + (box.y + box.height / 2) + ')',
       visibility: 'hidden'
     }));
     node.addEventListener('click', () => activateWord(wordIndex, node));
@@ -203,7 +214,7 @@ function drawMap(group) {
       }
     });
     svg.append(node);
-  });
+  }
   $('figure').replaceChildren(svg);
   $('partialNote').hidden = !map.partial;
   refreshMarks();
@@ -215,25 +226,32 @@ function availableWidth() {
 }
 
 function applyScale() {
-  const map = vectorMaps[groups[current].id];
-  const baseWidth = map.width + 28;
-  const width = fitToWindow ? availableWidth() : baseWidth * scale;
+  const map = getMap(groups[current]);
+  const baseWidth = map.width;
+  const boardStyle = getComputedStyle($('board'));
+  const availableHeight = parseFloat(boardStyle.maxHeight) - parseFloat(boardStyle.paddingTop) - parseFloat(boardStyle.paddingBottom);
+  const width = fitToWindow ? Math.min(availableWidth(), baseWidth * availableHeight / map.height, baseWidth * 1.15) : baseWidth * scale;
   $('figure').style.width = width + 'px';
   const percentage = Math.round(width / baseWidth * 100);
-  $('zoomReset').textContent = percentage + '%';
-  $('zoomReset').setAttribute('aria-label', '当前缩放 ' + percentage + '%，点击适合窗口');
+  $('zoomReset').textContent = fitToWindow ? '原始大小' : '查看全图';
+  $('zoomReset').setAttribute('aria-label', '当前缩放 ' + percentage + '%，' + $('zoomReset').textContent);
   $('zoomOut').disabled = !fitToWindow && scale <= .35;
   $('zoomIn').disabled = !fitToWindow && scale >= 3;
 }
 
 function changeZoom(multiplier) {
   hideMeaning();
+  const board = $('board');
+  const oldScale = parseFloat($('figure').style.width) / getMap(groups[current]).width;
+  const centerX = (board.scrollLeft + availableWidth() / 2) / oldScale;
+  const centerY = (board.scrollTop + board.clientHeight / 2) / oldScale;
   if (fitToWindow) {
-    scale = availableWidth() / (vectorMaps[groups[current].id].width + 28);
+    scale = oldScale;
     fitToWindow = false;
   }
   scale = Math.max(.35, Math.min(3, scale * multiplier));
   applyScale();
+  board.scrollTo(Math.max(0, centerX * scale - availableWidth() / 2), Math.max(0, centerY * scale - board.clientHeight / 2));
 }
 
 function show(index) {
@@ -248,9 +266,19 @@ function show(index) {
   $('next').disabled = current === groups.length - 1;
   drawMap(group);
   scale = 1;
-  fitToWindow = availableWidth() >= vectorMaps[group.id].width;
+  fitToWindow = innerWidth >= 650;
   applyScale();
-  $('board').scrollTo(0, 0);
+  if (fitToWindow && parseFloat($('figure').style.width) / getMap(group).width < .72) {
+    fitToWindow = false;
+    scale = .85;
+    applyScale();
+  }
+  const map = getMap(group);
+  const actualScale = parseFloat($('figure').style.width) / map.width;
+  $('board').scrollTo({
+    left: Math.max(0, (map.root.x + map.root.width / 2) * actualScale - availableWidth() / 2),
+    top: Math.max(0, (map.root.y + map.root.height / 2) * actualScale - $('board').clientHeight / 2)
+  });
   try {
     localStorage.setItem(progressKey, String(group.id));
   } catch {
@@ -281,6 +309,11 @@ function renderCatalog() {
 }
 
 function focusWord(wordIndex) {
+  if (parseFloat($('figure').style.width) / getMap(groups[current]).width < .8) {
+    fitToWindow = false;
+    scale = 1;
+    applyScale();
+  }
   const node = $('figure').querySelector('[data-word="' + wordIndex + '"]');
   node.scrollIntoView({ block: 'nearest', inline: 'center' });
   node.focus({ preventScroll: true });
@@ -337,7 +370,8 @@ $('zoomIn').onclick = () => changeZoom(1.25);
 $('zoomOut').onclick = () => changeZoom(.8);
 $('zoomReset').onclick = () => {
   hideMeaning();
-  fitToWindow = true;
+  fitToWindow = !fitToWindow;
+  scale = 1;
   applyScale();
   $('board').scrollTo(0, 0);
 };
@@ -394,10 +428,17 @@ document.addEventListener('keydown', event => {
     show(current + (event.key === 'ArrowRight' ? 1 : -1));
   }
 });
-$('board').addEventListener('scroll', () => hideMeaning());
+$('board').addEventListener('scroll', () => {
+  if (!anchor) return;
+  const word = anchor.getBoundingClientRect();
+  const board = $('board').getBoundingClientRect();
+  if (word.right < board.left || word.left > board.right || word.bottom < board.top || word.top > board.bottom) {
+    hideMeaning();
+  } else placeMeaning();
+});
 window.addEventListener('scroll', placeMeaning);
 window.addEventListener('resize', () => {
-  if (groups.length && vectorMaps[groups[current].id]) applyScale();
+  if (groups.length && wordGraphs[groups[current].id]) applyScale();
   placeMeaning();
 });
 window.addEventListener('storage', event => {
@@ -408,7 +449,7 @@ window.addEventListener('storage', event => {
   }
 });
 
-if (groups.length && groups.every(group => vectorMaps[group.id])) {
+if (groups.length && groups.every(group => wordGraphs[group.id]?.parents.length === group.words.length)) {
   try {
     const storedId = localStorage.getItem(progressKey);
     current = Math.max(0, groups.findIndex(group => String(group.id) === storedId));

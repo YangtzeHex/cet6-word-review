@@ -39,14 +39,20 @@ h1 { margin: 8px 0 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.3; overf
 .circle-mode[aria-pressed="true"] { background: #fff0ec; border-color: #d27a70; color: #9e362f; }
 .square { width: 42px; padding: 0; font-size: 22px; }
 .zoom-reset { min-width: 96px; font-size: 14px; }
-.board { overflow: auto; min-height: 260px; max-height: 73vh; padding: 30px 24px; background: white; overscroll-behavior: contain; }
+.board { overflow: auto; min-height: 380px; max-height: 73vh; padding: 26px 24px; background: #fbfcfc; overscroll-behavior: contain; }
 .figure { margin: auto; }
 .figure svg { display: block; width: 100%; height: auto; overflow: visible; }
 .word-node { cursor: pointer; outline: none; }
 .word-node .hit { fill: transparent; stroke: transparent; stroke-width: 1.5; }
-.word-node:hover .hit, .word-node.active .hit { fill: #f7d99050; }
-.word-node:focus-visible .hit { fill: #f7d99050; stroke: #996c20; }
-.word-node text { fill: #182d29; font-family: Georgia, "Times New Roman", serif; pointer-events: none; }
+.word-node .node-card { fill: white; stroke: var(--node-border); stroke-width: 1.2; filter: drop-shadow(0 2px 3px #173d3308); }
+.word-node.branch-head .node-card { fill: var(--node-fill); }
+.word-node:hover .node-card, .word-node.active .node-card { fill: var(--node-fill); stroke: var(--node-ink); }
+.word-node:focus-visible .hit { stroke: var(--node-ink); stroke-width: 2; }
+.word-node text { fill: #263d3a; font: 500 18px "Segoe UI", Inter, sans-serif; pointer-events: none; }
+.word-node.branch-head text { fill: var(--node-ink); font-weight: 600; }
+.topic-node rect { fill: #194f4c; filter: drop-shadow(0 5px 8px #163e3520); }
+.topic-title { fill: white; font: 600 22px "Microsoft YaHei", sans-serif; }
+.topic-count { fill: #c1dad3; font-size: 14px; }
 .word-ring { fill: none; stroke: var(--red); stroke-width: 2.3; pointer-events: none; vector-effect: non-scaling-stroke; }
 .hint, .partial-note { margin: 0; padding: 11px 20px; font-size: 14px; line-height: 1.6; color: var(--muted); background: #f0f6f2; border-top: 1px solid #e0eae4; }
 .partial-note { background: #fff7e8; color: #805625; }
