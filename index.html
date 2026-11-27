@@ -1,112 +1,64 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>六级词群复习</title>
-<style>
-:root{font-family:Inter,"Segoe UI","Microsoft YaHei",sans-serif;color:#172e2b;background:#f4f7f6;--green:#176d57;--ink:#172e2b;--line:#d5e2dd;--muted:#506961;--shadow:0 14px 45px #173d3310}*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer;color:inherit}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #e99537;outline-offset:3px}[hidden]{display:none!important}.top{background:#123f37;color:white;border-bottom:4px solid #b7dcb8}.bar,main{width:min(1152px,calc(100% - 64px));margin:auto}.bar{height:70px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-weight:650;font-size:20px;letter-spacing:.04em}.mark{display:grid;place-items:center;width:41px;height:37px;line-height:1;background:#dbedc8;border-radius:9px;color:#204c3e;font:700 15px Georgia,serif;letter-spacing:.02em}.top button{background:#ffffff10;color:white;border:1px solid #ffffff55}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:8px 15px;border-radius:9px;border:1px solid var(--line);background:white;font-weight:550;font-size:.93rem}.button:hover:enabled{background:#ecf4ef;color:#164c3b}.button.primary{background:var(--green);color:white;border-color:var(--green)}.button.primary:hover:enabled{background:#10513f;color:white}main{padding:34px 0 48px}.heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 22px}.meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.88rem}.meta span+span{border-left:1px solid #acbfb7;padding-left:10px}h1{font-size:clamp(1.6rem,3.4vw,2.45rem);line-height:1.27;letter-spacing:-.035em;margin:9px 0 0;overflow-wrap:anywhere}.nav{display:flex;gap:8px;flex-shrink:0}.card{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);overflow:hidden}.cardhead{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 22px}.cardhead h2,.wordhead h2{font-size:1.08rem;margin:0;font-weight:650}.cardhead h2{display:flex;align-items:center;gap:10px}.icon{height:19px;width:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.quiet{background:transparent;border:none;color:var(--muted);padding:6px 10px;min-height:34px}.board{position:relative;overflow:auto;max-height:70vh;background:#fff;padding:18px}.figure{position:relative;width:100%;margin:auto}.figure.zoom{width:180%;min-width:1000px}.figure img{width:100%;display:block}.hot{border:0;border-radius:4px;position:absolute;background:transparent;padding:0}.hot:hover,.hot.active,.hot:focus-visible{background:#f4b83935;box-shadow:inset 0 0 0 2px #af781f}.hint{margin:0;padding:10px 22px;background:#f2f7f4;border-top:1px solid #e0eae4;color:var(--muted);font-size:.88rem}.words{margin-top:25px}.wordhead{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}.count{color:var(--muted);font-size:.88rem}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font:500 1.04rem Georgia,"Times New Roman",serif;background:white;border:1px solid var(--line);padding:9px 16px;border-radius:8px}.chip:hover,.chip.active{background:#e1f2e7;color:#06422f;border-color:#7db398}.pop{position:fixed;width:min(320px,calc(100vw - 24px));padding:17px 42px 17px 18px;background:#133f36;color:white;border:1px solid #507266;border-radius:12px;box-shadow:0 8px 32px #0d362d40;z-index:5;overflow:auto;max-height:55vh}.pop strong{font:600 1.4rem Georgia,serif;overflow-wrap:anywhere}.pop p{font-size:1rem;line-height:1.6;color:#ecf4e8;margin:8px 0 0;white-space:pre-line}.close{position:absolute;top:9px;right:9px;background:transparent;border:0;color:inherit;font:1.4rem Arial;width:31px;height:31px;border-radius:5px}.close:hover{background:#8882}dialog{border:1px solid var(--line);border-radius:18px;box-shadow:0 28px 80px #15372e40;width:min(520px,calc(100% - 24px));padding:0;color:var(--ink)}dialog::backdrop{background:#102d29a3}dialog header{padding:22px 22px 14px}dialog h2{font-size:1.35rem;margin:0 0 16px}.search{width:100%;border:1px solid #97b6a8;border-radius:9px;padding:11px 13px;background:#f8fbf9}.results{overflow:auto;max-height:min(60vh,500px);padding:0 12px 14px}.result{display:flex;align-items:center;text-align:left;width:100%;gap:12px;background:white;border:0;border-top:1px solid #e9efeb;border-radius:4px;padding:12px 10px}.result:hover,.result.current{background:#e9f4ed}.num{font:.9rem Consolas,monospace;color:#397061}.rtitle{flex:1;font-weight:550;overflow-wrap:anywhere}.rsub{display:block;font-size:.87rem;color:var(--muted);font-weight:400;margin-top:4px}.page{font-size:.85rem;color:var(--muted);white-space:nowrap}.empty{color:var(--muted);padding:6px 10px}.err{padding:20px;background:#fff4df;border-radius:12px}.rtitle,.meta,.hint{line-height:1.45}
-@media(max-width:650px){.bar,main{width:calc(100% - 28px)}.bar{height:59px}.brand{font-size:17px;gap:8px}.button{padding:7px 11px}.top .button{font-size:.86rem}.mark{width:34px;height:31px}main{padding-top:22px}.heading{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:14px}.nav{align-self:stretch;justify-content:flex-end}.cardhead{padding:8px 10px;min-height:46px}.board{padding:5px}.hint{padding:8px 12px;font-size:.82rem}.card{border-radius:12px}.words{margin-top:20px}.chips{gap:7px}.chip{padding:9px 13px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123f37">
+  <meta name="description" content="六级词群矢量导图，点词查义，圈选生词并集中复习。">
+  <title>六级词群复习</title>
+  <link rel="stylesheet" href="styles.css?v=2.0.0">
 </head>
 <body>
-<header class="top"><div class="bar"><div class="brand"><span class="mark" aria-hidden="true">C6</span>六级词群复习</div><button class="button" id="browse"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>词群目录</button></div></header>
-<main><p class="err" id="error" hidden>词群数据未能载入，请将本页与 data.js 和图片文件夹放在一起后重新打开。</p><div id="app" hidden>
-<div class="heading"><div><div class="meta"><span id="progress"></span><span id="source"></span></div><h1 id="title"></h1></div>
-<nav class="nav" aria-label="切换词群"><button class="button" id="prev">上一组</button><button class="button primary" id="next">下一组</button></nav></div>
-<section class="card" aria-label="词群图"><div class="cardhead"><h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="9" width="6" height="6" rx="1.5"/><rect x="16" y="2" width="6" height="6" rx="1.5"/><rect x="16" y="16" width="6" height="6" rx="1.5"/><path d="M8 12h4V5h4m-4 7v7h4"/></svg>词群原图</h2><button class="button quiet" id="zoom" aria-pressed="false">放大图片</button></div>
-<div class="board" id="board"><div class="figure" id="figure"><img id="scan" alt=""><div id="spots"></div></div><p class="err" id="imgError" hidden>图片未能载入，可点击下方单词继续复习。</p></div><p class="hint">先回想词义，再点图中的英文查看释义。</p></section>
-<section class="words"><div class="wordhead"><h2>本组单词</h2><span class="count" id="count"></span></div><div id="chips" class="chips"></div></section>
-</div><footer style="margin-top:28px;color:#506961;font-size:.88rem;line-height:1.7">可用键盘左右键切换词群。复习位置会自动保存在当前浏览器。<br>释义由 ECDICT 离线词典及人工补充提供。<a href="https://github.com/skywind3000/ECDICT" target="_blank" rel="noreferrer" style="color:inherit">词典来源</a> · <a href="ECDICT-LICENSE.txt" style="color:inherit">许可</a></footer></main>
-<aside id="pop" class="pop" aria-live="polite" aria-label="单词释义" hidden><button class="close" id="closePop" aria-label="关闭释义">×</button><strong id="term"></strong><p id="meaning"></p></aside>
-<dialog id="catalog" aria-labelledby="catalogTitle"><header><h2 id="catalogTitle">词群目录</h2><button class="close" id="closeCatalog" aria-label="关闭目录">×</button><input class="search" id="query" type="search" placeholder="搜索词群、英文单词或组序号" aria-label="搜索词群、英文单词或组序号"></header><div class="results" id="results"></div></dialog>
-<script src="data.js"></script>
-<script>
-'use strict';
-const $ = id => document.getElementById(id);
-const groups = window.GROUPS || [];
-const progressKey = 'cet6-word-map-current-v1';
-let current = 0, anchor = null, activeWord = -1;
-function hideMeaning(restoreFocus=false){
-  if(anchor && restoreFocus) anchor.focus({preventScroll:true});
-  anchor=null;activeWord=-1;$('pop').hidden=true;
-  document.querySelectorAll('.active').forEach(el=>el.classList.remove('active'));
-}
-function place(){
-  if(!anchor)return;
-  const r=anchor.getBoundingClientRect(), p=$('pop');
-  const x=Math.min(innerWidth-p.offsetWidth-10,Math.max(10,r.left+r.width/2-p.offsetWidth/2));
-  const y=r.bottom+8+p.offsetHeight<=innerHeight-10?r.bottom+8:Math.max(10,r.top-8-p.offsetHeight);
-  p.style.left=x+'px';p.style.top=y+'px';
-}
-function reveal(i,button){
-  if(anchor===button){hideMeaning();return}
-  hideMeaning();anchor=button;activeWord=i;
-  const word=groups[current].words[i];
-  $('term').textContent=word.word;$('meaning').textContent=word.meaning;
-  document.querySelectorAll('[data-word="'+i+'"]').forEach(el=>el.classList.add('active'));
-  $('pop').hidden=false;place();
-}
-function setZoom(on){
-  $('figure').classList.toggle('zoom',on);$('zoom').setAttribute('aria-pressed',String(on));
-  $('zoom').textContent=on?'还原图片':'放大图片';
-}
-function show(index){
-  if(index<0||index>=groups.length)return;
-  hideMeaning();current=index;
-  const g=groups[index];
-  $('progress').textContent='词群 '+(index+1)+' / '+groups.length;$('source').textContent='PDF 第 '+g.page+' 页';
-  $('title').textContent=g.title;$('prev').disabled=index===0;$('next').disabled=index===groups.length-1;
-  setZoom(false);$('board').scrollTo(0,0);$('imgError').hidden=true;
-  $('scan').alt=g.title+'词群图';$('scan').src=g.image;
-  $('spots').replaceChildren();$('chips').replaceChildren();$('count').textContent=g.words.length+' 个';
-  g.words.forEach((w,i)=>{
-    function button(className){
-      const el=document.createElement('button');el.className=className;el.dataset.word=i;
-      el.addEventListener('click',()=>reveal(i,el));return el;
-    }
-    if([w.x,w.y,w.w,w.h].every(Number.isFinite)&&w.w>0&&w.h>0){
-      const hot=button('hot');hot.setAttribute('aria-label','查看 '+w.word+' 的释义');
-      Object.assign(hot.style,{left:w.x+'%',top:w.y+'%',width:w.w+'%',height:w.h+'%'});$('spots').append(hot);
-    }
-    const chip=button('chip');chip.textContent=w.word;$('chips').append(chip);
-  });
-  try{localStorage.setItem(progressKey,String(g.id))}catch{}
-}
-function renderResults(){
-  const q=$('query').value.trim().toLowerCase(), box=$('results');
-  box.replaceChildren();
-  groups.forEach((g,i)=>{
-    const hit=q&&g.words.find(w=>w.word.toLowerCase().includes(q));
-    if(q&&String(i+1)!==q&&!g.title.toLowerCase().includes(q)&&!hit)return;
-    const button=document.createElement('button');button.className='result'+(i===current?' current':'');
-    const n=document.createElement('span');n.className='num';n.textContent=String(i+1).padStart(2,'0');
-    const t=document.createElement('span');t.className='rtitle';t.textContent=g.title;
-    if(hit){const s=document.createElement('span');s.className='rsub';s.textContent=hit.word;t.append(s)}
-    const p=document.createElement('span');p.className='page';p.textContent='第 '+g.page+' 页';
-    button.append(n,t,p);button.addEventListener('click',()=>{$('catalog').close();show(i);window.scrollTo(0,0)});box.append(button);
-  });
-  if(!box.childElementCount){const p=document.createElement('p');p.className='empty';p.textContent='没有找到匹配词群，试试其他单词。';box.append(p)}
-}
-$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);
-$('zoom').onclick=()=>{hideMeaning();setZoom(!$('figure').classList.contains('zoom'))};
-$('closePop').onclick=()=>hideMeaning(true);
-$('browse').onclick=()=>{hideMeaning();$('query').value='';renderResults();$('catalog').showModal();$('results').querySelector('.current')?.scrollIntoView({block:'nearest'});$('query').focus()};
-$('query').oninput=renderResults;$('closeCatalog').onclick=()=>$('catalog').close();
-$('catalog').addEventListener('click',e=>{if(e.target!==$('catalog'))return;const r=$('catalog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('catalog').close()});
-document.addEventListener('click',e=>{if(anchor&&!e.target.closest('[data-word],#pop'))hideMeaning()});
-document.addEventListener('keydown',e=>{
-  if($('catalog').open||!groups.length||e.altKey||e.ctrlKey||e.metaKey)return;
-  if(e.key==='Escape')hideMeaning(true);
-  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1))}
-});
-window.addEventListener('resize',place);window.addEventListener('scroll',()=>{if(anchor)hideMeaning()},true);
-$('scan').onerror=()=>{$('imgError').hidden=false};
-if(groups.length){
-  try{const id=localStorage.getItem(progressKey);current=Math.max(0,groups.findIndex(g=>String(g.id)===id))}catch{}
-  $('app').hidden=false;show(current);
-}else{$('error').hidden=false;$('browse').disabled=true}
-</script>
+  <header class="top"><div class="bar">
+    <a class="brand" href="./">六级词群复习 <span class="version">v2.0.0</span></a>
+    <nav class="top-actions" aria-label="复习工具">
+      <button id="browse" class="button">词群目录</button>
+      <button id="openNotebook" class="button">圈词清单 <span id="markedCount">0</span></button>
+    </nav>
+  </div></header>
+  <main>
+    <p id="error" class="notice" hidden>导图数据加载失败，请刷新页面，或确认本地文件完整。</p>
+    <p id="storageWarning" class="notice" role="status" hidden>浏览器无法保存记录，本次圈词暂时保留在当前页面。</p>
+    <div id="app" hidden>
+      <div class="heading">
+        <div><div class="meta"><span id="progress"></span><span id="source"></span></div><h1 id="title"></h1></div>
+        <nav class="pager" aria-label="切换词群"><button class="button" id="prev">上一组</button><button class="button primary" id="next">下一组</button></nav>
+      </div>
+      <section class="card" aria-label="词群导图">
+        <div class="toolbar">
+          <button id="circleMode" class="button circle-mode" aria-pressed="false"><span class="circle-symbol" aria-hidden="true"></span>圈词模式</button>
+          <div class="zoom-controls" aria-label="导图缩放">
+            <button id="zoomOut" class="button square" aria-label="缩小导图">−</button>
+            <button id="zoomReset" class="button zoom-reset" title="适合窗口">适合窗口</button>
+            <button id="zoomIn" class="button square" aria-label="放大导图">＋</button>
+          </div>
+        </div>
+        <div id="board" class="board" tabindex="0" aria-label="词群导图，可横向滚动和缩放"><div id="figure" class="figure"></div></div>
+        <p id="hint" class="hint">点击图中单词查看释义；开启圈词模式后，点词即可打圈。</p>
+        <p id="partialNote" class="partial-note" hidden>原 PDF 此处仅保留部分导图，已重建可辨认内容。</p>
+      </section>
+    </div>
+    <footer>
+      <p>左右键切换词群。圈词与复习位置保存在当前浏览器，各设备分别记录。</p>
+      <p>释义来自 <a href="https://github.com/skywind3000/ECDICT" target="_blank" rel="noreferrer">ECDICT</a> 及人工补充 · <a href="ECDICT-LICENSE.txt">词典许可</a></p>
+    </footer>
+  </main>
+  <aside id="pop" class="pop" aria-label="单词释义" hidden>
+    <button id="closePop" class="close" aria-label="关闭释义">×</button>
+    <strong id="term"></strong><p id="meaning"></p>
+    <button id="markWord" class="button" aria-pressed="false">圈起这个词</button>
+  </aside>
+  <dialog id="catalog" aria-labelledby="catalogTitle">
+    <header><h2 id="catalogTitle">词群目录</h2><button id="closeCatalog" class="close" aria-label="关闭目录">×</button><input id="query" class="search" type="search" placeholder="搜索词群、英文单词或组序号" aria-label="搜索词群"></header>
+    <div id="results" class="results"></div>
+  </dialog>
+  <dialog id="notebook" class="notebook" aria-labelledby="notebookTitle">
+    <header><h2 id="notebookTitle">圈词清单</h2><button id="closeNotebook" class="close" aria-label="关闭圈词清单">×</button><p id="notebookStats" class="notebook-stats"></p><input id="markedQuery" class="search" type="search" placeholder="搜索已圈单词或释义" aria-label="搜索已圈单词"></header>
+    <div id="markedList" class="results"></div>
+  </dialog>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+  <script src="data.js?v=2.0.0"></script>
+  <script src="vector-data.js?v=2.0.0"></script>
+  <script src="app.js?v=2.0.0"></script>
 </body>
 </html>
-
