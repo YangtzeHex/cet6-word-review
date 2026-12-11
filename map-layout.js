@@ -107,5 +107,5 @@ function layoutWordMap(group, graph) {
       width: node.parent < 0 ? 2.5 : 1.8
     };
   });
-  return { width: Math.ceil(maxX - minX + 92), height: Math.ceil(maxY - minY + 92), nodes, edges, root: rootBox, partial: group.id >= 154 };
+  return { width: Math.ceil(maxX - minX + 92), height: Math.ceil(maxY - minY + 92), nodes, edges, root: rootBox, partial: group.partial === true };
 }

@@ -7,11 +7,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "ambition",
-        "meaning": "n. 野心、志向",
+        "meaning": "n.野心；雄心，抱负",
         "x": 22.105,
         "y": 15.476,
         "w": 8.842,
-        "h": 8.333
+        "h": 8.333,
+        "mnemonic": "单词发音类似“俺必胜”→雄心，抱负",
+        "mnemonicType": "谐音"
       },
       {
         "word": "ambitious",
@@ -23,7 +25,7 @@ window.GROUPS = [
       },
       {
         "word": "aggression",
-        "meaning": "n. 侵犯、侵略",
+        "meaning": "n.攻击性；侵略",
         "x": 45.684,
         "y": 31.349,
         "w": 10.0,
@@ -31,15 +33,17 @@ window.GROUPS = [
       },
       {
         "word": "aggressive",
-        "meaning": "a. 侵略的、挑畔的、进取的",
+        "meaning": "adj.好斗的，侵略的；有进取心的",
         "x": 23.474,
         "y": 38.889,
         "w": 10.316,
-        "h": 9.524
+        "h": 9.524,
+        "mnemonic": "ag-（一再地）+gress（走）+-ive（形容词后缀）→一再地（为了梦想）向前走→有进取心的",
+        "mnemonicType": "联想"
       },
       {
         "word": "congressional",
-        "meaning": "a. 会议的、议会的、国会的",
+        "meaning": "adj.国会的；代表大会的",
         "x": 64.526,
         "y": 34.524,
         "w": 12.632,
@@ -47,15 +51,17 @@ window.GROUPS = [
       },
       {
         "word": "parliament",
-        "meaning": "n. 国会、议会",
+        "meaning": "n.议会，国会",
         "x": 64.421,
         "y": 45.238,
         "w": 10.316,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "parlia（音似“怕了”）+-ment（名词后缀）→“国会”是该国最大的权力机构，有些人看到就怕了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "parliamentary",
-        "meaning": "a. 国会的、议会的、议会制度的",
+        "meaning": "adj.议会的，国会的",
         "x": 83.158,
         "y": 43.651,
         "w": 12.737,
@@ -63,31 +69,37 @@ window.GROUPS = [
       },
       {
         "word": "congress",
-        "meaning": "n. 国会、会议、讨论会",
+        "meaning": "n.国会，议会；代表大会",
         "x": 47.263,
         "y": 50.794,
         "w": 8.211,
-        "h": 7.937
+        "h": 7.937,
+        "mnemonic": "con-（一起）+gress（走）→所有代表走到一起，参加大会→国会，议会；代表大会",
+        "mnemonicType": "构词"
       },
       {
         "word": "ambassador",
-        "meaning": "n. 大使",
+        "meaning": "n.大使，使节；代表",
         "x": 64.421,
         "y": 59.127,
         "w": 11.158,
-        "h": 10.317
+        "h": 10.317,
+        "mnemonic": "embassy n.大使馆→ambassador n.大使，使节",
+        "mnemonicType": "对照"
       },
       {
         "word": "conquer",
-        "meaning": "vt. 克服、征服、战胜；vi. 得胜",
+        "meaning": "v.战胜，征服；攻克",
         "x": 23.895,
         "y": 77.778,
         "w": 8.211,
-        "h": 7.937
+        "h": 7.937,
+        "mnemonic": "con-（所有）+quer（音似“克”）→他攻克了所有的困难→战胜，征服",
+        "mnemonicType": "联想"
       },
       {
         "word": "conquest",
-        "meaning": "n. 战胜、征服、战利品",
+        "meaning": "n.征服；占领；占领的地区",
         "x": 42.737,
         "y": 78.571,
         "w": 8.316,
@@ -95,13 +107,15 @@ window.GROUPS = [
       },
       {
         "word": "conqueror",
-        "meaning": "n. 征服者、胜利者",
+        "meaning": "n.征服者；占领者;胜利者",
         "x": 52.737,
         "y": 78.968,
         "w": 9.579,
         "h": 9.127
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 1
   },
   {
     "id": 2,
@@ -111,7 +125,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "eminence",
-        "meaning": "n. 显赫、名家、高处",
+        "meaning": "n.卓越，著名",
         "x": 23.815,
         "y": 9.541,
         "w": 8.851,
@@ -119,19 +133,23 @@ window.GROUPS = [
       },
       {
         "word": "fabulous",
-        "meaning": "a. 传说的、寓言般的、难以置信的",
+        "meaning": "adj.极好的，绝妙的；巨大的",
         "x": 54.373,
         "y": 8.834,
         "w": 8.851,
-        "h": 9.187
+        "h": 9.187,
+        "mnemonic": "单词发音类似“发布乐死”→那个歌手发布了反响“极好的”专辑，他极为高兴。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "terrific",
-        "meaning": "a. 非常好的、极端的、可怕的",
+        "meaning": "adj.极好的；了不起的；巨大的",
         "x": 66.386,
         "y": 9.894,
         "w": 7.271,
-        "h": 8.127
+        "h": 8.127,
+        "mnemonic": "ter（音似“特”）+ri（联想“日”）+fic（音似“非可”）→特别的日子里非提不可的事，一定是“极好的”事。对照没有可怕的（terrible）事情发生就是极好的（terrific）。",
+        "mnemonicType": "联想"
       },
       {
         "word": "prominence",
@@ -143,55 +161,67 @@ window.GROUPS = [
       },
       {
         "word": "eminent",
-        "meaning": "a. 显赫的、杰出的、有名的",
+        "meaning": "adj.杰出的，有名的；明显的",
         "x": 38.672,
         "y": 17.668,
         "w": 8.535,
-        "h": 9.187
+        "h": 9.187,
+        "mnemonic": "e-（出去）+min（联想“敏”，人名）+ ent（联想enter）→敏外出打工，进入城市待了几年，变化是很“明显的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "prominent",
-        "meaning": "a. 卓越的、显著的、突出的、凸出的",
+        "meaning": "adj.突出的；卓越的，著名的；重要的",
         "x": 21.812,
         "y": 20.848,
         "w": 10.011,
-        "h": 9.541
+        "h": 9.541,
+        "mnemonic": "pro-（提前）+minent（联想eminent)→ 提前变得杰出的→突出的",
+        "mnemonicType": "联想"
       },
       {
         "word": "magnitude",
-        "meaning": "n. 巨大、重大、重要、大小、数量、星等(指星的亮度)",
+        "meaning": "n.重大，重要性",
         "x": 86.091,
         "y": 18.021,
         "w": 10.011,
-        "h": 9.187
+        "h": 9.187,
+        "mnemonic": "壮丽的（magnificent）场面体现了文化传承的重要性（magnitude）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "grand",
-        "meaning": "a. 庄重的、壮观的、显赫的、重大的、最高的、雄伟的、宏大的、豪华的、傲慢的",
+        "meaning": "adj.壮丽的，堂皇的；宏大的；极好的",
         "x": 54.373,
         "y": 26.855,
         "w": 6.639,
-        "h": 10.601
+        "h": 10.601,
+        "mnemonic": "联想grandfather和grandmother→ 祖父母比父母的辈分大→宏大的；极好的",
+        "mnemonicType": "联想"
       },
       {
         "word": "magnificent",
-        "meaning": "a. 华丽的、高尚的、宏伟的",
+        "meaning": "adj.壮丽的，宏伟的",
         "x": 68.388,
         "y": 28.269,
         "w": 11.17,
-        "h": 8.127
+        "h": 8.127,
+        "mnemonic": "ma（联想“妈”）+g（联想“哥”）+ni（联想“你”）+ficent（音似“飞身”）→妈妈、哥哥和你等一家人观看空中飞人表演，场面很壮观→壮丽的，宏伟的",
+        "mnemonicType": "联想"
       },
       {
         "word": "outstanding",
-        "meaning": "a. 杰出的、突出的、未偿付的、未决定的",
+        "meaning": "adj.杰出的；突出的；重要的",
         "x": 20.337,
         "y": 32.862,
         "w": 10.959,
-        "h": 10.247
+        "h": 10.247,
+        "mnemonic": "out（向外）+stand（站）+-ing（形容词后缀）→站出来的→突出的",
+        "mnemonicType": "构词"
       },
       {
         "word": "magnify",
-        "meaning": "vt. 放大、扩大、赞美、夸大；vi. 有放大能力",
+        "meaning": ".放大，扩大；增强；夸大",
         "x": 86.407,
         "y": 30.035,
         "w": 7.692,
@@ -199,23 +229,27 @@ window.GROUPS = [
       },
       {
         "word": "comment",
-        "meaning": "n. 注解、批评、评论、备注；vi. 评论、注解",
+        "meaning": ".评论；批评v.评论：表达意见",
         "x": 2.95,
         "y": 46.29,
         "w": 8.746,
-        "h": 6.714
+        "h": 6.714,
+        "mnemonic": "com-（共同）+men（人）+t（联想他”→所有人共同“评论”他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "exceptional",
-        "meaning": "a. 例外的、异常的、特别的",
+        "meaning": "adj.杰出的；不寻常的，罕见的；特别的",
         "x": 59.431,
         "y": 43.11,
         "w": 11.275,
-        "h": 9.541
+        "h": 9.541,
+        "mnemonic": "exception（例外）+-al（形容词后缀） →例外的→杰出的；不寻常的",
+        "mnemonicType": "构词"
       },
       {
         "word": "exception",
-        "meaning": "n. 例外、除外、异议",
+        "meaning": "n.例外",
         "x": 77.239,
         "y": 42.756,
         "w": 9.378,
@@ -223,15 +257,17 @@ window.GROUPS = [
       },
       {
         "word": "remark",
-        "meaning": "n. 评论、注意；vt. 评论、注意；vi. 评论、谈论",
+        "meaning": "n.言论；评论v.谈到；评论",
         "x": 17.597,
         "y": 47.703,
         "w": 6.849,
-        "h": 9.187
+        "h": 9.187,
+        "mnemonic": "re-（重复）+mark（标记）→重复标记 →谈到；评论",
+        "mnemonicType": "构词"
       },
       {
         "word": "remarkable",
-        "meaning": "a. 不平常的、值得注意的、显著的",
+        "meaning": "adj.显著的；非凡的",
         "x": 31.823,
         "y": 49.47,
         "w": 11.275,
@@ -239,23 +275,27 @@ window.GROUPS = [
       },
       {
         "word": "commentary",
-        "meaning": "n. 注释、评论、说明",
+        "meaning": ".现场解说，实况报道；评注；批评",
         "x": 10.537,
         "y": 62.898,
         "w": 11.225,
-        "h": 7.42
+        "h": 7.42,
+        "mnemonic": "comment(评论）+-ary（名词后缀）→ 评注",
+        "mnemonicType": "构词"
       },
       {
         "word": "commentator",
-        "meaning": "n. 评论员、实况广播员、注释者、时事评论员",
+        "meaning": "评论员；实况解说员",
         "x": 21.762,
         "y": 62.898,
         "w": 12.379,
-        "h": 7.42
+        "h": 7.42,
+        "mnemonic": "comment（评论）+-ator（表示人的后缀）→评论员",
+        "mnemonicType": "构词"
       },
       {
         "word": "exemplary",
-        "meaning": "a. 可仿效的、可做模范的、惩戒性的、示范的",
+        "meaning": "adj.典范的，可作榜样的",
         "x": 59.536,
         "y": 61.837,
         "w": 9.905,
@@ -263,7 +303,7 @@ window.GROUPS = [
       },
       {
         "word": "exemplify",
-        "meaning": "vt. 例证、例示",
+        "meaning": "v.举例说明；是....的典范 榜样",
         "x": 77.239,
         "y": 59.364,
         "w": 9.378,
@@ -271,7 +311,7 @@ window.GROUPS = [
       },
       {
         "word": "instance",
-        "meaning": "n. 建议、情况、例子、场合；vt. 引以为例、举例说明",
+        "meaning": "n.例子，事例v.举......为",
         "x": 87.46,
         "y": 71.731,
         "w": 7.798,
@@ -279,7 +319,7 @@ window.GROUPS = [
       },
       {
         "word": "brilliance",
-        "meaning": "n. 卓越、光辉",
+        "meaning": "n.才华；光彩",
         "x": 11.275,
         "y": 78.799,
         "w": 8.957,
@@ -287,21 +327,27 @@ window.GROUPS = [
       },
       {
         "word": "brilliant",
-        "meaning": "a. 光辉的、灿烂的、有才气的",
+        "meaning": "adj.明亮的；巧妙的；聪颖的；使人印象深的",
         "x": 28.662,
         "y": 78.799,
         "w": 8.43,
-        "h": 8.481
+        "h": 8.481,
+        "mnemonic": "bri（联想bright）+（l）lian（联想脸”）+t（联想“他”)→他的脸很亮→明亮的",
+        "mnemonicType": "联想"
       },
       {
         "word": "tremendous",
-        "meaning": "a. 巨大的、非常的、可怕的",
+        "meaning": "adj.巨大的，极大的；极好的",
         "x": 59.431,
         "y": 78.092,
         "w": 11.802,
-        "h": 8.834
+        "h": 8.834,
+        "mnemonic": "tre（联想tree）+men（联想“门”）+ dou（联想“都”）+s（联想“死”）一门前两棵树都死了，这给她造成了“极大的”心理伤害。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 1
   },
   {
     "id": 3,
@@ -311,7 +357,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "coordination",
-        "meaning": "n. 同等、协调",
+        "meaning": "n.协作；协调；配合",
         "x": 65.026,
         "y": 5.213,
         "w": 11.623,
@@ -319,15 +365,17 @@ window.GROUPS = [
       },
       {
         "word": "coordinate",
-        "meaning": "n. 同等的人(或物)、坐标；a. 同等的、并列的；v. (使)协调",
+        "meaning": "n.坐标；套装",
         "x": 41.675,
         "y": 15.166,
         "w": 10.785,
-        "h": 12.322
+        "h": 12.322,
+        "mnemonic": "普通的（ordinary）我们需要努力协调coordinate）自己的心态。",
+        "mnemonicType": "对照"
       },
       {
         "word": "coordinator",
-        "meaning": "n. 协调者、同等的人或物",
+        "meaning": "n.协调者",
         "x": 65.026,
         "y": 21.801,
         "w": 10.681,
@@ -335,7 +383,7 @@ window.GROUPS = [
       },
       {
         "word": "subordinate",
-        "meaning": "n. 属下、附属物；a. 下级的、次要的、附属的；vt. 使居下位、使服从",
+        "meaning": "n.下属adj.下级的；次要的",
         "x": 42.513,
         "y": 45.024,
         "w": 11.623,
@@ -343,7 +391,7 @@ window.GROUPS = [
       },
       {
         "word": "subordination",
-        "meaning": "n. 下级地位、隶属、第二位",
+        "meaning": "n.附属；从属",
         "x": 63.77,
         "y": 45.972,
         "w": 12.461,
@@ -351,11 +399,13 @@ window.GROUPS = [
       },
       {
         "word": "commonplace",
-        "meaning": "n. 寻常事、老生常谈、普通的东西；a. 平凡的、普通的",
+        "meaning": ".常见的事，平常的事；老生常谈炎adj.普通的",
         "x": 41.78,
         "y": 71.564,
         "w": 13.298,
-        "h": 12.322
+        "h": 12.322,
+        "mnemonic": "common（普通的）+place（地方）→ 常见的事；普通的",
+        "mnemonicType": "构词"
       },
       {
         "word": "ordinary",
@@ -365,7 +415,9 @@ window.GROUPS = [
         "w": 17.487,
         "h": 37.915
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 1
   },
   {
     "id": 4,
@@ -383,7 +435,7 @@ window.GROUPS = [
       },
       {
         "word": "surf",
-        "meaning": "n. 海浪、拍岸浪；vi. 作冲浪运动",
+        "meaning": "v.冲浪；漫游n.激浪",
         "x": 23.64,
         "y": 12.598,
         "w": 4.812,
@@ -391,23 +443,27 @@ window.GROUPS = [
       },
       {
         "word": "surface",
-        "meaning": "n. 面、表面、水面、外表、平面；a. 表面的、外观的、肤浅的、水面上的；vt. 使成平面、使浮出水面；vi. 浮出水面、呈现、在地面上工作",
+        "meaning": "n.表面v.升到水面：显露，暴露",
         "x": 32.008,
         "y": 13.78,
         "w": 7.531,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "sur-（上面）+face（脸，面）一表面",
+        "mnemonicType": "构词"
       },
       {
         "word": "concede",
-        "meaning": "vt. 承认、退让；vi. 让步",
+        "meaning": "v.承认；让步",
         "x": 49.372,
         "y": 14.173,
         "w": 7.95,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "con-（都）+ce（走）+de→都走开、退让→让步",
+        "mnemonicType": "联想"
       },
       {
         "word": "concession",
-        "meaning": "n. 特许、让步、认可",
+        "meaning": "n.承认，许可；让步，妥协",
         "x": 62.552,
         "y": 14.567,
         "w": 10.146,
@@ -415,55 +471,67 @@ window.GROUPS = [
       },
       {
         "word": "transcend",
-        "meaning": "vt. 超越、胜过",
+        "meaning": "v.超出，超越",
         "x": 2.615,
         "y": 37.008,
         "w": 8.996,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "trans-（从.....到......）+ce（=cess，st走）+nd→他走南闯北，能力“超越”了许多人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "surpass",
-        "meaning": "vt. 超越、凌驾、胜过",
+        "meaning": "v.超过；胜过，优于",
         "x": 17.259,
         "y": 38.189,
         "w": 7.741,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "sur-（上面）+pass（通过）→从上面通过→超过；胜过",
+        "mnemonicType": "构词"
       },
       {
         "word": "surplus",
-        "meaning": "n. 剩余、过剩、盈余；a. 过剩的、剩余的",
+        "meaning": "n.剩余，过剩adj.过剩的，剩余的",
         "x": 27.301,
         "y": 38.189,
         "w": 7.322,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "sur（音似“蛇”）+p（联想“扑”）+lu（联想“鹿”）+s（联想“死”)→蛇扑向一头鹿并把它咬死了，吃了很久还有“剩余”",
+        "mnemonicType": "联想"
       },
       {
         "word": "succeed",
-        "meaning": "vi. 成功、继承、继续；vt. 继承、接替",
+        "meaning": "v.成功，有成就；达到目的，实现目标；继任",
         "x": 51.151,
         "y": 38.189,
         "w": 8.054,
-        "h": 10.63
+        "h": 10.63,
+        "mnemonic": "suc-（在下）+ce（走）+ed→从下往上走→成功",
+        "mnemonicType": "联想"
       },
       {
         "word": "successor",
-        "meaning": "n. 继承者、接任者",
+        "meaning": "n.继承者，接任者；接替的事物",
         "x": 64.121,
         "y": 39.37,
         "w": 8.891,
-        "h": 7.874
+        "h": 7.874,
+        "mnemonic": "success（成功）+-or（表示人的后缀） →成功继承王位的人就是“继承者”",
+        "mnemonicType": "联想"
       },
       {
         "word": "succession",
-        "meaning": "n. 连续、继承权、继位、演替、地层次序",
+        "meaning": "n.连续的人（或事物）；一连串，一系列；继任，接替S",
         "x": 74.582,
         "y": 39.37,
         "w": 10.512,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "success（成功）+-ion（名词后缀）→成功无法“继任”，努力才有明天。",
+        "mnemonicType": "联想"
       },
       {
         "word": "successive",
-        "meaning": "a. 继承的、连续的",
+        "meaning": "adj.接连的，连续的",
         "x": 85.094,
         "y": 39.37,
         "w": 10.512,
@@ -471,7 +539,7 @@ window.GROUPS = [
       },
       {
         "word": "preceding",
-        "meaning": "a. 在前的、前面的",
+        "meaning": "adj.在先的，前面的",
         "x": 21.339,
         "y": 55.512,
         "w": 8.891,
@@ -487,15 +555,17 @@ window.GROUPS = [
       },
       {
         "word": "exceedingly",
-        "meaning": "adv. 极端地、极度地、非常",
+        "meaning": "v.极其，非常",
         "x": 76.151,
         "y": 57.874,
         "w": 10.879,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "exceed（超过）+-ing（形容词后缀）+ -ly(副词后缀)→超过地→极其，非常",
+        "mnemonicType": "构词"
       },
       {
         "word": "unprecedented",
-        "meaning": "a. 空前的",
+        "meaning": "adj.前所未有的，空前的",
         "x": 6.799,
         "y": 68.898,
         "w": 13.18,
@@ -503,27 +573,33 @@ window.GROUPS = [
       },
       {
         "word": "precedent",
-        "meaning": "n. 先例、前例；a. 在先的、在前的",
+        "meaning": "n.前例，先例；惯例",
         "x": 20.188,
         "y": 70.079,
         "w": 10.042,
-        "h": 7.48
+        "h": 7.48,
+        "mnemonic": "pre-（在前）+ce（走）+d+-ent（名词后缀）→走在前面的就是“先例”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "precede",
-        "meaning": "vt. 在...之前、优于、较...优先；vi. 在前面",
+        "meaning": "v.先于，在·....·前面",
         "x": 35.774,
         "y": 67.717,
         "w": 7.95,
-        "h": 10.63
+        "h": 10.63,
+        "mnemonic": "pre-（在前）+ce（走）+de→先于，在.….··前面",
+        "mnemonicType": "联想"
       },
       {
         "word": "excess",
-        "meaning": "n. 过度、剩于、超过、超额；a. 过量的、额外的",
+        "meaning": "n.超过；过度，过分",
         "x": 51.151,
         "y": 77.165,
         "w": 6.172,
-        "h": 7.087
+        "h": 7.087,
+        "mnemonic": "ex-（往外）+cess（走）→因为他的“过度”消费，他口袋里的钱都往外走了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "excessive",
@@ -535,13 +611,17 @@ window.GROUPS = [
       },
       {
         "word": "predecessor",
-        "meaning": "n. 前任、先辈、前身",
+        "meaning": "n.前任，前辈；前身，原先的东西；被替代的事物",
         "x": 19.456,
         "y": 81.102,
         "w": 11.088,
-        "h": 10.236
+        "h": 10.236,
+        "mnemonic": "pre-（在前）+de（联想“的”）+cess（走）+-or（表示人的后缀）→在前面走的人→ 前任，前辈",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 2
   },
   {
     "id": 5,
@@ -551,7 +631,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "recession",
-        "meaning": "n. 后退、凹处、衰退、归还",
+        "meaning": "n.经济衰退；退后",
         "x": 16.038,
         "y": 18.317,
         "w": 8.595,
@@ -559,11 +639,13 @@ window.GROUPS = [
       },
       {
         "word": "recede",
-        "meaning": "vi. 向后退、退却、收回、降低、减弱",
+        "meaning": "v.逐渐远去；逐渐减弱；消退",
         "x": 34.382,
         "y": 18.812,
         "w": 6.394,
-        "h": 9.406
+        "h": 9.406,
+        "mnemonic": "re-（回）+ce（走）+de→他转身往回走，焦虑渐渐“消退”",
+        "mnemonicType": "联想"
       },
       {
         "word": "ancestor",
@@ -583,7 +665,7 @@ window.GROUPS = [
       },
       {
         "word": "proceeding",
-        "meaning": "n. 进行、程序、行动、诉讼程序、事项",
+        "meaning": "n.事件；诉讼",
         "x": 14.99,
         "y": 42.079,
         "w": 10.168,
@@ -591,53 +673,65 @@ window.GROUPS = [
       },
       {
         "word": "proceed",
-        "meaning": "vi. 继续进行、进行、开始、发出、起诉",
+        "meaning": "v.继续做（或从事、进行）；前进",
         "x": 33.543,
         "y": 42.079,
         "w": 7.966,
-        "h": 12.871
+        "h": 12.871,
+        "mnemonic": "pro-（往前）+ceed（走）→前进",
+        "mnemonicType": "构词"
       },
       {
         "word": "access",
-        "meaning": "n. 通路、入口、接近、进入、使用权、发作；vt. 访问、存取、接近、使用",
+        "meaning": "n.进入权；使用权；入口，通道；到达v.进入；到达；使用；获取p",
         "x": 59.329,
         "y": 46.04,
         "w": 6.289,
-        "h": 9.406
+        "h": 9.406,
+        "mnemonic": "ac-（一再地）+cess（走）→他一再地走进去→进入",
+        "mnemonicType": "联想"
       },
       {
         "word": "accessible",
-        "meaning": "a. 易接近的、可进入的、可使用的、易受影响的、可理解的",
+        "meaning": "adj.易到达的；易进入的；易使用的；易接近的；平易近人的；易懂的",
         "x": 72.956,
         "y": 42.574,
         "w": 9.853,
-        "h": 13.861
+        "h": 13.861,
+        "mnemonic": "access（进入；使用）+-ible（形容词后缀）一易进入的；易使用的",
+        "mnemonicType": "构词"
       },
       {
         "word": "procedure",
-        "meaning": "n. 程序、过程、手续",
+        "meaning": "n.（正常）程序，步骤；手术",
         "x": 18.763,
         "y": 69.307,
         "w": 10.273,
-        "h": 13.366
+        "h": 13.366,
+        "mnemonic": "proced（联想proceed）+-ure（名词后缀）→他前进的每一步都按“程序”进行。",
+        "mnemonicType": "联想"
       },
       {
         "word": "procession",
-        "meaning": "n. 队伍、连续、列队行进、涌出",
+        "meaning": "n.队列；列队行进",
         "x": 31.551,
         "y": 69.802,
         "w": 10.482,
-        "h": 12.376
+        "h": 12.376,
+        "mnemonic": "process（列队行进）+-ion（名词后缀）→队列；列队行进",
+        "mnemonicType": "构词"
       },
       {
         "word": "accessory",
-        "meaning": "n. 附件、零件、附加物、从犯、同谋；a. 附属的、补充的、同谋的、帮凶的、非主要的、副的",
+        "meaning": "n.附件，附属品；配件；同谋",
         "x": 59.644,
         "y": 72.277,
         "w": 9.015,
         "h": 8.911
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 2
   },
   {
     "id": 6,
@@ -647,7 +741,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "ascendancy",
-        "meaning": "n. 优势、支配地位",
+        "meaning": "n.优势；支配地位",
         "x": 28.481,
         "y": 10.884,
         "w": 11.287,
@@ -655,11 +749,13 @@ window.GROUPS = [
       },
       {
         "word": "stable",
-        "meaning": "n. 马房、牛棚；a. 稳定的、安定的、坚固的、坚定的；vt. 赶入马房；vi. 被关在马厩",
+        "meaning": "adj.稳定的，稳固的n.马",
         "x": 49.789,
         "y": 28.231,
         "w": 6.118,
-        "h": 9.184
+        "h": 9.184,
+        "mnemonic": "s（联想“似”）+table（桌子）→它的结构似桌子一样稳定→稳定的，稳固的",
+        "mnemonicType": "联想"
       },
       {
         "word": "stabilise",
@@ -679,23 +775,27 @@ window.GROUPS = [
       },
       {
         "word": "soar",
-        "meaning": "n. 高扬、翱翔；vi. 往上飞舞、高耸、翱翔",
+        "meaning": "v.急升，猛增；高飞",
         "x": 28.797,
         "y": 31.973,
         "w": 4.536,
-        "h": 6.122
+        "h": 6.122,
+        "mnemonic": "单词发音类似“嗖”→烟花“嗖”的一声飞上天→急升；高飞",
+        "mnemonicType": "谐音"
       },
       {
         "word": "surge",
-        "meaning": "n. 巨涌、汹涌、澎湃；vi. 汹涌、澎湃、颠簸、猛冲、突然放松；vt. 使汹涌奔腾、急放",
+        "meaning": "n.&v.急剧上升；激增",
         "x": 36.92,
         "y": 31.633,
         "w": 5.907,
-        "h": 7.483
+        "h": 7.483,
+        "mnemonic": "sur-（上面）+ge（联想“哥”)→当你成功时，哥哥对你的赞美次数会“激增”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "inheritance",
-        "meaning": "n. 遗传、遗产",
+        "meaning": "n.继承物；遗产；继承",
         "x": 53.165,
         "y": 40.476,
         "w": 10.654,
@@ -703,15 +803,17 @@ window.GROUPS = [
       },
       {
         "word": "offspring",
-        "meaning": "n. 子孙、后代、产物",
+        "meaning": "n.子女；后代：幼崽",
         "x": 40.611,
         "y": 45.238,
         "w": 7.911,
-        "h": 8.163
+        "h": 8.163,
+        "mnemonic": "off（从·….…·离开）+spring（春天）→ 春天脱离母体，孕育出来的生命→后代；幼崽",
+        "mnemonicType": "联想"
       },
       {
         "word": "coherence",
-        "meaning": "n. 黏合(性)、连贯性、一致性",
+        "meaning": "n.连贯性；条理性",
         "x": 75.633,
         "y": 42.177,
         "w": 12.025,
@@ -719,39 +821,47 @@ window.GROUPS = [
       },
       {
         "word": "coherent",
-        "meaning": "a. 互相耦合的、清晰的、明了的，凝聚性的、连贯的",
+        "meaning": "adj.连贯的，一致的；有条理的；清楚易懂的",
         "x": 63.608,
         "y": 52.041,
         "w": 11.814,
-        "h": 7.483
+        "h": 7.483,
+        "mnemonic": "co-（共同）+her（e）（在这儿）+-ent（形容词后缀）→连贯的，一致的",
+        "mnemonicType": "联想"
       },
       {
         "word": "inherent",
-        "meaning": "a. 固有的、与生俱来的",
+        "meaning": "adj.内在的，固有的",
         "x": 54.43,
         "y": 55.442,
         "w": 7.911,
-        "h": 7.483
+        "h": 7.483,
+        "mnemonic": "inher（联想inherit）+-ent（形容词后缀）→经遗传获得的→内在的，固有的",
+        "mnemonicType": "联想"
       },
       {
         "word": "cohesion",
-        "meaning": "n. 结合、黏聚、内聚",
+        "meaning": "n.黏合，结合；凝聚性",
         "x": 81.435,
         "y": 52.721,
         "w": 8.544,
-        "h": 8.503
+        "h": 8.503,
+        "mnemonic": "co-（共同）+hesion（音似“核心”）一大家共同以他为核心，紧密地“结合”在一起",
+        "mnemonicType": "联想"
       },
       {
         "word": "descent",
-        "meaning": "n. 降落、家系、侵袭、血统",
+        "meaning": ".下降，降落：降临；斜坡；出身",
         "x": 22.996,
         "y": 60.884,
         "w": 7.278,
-        "h": 8.503
+        "h": 8.503,
+        "mnemonic": "de-（往下）+scent（音同sent）→往下发送→下降，降落",
+        "mnemonicType": "联想"
       },
       {
         "word": "heiress",
-        "meaning": "n. 嗣女、女继承人",
+        "meaning": "n.女继承人；嗣女",
         "x": 66.245,
         "y": 65.306,
         "w": 7.173,
@@ -759,23 +869,27 @@ window.GROUPS = [
       },
       {
         "word": "descend",
-        "meaning": "vi. 下降、世代相传、屈尊、袭击；vt. 下降",
+        "meaning": ".下降，下来；下斜；降临",
         "x": 9.916,
         "y": 68.027,
         "w": 8.122,
-        "h": 8.503
+        "h": 8.503,
+        "mnemonic": "de-（往下）+s+ce（走）+nd→下降",
+        "mnemonicType": "联想"
       },
       {
         "word": "heir",
-        "meaning": "n. 继承人、嗣子、后嗣",
+        "meaning": "n.继承人；后嗣",
         "x": 56.54,
         "y": 69.048,
         "w": 4.325,
-        "h": 9.184
+        "h": 9.184,
+        "mnemonic": "单词发音类似“爱儿”→他很爱他的儿子，所以把儿子列为他财产的“继承人”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "inherit",
-        "meaning": "vt. 继承、遗传；vi. 接受遗产",
+        "meaning": "v.继承（遗产）；经遗传获得；接替，继任",
         "x": 41.139,
         "y": 71.088,
         "w": 6.329,
@@ -783,7 +897,7 @@ window.GROUPS = [
       },
       {
         "word": "cohesive",
-        "meaning": "a. 黏合在一起的",
+        "meaning": "adj.使结合的；使凝结的；有凝聚力的",
         "x": 81.435,
         "y": 69.388,
         "w": 8.439,
@@ -791,37 +905,47 @@ window.GROUPS = [
       },
       {
         "word": "descendant",
-        "meaning": "n. 后裔、子孙；a. 传下的、下降的",
+        "meaning": "n.后代",
         "x": 22.89,
         "y": 73.81,
         "w": 10.443,
-        "h": 8.503
+        "h": 8.503,
+        "mnemonic": "descend（下降；降临）+-ant（表示人的后缀）→接下来的人或即将来临的人→后代",
+        "mnemonicType": "构词"
       },
       {
         "word": "legacy",
-        "meaning": "n. 祖先传下来之物、遗赠物",
+        "meaning": "n.遗产；遗留问题；后遗症",
         "x": 67.511,
         "y": 76.871,
         "w": 6.435,
-        "h": 9.864
+        "h": 9.864,
+        "mnemonic": "单词发音类似“赖哥死”→赖哥死后留下了“遗产”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "heritage",
-        "meaning": "n. 遗产、祖先遗留物、继承物",
+        "meaning": "n.遗产",
         "x": 55.063,
         "y": 80.272,
         "w": 8.017,
-        "h": 9.864
+        "h": 9.864,
+        "mnemonic": "her(她）+it(它）+age（年龄）→她到了一定年龄才能继承它，这是父母留给她的“遗产”",
+        "mnemonicType": "联想"
       },
       {
         "word": "ascend",
-        "meaning": "vi. 上升、追溯、登高；vt. 攀登",
+        "meaning": "v.上升；登上；晋升",
         "x": 12.025,
         "y": 22.449,
         "w": 12.025,
-        "h": 18.707
+        "h": 18.707,
+        "mnemonic": "as-（一再地）+ce（走）+nd→一再地朝上走→上升",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 2
   },
   {
     "id": 7,
@@ -847,15 +971,17 @@ window.GROUPS = [
       },
       {
         "word": "genre",
-        "meaning": "n. 类型、流派",
+        "meaning": "n.体裁；类型",
         "x": 31.289,
         "y": 32.231,
         "w": 5.821,
-        "h": 8.678
+        "h": 8.678,
+        "mnemonic": "这两种小花的基因（gene）一样，属于同一种类型（genre）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "generator",
-        "meaning": "n. 产生器、发电机、生产者",
+        "meaning": "n.发电机；发生器",
         "x": 38.15,
         "y": 50.0,
         "w": 9.148,
@@ -863,15 +989,17 @@ window.GROUPS = [
       },
       {
         "word": "generate",
-        "meaning": "vt. 产生、发生、导致",
+        "meaning": ".产生；引起",
         "x": 21.206,
         "y": 57.025,
         "w": 8.94,
-        "h": 10.331
+        "h": 10.331,
+        "mnemonic": "gene（基因）+rat（老鼠）+e→老鼠的基因决定了其繁殖能力很强，这会“产生”一些问题。",
+        "mnemonicType": "联想"
       },
       {
         "word": "degeneration",
-        "meaning": "n. 退化、恶化、堕落",
+        "meaning": "n.蜕化；衰退；堕落",
         "x": 53.326,
         "y": 54.959,
         "w": 11.331,
@@ -879,23 +1007,27 @@ window.GROUPS = [
       },
       {
         "word": "degenerate",
-        "meaning": "a. 堕落的；vi. 退化、堕落；vt. 使变质、使退化",
+        "meaning": "使退化；恶化",
         "x": 38.254,
         "y": 64.876,
         "w": 10.083,
-        "h": 12.397
+        "h": 12.397,
+        "mnemonic": "de-（往下，偏离）+generate（产生）→ 向下产生，偏离常态→使退化；恶化",
+        "mnemonicType": "构词"
       },
       {
         "word": "deteriorate",
-        "meaning": "v. (使)恶化",
+        "meaning": ".恶化，退化",
         "x": 54.262,
         "y": 71.488,
         "w": 10.395,
-        "h": 10.331
+        "h": 10.331,
+        "mnemonic": "de（联想“弟”）+teri（联想“特日”）+ o（形似矿井口）+rate→在这特殊的日子，弟弟想起矿井环境“恶化”前的景象。",
+        "mnemonicType": "联想"
       },
       {
         "word": "deterioration",
-        "meaning": "n. 恶化、衰退、退化",
+        "meaning": "n.恶化",
         "x": 67.36,
         "y": 68.595,
         "w": 12.162,
@@ -903,13 +1035,17 @@ window.GROUPS = [
       },
       {
         "word": "homogeneous",
-        "meaning": "a. 同种的、同质的、齐性的",
+        "meaning": "adj.同种类的",
         "x": 19.023,
         "y": 78.512,
         "w": 12.994,
-        "h": 9.917
+        "h": 9.917,
+        "mnemonic": "homo-（同一的）+gene（基因）+-ous（形容词后缀）→同一基因的→同种类的",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 2
   },
   {
     "id": 8,
@@ -919,7 +1055,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "terrorism",
-        "meaning": "n. 恐怖主义、恐怖统治、恐怖状态",
+        "meaning": "n.恐怖主义",
         "x": 17.592,
         "y": 11.067,
         "w": 8.901,
@@ -927,7 +1063,7 @@ window.GROUPS = [
       },
       {
         "word": "scary",
-        "meaning": "a. 容易受惊的、胆小的、提心吊胆的",
+        "meaning": "adj.恐怖的；吓人的",
         "x": 76.649,
         "y": 12.253,
         "w": 5.131,
@@ -943,7 +1079,7 @@ window.GROUPS = [
       },
       {
         "word": "scare",
-        "meaning": "n. 惊吓、恐慌；vt. 惊吓、使恐慌；vi. 受惊",
+        "meaning": "n.恐慌，惊吓，惊恐v.害怕；使惊恐",
         "x": 62.618,
         "y": 20.949,
         "w": 5.55,
@@ -951,7 +1087,7 @@ window.GROUPS = [
       },
       {
         "word": "terrible",
-        "meaning": "a. 可怕的、令人恐惧的、极坏的",
+        "meaning": "adj.可怕的；非常严重的",
         "x": 7.539,
         "y": 24.901,
         "w": 6.911,
@@ -959,27 +1095,33 @@ window.GROUPS = [
       },
       {
         "word": "terror",
-        "meaning": "n. 恐怖、可怕的人",
+        "meaning": "n.惊恐，恐惧；恐怖活动",
         "x": 35.079,
         "y": 28.854,
         "w": 6.387,
-        "h": 9.486
+        "h": 9.486,
+        "mnemonic": "单词发音类似“太弱”→如果一个国家太软弱，它就会对恐怖分子的“恐怖活动”感到“恐惧”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "panic",
-        "meaning": "n. 恐慌、惊慌；a. 惊慌的、没有理由的、恐慌的；vt. 使惊慌、使狂热；vi. 惊慌",
+        "meaning": "n.惊慌，恐慌v.(使)恐慌",
         "x": 76.44,
         "y": 27.273,
         "w": 5.759,
-        "h": 10.672
+        "h": 10.672,
+        "mnemonic": "pa（联想“怕”）+ni（联想“你”）+c（音似“磕”）→小时候，奶奶很怕你磕到→恐慌",
+        "mnemonicType": "联想"
       },
       {
         "word": "terrify",
-        "meaning": "vt. 使恐惧、恐吓",
+        "meaning": "v.使恐惧，使害怕",
         "x": 20.0,
         "y": 37.945,
         "w": 5.969,
-        "h": 9.881
+        "h": 9.881,
+        "mnemonic": "terr（联想terror）+-ify（动词后缀）使恐惧，使害怕",
+        "mnemonicType": "联想"
       },
       {
         "word": "terribly",
@@ -991,7 +1133,7 @@ window.GROUPS = [
       },
       {
         "word": "deter",
-        "meaning": "vt. 制止、吓住、威慑",
+        "meaning": "v.制止,阻止;威,使不敢v.制止，阻止；威镊，使不敢",
         "x": 62.618,
         "y": 41.897,
         "w": 5.55,
@@ -1007,7 +1149,7 @@ window.GROUPS = [
       },
       {
         "word": "fright",
-        "meaning": "n. 惊骇、吃惊",
+        "meaning": "n.惊吓；恐怖",
         "x": 19.267,
         "y": 53.36,
         "w": 5.445,
@@ -1015,7 +1157,7 @@ window.GROUPS = [
       },
       {
         "word": "cautious",
-        "meaning": "a. 谨慎的、小心的",
+        "meaning": "adj.谨慎的，小心的",
         "x": 76.335,
         "y": 57.708,
         "w": 7.958,
@@ -1023,51 +1165,63 @@ window.GROUPS = [
       },
       {
         "word": "embody",
-        "meaning": "vt. 具体表达、使具体化",
+        "meaning": "v.具体表现，体现；代表；包含；收录",
         "x": 14.346,
         "y": 67.194,
         "w": 7.539,
-        "h": 11.067
+        "h": 11.067,
+        "mnemonic": "em-（使）+body（身体）→赋予形体，使有形化一体现",
+        "mnemonicType": "构词"
       },
       {
         "word": "frighten",
-        "meaning": "vt. 使惊吓；vi. 惊恐",
+        "meaning": ".使惊吓，使惊恐",
         "x": 33.089,
         "y": 63.636,
         "w": 8.272,
-        "h": 10.672
+        "h": 10.672,
+        "mnemonic": "他打架（fight)时用花打人，只是为了使对方惊恐（frighten）",
+        "mnemonicType": "对照"
       },
       {
         "word": "caution",
-        "meaning": "n. 小心、慎重、警示；vt. 警告",
+        "meaning": ".小心，谨慎；警告v.警告",
         "x": 63.037,
         "y": 70.356,
         "w": 7.539,
-        "h": 9.486
+        "h": 9.486,
+        "mnemonic": "单词发音类似“靠心”→走路时要靠心，保持“谨慎”，以免摔倒。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "precaution",
-        "meaning": "n. 预防、留心、警戒；vt. 预先警告",
+        "meaning": ".预防措施，防备",
         "x": 78.534,
         "y": 70.751,
         "w": 10.157,
-        "h": 10.672
+        "h": 10.672,
+        "mnemonic": "pre-（提前）+caution（小心）→预防措施，防备",
+        "mnemonicType": "构词"
       },
       {
         "word": "embed",
-        "meaning": "vt. 使插入、使嵌入、使深留脑中",
+        "meaning": "v.把....牢牢地嵌入（或插入、埋入）",
         "x": 15.497,
         "y": 82.609,
         "w": 6.702,
-        "h": 9.486
+        "h": 9.486,
+        "mnemonic": "em（音似“一木”）+bed（床）→他把一根木头牢牢地嵌入了床板→把····.·牢牢地嵌入",
+        "mnemonicType": "联想"
       },
       {
         "word": "alert",
-        "meaning": "a. 警觉的、灵敏的、留心的；n. 警报；vt. 使警觉、通知、使意识到",
+        "meaning": "n.警报；警戒，警惕adj.警觉的，警惕的v.向..报警；使警觉",
         "x": 47.225,
         "y": 79.842,
         "w": 5.236,
-        "h": 9.486
+        "h": 9.486,
+        "mnemonic": "a（一个）+ler（音似“乐”）+t（联想 “他”）→他是一个很“警惕的”人，少有快乐时他”→他是一个很“警惕的”人，少有快乐时光。",
+        "mnemonicType": "联想"
       },
       {
         "word": "precautionary",
@@ -1077,7 +1231,9 @@ window.GROUPS = [
         "w": 12.67,
         "h": 10.277
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 3
   },
   {
     "id": 9,
@@ -1095,7 +1251,7 @@ window.GROUPS = [
       },
       {
         "word": "arise",
-        "meaning": "vi. 站立、出现、起来",
+        "meaning": "v.出现；产生；起身",
         "x": 17.143,
         "y": 4.324,
         "w": 5.503,
@@ -1103,23 +1259,27 @@ window.GROUPS = [
       },
       {
         "word": "arouse",
-        "meaning": "vt. 唤醒、鼓励、引起；vi. 醒来",
+        "meaning": "v.唤醒；引起，激起",
         "x": 28.783,
         "y": 3.243,
         "w": 6.561,
-        "h": 6.216
+        "h": 6.216,
+        "mnemonic": "a-（一再地）+rouse（音似“热死”）一十个太阳同现后，一再地热死人，“引起”了大家的反感。",
+        "mnemonicType": "联想"
       },
       {
         "word": "compliment",
-        "meaning": "n. 称赞、恭维、敬意；vt. 称赞、褒扬、恭维",
+        "meaning": "n.赞扬，称赞",
         "x": 40.741,
         "y": 7.568,
         "w": 11.111,
-        "h": 6.216
+        "h": 6.216,
+        "mnemonic": "com-（所有）+p（联想“扑\"）+li（联想 “立”）+men（联想“门”）+t→所有人扑向门口，“赞扬”打虎归来立在门口的武松。",
+        "mnemonicType": "联想"
       },
       {
         "word": "complimentary",
-        "meaning": "a. 问候的、称赞的、夸奖的",
+        "meaning": "adj.表示钦佩的；赞美的",
         "x": 57.884,
         "y": 5.135,
         "w": 13.545,
@@ -1127,7 +1287,7 @@ window.GROUPS = [
       },
       {
         "word": "applause",
-        "meaning": "n. 鼓掌、喝彩、赞许",
+        "meaning": "n.掌声；喝彩",
         "x": 56.19,
         "y": 13.243,
         "w": 8.36,
@@ -1135,7 +1295,7 @@ window.GROUPS = [
       },
       {
         "word": "uprising",
-        "meaning": "n. 起义、升起",
+        "meaning": "n.起义，暴动",
         "x": 17.354,
         "y": 18.108,
         "w": 8.571,
@@ -1143,11 +1303,13 @@ window.GROUPS = [
       },
       {
         "word": "applaud",
-        "meaning": "v. 拍手喝彩、称赞、赞同",
+        "meaning": "v.称赞；鼓掌，拍手喝彩",
         "x": 41.799,
         "y": 17.027,
         "w": 7.937,
-        "h": 8.378
+        "h": 8.378,
+        "mnemonic": "ap-（一再地）+p（联想“扑”）+laud（音似“老的”）→小狮子一再地扑向大老虎，大家都为它的勇敢“鼓掌”",
+        "mnemonicType": "联想"
       },
       {
         "word": "celebration",
@@ -1159,23 +1321,27 @@ window.GROUPS = [
       },
       {
         "word": "celebrate",
-        "meaning": "v. 庆祝、祝贺、举行",
+        "meaning": "v.庆祝，庆贺；赞美，颂扬",
         "x": 41.481,
         "y": 30.541,
         "w": 8.571,
-        "h": 6.216
+        "h": 6.216,
+        "mnemonic": "cele（音似“赛了”）+br（联想“必然”）+ ate（eat的过去式）→比赛完了必然要吃一顿， “庆祝”一下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "celebrity",
-        "meaning": "n. 名声、名人",
+        "meaning": ".名人，名流；名望，名誉；著名",
         "x": 56.72,
         "y": 35.405,
         "w": 8.148,
-        "h": 6.216
+        "h": 6.216,
+        "mnemonic": "这位名人（celebrity）与妻子一起庆祝 (celebrate）结婚40周年。",
+        "mnemonicType": "对照"
       },
       {
         "word": "ceremonial",
-        "meaning": "n. 仪式；a. 正式的",
+        "meaning": "adj.礼仪的；礼节的",
         "x": 71.746,
         "y": 42.162,
         "w": 10.688,
@@ -1183,15 +1349,17 @@ window.GROUPS = [
       },
       {
         "word": "raise",
-        "meaning": "n. 上升、高地、增高；vt. 升起、举起、唤起、提高、使出现、使复活、提出、筹集、饲养",
+        "meaning": "v.提高，增加；举起；筹集；引起，导致；养育",
         "x": 17.143,
         "y": 48.649,
         "w": 5.397,
-        "h": 6.486
+        "h": 6.486,
+        "mnemonic": "十个太阳同时出现（arise）在天空，后羿举起（raise)手表示要去射掉其中九个太阳。",
+        "mnemonicType": "对照"
       },
       {
         "word": "praise",
-        "meaning": "n. 赞美、称赞、崇拜；vt. 称赞、赞美；vi. 赞扬、表扬",
+        "meaning": "n.&v.称赞，赞美，表扬",
         "x": 29.312,
         "y": 48.108,
         "w": 6.455,
@@ -1199,31 +1367,37 @@ window.GROUPS = [
       },
       {
         "word": "ceremony",
-        "meaning": "n. 典礼、仪式、礼节",
+        "meaning": ".仪式，典礼",
         "x": 57.143,
         "y": 47.568,
         "w": 9.206,
-        "h": 6.216
+        "h": 6.216,
+        "mnemonic": "单词发音类似“赛罗蒙你”→赛罗说为你举行一个“典礼”，结果蒙（骗）了你。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "ritual",
-        "meaning": "n. 仪式、典礼、宗教仪式；a. 仪式的、依仪式进行的",
+        "meaning": ".仪式，仪规，礼节；习惯",
         "x": 73.334,
         "y": 51.081,
         "w": 4.444,
-        "h": 7.297
+        "h": 7.297,
+        "mnemonic": "单词发音类似“瑞秋”→瑞秋在举行 “仪式”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "appraise",
-        "meaning": "vt. 评价、估价",
+        "meaning": "v.估量；评估；估价；作出评价",
         "x": 43.386,
         "y": 55.405,
         "w": 7.196,
-        "h": 6.757
+        "h": 6.757,
+        "mnemonic": "ap-（去）+prais（价格，价值）+-e→ 去给出价格→评估；估价",
+        "mnemonicType": "构词"
       },
       {
         "word": "appraisal",
-        "meaning": "n. 评价、估价",
+        "meaning": "n.评价；估价",
         "x": 56.19,
         "y": 56.216,
         "w": 8.995,
@@ -1231,11 +1405,13 @@ window.GROUPS = [
       },
       {
         "word": "comprise",
-        "meaning": "vt. 包含、构成",
+        "meaning": "v.包括，包含；由·...组成",
         "x": 17.249,
         "y": 62.973,
         "w": 9.312,
-        "h": 7.568
+        "h": 7.568,
+        "mnemonic": "com-（一起）+prise（音同prize）→ 包括”我在内，全班同学都得到了奖品。",
+        "mnemonicType": "联想"
       },
       {
         "word": "award",
@@ -1247,7 +1423,7 @@ window.GROUPS = [
       },
       {
         "word": "rewarding",
-        "meaning": "a. 有益的、有报酬的、报答的",
+        "meaning": "adj.值得的；有益的",
         "x": 64.127,
         "y": 66.486,
         "w": 9.947,
@@ -1255,7 +1431,7 @@ window.GROUPS = [
       },
       {
         "word": "prize",
-        "meaning": "n. 奖赏、奖金、奖品、战利品、捕获；a. 得奖的；vt. 珍视、估价、捕获、撬、撬动",
+        "meaning": "n.奖品，奖赏v.珍视，高度重视",
         "x": 41.905,
         "y": 71.351,
         "w": 5.397,
@@ -1263,39 +1439,47 @@ window.GROUPS = [
       },
       {
         "word": "reward",
-        "meaning": "n. 报酬、酬谢、赏金；vt. 奖赏、酬谢、给...应有报应",
+        "meaning": "n.奖励；回报；报酬v.奖赏；给以报酬",
         "x": 51.746,
         "y": 75.405,
         "w": 7.196,
-        "h": 7.297
+        "h": 7.297,
+        "mnemonic": "re-（回）+ward（音似word）→作为回报”，学生也给老师讲了个单词。",
+        "mnemonicType": "联想"
       },
       {
         "word": "ward",
-        "meaning": "n. 病房、守卫、保卫、保护、监护、牢房、行政区、锁孔内的榫舌；vt. 使入病房、守护、保卫",
+        "meaning": "n.病房v.防止，避免",
         "x": 64.974,
         "y": 76.757,
         "w": 5.291,
-        "h": 6.486
+        "h": 6.486,
+        "mnemonic": "战争（war）中的医院会设置很多病房 (ward)。",
+        "mnemonicType": "对照"
       },
       {
         "word": "trophy",
-        "meaning": "n. 战利品、奖品；vt. 用战利品装饰",
+        "meaning": "n.奖品；奖杯；战利品",
         "x": 51.958,
         "y": 84.595,
         "w": 6.138,
-        "h": 6.486
+        "h": 6.486,
+        "mnemonic": "单词发音类似“除非”→他小时候不愿意做家务，除非妈妈能给个“奖品”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "catastrophe",
-        "meaning": "n. 大灾难、大祸",
+        "meaning": "n.灾难，灾祸；困难",
         "x": 64.444,
         "y": 82.162,
         "w": 12.542,
-        "h": 11.892
+        "h": 11.892,
+        "mnemonic": "cat（猫）+as+trophe（联想trophy）→ “灾难”过后，这只猫因为救了同类而得到了奖品。",
+        "mnemonicType": "联想"
       },
       {
         "word": "catastrophic",
-        "meaning": "a. 悲惨的、灾难的",
+        "meaning": "adj.灾难性的",
         "x": 76.986,
         "y": 82.162,
         "w": 13.701,
@@ -1303,13 +1487,17 @@ window.GROUPS = [
       },
       {
         "word": "rise",
-        "meaning": "n. 上升、增加、上涨、高地、升高、出现；vi. 升起、起身、起立、上升、上涨、增长、高耸、起义、浮现；vt. 使飞起",
+        "meaning": "n.上涨，增高v.上升，增长；起身；起义",
         "x": 9.206,
         "y": 25.405,
         "w": 9.524,
-        "h": 12.973
+        "h": 12.973,
+        "mnemonic": "ri（联想“日”）+se（联想“色”）→等太阳升起后，我们会在山顶上看到别样的景色→ 上升",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 3
   },
   {
     "id": 10,
@@ -1319,15 +1507,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "eligible",
-        "meaning": "a. 有资格当选的、合格的；n. 有资格者、合格者、适任者",
+        "meaning": "adj.有资格的；合格的；合适的",
         "x": 50.0,
         "y": 9.794,
         "w": 7.173,
-        "h": 12.887
+        "h": 12.887,
+        "mnemonic": "eli（音似“爱丽”）+g（联想“格”）+ -ible（形容词后缀）→爱丽是一名“合格的” 员工。",
+        "mnemonicType": "联想"
       },
       {
         "word": "eligibility",
-        "meaning": "n. 适任、合格",
+        "meaning": "n.资格；合格",
         "x": 62.553,
         "y": 5.155,
         "w": 9.072,
@@ -1335,23 +1525,27 @@ window.GROUPS = [
       },
       {
         "word": "uphold",
-        "meaning": "vt. 支撑、赞成、鼓励、举起、坚持",
+        "meaning": "v.支持，维护；维持（原判）",
         "x": 26.899,
         "y": 24.227,
         "w": 7.384,
-        "h": 14.433
+        "h": 14.433,
+        "mnemonic": "up-（向上）+hold（持有）→支持，维护对照holdup举起；支持→uphold V celebration/",
+        "mnemonicType": "构词"
       },
       {
         "word": "hoist",
-        "meaning": "n. 升高、起重机、推动；v. 升起、升高、举起",
+        "meaning": ".起重机；吊车v.吊起，升起，提起",
         "x": 39.662,
         "y": 25.773,
         "w": 5.485,
-        "h": 12.887
+        "h": 12.887,
+        "mnemonic": "ho（联想hold）+-ist（后缀）→抓住东西使其升起的设备→起重机",
+        "mnemonicType": "联想"
       },
       {
         "word": "elementary",
-        "meaning": "a. 初步的、基本的",
+        "meaning": "adj.基本的；初级的",
         "x": 62.975,
         "y": 25.773,
         "w": 10.127,
@@ -1359,11 +1553,13 @@ window.GROUPS = [
       },
       {
         "word": "element",
-        "meaning": "n. 元件、元素、要素",
+        "meaning": "n.元素；因素，要素",
         "x": 50.316,
         "y": 44.33,
         "w": 7.7,
-        "h": 12.371
+        "h": 12.371,
+        "mnemonic": "elemen（音似“爱丽妹”）+t一爱丽的妹妹知道，成功需要很多“因素”",
+        "mnemonicType": "联想"
       },
       {
         "word": "factor",
@@ -1375,15 +1571,17 @@ window.GROUPS = [
       },
       {
         "word": "ingredient",
-        "meaning": "n. 成分、因素",
+        "meaning": "n.成分，原料；因素，要素",
         "x": 71.941,
         "y": 43.814,
         "w": 9.599,
-        "h": 13.402
+        "h": 13.402,
+        "mnemonic": "in（里面）+gredi（联想“搁点”）+ent（联想enter)→做饭时要往锅里搁（放）“原料”",
+        "mnemonicType": "联想"
       },
       {
         "word": "elevator",
-        "meaning": "n. 电梯、升降机",
+        "meaning": "n.电梯；升降机",
         "x": 21.308,
         "y": 62.371,
         "w": 7.806,
@@ -1391,7 +1589,7 @@ window.GROUPS = [
       },
       {
         "word": "elevation",
-        "meaning": "n. 海拔、提高、仰角",
+        "meaning": "n.升高；提拔；提升",
         "x": 33.65,
         "y": 61.856,
         "w": 8.861,
@@ -1399,23 +1597,27 @@ window.GROUPS = [
       },
       {
         "word": "elevate",
-        "meaning": "vt. 举起、提拔、鼓舞",
+        "meaning": "v.举起，抬起；提拔，晋升；提升",
         "x": 6.54,
         "y": 63.918,
         "w": 7.278,
-        "h": 13.402
+        "h": 13.402,
+        "mnemonic": "单词发音类似“爱丽喂特”→爱丽要喂特高的巨人吃饭，必须踞起脚尖，并“举起手臂。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "coalition",
-        "meaning": "n. 结合体、结合、联合",
+        "meaning": "n.联合政府；联合体，联盟；联合",
         "x": 86.287,
         "y": 57.732,
         "w": 7.595,
-        "h": 14.433
+        "h": 14.433,
+        "mnemonic": "单词发音类似“靠我累心”→只依靠我太心累，组成“联盟”才高效。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "alliance",
-        "meaning": "n. 联盟、联合",
+        "meaning": "n.联盟",
         "x": 73.101,
         "y": 64.948,
         "w": 7.489,
@@ -1423,13 +1625,17 @@ window.GROUPS = [
       },
       {
         "word": "ally",
-        "meaning": "n. 同盟者、同盟国、助手；vt. 使联盟、使联合、使有关系；vi. 结盟",
+        "meaning": "n.同盟国；盟友",
         "x": 63.924,
         "y": 70.103,
         "w": 3.481,
-        "h": 10.825
+        "h": 10.825,
+        "mnemonic": "单词发音类似“爱莱”→爱莱是我的盟友”。",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 3
   },
   {
     "id": 11,
@@ -1439,7 +1645,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "embarrassment",
-        "meaning": "n. 困难、阻碍、困窘",
+        "meaning": "n.尴尬，困境",
         "x": 68.678,
         "y": 5.419,
         "w": 14.152,
@@ -1447,43 +1653,53 @@ window.GROUPS = [
       },
       {
         "word": "log",
-        "meaning": "n. 记录、圆木、日志、计程仪；vt. 伐木、切、航行；vi. 伐木",
+        "meaning": "n.原木；航海日志；日记v.记录；行驶；伐木",
         "x": 17.794,
         "y": 10.345,
         "w": 4.058,
-        "h": 15.271
+        "h": 15.271,
+        "mnemonic": "的东西→因素，要素",
+        "mnemonicType": "联想"
       },
       {
         "word": "timber",
-        "meaning": "n. 木材、木料；vt. 用木材建造",
+        "meaning": "n.树木，林木；木材，木料a",
         "x": 26.431,
         "y": 12.315,
         "w": 6.972,
-        "h": 12.808
+        "h": 12.808,
+        "mnemonic": "单词发音类似“挺拔”→“林木”很挺拔单词发音类似“挺拔”→“林木”很挺拔。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "barrier",
-        "meaning": "n. 障碍、栅栏",
+        "meaning": "n.屏障，障碍物；关卡；分界线；隔阁n",
         "x": 44.745,
         "y": 13.793,
         "w": 6.764,
-        "h": 13.3
+        "h": 13.3,
+        "mnemonic": "bar（棒，木条）+rier→用木条做的东西→屏障，障碍物",
+        "mnemonicType": "联想"
       },
       {
         "word": "embarrass",
-        "meaning": "vt. 使困窘、使局促不安、阻碍",
+        "meaning": "v.使尴尬，使难堪a",
         "x": 54.214,
         "y": 16.256,
         "w": 9.365,
-        "h": 10.837
+        "h": 10.837,
+        "mnemonic": "em-（使）+bar（木条）+r+ass（屁股）→ 他调皮时，妈妈吓唬他要拿木条打他的屁股，这使他很尴尬→使尴尬",
+        "mnemonicType": "联想"
       },
       {
         "word": "awkward",
-        "meaning": "a. 笨拙的、棘手的",
+        "meaning": "adj.令人尴尬的；笨拙的",
         "x": 70.032,
         "y": 18.719,
         "w": 7.804,
-        "h": 13.793
+        "h": 13.793,
+        "mnemonic": "awk（音似“口”）+ward（音似word)→他读错了一个口的单词，那场面真是“令人尴尬的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "bar",
@@ -1495,19 +1711,23 @@ window.GROUPS = [
       },
       {
         "word": "barren",
-        "meaning": "a. 不育的、贫瘠的；n. 荒地",
+        "meaning": "adj.贫瘠的；不育的；不结果实的；无效果的",
         "x": 44.745,
         "y": 33.498,
         "w": 6.452,
-        "h": 12.808
+        "h": 12.808,
+        "mnemonic": "bar（木条）+ren（联想“人”）→那个人用木条围起来一块“贫瘠的”土地。",
+        "mnemonicType": "联想"
       },
       {
         "word": "bargain",
-        "meaning": "n. 交易、买卖协定、特价商品；v. 讲价、交易",
+        "meaning": "便宜货；协议；交易v.讨价还价",
         "x": 53.486,
         "y": 33.005,
         "w": 7.492,
-        "h": 15.271
+        "h": 15.271,
+        "mnemonic": "bar（木条）+gain（得到）→他用木条指着别人卖的东西说想要得到它，于是便开始 “讨价还价”",
+        "mnemonicType": "联想"
       },
       {
         "word": "barely",
@@ -1519,37 +1739,47 @@ window.GROUPS = [
       },
       {
         "word": "bare",
-        "meaning": "a. 赤裸的、缺少的、无遮蔽的、坦率的；vt. 使赤裸、露出",
+        "meaning": "adj.赤裸的，裸露的；光秃秃的v.揭开；脱掉",
         "x": 44.745,
         "y": 59.606,
         "w": 4.683,
-        "h": 13.793
+        "h": 13.793,
+        "mnemonic": "bar（木条）+e（字母音似“姨”）→木条划破了阿姨的衣袖，使她露出了胳膊→裸露的gotinthehabitofgoingaroundwithbarefeet. 养成了赤脚走路的习惯。barely/",
+        "mnemonicType": "联想"
       },
       {
         "word": "bald",
-        "meaning": "a. 秃头的、光秃的、单调的、赤裸的；vi. 变秃",
+        "meaning": "adj.秃头的；光秃秃的；简单的；直截了当的",
         "x": 56.087,
         "y": 63.547,
         "w": 4.475,
-        "h": 11.33
+        "h": 11.33,
+        "mnemonic": "bal（联想ball）+d（联想“的”）→那个球面很光滑，没有毛刺，“光秃秃的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "bold",
-        "meaning": "a. 大胆的；n. 粗体",
+        "meaning": "adj.勇敢的，大胆的；鲁莽的",
         "x": 65.557,
         "y": 61.084,
         "w": 4.787,
-        "h": 10.837
+        "h": 10.837,
+        "mnemonic": "b（联想“不”）+old（老的）→不老的人（年轻人）具有冒险精神，做事往往是“大胆的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "cricket",
-        "meaning": "n. 蟋蟀、板球",
+        "meaning": "板球（运动）；蟋蟀",
         "x": 34.235,
         "y": 75.862,
         "w": 6.972,
-        "h": 11.33
+        "h": 11.33,
+        "mnemonic": "cr（联想“超人”）+i（我）+cket（音似 “刺它”）→超人和我刺（打）它→板球",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 3
   },
   {
     "id": 12,
@@ -1559,15 +1789,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "urgent",
-        "meaning": "a. 紧急的、急迫的、催逼的",
+        "meaning": "adj.紧急的，急切的",
         "x": 72.689,
         "y": 14.847,
         "w": 6.197,
-        "h": 9.17
+        "h": 9.17,
+        "mnemonic": "单词发音类似“饿紧它”→他太饿了，急切地需要食物一紧急的，急切的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "urgency",
-        "meaning": "n. 紧急、催促",
+        "meaning": "n.紧急，迫切",
         "x": 83.613,
         "y": 11.354,
         "w": 7.563,
@@ -1575,11 +1807,13 @@ window.GROUPS = [
       },
       {
         "word": "emerge",
-        "meaning": "vi. 浮现、形成、出现、(事实)显露",
+        "meaning": ".出现，浮现；暴露；幸存下来",
         "x": 31.828,
         "y": 27.948,
         "w": 7.563,
-        "h": 10.48
+        "h": 10.48,
+        "mnemonic": "e-（出来）+merge（音似“磨叽”）→妈妈让他别磨叽了，赶紧出来吃饭一出现",
+        "mnemonicType": "联想"
       },
       {
         "word": "hasten",
@@ -1591,7 +1825,7 @@ window.GROUPS = [
       },
       {
         "word": "emergence",
-        "meaning": "n. 出现、浮现、发生",
+        "meaning": "n.出现",
         "x": 44.433,
         "y": 31.004,
         "w": 9.769,
@@ -1599,23 +1833,27 @@ window.GROUPS = [
       },
       {
         "word": "emergency",
-        "meaning": "n. 紧急状况、紧急事件、紧急需要",
+        "meaning": "n.突发事件，紧急情况adj.紧急的",
         "x": 56.933,
         "y": 30.568,
         "w": 9.874,
-        "h": 8.734
+        "h": 8.734,
+        "mnemonic": "emerg（出现）+-ency（后缀）→突然出现的事→突发事件，紧急情况",
+        "mnemonicType": "构词"
       },
       {
         "word": "haste",
-        "meaning": "n. 匆忙、急忙",
+        "meaning": "n.匆忙，仓促",
         "x": 72.899,
         "y": 35.371,
         "w": 5.357,
-        "h": 11.354
+        "h": 11.354,
+        "mnemonic": "单词发音类似“恨死他”→她被骗后恨死他了，就“匆忙”离开了他。hasten/",
+        "mnemonicType": "谐音"
       },
       {
         "word": "hasty",
-        "meaning": "a. 匆匆的、轻率的、性怠的",
+        "meaning": "adj.匆忙的；草率的",
         "x": 83.718,
         "y": 38.865,
         "w": 5.462,
@@ -1623,23 +1861,27 @@ window.GROUPS = [
       },
       {
         "word": "submerge",
-        "meaning": "vt. 使浸水、使陷入、淹没；vi. 潜入水中",
+        "meaning": "v.淹没，浸没；掩盖",
         "x": 44.013,
         "y": 55.459,
         "w": 9.769,
-        "h": 10.917
+        "h": 10.917,
+        "mnemonic": "sub-（在下面）+merge（联想emerge） →在下面出现→淹没",
+        "mnemonicType": "联想"
       },
       {
         "word": "submarine",
-        "meaning": "n. 潜水艇、海底生物；a. 海中的、生长在海中的；vt. 用潜水艇攻击；vi. 在下疾行、在下滑动",
+        "meaning": "n.潜艇adj.海底的；水下的",
         "x": 60.189,
         "y": 55.459,
         "w": 9.874,
-        "h": 10.917
+        "h": 10.917,
+        "mnemonic": "sub-（在下面）+marine（海洋的）→ 海底的",
+        "mnemonicType": "构词"
       },
       {
         "word": "marine",
-        "meaning": "n. 舰队、水兵、海景画；a. 海的、海产的、海底的、船舶的、海运的",
+        "meaning": "adj.海洋的S",
         "x": 76.576,
         "y": 51.528,
         "w": 6.828,
@@ -1647,19 +1889,23 @@ window.GROUPS = [
       },
       {
         "word": "swamp",
-        "meaning": "n. 沼泽、进退两难的困境；vt. 淹没、击溃、清除、使陷于沼泽；vi. 陷于沼泽、淹没",
+        "meaning": "v.使陷入；淹没n.沼泽（地）",
         "x": 32.248,
         "y": 55.895,
         "w": 7.248,
-        "h": 10.48
+        "h": 10.48,
+        "mnemonic": "swam（swim的过去式）+p（联想 “扑”)→他扑到水里游泳，被水“淹没”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "overwhelm",
-        "meaning": "vt. 淹没、受打击、制服、压倒、使不知所措",
+        "meaning": "v.压倒；击败；难以承受；淹没",
         "x": 32.773,
         "y": 78.166,
         "w": 10.819,
-        "h": 9.17
+        "h": 9.17,
+        "mnemonic": "over（上面）+whel（联想wheel）+m（联想me）→上面的轮子把我“压倒”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "overwhelming",
@@ -1677,7 +1923,9 @@ window.GROUPS = [
         "w": 15.021,
         "h": 10.48
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 4
   },
   {
     "id": 13,
@@ -1687,7 +1935,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "regulation",
-        "meaning": "n. 规则、管理、调整",
+        "meaning": "n.规则；条",
         "x": 65.236,
         "y": 8.631,
         "w": 9.738,
@@ -1695,7 +1943,7 @@ window.GROUPS = [
       },
       {
         "word": "regulator",
-        "meaning": "n. 调整者、校准者、校准器、调整器、标准钟",
+        "meaning": "n.监管者；调节器",
         "x": 73.822,
         "y": 8.631,
         "w": 10.212,
@@ -1703,7 +1951,7 @@ window.GROUPS = [
       },
       {
         "word": "regulatory",
-        "meaning": "a. 受控制的、统制的、调整的",
+        "meaning": "adj.具有监管权的，监管的",
         "x": 84.034,
         "y": 8.631,
         "w": 11.045,
@@ -1711,11 +1959,13 @@ window.GROUPS = [
       },
       {
         "word": "refrain",
-        "meaning": "n. 重复的话、叠句、副歌；vi. 节制、避免、克制",
+        "meaning": ".克制；避免n.经常重复的评价",
         "x": 25.236,
         "y": 16.071,
         "w": 7.225,
-        "h": 7.44
+        "h": 7.44,
+        "mnemonic": "re（字母音似“阿姨”）+frain（音似 “夫人”→阿姨要和那位夫人去旅行了，我舍不得她离开，但我“克制”住了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "reel",
@@ -1735,23 +1985,27 @@ window.GROUPS = [
       },
       {
         "word": "regulate",
-        "meaning": "vt. 管理、控制、调节、调整、校准",
+        "meaning": "v.控制，管理；调整，调节",
         "x": 49.948,
         "y": 27.381,
         "w": 8.377,
-        "h": 7.738
+        "h": 7.738,
+        "mnemonic": "re（字母音似“阿姨”）+gu（联想 “故”）+late（迟到）→阿姨因故迟到，她的秘书马上“调整”了会议的流程。",
+        "mnemonicType": "联想"
       },
       {
         "word": "regular",
-        "meaning": "a. 规则的、常例的、有秩序的、整齐的、等边的、定期的、经常的、合格的、常备军的；n. 正规军、正式队员；adv. 经常地；n. 正常体",
+        "meaning": "adj.规则的；有规律的n.常客",
         "x": 65.55,
         "y": 26.786,
         "w": 6.702,
-        "h": 7.143
+        "h": 7.143,
+        "mnemonic": "regulate v.控制，管理；调整，调节→ regular adj.& n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "irregular",
-        "meaning": "n. 不规则物、不合规格之物；a. 不规则的、不整齐的、不合法的",
+        "meaning": "adj.不整齐的；不规则的；不正常的",
         "x": 78.848,
         "y": 27.381,
         "w": 8.272,
@@ -1759,7 +2013,7 @@ window.GROUPS = [
       },
       {
         "word": "adorable",
-        "meaning": "a. 可崇拜的、值得敬慕的、可爱的",
+        "meaning": "adj.可爱的；讨人喜爱的",
         "x": 7.225,
         "y": 34.821,
         "w": 8.482,
@@ -1767,15 +2021,17 @@ window.GROUPS = [
       },
       {
         "word": "adore",
-        "meaning": "vt. 崇拜、爱慕、喜爱；vi. 崇拜、爱慕",
+        "meaning": "v.爱慕；热爱",
         "x": 23.665,
         "y": 35.714,
         "w": 6.073,
-        "h": 6.845
+        "h": 6.845,
+        "mnemonic": "ad-（一再地）+o（形似圆圈）+re（字母音似“阿姨”）→孩子们因为喜欢阿姨，一再地把她围在圈中→爱慕；热爱",
+        "mnemonicType": "联想"
       },
       {
         "word": "deregulate",
-        "meaning": "[法] 解除管制",
+        "meaning": "v.解除控制，撤销管制",
         "x": 65.864,
         "y": 39.881,
         "w": 9.634,
@@ -1783,7 +2039,7 @@ window.GROUPS = [
       },
       {
         "word": "deregulation",
-        "meaning": "n. 撤消(价格等的)管制规定、解除控制",
+        "meaning": "n.解除控制",
         "x": 80.105,
         "y": 36.607,
         "w": 11.728,
@@ -1791,15 +2047,17 @@ window.GROUPS = [
       },
       {
         "word": "resort",
-        "meaning": "n. 度假胜地、手段、凭借、常去之地；vi. 诉诸、常去",
+        "meaning": "n.求助；旅游胜地v.（～to)求助于，诉诸",
         "x": 52.356,
         "y": 50.893,
         "w": 6.073,
-        "h": 5.655
+        "h": 5.655,
+        "mnemonic": "re（字母音似“阿姨”）+sort（分类）→ 阿姨让她把各种豆子分类后才能出去，她却 “求助”他人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "relation",
-        "meaning": "n. 关系、联系、叙述、故事、家属、亲戚",
+        "meaning": "n.关系；联系；亲属",
         "x": 71.414,
         "y": 52.083,
         "w": 7.435,
@@ -1807,7 +2065,7 @@ window.GROUPS = [
       },
       {
         "word": "relationship",
-        "meaning": "n. 关系、关联",
+        "meaning": "n.关系，联系",
         "x": 80.419,
         "y": 51.488,
         "w": 11.099,
@@ -1815,7 +2073,7 @@ window.GROUPS = [
       },
       {
         "word": "admirable",
-        "meaning": "a. 可钦佩的、极好的、令人惊奇的",
+        "meaning": "adj.值得赞赏的，可钦佩的",
         "x": 5.131,
         "y": 58.631,
         "w": 9.215,
@@ -1823,15 +2081,17 @@ window.GROUPS = [
       },
       {
         "word": "admire",
-        "meaning": "vt. 赞美、钦佩、爱慕；vi. 称赞、惊奇",
+        "meaning": "v.赞美；欣赏；钦佩",
         "x": 22.304,
         "y": 57.738,
         "w": 7.435,
-        "h": 7.738
+        "h": 7.738,
+        "mnemonic": "ad-（一再地）+m（联想“妹”）+i（我） +re（字母音似“阿姨”）→妹妹和我一再地围着阿姨，因为我们都很“钦佩”她。overwhelming/",
+        "mnemonicType": "联想"
       },
       {
         "word": "relativity",
-        "meaning": "n. 有关系、相关性、相对性",
+        "meaning": "n.相对论；相对性",
         "x": 84.188,
         "y": 62.798,
         "w": 8.482,
@@ -1839,15 +2099,17 @@ window.GROUPS = [
       },
       {
         "word": "relate",
-        "meaning": "vt. 讲、叙述、使互相关联；vi. 有关、符合、相处得好",
+        "meaning": "v.有联系，有关联；讲述",
         "x": 57.068,
         "y": 69.048,
         "w": 6.073,
-        "h": 6.845
+        "h": 6.845,
+        "mnemonic": "re（字母音似“阿姨”）+late（迟到）→ 阿姨迟到了，她要向我“讲述”理由，因为我们 “有关联”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "relative",
-        "meaning": "n. 亲戚、关系词；a. 有关系的、相对的、比较的",
+        "meaning": "n.亲戚，亲属adj.相关联的；比较的，相对的",
         "x": 71.309,
         "y": 66.964,
         "w": 7.33,
@@ -1855,7 +2117,7 @@ window.GROUPS = [
       },
       {
         "word": "correlation",
-        "meaning": "n. 相互关系、相关、关联",
+        "meaning": "n.相关；关联",
         "x": 84.188,
         "y": 73.512,
         "w": 10.262,
@@ -1863,7 +2125,7 @@ window.GROUPS = [
       },
       {
         "word": "eradication",
-        "meaning": "n. 连根拔除、歼灭、消灭、根除、使断根",
+        "meaning": "n.根除；消灭；杜绝",
         "x": 3.141,
         "y": 81.845,
         "w": 10.576,
@@ -1879,7 +2141,7 @@ window.GROUPS = [
       },
       {
         "word": "haunt",
-        "meaning": "n. 常到的地方、生息地；vt. 常到、出没于、萦绕于；vi. 出没、作祟",
+        "meaning": "v.索绕于脑际，使难以忘却n.常去的地方",
         "x": 38.639,
         "y": 82.143,
         "w": 6.178,
@@ -1895,21 +2157,25 @@ window.GROUPS = [
       },
       {
         "word": "correlate",
-        "meaning": "n. 有相互关系的东西、相关物；vt. 使有相互关系；vi. 相关",
+        "meaning": "v.相互关联影响；相互依赖",
         "x": 70.262,
         "y": 81.548,
         "w": 8.272,
-        "h": 7.143
+        "h": 7.143,
+        "mnemonic": "cor-（=com-，共同）+relate（有关联）→相互关联影响",
+        "mnemonicType": "构词"
       },
       {
         "word": "correlative",
-        "meaning": "a. 有相互关系的、相关的；n. 相关物、相关语、关联词",
+        "meaning": "adj.密切相关的；互相依赖的",
         "x": 84.398,
         "y": 83.333,
         "w": 10.157,
         "h": 8.631
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 4
   },
   {
     "id": 14,
@@ -1919,15 +2185,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "foresee",
-        "meaning": "vt. 预见、预知",
+        "meaning": ".预料，预见，预知",
         "x": 41.412,
         "y": 10.98,
         "w": 7.271,
-        "h": 9.412
+        "h": 9.412,
+        "mnemonic": "fore-（先，前）+see（看见）→预料，预见，预知",
+        "mnemonicType": "构词"
       },
       {
         "word": "foreseeable",
-        "meaning": "a. 可预知的、能预测的",
+        "meaning": "adj.可预见的，可预知的",
         "x": 56.059,
         "y": 9.804,
         "w": 10.537,
@@ -1935,23 +2203,27 @@ window.GROUPS = [
       },
       {
         "word": "forthcoming",
-        "meaning": "a. 即将来临的；n. 来临",
+        "meaning": "adj.即将发生的，即将出现的",
         "x": 12.329,
         "y": 14.118,
         "w": 11.697,
-        "h": 10.588
+        "h": 10.588,
+        "mnemonic": "forth（向前）+coming（到来）→前面要到来的→即将发生的",
+        "mnemonicType": "构词"
       },
       {
         "word": "forth",
-        "meaning": "adv. 往前、以后、向外",
+        "meaning": "adv.向前；往外",
         "x": 31.928,
         "y": 13.725,
         "w": 5.69,
-        "h": 9.804
+        "h": 9.804,
+        "mnemonic": "for（为了）+th（音似“死”）→他“不见黄河心不死”，誓要“向前”达成目标。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scenic",
-        "meaning": "a. 风景好的、戏剧性的、舞台的、布景的；n. 风光影片、风景照片",
+        "meaning": "adj.风景优美的",
         "x": 76.185,
         "y": 12.157,
         "w": 6.217,
@@ -1959,39 +2231,47 @@ window.GROUPS = [
       },
       {
         "word": "scene",
-        "meaning": "n. 场、情景、镜头、发生地点、道具、布景、景色",
+        "meaning": "n.风景，景色；舞台布景；情景；现场",
         "x": 62.698,
         "y": 24.314,
         "w": 5.585,
-        "h": 8.235
+        "h": 8.235,
+        "mnemonic": "同音词seen→我看见了（seen）美丽的风景（scene）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "scenario",
-        "meaning": "n. 剧本提纲、情节、剧本、方案、事态",
+        "meaning": "n.设想；方案；场景",
         "x": 76.502,
         "y": 21.961,
         "w": 8.219,
-        "h": 9.412
+        "h": 9.412,
+        "mnemonic": "sce（联想scene）+nario（音似“哪里”）→去哪里看风景要先有个“设想”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "broadcast",
-        "meaning": "n. 广播、传播；a. 广播的；v. 广播；adv. 经广播、四散地",
+        "meaning": "v.广播；散布，传播n.广播节目",
         "x": 1.686,
         "y": 36.471,
         "w": 9.062,
-        "h": 8.235
+        "h": 8.235,
+        "mnemonic": "broad（宽阔的，广泛的）+cast（投）一广播；散布",
+        "mnemonicType": "构词"
       },
       {
         "word": "landscape",
-        "meaning": "n. 风景、山水、风景画；vi. 从事景观美化；vt. 美化...景观",
+        "meaning": "n.风景，景色",
         "x": 76.712,
         "y": 32.941,
         "w": 9.378,
-        "h": 9.412
+        "h": 9.412,
+        "mnemonic": "land（陆地）+sc（联想“四看”）+ape（猿猴）→陆地上“风景”优美，四周都能看到猿猴。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cast",
-        "meaning": "n. 演员阵容、投掷、铸件、预测、特性；vt. 投、掷、抛、脱落、铸、使弯曲、计算；vi. 投、计算、浇铸成型",
+        "meaning": "v.投射；扔；浇铸n.演员表，全体演员；投，抛",
         "x": 16.86,
         "y": 40.392,
         "w": 4.11,
@@ -1999,27 +2279,33 @@ window.GROUPS = [
       },
       {
         "word": "forecast",
-        "meaning": "n. 预想、预测、预报；vt. 预想、预测、预报",
+        "meaning": "n.&v.预测，预报",
         "x": 27.187,
         "y": 37.255,
         "w": 8.325,
-        "h": 11.373
+        "h": 11.373,
+        "mnemonic": "fore-（先，前）+cast（投）→事情发生之前就投出来一预测，预报",
+        "mnemonicType": "构词"
       },
       {
         "word": "sight",
-        "meaning": "n. 景观、视力、眼界、阅读、见解、意见；vt. 看见、瞄准；vi. 瞄准、观看；a. 即席的、见票即付的",
+        "meaning": "n.视力，视觉；景象v.看到，发现",
         "x": 50.158,
         "y": 44.314,
         "w": 5.269,
-        "h": 9.804
+        "h": 9.804,
+        "mnemonic": "s（联想see）+ight(联想light)→可以看见光线→视力，视觉；景象",
+        "mnemonicType": "联想"
       },
       {
         "word": "horizon",
-        "meaning": "n. 地平线、眼界、(天)视地平",
+        "meaning": "n.地平线；范围，视野",
         "x": 65.016,
         "y": 43.529,
         "w": 7.692,
-        "h": 10.588
+        "h": 10.588,
+        "mnemonic": "ho（音似“好”）+riz（音似rise）+on好大的太阳从“地平线”升起来了。本单元已学习14 81",
+        "mnemonicType": "联想"
       },
       {
         "word": "horizontal",
@@ -2031,15 +2317,17 @@ window.GROUPS = [
       },
       {
         "word": "foretell",
-        "meaning": "vt. 预言、预告、预示",
+        "meaning": ".预言，预测",
         "x": 20.021,
         "y": 58.824,
         "w": 7.587,
-        "h": 10.98
+        "h": 10.98,
+        "mnemonic": "fore-（先，前）+tell（说）→预言，预测",
+        "mnemonicType": "构词"
       },
       {
         "word": "foresight",
-        "meaning": "n. 远见、深谋远虑",
+        "meaning": "n.深谋远虑：先见之明",
         "x": 44.889,
         "y": 62.745,
         "w": 8.851,
@@ -2047,15 +2335,17 @@ window.GROUPS = [
       },
       {
         "word": "orient",
-        "meaning": "n. 东方、东方诸国；a. 东方的；vi. 向东；vt. 使朝东、使适应、确定方向",
+        "meaning": "v.确定方向；适应 n.东方",
         "x": 65.332,
         "y": 59.216,
         "w": 5.901,
-        "h": 8.235
+        "h": 8.235,
+        "mnemonic": "o-（表方向）+ri（联想“日”）+ent（联想enter)→太阳从“东方”进来（升起）了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "orientation",
-        "meaning": "n. 定方位、适应、向东方；n. 方向",
+        "meaning": "n.方向；目标；观点",
         "x": 76.502,
         "y": 61.176,
         "w": 10.116,
@@ -2063,7 +2353,7 @@ window.GROUPS = [
       },
       {
         "word": "oriental",
-        "meaning": "n. 东方人、亚洲人；a. 东方诸国的、亚洲的、东方的",
+        "meaning": "adj.东亚的；东南亚的",
         "x": 87.671,
         "y": 60.392,
         "w": 7.798,
@@ -2071,7 +2361,7 @@ window.GROUPS = [
       },
       {
         "word": "insightful",
-        "meaning": "a. 有深刻见解的、富有洞察力的",
+        "meaning": "adj.富有洞察力的",
         "x": 88.198,
         "y": 72.941,
         "w": 9.168,
@@ -2079,11 +2369,13 @@ window.GROUPS = [
       },
       {
         "word": "beforehand",
-        "meaning": "adv. 预先",
+        "meaning": "v.预先，事先",
         "x": 2.107,
         "y": 79.608,
         "w": 10.537,
-        "h": 10.588
+        "h": 10.588,
+        "mnemonic": "before（在·....·之前）+hand（手）→我before（在·....之前）+hand（手）→我们习惯于在着手做一件事之前要“预先”做准备。",
+        "mnemonicType": "构词"
       },
       {
         "word": "foremost",
@@ -2095,7 +2387,7 @@ window.GROUPS = [
       },
       {
         "word": "sightseeing",
-        "meaning": "n. 观光、游览；a. 观光的、游览的",
+        "meaning": "n.观光",
         "x": 50.369,
         "y": 80.784,
         "w": 10.432,
@@ -2103,21 +2395,27 @@ window.GROUPS = [
       },
       {
         "word": "oversight",
-        "meaning": "n. 勘漏、失察、失败、照料",
+        "meaning": "n.监督；疏忽，失察",
         "x": 63.751,
         "y": 79.216,
         "w": 8.957,
-        "h": 10.98
+        "h": 10.98,
+        "mnemonic": "over-（超越）+sight（看到）→监督",
+        "mnemonicType": "构词"
       },
       {
         "word": "insight",
-        "meaning": "n. 察看、洞察力、见识",
+        "meaning": "n.洞察力；领悟，了解",
         "x": 75.553,
         "y": 78.431,
         "w": 6.955,
-        "h": 10.98
+        "h": 10.98,
+        "mnemonic": "in-（进入）+sight（看到）→看进去→ 洞察力",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 1,
+    "lesson": 4
   },
   {
     "id": 15,
@@ -2127,47 +2425,57 @@ window.GROUPS = [
     "words": [
       {
         "word": "abreast",
-        "meaning": "adv. 并肩地、并列地",
+        "meaning": "adv.并列，并排，并肩",
         "x": 85.142,
         "y": 6.838,
         "w": 6.744,
-        "h": 10.256
+        "h": 10.256,
+        "mnemonic": "a-（在）+breast（胸部）一在与胸部齐平的位置→并排",
+        "mnemonicType": "构词"
       },
       {
         "word": "breast",
-        "meaning": "n. 胸部、乳房、胸怀；vt. 以胸对着、面对",
+        "meaning": "n.胸部，胸脯；（女子的）乳房",
         "x": 73.973,
         "y": 11.538,
         "w": 5.796,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "b（联想“不”）+reast（联想rest）→心脏在“胸部”中间偏左的地方跳动，不休息。",
+        "mnemonicType": "联想"
       },
       {
         "word": "ecological",
-        "meaning": "a. 生态学的、主张生态保护的",
+        "meaning": "adj.生态的；生态学的",
         "x": 15.701,
         "y": 20.085,
         "w": 9.273,
-        "h": 8.974
+        "h": 8.974,
+        "mnemonic": "ecolog（y）（生态；生态学）+-ical（形容词后缀）→生态的；生态学的",
+        "mnemonicType": "构词"
       },
       {
         "word": "ecology",
-        "meaning": "n. 生态学、社会生态学",
+        "meaning": "n.生态；生态学",
         "x": 31.612,
         "y": 18.803,
         "w": 7.482,
-        "h": 12.393
+        "h": 12.393,
+        "mnemonic": "e（字母音似“姨”）+cology（音似“靠了鸡”）→阿姨是养鸡能手，办了一个绿色有机生态”农场来养鸡。",
+        "mnemonicType": "联想"
       },
       {
         "word": "limb",
-        "meaning": "n. 四肢、枝干、翼、边缘；vt. 切断...之手足",
+        "meaning": ".肢，翼；大树枝",
         "x": 59.536,
         "y": 20.513,
         "w": 4.953,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "li（联想“立”）+m（联想“妹”）+b（联想“臂”→一只鸟站立在妹妹的手臂上，像站在树枝上一样→肢；大树枝",
+        "mnemonicType": "联想"
       },
       {
         "word": "bark",
-        "meaning": "n. 树皮、吠声；vi. 吠、叫骂；vt. 喊出、剥树皮",
+        "meaning": ".树皮；（狗等的）吠声v.（狗）吠叫；厉声质问；擦波....的皮的皮",
         "x": 74.394,
         "y": 26.923,
         "w": 4.636,
@@ -2191,7 +2499,7 @@ window.GROUPS = [
       },
       {
         "word": "system",
-        "meaning": "n. 系统、体系、制度、方式、秩序、分类原则",
+        "meaning": "n.体系，制度；系统",
         "x": 15.385,
         "y": 41.88,
         "w": 6.955,
@@ -2199,7 +2507,7 @@ window.GROUPS = [
       },
       {
         "word": "ecosystem",
-        "meaning": "n. 生态系统",
+        "meaning": "n.生态系统",
         "x": 29.505,
         "y": 44.017,
         "w": 9.905,
@@ -2207,15 +2515,17 @@ window.GROUPS = [
       },
       {
         "word": "weed",
-        "meaning": "n. 杂草、野草；vi. 除草；vt. 除...的草、剔除",
+        "meaning": "n.杂草，野草v.除草",
         "x": 59.115,
         "y": 41.88,
         "w": 5.479,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "wee（音似we）+d（联想“的”）→我们的花园里长满了“野草”",
+        "mnemonicType": "联想"
       },
       {
         "word": "yard",
-        "meaning": "n. 码、庭院、工场",
+        "meaning": "n.院子；码（长度单位）",
         "x": 72.392,
         "y": 41.453,
         "w": 4.953,
@@ -2223,61 +2533,77 @@ window.GROUPS = [
       },
       {
         "word": "stalk",
-        "meaning": "n. 茎、追踪、高视阔步；vi. 悄悄靠近、蹑手蹑脚地走近、蔓延、高视阔步；vt. 追踪、搜索",
+        "meaning": ".茎，秆；柄v.跟踪；盯梢",
         "x": 33.72,
         "y": 68.376,
         "w": 5.479,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "s（联想“蛇”）+talk（交谈）→两条蛇盘在两棵草的“秆”上交谈。",
+        "mnemonicType": "联想"
       },
       {
         "word": "insect",
-        "meaning": "n. 昆虫、卑鄙的人",
+        "meaning": "n.昆虫",
         "x": 50.474,
         "y": 66.667,
         "w": 6.112,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "in（里面）+sect（音似“塞个它”）→他耳朵不舒服去医院，结果医生发现他的耳朵里塞了一只“昆虫”",
+        "mnemonicType": "联想"
       },
       {
         "word": "vegetation",
-        "meaning": "n. 植物",
+        "meaning": "n.植物，植被",
         "x": 59.536,
         "y": 65.385,
         "w": 10.432,
-        "h": 11.538
+        "h": 11.538,
+        "mnemonic": "这里的蔬菜（vegetable）和植被 (vegetation）都生长得很好。",
+        "mnemonicType": "对照"
       },
       {
         "word": "bleak",
-        "meaning": "a. 萧瑟的、荒凉的、阴冷的",
+        "meaning": "adj.不乐观的，无望的；阴冷的；荒凉的",
         "x": 72.603,
         "y": 65.812,
         "w": 5.69,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "单词发音类似“不立刻”→他不能立刻离开那个“荒凉的”地方。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "stem",
-        "meaning": "n. 茎、干、柄、船首、血统、堵塞物；vt. 摘掉茎、装柄于、阻止、堵住、逆行；vi. 堵住、逆行",
+        "meaning": ".茎，梗v.阻止，遏制：堵住：起源于",
         "x": 22.023,
         "y": 70.513,
         "w": 4.953,
-        "h": 9.402
+        "h": 9.402,
+        "mnemonic": "他用塞子堵住（stem）了出水蒸气（steam）的气孔。",
+        "mnemonicType": "对照"
       },
       {
         "word": "blink",
-        "meaning": "vi. 眨眼、闪亮；vt. 眨眼、使闪亮；n. 眨眼、瞬间、闪光、闪烁",
+        "meaning": "v.眨眼睛；（灯光）闪烁n.眨眼",
         "x": 84.826,
         "y": 66.667,
         "w": 5.163,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "blin（音似“布灵”）+k（音似“可”）→ 她“眨眼睛”时，眼睛“布灵布灵”的，很可爱。",
+        "mnemonicType": "联想"
       },
       {
         "word": "brisk",
-        "meaning": "a. 强烈的、寒冷而干燥的、活泼的；vt. 使活泼；vi. 活跃起来",
+        "meaning": "adj.轻快的；敏捷的；麻利的；清新的",
         "x": 91.675,
         "y": 66.667,
         "w": 4.953,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "b（联想“不”）+risk（冒险）→不想冒险，就要快点离开→麻利的",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 1
   },
   {
     "id": 16,
@@ -2295,7 +2621,7 @@ window.GROUPS = [
       },
       {
         "word": "humidity",
-        "meaning": "n. 湿气、潮湿、湿度",
+        "meaning": "n.湿度；湿热",
         "x": 13.836,
         "y": 20.261,
         "w": 8.176,
@@ -2303,19 +2629,23 @@ window.GROUPS = [
       },
       {
         "word": "tumble",
-        "meaning": "n. 跌倒、摔跤、翻斤斗；vi. 翻倒、摔倒、倒塌、滚动、翻斤斗、仓促地行动；vt. 使摔倒、使滚翻、弄乱",
+        "meaning": ".跌倒v.跌倒；倒塌；骤降",
         "x": 61.635,
         "y": 23.856,
         "w": 6.709,
-        "h": 7.843
+        "h": 7.843,
+        "mnemonic": "他现在很卑微（humble），因为他跌倒（tumble）了。",
+        "mnemonicType": "对照"
       },
       {
         "word": "humble",
-        "meaning": "a. 低下的、谦逊的、粗陋的；vt. 使...卑下、降低...地位、贬抑",
+        "meaning": "adj.谦逊的；卑微的",
         "x": 43.396,
         "y": 29.412,
         "w": 7.652,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "hum（泥土）+-ble（形容词后缀）→接近泥土的→谦逊的；卑微的",
+        "mnemonicType": "构词"
       },
       {
         "word": "humiliation",
@@ -2327,7 +2657,7 @@ window.GROUPS = [
       },
       {
         "word": "moisture",
-        "meaning": "n. 湿气、水分、降雨",
+        "meaning": "n.潮气；水汽",
         "x": 3.668,
         "y": 34.314,
         "w": 7.547,
@@ -2335,11 +2665,13 @@ window.GROUPS = [
       },
       {
         "word": "moist",
-        "meaning": "a. 潮湿的、多雨的、感伤的、含泪的",
+        "meaning": "adj.潮湿的，湿润的",
         "x": 16.038,
         "y": 37.582,
         "w": 5.451,
-        "h": 6.863
+        "h": 6.863,
+        "mnemonic": "mo（音似“毛”）+ist→长毛是因为天气潮湿，发霉了→潮湿的",
+        "mnemonicType": "联想"
       },
       {
         "word": "humiliate",
@@ -2351,7 +2683,7 @@ window.GROUPS = [
       },
       {
         "word": "humanism",
-        "meaning": "n. 人本主义、人文主义、人道主义",
+        "meaning": "n.人文主义",
         "x": 85.22,
         "y": 39.216,
         "w": 9.434,
@@ -2359,7 +2691,7 @@ window.GROUPS = [
       },
       {
         "word": "dampen",
-        "meaning": "vt. 弄湿、使沮丧；vi. 变湿、丧气",
+        "meaning": "v.弄湿；抑制，减弱",
         "x": 4.088,
         "y": 45.425,
         "w": 8.071,
@@ -2367,31 +2699,37 @@ window.GROUPS = [
       },
       {
         "word": "humid",
-        "meaning": "a. 潮湿的、湿润的、多湿气的",
+        "meaning": "adj.温暖潮湿的，湿热的",
         "x": 31.761,
         "y": 43.137,
         "w": 6.709,
-        "h": 7.843
+        "h": 7.843,
+        "mnemonic": "传说人类（human）是女娲用潮湿的（humid）泥土捏成的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "damp",
-        "meaning": "n. 潮湿、湿气；a. 潮湿的；vt. 使潮湿、使阻尼、抑止；vi. 变潮湿、衰减",
+        "meaning": "adj.潮湿的n.潮湿，潮气v.使潮湿",
         "x": 15.723,
         "y": 49.346,
         "w": 5.87,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "dam（大坝）+p（联想“趴\"）→趴在大坝上，一会儿就感觉到“潮湿”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "humanist",
-        "meaning": "n. 人道主义者、人文学者",
+        "meaning": "n.人文主义者；人文学者",
         "x": 71.698,
         "y": 47.386,
         "w": 10.293,
-        "h": 7.19
+        "h": 7.19,
+        "mnemonic": "human（人类）+-ist（表示人的后缀） →人文主义者",
+        "mnemonicType": "构词"
       },
       {
         "word": "humanitarian",
-        "meaning": "n. 人道主义者、博爱者、基督凡人论者；a. 人道主义的、博爱的、凡人论的",
+        "meaning": "adj.人道主义的慈善的",
         "x": 81.991,
         "y": 47.386,
         "w": 15.284,
@@ -2407,7 +2745,7 @@ window.GROUPS = [
       },
       {
         "word": "humanity",
-        "meaning": "n. 人性、人类、博爱",
+        "meaning": "n.人类；人道；仁慈；人学科",
         "x": 85.01,
         "y": 55.229,
         "w": 8.805,
@@ -2415,27 +2753,33 @@ window.GROUPS = [
       },
       {
         "word": "species",
-        "meaning": "n. 种、类、外形",
+        "meaning": "n.种，物种",
         "x": 46.226,
         "y": 57.19,
         "w": 7.233,
-        "h": 9.804
+        "h": 9.804,
+        "mnemonic": "每个物种（species）都有独特的 (special）外观。d",
+        "mnemonicType": "对照"
       },
       {
         "word": "humane",
-        "meaning": "a. 有人情的、人道的、仁慈的",
+        "meaning": "adj.善良的，仁慈的；人道的",
         "x": 62.579,
         "y": 60.784,
         "w": 7.547,
-        "h": 7.19
+        "h": 7.19,
+        "mnemonic": "human n.人→humane adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "render",
-        "meaning": "vt. 回报、给于、付给、汇报、提出、舍弃、反映、表示、表演、致使、执行、实施；vi. 给予补偿；n. 交纳、打底",
+        "meaning": "v.使变得，使处于某状态：给予，回报；呈献",
         "x": 16.981,
         "y": 65.686,
         "w": 6.604,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "单词发音类似“润的”→潮湿的天气往往使人的皮肤变得润润的→使变得V",
+        "mnemonicType": "谐音"
       },
       {
         "word": "feminism",
@@ -2447,7 +2791,7 @@ window.GROUPS = [
       },
       {
         "word": "surrender",
-        "meaning": "vt. 交出、放弃、使投降、让与；vi. 投降、自首；n. 交出、放弃、投降",
+        "meaning": "投降；自首；放弃，交出n.投降；屈服",
         "x": 0.943,
         "y": 69.935,
         "w": 13.103,
@@ -2455,11 +2799,13 @@ window.GROUPS = [
       },
       {
         "word": "feminine",
-        "meaning": "a. 女性的、阴性的、柔弱的",
+        "meaning": "adj.女性特有的，妇女的；阴性的",
         "x": 75.891,
         "y": 67.974,
         "w": 7.547,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "femin（=female）+-ine（形容词后缀）→女性特有的，妇女的",
+        "mnemonicType": "构词"
       },
       {
         "word": "feminist",
@@ -2471,7 +2817,7 @@ window.GROUPS = [
       },
       {
         "word": "drought",
-        "meaning": "n. 干旱、缺乏",
+        "meaning": "久旱；旱灾",
         "x": 14.885,
         "y": 81.373,
         "w": 7.652,
@@ -2479,7 +2825,7 @@ window.GROUPS = [
       },
       {
         "word": "exist",
-        "meaning": "vi. 存在、生存、发生",
+        "meaning": "v.存在；实际上有；生存",
         "x": 40.042,
         "y": 79.085,
         "w": 5.346,
@@ -2487,7 +2833,7 @@ window.GROUPS = [
       },
       {
         "word": "existence",
-        "meaning": "n. 存在、生存",
+        "meaning": "n.存在；生活，生活方式",
         "x": 50.419,
         "y": 80.065,
         "w": 8.491,
@@ -2495,7 +2841,7 @@ window.GROUPS = [
       },
       {
         "word": "existent",
-        "meaning": "a. 存在的、生存的、现存的",
+        "meaning": "adj.存在的n.存在（或实有）的事物",
         "x": 61.53,
         "y": 80.392,
         "w": 7.233,
@@ -2511,13 +2857,17 @@ window.GROUPS = [
       },
       {
         "word": "famine",
-        "meaning": "n. 饥荒、缺乏、饥饿",
+        "meaning": "n.饥荒，饥饿",
         "x": 83.124,
         "y": 82.026,
         "w": 10.377,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "fam（联想farm）+in（里面）+e（字母音似“姨”)一农场里的阿姨“饥饿”了。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 1
   },
   {
     "id": 17,
@@ -2527,7 +2877,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "irrigation",
-        "meaning": "n. 灌溉、冲洗",
+        "meaning": "n.灌溉",
         "x": 39.454,
         "y": 13.439,
         "w": 8.814,
@@ -2535,7 +2885,7 @@ window.GROUPS = [
       },
       {
         "word": "irritating",
-        "meaning": "a. 刺激的、使愤怒的、气人的",
+        "meaning": "adj.气人的，使人不愉快的",
         "x": 54.774,
         "y": 17.787,
         "w": 8.499,
@@ -2543,7 +2893,7 @@ window.GROUPS = [
       },
       {
         "word": "irritation",
-        "meaning": "n. 刺激、烦恼、刺激物",
+        "meaning": "n.刺激；刺激物；恼人的事D",
         "x": 63.484,
         "y": 17.391,
         "w": 8.969,
@@ -2551,11 +2901,13 @@ window.GROUPS = [
       },
       {
         "word": "irritable",
-        "meaning": "a. 易怒的、急躁的",
+        "meaning": "adj.急躁的，易怒的",
         "x": 72.453,
         "y": 17.391,
         "w": 8.03,
-        "h": 11.462
+        "h": 11.462,
+        "mnemonic": "i形似人）+rr（形似两朵花）+i（形似人）+table（桌子）→两个小孩把桌子上的花弄坏了，妈妈很生气一易怒的n机",
+        "mnemonicType": "联想"
       },
       {
         "word": "irrigate",
@@ -2563,7 +2915,9 @@ window.GROUPS = [
         "x": 25.813,
         "y": 21.344,
         "w": 7.87,
-        "h": 11.462
+        "h": 11.462,
+        "mnemonic": "i（形似人）+rr（形似两朵花）+i（形例似人）+gate（大门)→两个人站在大门口浇花弱 →灌溉0D",
+        "mnemonicType": "联想"
       },
       {
         "word": "inevitable",
@@ -2575,7 +2929,7 @@ window.GROUPS = [
       },
       {
         "word": "irritate",
-        "meaning": "vt. 激怒、使发怒、使兴奋、使发炎；vi. 引起不快",
+        "meaning": "v.使烦恼；刺激",
         "x": 42.497,
         "y": 31.225,
         "w": 6.506,
@@ -2583,15 +2937,17 @@ window.GROUPS = [
       },
       {
         "word": "outrage",
-        "meaning": "n. 暴行、侮辱、愤怒；vt. 凌辱、虐待、触犯",
+        "meaning": "n.愤怒，愤慨；暴行v.使震怒，激怒",
         "x": 55.509,
         "y": 28.063,
         "w": 6.821,
-        "h": 9.881
+        "h": 9.881,
+        "mnemonic": "out(出）+rage（愤怒）→使愤怒出来out（出）+rage（愤怒）→使愤怒出来 →激怒",
+        "mnemonicType": "构词"
       },
       {
         "word": "outrageous",
-        "meaning": "a. 暴虐的、极无礼的、可恶的",
+        "meaning": "adj.骇人的；无法容",
         "x": 66.527,
         "y": 32.411,
         "w": 9.864,
@@ -2599,11 +2955,13 @@ window.GROUPS = [
       },
       {
         "word": "temper",
-        "meaning": "n. (钢等的)硬度、脾气、心情、中和剂、倾向、回火；vt. 使回火、锻炼、调和、使缓和；vi. 回火",
+        "meaning": "n.脾气；心情",
         "x": 55.719,
         "y": 43.083,
         "w": 6.296,
-        "h": 9.881
+        "h": 9.881,
+        "mnemonic": "他的脾气（temper）就像气温（temperature）一样起伏不定。",
+        "mnemonicType": "对照"
       },
       {
         "word": "organic",
@@ -2615,23 +2973,27 @@ window.GROUPS = [
       },
       {
         "word": "organ",
-        "meaning": "n. 风琴、器官、元件、机构、机关",
+        "meaning": "（人体或动植物的）器官；风琴；（官方的）机构，1关",
         "x": 37.88,
         "y": 47.826,
         "w": 5.941,
-        "h": 9.091
+        "h": 9.091,
+        "mnemonic": "单词发音类似“呕肝”→肝就是人体的“器官”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "organism",
-        "meaning": "n. 生物、有机体、社会组织",
+        "meaning": "生物；有机体；(尤指)微生物",
         "x": 43.821,
         "y": 47.826,
         "w": 9.589,
-        "h": 9.091
+        "h": 9.091,
+        "mnemonic": "organ（器官）+-ism（名词后缀）→生物；有机体",
+        "mnemonicType": "构词"
       },
       {
         "word": "temperament",
-        "meaning": "n. 气质、性格、性情",
+        "meaning": "气质，禀性；暴躁；喜怒无常",
         "x": 66.527,
         "y": 46.245,
         "w": 11.542,
@@ -2639,7 +3001,7 @@ window.GROUPS = [
       },
       {
         "word": "sanctuary",
-        "meaning": "n. 圣所(指教堂、寺院等)、耶路撒冷的神殿、避难所",
+        "meaning": "避难所：庇护：鸟兽保护区，禁猎区：圣殿",
         "x": 23.085,
         "y": 69.17,
         "w": 9.969,
@@ -2647,15 +3009,17 @@ window.GROUPS = [
       },
       {
         "word": "geology",
-        "meaning": "n. 地质学、地质情况",
+        "meaning": "n.地质学：（某地区的）地质",
         "x": 37.251,
         "y": 70.356,
         "w": 7.45,
-        "h": 9.881
+        "h": 9.881,
+        "mnemonic": "geo-（地球，大地）+-logy（表示学科的名词后缀）→地质学",
+        "mnemonicType": "构词"
       },
       {
         "word": "geological",
-        "meaning": "a. 地质学的、地质的",
+        "meaning": "adj.地质（学）的",
         "x": 50.052,
         "y": 69.17,
         "w": 9.759,
@@ -2671,21 +3035,25 @@ window.GROUPS = [
       },
       {
         "word": "zoology",
-        "meaning": "n. 动物学、动物区系",
+        "meaning": "n.动物学",
         "x": 23.295,
         "y": 88.538,
         "w": 7.765,
-        "h": 11.067
+        "h": 11.067,
+        "mnemonic": "zoo（动物）+-logy（表示学科的名词后缀）→动物学",
+        "mnemonicType": "构词"
       },
       {
         "word": "zoological",
-        "meaning": "a. 动物学的",
+        "meaning": "adj.动物野学的",
         "x": 39.035,
         "y": 85.771,
         "w": 9.654,
         "h": 9.486
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 1
   },
   {
     "id": 18,
@@ -2695,7 +3063,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "diagnosis",
-        "meaning": "n. 诊断",
+        "meaning": "n.诊断；判断",
         "x": 11.251,
         "y": 5.019,
         "w": 8.938,
@@ -2703,15 +3071,17 @@ window.GROUPS = [
       },
       {
         "word": "diagnose",
-        "meaning": "v. 诊断",
+        "meaning": "v.诊断（疾病）；判断",
         "x": 26.498,
         "y": 5.985,
         "w": 8.728,
-        "h": 4.826
+        "h": 4.826,
+        "mnemonic": "dia（音似“打”）+g（联想“哥”）+nose（鼻子）→我不小心打了哥哥的鼻子，他得去医院“诊断”一下有无受伤。",
+        "mnemonicType": "联想"
       },
       {
         "word": "destruction",
-        "meaning": "n. 破坏、毁灭",
+        "meaning": "n.摧毁；毁灭；破坏",
         "x": 82.965,
         "y": 4.633,
         "w": 10.095,
@@ -2719,7 +3089,7 @@ window.GROUPS = [
       },
       {
         "word": "destroy",
-        "meaning": "vt. 破坏、毁坏、消灭",
+        "meaning": "v.摧毁，毁灭；破坏",
         "x": 71.083,
         "y": 7.529,
         "w": 7.361,
@@ -2727,7 +3097,7 @@ window.GROUPS = [
       },
       {
         "word": "destructive",
-        "meaning": "a. 毁灭性的、破坏的、有害的",
+        "meaning": "adj.破坏性的",
         "x": 82.65,
         "y": 8.494,
         "w": 10.62,
@@ -2735,15 +3105,17 @@ window.GROUPS = [
       },
       {
         "word": "perish",
-        "meaning": "vi. 毁灭、丧生、凋谢、颓丧、死亡、腐烂；vt. 毁坏、使麻木、使丧生、耗尽",
+        "meaning": "v.死亡；丧失；湮灭，毁灭；碎裂",
         "x": 54.995,
         "y": 11.969,
         "w": 6.835,
-        "h": 5.598
+        "h": 5.598,
+        "mnemonic": "单词发音类似“拍蕊死”→把花朵的花蕊拍死，花朵就会“死亡”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "clinical",
-        "meaning": "a. 临床的、门诊部的",
+        "meaning": "adj.诊所的；临床的",
         "x": 13.67,
         "y": 15.637,
         "w": 6.94,
@@ -2751,15 +3123,17 @@ window.GROUPS = [
       },
       {
         "word": "clinic",
-        "meaning": "n. 诊所、临床教学",
+        "meaning": "n.诊所；临床实习",
         "x": 29.443,
         "y": 15.83,
         "w": 5.889,
-        "h": 4.826
+        "h": 4.826,
+        "mnemonic": "野餐（picnic）时吃坏了肚子得就近找个诊所（clinic）看病。pe",
+        "mnemonicType": "对照"
       },
       {
         "word": "devastating",
-        "meaning": "a. 毁灭性的、(非正式)很好的、引人注目的",
+        "meaning": "adj.毁灭性的；令人震惊的",
         "x": 84.543,
         "y": 14.286,
         "w": 11.041,
@@ -2767,15 +3141,17 @@ window.GROUPS = [
       },
       {
         "word": "devastate",
-        "meaning": "vt. 毁坏",
+        "meaning": "v.摧毁，毁灭；使震惊；使极为忧伤",
         "x": 71.399,
         "y": 18.533,
         "w": 8.728,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "de-（向下；除去）+vast（广阔的）+ -ate（动词后缀）→人们砍伐树木后，广阔的绿地被破坏→摧毁，毁灭",
+        "mnemonicType": "联想"
       },
       {
         "word": "devastation",
-        "meaning": "n. 毁坏",
+        "meaning": "n.毁灭，破坏",
         "x": 84.648,
         "y": 19.305,
         "w": 10.936,
@@ -2791,15 +3167,17 @@ window.GROUPS = [
       },
       {
         "word": "chronic",
-        "meaning": "a. 慢性的、习惯性的；n. 慢性病患者",
+        "meaning": "adj.慢性的；长期的",
         "x": 27.865,
         "y": 27.606,
         "w": 7.781,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "单词发音类似“困扰你的”→慢性病",
+        "mnemonicType": "谐音"
       },
       {
         "word": "remedial",
-        "meaning": "a. 治疗的、补救的、矫正的",
+        "meaning": "adj.补救的；辅导的",
         "x": 70.557,
         "y": 27.799,
         "w": 8.412,
@@ -2807,23 +3185,27 @@ window.GROUPS = [
       },
       {
         "word": "chronicle",
-        "meaning": "n. 年代记、记录、编年史；vt. 把...载入编年史",
+        "meaning": "n.编年史，大事记v.把....载入编年史；按事件顺序记载例",
         "x": 10.2,
         "y": 30.502,
         "w": 8.728,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "chronic（长期的）+（c）le（联想circle） →历史就是一个环绕的、缓慢发展的过程→编年史，大事记aa",
+        "mnemonicType": "联想"
       },
       {
         "word": "remedy",
-        "meaning": "n. 药物、治疗法、治疗、补救、赔偿；vt. 治疗、补救、矫正、改善、修补、修缮",
+        "meaning": "n.治疗，疗法；解决办法v.改正；改进造",
         "x": 55.205,
         "y": 33.398,
         "w": 7.466,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "把悲剧（tragedy）变成喜剧（comedy）是一种解决办法（remedy）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "therapist",
-        "meaning": "n. 治疗学家",
+        "meaning": "n.（某治疗法的）治疗专家",
         "x": 85.174,
         "y": 34.17,
         "w": 8.517,
@@ -2831,23 +3213,27 @@ window.GROUPS = [
       },
       {
         "word": "malice",
-        "meaning": "n. 恶意、蓄意害人、怨恨",
+        "meaning": "n.恶意；怨恨D",
         "x": 1.052,
         "y": 36.873,
         "w": 8.938,
-        "h": 5.212
+        "h": 5.212,
+        "mnemonic": "ma（联想“妈”）+lice（联想",
+        "mnemonicType": "联想"
       },
       {
         "word": "malicious",
-        "meaning": "a. 怀恶意的、恶毒的",
+        "meaning": "adj.怀有恶意的，恶毒的",
         "x": 10.726,
         "y": 38.61,
         "w": 9.359,
-        "h": 5.405
+        "h": 5.405,
+        "mnemonic": "白雪公主的后妈是很恶毒的（malicious），她做的食物看似美味（delicious），但实际上是有毒的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "therapy",
-        "meaning": "n. 治疗",
+        "meaning": "n.治疗，疗法m",
         "x": 73.396,
         "y": 39.189,
         "w": 7.361,
@@ -2855,11 +3241,13 @@ window.GROUPS = [
       },
       {
         "word": "benign",
-        "meaning": "a. 善良的、良性的",
+        "meaning": "adj.善良的，和善的，慈祥的；良性的",
         "x": 27.865,
         "y": 41.699,
         "w": 7.15,
-        "h": 5.405
+        "h": 5.405,
+        "mnemonic": "be（是）+nign（音似“奶”）→我的奶ac奶是很“和善的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "therapeutical",
@@ -2871,19 +3259,23 @@ window.GROUPS = [
       },
       {
         "word": "malignant",
-        "meaning": "a. 有恶意的、恶性的、有害的",
+        "meaning": "adj.恶性的；恶意的，恶毒的",
         "x": 9.884,
         "y": 45.946,
         "w": 9.569,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "mal-（坏）+ignant（联想ignite）→坏的情绪被点燃，演变成“恶性的”争吵。",
+        "mnemonicType": "联想"
       },
       {
         "word": "salvation",
-        "meaning": "n. 拯救、救助、救世",
+        "meaning": "n.解救；解救途径",
         "x": 56.362,
         "y": 47.49,
         "w": 9.148,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "salv（联想save）+-ation（名词后缀） →解救sts",
+        "mnemonicType": "联想"
       },
       {
         "word": "physician",
@@ -2891,35 +3283,43 @@ window.GROUPS = [
         "x": 70.032,
         "y": 47.104,
         "w": 9.464,
-        "h": 4.826
+        "h": 4.826,
+        "mnemonic": "后缀）→内科医生",
+        "mnemonicType": "构词"
       },
       {
         "word": "acute",
-        "meaning": "a. 尖锐的、敏锐的、激烈的、严重的、急性的",
+        "meaning": "adj.严重的；敏锐的；急性的",
         "x": 3.785,
         "y": 55.598,
         "w": 5.468,
-        "h": 3.668
+        "h": 3.668,
+        "mnemonic": "一个可爱的（cute）孩子得了很严重的（acute）病。",
+        "mnemonicType": "对照"
       },
       {
         "word": "contagious",
-        "meaning": "a. 触染性的、会蔓延的",
+        "meaning": "adj.接触传染的",
         "x": 11.251,
         "y": 55.212,
         "w": 10.515,
-        "h": 4.247
+        "h": 4.247,
+        "mnemonic": "con-（一起）+tag（接触）+-ious（形容词后缀）→接触传染的",
+        "mnemonicType": "构词"
       },
       {
         "word": "wholesome",
-        "meaning": "a. 有益健康的、合乎卫生的、健全的、有益的、有生气的、审慎的",
+        "meaning": "adj.有益健康的",
         "x": 23.449,
         "y": 54.633,
         "w": 11.041,
-        "h": 5.405
+        "h": 5.405,
+        "mnemonic": "whole（完整的）+-some（形容词后缀）→具有完整、健全性质的→有益健康的",
+        "mnemonicType": "构词"
       },
       {
         "word": "surgery",
-        "meaning": "n. 外科、手术、手术室、换球术",
+        "meaning": "n.外科手术；外科学",
         "x": 56.362,
         "y": 58.687,
         "w": 7.676,
@@ -2927,7 +3327,7 @@ window.GROUPS = [
       },
       {
         "word": "surgical",
-        "meaning": "a. 外科的、外科医生的、手术上的；n. 外科病例、外科病房、外科手术",
+        "meaning": "adj.外科的，外科手术的",
         "x": 71.399,
         "y": 58.108,
         "w": 7.992,
@@ -2935,7 +3335,7 @@ window.GROUPS = [
       },
       {
         "word": "surgeon",
-        "meaning": "n. 外科医生、军医、船医",
+        "meaning": "n.外科医生",
         "x": 82.124,
         "y": 58.88,
         "w": 7.571,
@@ -2951,7 +3351,7 @@ window.GROUPS = [
       },
       {
         "word": "fatal",
-        "meaning": "a. 致命的、重大的、命运注定的、粗心的、不幸的",
+        "meaning": "adj.致命的；灾难性的",
         "x": 29.232,
         "y": 65.637,
         "w": 4.942,
@@ -2959,7 +3359,7 @@ window.GROUPS = [
       },
       {
         "word": "medication",
-        "meaning": "n. 药物治疗、药物处理、医药",
+        "meaning": "n.药，药物",
         "x": 56.362,
         "y": 68.34,
         "w": 11.041,
@@ -2971,7 +3371,9 @@ window.GROUPS = [
         "x": 74.027,
         "y": 68.147,
         "w": 5.889,
-        "h": 4.826
+        "h": 4.826,
+        "mnemonic": "单词发音类似“他不离它”→他生病例后离不开吃“药片”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "portable",
@@ -2983,7 +3385,7 @@ window.GROUPS = [
       },
       {
         "word": "severity",
-        "meaning": "n. 严格、朴素、激烈",
+        "meaning": "n.严格，严厉；严重",
         "x": 13.039,
         "y": 75.29,
         "w": 7.571,
@@ -2991,15 +3393,17 @@ window.GROUPS = [
       },
       {
         "word": "severe",
-        "meaning": "a. 严格的、尖锐的、严肃的、严重的、严厉的、朴素的",
+        "meaning": "adj.十分严重的；严厉的，苛刻的",
         "x": 27.445,
         "y": 74.903,
         "w": 6.73,
-        "h": 4.633
+        "h": 4.633,
+        "mnemonic": "sever(联想seven）+e（联想e-，出来）七处隐患被排查出来，这是“十分严重的”问题。",
+        "mnemonicType": "联想"
       },
       {
         "word": "obscurity",
-        "meaning": "n. 阴暗、朦胧、晦涩、费解、身份低微",
+        "meaning": "n.费解，晦涩；默默无闻",
         "x": 77.077,
         "y": 74.71,
         "w": 8.833,
@@ -3007,11 +3411,13 @@ window.GROUPS = [
       },
       {
         "word": "obscure",
-        "meaning": "a. 模糊的、昏暗的、难解的、晦涩的、偏僻的、微贱的、无名的；vt. 使变暗、隐藏、使变模糊、使难解",
+        "meaning": "adj.鲜为人知的；模糊的；费解的v.使模糊；使费；遮蔽",
         "x": 62.881,
         "y": 82.239,
         "w": 7.781,
-        "h": 5.405
+        "h": 5.405,
+        "mnemonic": "ob-（表示方向，对）+s（联想“女孩”）+ cure（治疗）→他对那个视线“模糊的”女孩进行治疗。",
+        "mnemonicType": "联想"
       },
       {
         "word": "vague",
@@ -3023,7 +3429,7 @@ window.GROUPS = [
       },
       {
         "word": "terminate",
-        "meaning": "a. 有结尾的、(可)结束的；vi. 结束、终止、满期；vt. 使停止、使结束、使终止",
+        "meaning": "v.（使）结束；到达终点立",
         "x": 9.779,
         "y": 84.556,
         "w": 8.938,
@@ -3031,23 +3437,27 @@ window.GROUPS = [
       },
       {
         "word": "terminal",
-        "meaning": "n. 终端机、终点、末端、极限、终点站；a. 终点的、定期的、致死的、结尾的、末端的、晚期的",
+        "meaning": "n.航站楼：终点站；终端端adj.晚期的",
         "x": 25.447,
         "y": 84.17,
         "w": 8.623,
-        "h": 4.054
+        "h": 4.054,
+        "mnemonic": "term（学期，期限）+inal→属于某个时间期限的末端一终点站；晚期的",
+        "mnemonicType": "联想"
       },
       {
         "word": "rescue",
-        "meaning": "n. 援救、解救、营救；vt. 援救、救出、营救",
+        "meaning": "n.&v.营救，救援",
         "x": 50.053,
         "y": 83.398,
         "w": 6.309,
-        "h": 3.475
+        "h": 3.475,
+        "mnemonic": "re-（回）+s（联想“女孩”）+cue（联想cute）→快回去“营救”那个可爱的女孩。例",
+        "mnemonicType": "联想"
       },
       {
         "word": "security",
-        "meaning": "n. 安全、安全性、防护物、保安、可靠性、担保人、抵押品、保证金",
+        "meaning": "n.安全；抵押品；安保",
         "x": 88.959,
         "y": 84.363,
         "w": 7.571,
@@ -3063,13 +3473,17 @@ window.GROUPS = [
       },
       {
         "word": "consecutive",
-        "meaning": "a. 连续的、联贯的",
+        "meaning": "adj.连续不断的",
         "x": 84.648,
         "y": 92.278,
         "w": 10.831,
-        "h": 3.861
+        "h": 3.861,
+        "mnemonic": "con-（所有的）+secu（联想secure）+ -tive（形容词后缀）→所有的日子都是安全的连续不断的",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 1
   },
   {
     "id": 19,
@@ -3079,15 +3493,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "carbohydrate",
-        "meaning": "n. 碳水化合物、糖类",
+        "meaning": "n.碳水化合物",
         "x": 21.987,
         "y": 11.947,
         "w": 13.319,
-        "h": 11.947
+        "h": 11.947,
+        "mnemonic": "carbo（n）（碳）+hydr（水、氢）+-at（名词后缀）→碳水化合物",
+        "mnemonicType": "构词"
       },
       {
         "word": "muddy",
-        "meaning": "a. 泥泞的、浑浊的、模糊的；vt. 使污浊、使沾上泥污",
+        "meaning": "adj.多泥的，泥泞的",
         "x": 75.476,
         "y": 18.584,
         "w": 6.448,
@@ -3095,15 +3511,17 @@ window.GROUPS = [
       },
       {
         "word": "mud",
-        "meaning": "n. 泥、诽谤；vt. 弄脏",
+        "meaning": "n.泥，淤泥",
         "x": 63.108,
         "y": 28.761,
         "w": 5.074,
-        "h": 11.062
+        "h": 11.062,
+        "mnemonic": "mu（联想“木”）+d（联想“的”）→树木的根在“泥”土里。化",
+        "mnemonicType": "联想"
       },
       {
         "word": "dirty",
-        "meaning": "a. 肮脏的、卑鄙的；vt. 弄脏；vi. 变脏",
+        "meaning": "adj.肮脏的；龈的；污秽的",
         "x": 86.152,
         "y": 35.841,
         "w": 4.757,
@@ -3111,7 +3529,7 @@ window.GROUPS = [
       },
       {
         "word": "saturation",
-        "meaning": "n. 饱和、渗透、浸透、色饱和度",
+        "meaning": "n.饱和；饱和状态；和度",
         "x": 8.245,
         "y": 44.69,
         "w": 9.408,
@@ -3119,31 +3537,37 @@ window.GROUPS = [
       },
       {
         "word": "saturate",
-        "meaning": "vt. 使渗透、浸透、使充满、使饱和；a. 浸透的、饱和度高的、深颜色的；n. 饱和化合物、饱和脂肪酸",
+        "meaning": "v.使湿透；使充满；使饱和",
         "x": 23.15,
         "y": 45.133,
         "w": 8.245,
-        "h": 9.292
+        "h": 9.292,
+        "mnemonic": "sa（音似“塞”）+tur（联想true）+-at（动词后缀）一我的包真的塞满了→使充满：使饱和",
+        "mnemonicType": "联想"
       },
       {
         "word": "dirt",
-        "meaning": "n. 污垢、泥土",
+        "meaning": "n.污物；泥土；灰尘；丑闻",
         "x": 76.85,
         "y": 41.15,
         "w": 3.911,
-        "h": 10.177
+        "h": 10.177,
+        "mnemonic": "di（联想“敌”）+r（联想“人”）+t（联想“特”→敌人被我们打得满身“泥土”，特别绵狼狈。",
+        "mnemonicType": "联想"
       },
       {
         "word": "trench",
-        "meaning": "n. 渠、沟渠、战壕；vt. 在...开沟、挖战壕于、用战壕围住；vi. 挖战壕、开沟",
+        "meaning": "n.沟，渠；战壕；海沟",
         "x": 63.953,
         "y": 65.044,
         "w": 6.448,
-        "h": 10.177
+        "h": 10.177,
+        "mnemonic": "tren（音似“端”）+ch（联想“吃”）一骗子被端到“沟”里，吃了一嘴泥。排",
+        "mnemonicType": "联想"
       },
       {
         "word": "drainage",
-        "meaning": "n. 排水",
+        "meaning": "n.排水；放水",
         "x": 6.871,
         "y": 75.664,
         "w": 8.14,
@@ -3151,13 +3575,17 @@ window.GROUPS = [
       },
       {
         "word": "drain",
-        "meaning": "n. 排水沟、消耗、排水；vt. 排出、喝光、耗尽；vi. 排水、流干",
+        "meaning": "n.排水：下水道：消耗v.使排出；使耗尽",
         "x": 22.939,
         "y": 75.664,
         "w": 5.92,
-        "h": 11.062
+        "h": 11.062,
+        "mnemonic": "他们把雨水（rain）倒进了下水道 (drain)。",
+        "mnemonicType": "对照"
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 2
   },
   {
     "id": 20,
@@ -3167,15 +3595,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "renew",
-        "meaning": "vt. 使更新、使恢复、复兴、修补、补充、继续、重订、重申、续借；vi. 更新、重新开始",
+        "meaning": "v.重新开始；延长期限；更新S",
         "x": 21.885,
         "y": 7.19,
         "w": 6.073,
-        "h": 3.922
+        "h": 3.922,
+        "mnemonic": "re-（重新）+new（新）→重新开始；更新",
+        "mnemonicType": "构词"
       },
       {
         "word": "renewable",
-        "meaning": "a. 可更新的、可恢复的、可继续的、可换新的、可重复的、可重说的",
+        "meaning": "n.可再生能源adj.可更新的，可再生的",
         "x": 33.822,
         "y": 5.882,
         "w": 9.738,
@@ -3191,7 +3621,7 @@ window.GROUPS = [
       },
       {
         "word": "refreshment",
-        "meaning": "n. 点心、起提神作用的事物、精神爽快",
+        "meaning": "n.点心；恢复精力",
         "x": 40.105,
         "y": 16.34,
         "w": 10.89,
@@ -3199,35 +3629,43 @@ window.GROUPS = [
       },
       {
         "word": "refresh",
-        "meaning": "vt. 使清新、使恢复、使生气蓬勃；vi. 提起精神、恢复精神、吃点心、喝饮料；vt. 刷新、重新整理；vi. 刷新、重新整理",
+        "meaning": "v.使恢复精力；使清凉；更新",
         "x": 21.78,
         "y": 22.44,
         "w": 7.225,
-        "h": 5.229
+        "h": 5.229,
+        "mnemonic": "re-（重新）+fresh（精力充沛；凉爽的）→使恢复精力；使清凉",
+        "mnemonicType": "构词"
       },
       {
         "word": "old-fashioned",
-        "meaning": "a. 旧式的、过时的、保守的、大人模样的",
+        "meaning": "adj.陈旧的，过时的；守旧的",
         "x": 63.351,
         "y": 21.786,
         "w": 12.251,
-        "h": 4.793
+        "h": 4.793,
+        "mnemonic": "old（旧的）+fashioned（·....样式的）一陈旧的，过时的",
+        "mnemonicType": "构词"
       },
       {
         "word": "stale",
-        "meaning": "n. 尿；a. 不新鲜的、陈腐的、疲惫的、陈旧的；vt. 使变旧、走味；vi. 变陈旧、走味、失时效、撒尿",
+        "meaning": "adj.不新鲜的；厌倦的；没有新意的",
         "x": 40.105,
         "y": 24.401,
         "w": 4.712,
-        "h": 4.793
+        "h": 4.793,
+        "mnemonic": "s（联想“美女蛇”）+tale（故事）→关于美女蛇的故事太多了，没人想听这种“没有新意的”故事了新意的”故事了。形近trivial vi相关navigate",
+        "mnemonicType": "联想"
       },
       {
         "word": "outdated",
-        "meaning": "a. 旧式的、落伍的、过时的",
+        "meaning": "adj.过时的，陈旧的",
         "x": 47.853,
         "y": 23.965,
         "w": 8.168,
-        "h": 5.229
+        "h": 5.229,
+        "mnemonic": "outofdate过时的；过期的outdated adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "update",
@@ -3239,15 +3677,17 @@ window.GROUPS = [
       },
       {
         "word": "upgrade",
-        "meaning": "n. 上坡、升级、上升；adv. 往上；vt. 使升级、提升、改良品种；vi. 升级",
+        "meaning": "v.升级；提高；改进",
         "x": 49.319,
         "y": 31.808,
         "w": 7.853,
-        "h": 6.536
+        "h": 6.536,
+        "mnemonic": "up（往上）+grade（等级）→升级",
+        "mnemonicType": "构词"
       },
       {
         "word": "recurrence",
-        "meaning": "n. 再现、再发生、反复、循环",
+        "meaning": "n.重现；复发",
         "x": 41.466,
         "y": 41.176,
         "w": 9.843,
@@ -3255,7 +3695,7 @@ window.GROUPS = [
       },
       {
         "word": "occurrence",
-        "meaning": "n. 发生、事件、出现",
+        "meaning": "n.出现，发生",
         "x": 60.838,
         "y": 48.366,
         "w": 10.157,
@@ -3271,31 +3711,37 @@ window.GROUPS = [
       },
       {
         "word": "incur",
-        "meaning": "vt. 招致、蒙受、遭遇",
+        "meaning": "v.招致；遭受；引起",
         "x": 41.257,
         "y": 50.763,
         "w": 5.236,
-        "h": 4.575
+        "h": 4.575,
+        "mnemonic": "in（里面）+cur（联想occur）一家里面发生了事，可能会“引起”很大的麻烦。",
+        "mnemonicType": "联想"
       },
       {
         "word": "occur",
-        "meaning": "vi. 发生、被想到、存在",
+        "meaning": ".发生；出现",
         "x": 50.366,
         "y": 50.545,
         "w": 5.55,
-        "h": 4.793
+        "h": 4.793,
+        "mnemonic": "单词发音类似“我磕”→我磕到腿了发生”事故了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "curb",
-        "meaning": "n. 抑制、勒马绳、边石；vt. 抑制、束缚、勒住",
+        "meaning": "n.&v.控制，抑制；约束",
         "x": 41.466,
         "y": 59.259,
         "w": 4.607,
-        "h": 4.793
+        "h": 4.793,
+        "mnemonic": "cur（联想occur）+b（联想“不”）一不让一件事情发生，我们就要“控制”它。",
+        "mnemonicType": "联想"
       },
       {
         "word": "tribal",
-        "meaning": "a. 部落的、宗族的",
+        "meaning": "n.部落成员adj.部落的",
         "x": 54.555,
         "y": 64.924,
         "w": 5.236,
@@ -3303,23 +3749,27 @@ window.GROUPS = [
       },
       {
         "word": "via",
-        "meaning": "prep. 经由、经过、通过",
+        "meaning": "prep.经过；通过",
         "x": 68.691,
         "y": 64.488,
         "w": 3.665,
-        "h": 5.664
+        "h": 5.664,
+        "mnemonic": "vi（形似罗马数字6)+a（形似小乌龟） →兔子去河对岸吃草要“经过”六只小乌龟。",
+        "mnemonicType": "联想"
       },
       {
         "word": "resource",
-        "meaning": "n. 资源、财力、办法、策略、急智、消遣",
+        "meaning": "n.资源；财力；资料；智谋",
         "x": 21.361,
         "y": 69.281,
         "w": 8.377,
-        "h": 3.704
+        "h": 3.704,
+        "mnemonic": "re-（重复）+source（源头）→想要重复找到金矿的源头，是需要很多“资源”和“财力”的。满",
+        "mnemonicType": "联想"
       },
       {
         "word": "resourceful",
-        "meaning": "a. 资源丰富的、策略的、机智的",
+        "meaning": "adj.机敏的；足智多谋的",
         "x": 34.241,
         "y": 67.32,
         "w": 10.785,
@@ -3343,31 +3793,37 @@ window.GROUPS = [
       },
       {
         "word": "trivial",
-        "meaning": "a. 琐碎的、不重要的、轻微的、平常的",
+        "meaning": "adj.不重要的，琐碎的，微不足道的",
         "x": 55.812,
         "y": 73.638,
         "w": 5.864,
-        "h": 5.229
+        "h": 5.229,
+        "mnemonic": "tri（三）+vi（形似罗马数字6）+al（联想all)→三姑六婆关心的通常都是些“琐碎的”事情。",
+        "mnemonicType": "联想"
       },
       {
         "word": "navigate",
-        "meaning": "vi. 航行；vt. 航行于、驾驶、操纵、使通过",
+        "meaning": "导航；航行，航海",
         "x": 69.948,
         "y": 76.471,
         "w": 7.958,
-        "h": 4.793
+        "h": 4.793,
+        "mnemonic": "na（联想“那”）+vi（形似罗马数字6）+ gate（门)→那六扇门是“航行”的必经之路。",
+        "mnemonicType": "联想"
       },
       {
         "word": "recyclable",
-        "meaning": "a. 可循环再用的",
+        "meaning": "adj.可回收利用的，可再循环的是",
         "x": 33.717,
         "y": 78.431,
         "w": 9.738,
-        "h": 5.882
+        "h": 5.882,
+        "mnemonic": "recycl(e）（再循环）+-able（形容词后缀）→可再循环的",
+        "mnemonicType": "构词"
       },
       {
         "word": "navigation",
-        "meaning": "n. 航行、航海、导航",
+        "meaning": "n.导航，领航；航行",
         "x": 80.105,
         "y": 77.778,
         "w": 12.356,
@@ -3375,23 +3831,27 @@ window.GROUPS = [
       },
       {
         "word": "recycle",
-        "meaning": "vt. 使再循环、重新利用、再制；n. 再循环",
+        "meaning": ".回收，再循环",
         "x": 19.162,
         "y": 83.66,
         "w": 7.33,
-        "h": 6.318
+        "h": 6.318,
+        "mnemonic": "re-（再，重复）+cycle（音似circle）→ 让事物再次循环转起来→回收，再循环",
+        "mnemonicType": "联想"
       },
       {
         "word": "deviate",
-        "meaning": "vi. 脱离、偏离；vt. 使偏离；a. 脱离常规的；n. 脱离常规的人",
+        "meaning": "背离，偏离；违背背离，偏离：违背",
         "x": 68.901,
         "y": 82.789,
         "w": 8.75,
-        "h": 6.318
+        "h": 6.318,
+        "mnemonic": "de（音似“弟”）+vi（形似罗马数字6）+ -ate（动词后缀）→弟弟和他的六个小伙伴走散了，“偏离”了目的地。",
+        "mnemonicType": "联想"
       },
       {
         "word": "deviation",
-        "meaning": "n. 背离",
+        "meaning": "n.偏离，违背；偏差",
         "x": 77.651,
         "y": 82.789,
         "w": 11.355,
@@ -3399,11 +3859,13 @@ window.GROUPS = [
       },
       {
         "word": "triple",
-        "meaning": "n. 三倍数、三个一组；a. 三倍的；vt. 使增至三倍；vi. 增至三倍",
+        "meaning": "v.成为三倍，使增至三倍adj.三倍的",
         "x": 33.822,
         "y": 88.235,
         "w": 5.236,
-        "h": 5.882
+        "h": 5.882,
+        "mnemonic": "tri（三）+-ple（表示倍数）→三倍的b",
+        "mnemonicType": "构词"
       },
       {
         "word": "tribe",
@@ -3413,7 +3875,9 @@ window.GROUPS = [
         "w": 3.874,
         "h": 5.882
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 2
   },
   {
     "id": 21,
@@ -3423,19 +3887,23 @@ window.GROUPS = [
     "words": [
       {
         "word": "indispensable",
-        "meaning": "n. 不可缺少之物；a. 不可缺少的、责无旁贷的、绝对必要的",
+        "meaning": "adj.不可或缺的，必不可少的S",
         "x": 26.128,
         "y": 9.091,
         "w": 13.116,
-        "h": 7.524
+        "h": 7.524,
+        "mnemonic": "in-（表否定）+dis-（表否定）+pens（钢笔）+-able（形容词后缀）→不能没有钢笔的→不可或缺的，必不可少的virtuous/v3:tuas/adj.品行端正的，有德行的",
+        "mnemonicType": "联想"
       },
       {
         "word": "imperative",
-        "meaning": "n. 命令、必要的事、规则、祈使语气；a. 命令式的、急需的、势在必行的、强制的",
+        "meaning": "adj.重要紧急的，迫切的n.重要紧急的事",
         "x": 62.749,
         "y": 9.091,
         "w": 10.283,
-        "h": 6.583
+        "h": 6.583,
+        "mnemonic": "i（我）+m（联想“妹”）+per（每）+ ative（联想active）→我妹妹每天都很积极、主y动地工作，因为她在做“重要紧急的事”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "necessarily",
@@ -3447,11 +3915,13 @@ window.GROUPS = [
       },
       {
         "word": "necessary",
-        "meaning": "a. 必要的；必然的；必需的",
+        "meaning": "adj.必需的，必要的",
         "x": 62.539,
         "y": 26.332,
         "w": 9.444,
-        "h": 6.897
+        "h": 6.897,
+        "mnemonic": "单词发音类似“奶是色弱”→奶奶色弱，帮她辨别颜色是“必要的”。文",
+        "mnemonicType": "谐音"
       },
       {
         "word": "necessity",
@@ -3463,7 +3933,7 @@ window.GROUPS = [
       },
       {
         "word": "essential",
-        "meaning": "n. 要素、要点、本质；a. 必要的、重要的、本质的",
+        "meaning": "n.必需品；必不可少的东西；要素，要点京adj.必> 可少的；最基本的；本质的",
         "x": 16.055,
         "y": 31.034,
         "w": 8.395,
@@ -3471,7 +3941,7 @@ window.GROUPS = [
       },
       {
         "word": "essence",
-        "meaning": "n. 实质、本质、香精",
+        "meaning": "本质；精髓；精华；精油D",
         "x": 31.794,
         "y": 31.975,
         "w": 7.135,
@@ -3487,7 +3957,7 @@ window.GROUPS = [
       },
       {
         "word": "necessitate",
-        "meaning": "vt. 迫使、使成为必需、需要",
+        "meaning": "v.使成为必要",
         "x": 86.044,
         "y": 38.245,
         "w": 10.388,
@@ -3503,59 +3973,73 @@ window.GROUPS = [
       },
       {
         "word": "fundamental",
-        "meaning": "n. 基本原理、原则、基波；a. 基本的、重要的、原音的",
+        "meaning": "adj.根本的；基本的；必不可少的n.基本原理",
         "x": 26.548,
         "y": 51.411,
         "w": 12.382,
-        "h": 6.583
+        "h": 6.583,
+        "mnemonic": "fund（资金）+a+mental（精神的）→ 物质和精神对人的发展都是“必不可少的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "secondary",
-        "meaning": "a. 中级的、中等的、次要的、第二的、从属的、辅助的",
+        "meaning": "adj.次要的；从属的；中学的",
         "x": 76.81,
         "y": 56.74,
         "w": 9.234,
-        "h": 7.524
+        "h": 7.524,
+        "mnemonic": "second（第二）+-ary（形容词后缀）→ 次要的",
+        "mnemonicType": "构词"
       },
       {
         "word": "cornerstone",
-        "meaning": "n. 奠基石、基础",
+        "meaning": "n.基石；基础",
         "x": 15.53,
         "y": 63.95,
         "w": 11.333,
-        "h": 6.897
+        "h": 6.897,
+        "mnemonic": "corner（角落）+stone（石头）→基石：基础",
+        "mnemonicType": "构词"
       },
       {
         "word": "primary",
-        "meaning": "n. 最主要者、原色；a. 主要的、初期的、根本的、原始的、首要的、基本的",
+        "meaning": "adj.主要的；最重要的；最初的n.（美国）初选",
         "x": 56.558,
         "y": 62.382,
         "w": 8.395,
-        "h": 8.777
+        "h": 8.777,
+        "mnemonic": "小学（primaryschool)教育是最初的（primary）教育。例",
+        "mnemonicType": "对照"
       },
       {
         "word": "cardinal",
-        "meaning": "n. 红衣主教、鲜红色；a. 主要的、深红色的",
+        "meaning": "adj.最重要的；基本的n.枢机主教；基数",
         "x": 30.535,
         "y": 71.787,
         "w": 8.499,
-        "h": 7.524
+        "h": 7.524,
+        "mnemonic": "card（卡片）+in（在…..…·里面）+al（联想all)→这张卡是所有卡里“最重要的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "crucial",
-        "meaning": "a. 决定性的、重要的、严厉的",
+        "meaning": "adj.至关重要的，关键的",
         "x": 41.448,
         "y": 71.16,
         "w": 7.345,
-        "h": 8.15
+        "h": 8.15,
+        "mnemonic": "单词发音类似“可入手”→可以入手的东西是“至关重要的”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "primitive",
-        "meaning": "n. 原始人、早期艺术家；a. 原始的、上古的",
+        "meaning": "adj.原始的；本能的n",
         "x": 76.81,
         "y": 69.279,
         "w": 8.919,
-        "h": 9.091
+        "h": 9.091,
+        "mnemonic": "prim（最初，原始）+-itive（形容词后缀）→原始的联想pri（第一，首要）+me（我）→我是“首要的”。",
+        "mnemonicType": "构词"
       },
       {
         "word": "prime",
@@ -3567,23 +4051,27 @@ window.GROUPS = [
       },
       {
         "word": "landmark",
-        "meaning": "n. 陆标、划时代的事、地界标",
+        "meaning": "n.地标；里程碑",
         "x": 1.784,
         "y": 73.354,
         "w": 12.172,
-        "h": 8.464
+        "h": 8.464,
+        "mnemonic": "land（陆地）+mark（标记）→地标；里程碑f",
+        "mnemonicType": "构词"
       },
       {
         "word": "milestone",
-        "meaning": "n. 里程碑、里程石、里程标",
+        "meaning": "n.重要事件；里程碑",
         "x": 13.956,
         "y": 73.354,
         "w": 13.641,
-        "h": 8.464
+        "h": 8.464,
+        "mnemonic": "mile（英里）+stone（石头）→每英里设置的界石，用来标记距离→里程碑",
+        "mnemonicType": "构词"
       },
       {
         "word": "priority",
-        "meaning": "n. 优先权、优先",
+        "meaning": "优先事项，当务之急；优先权adj.优先的",
         "x": 86.569,
         "y": 78.37,
         "w": 7.03,
@@ -3591,13 +4079,17 @@ window.GROUPS = [
       },
       {
         "word": "prior",
-        "meaning": "a. 更重要的、较早的、在先的；n. 小隐修院院长、大隐修院副院长",
+        "meaning": "adj.先前的；较早的；优先的；在·....前面的",
         "x": 77.02,
         "y": 83.072,
         "w": 5.247,
-        "h": 8.15
+        "h": 8.15,
+        "mnemonic": "pri-（=pre-，前）+or（联想“表示人的后缀”)→先前的；较早的",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 2
   },
   {
     "id": 22,
@@ -3607,31 +4099,37 @@ window.GROUPS = [
     "words": [
       {
         "word": "spot",
-        "meaning": "n. 污点、地点、斑点、点、娱乐场所、处境、少量；a. 当场的、现场的、现货买卖的、现金交易的、抽样的；vt. 点缀、玷污、认出、准确定...的位、用灯光照射；vi. 玷污、(从空中)侦察敌方目标",
+        "meaning": "n.斑点；污渍；场所v.看见，注意到，发现",
         "x": 26.548,
         "y": 11.154,
         "w": 4.617,
-        "h": 9.615
+        "h": 9.615,
+        "mnemonic": "s（联想“美女”）+pot（音似“泡它”） →一个美女泡茶时把“污渍”弄到身上了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pottery",
-        "meaning": "n. 陶器、陶器厂",
+        "meaning": "n.陶器；陶土；制陶手艺：制陶厂",
         "x": 34.523,
         "y": 11.154,
         "w": 7.135,
-        "h": 9.615
+        "h": 9.615,
+        "mnemonic": "我们这个做泡菜用的坛子（pot）是用陶土（pottery）烧制而成的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "spotlight",
-        "meaning": "n. 照明灯、反光灯、聚光灯",
+        "meaning": "n.聚光灯v.使突出，使显眼",
         "x": 45.54,
         "y": 10.0,
         "w": 8.709,
-        "h": 10.769
+        "h": 10.769,
+        "mnemonic": "spot（点）+light（光）→聚光灯",
+        "mnemonicType": "构词"
       },
       {
         "word": "potentiality",
-        "meaning": "n. 潜在性、可能性",
+        "meaning": "n.潜力；潜在的可能性",
         "x": 47.114,
         "y": 30.385,
         "w": 10.283,
@@ -3647,15 +4145,17 @@ window.GROUPS = [
       },
       {
         "word": "potential",
-        "meaning": "n. 潜在性、可能性、潜力、潜能、势、位；a. 有潜力的、可能的、潜在的",
+        "meaning": "n.潜能，潜力adj.潜在的，可能的",
         "x": 28.017,
         "y": 45.385,
         "w": 9.129,
-        "h": 10.385
+        "h": 10.385,
+        "mnemonic": "单词发音类似“陪他瘦”→陪他一起瘦，我有这个“潜能瘦，我有这个“潜能” 形近permeate扩permeation",
+        "mnemonicType": "谐音"
       },
       {
         "word": "perpetuate",
-        "meaning": "vt. 使永存、使不朽、保持",
+        "meaning": "v.使永久化；使持久化；使持续",
         "x": 76.495,
         "y": 47.308,
         "w": 9.864,
@@ -3663,27 +4163,33 @@ window.GROUPS = [
       },
       {
         "word": "perpetual",
-        "meaning": "a. 永久的、不断的、无期限的、没完没了的、四季开花的",
+        "meaning": "adj.不间断的，持续的；永久的",
         "x": 64.008,
         "y": 50.385,
         "w": 8.919,
-        "h": 11.538
+        "h": 11.538,
+        "mnemonic": "per（每）+pet（宠物）+-ual（形容词后缀）→她每天喂养她的宠物，从不间断→不g间断的",
+        "mnemonicType": "联想"
       },
       {
         "word": "permanent",
-        "meaning": "a. 永久的、不变的、固定的、持久的；n. 烫发",
+        "meaning": "adj.永久的，永恒的",
         "x": 47.324,
         "y": 61.538,
         "w": 9.864,
-        "h": 9.231
+        "h": 9.231,
+        "mnemonic": "per（每）+man（人）+ent（联想enter)→每个人都想进入这座房子，让它成为自己“永久的”住所。",
+        "mnemonicType": "联想"
       },
       {
         "word": "eternal",
-        "meaning": "a. 永恒的、永远的、不灭的",
+        "meaning": "adj.永恒的，永远的",
         "x": 64.323,
         "y": 64.615,
         "w": 6.611,
-        "h": 8.462
+        "h": 8.462,
+        "mnemonic": "eter（音似“一特”）+n（形似门）+-al（形容词后缀）→这一扇特色之门是城市“永恒的”印记。A weddingringis asymbolofeternallove.结婚SU戒指是永恒爱情的象征eternity/1't3:nati/n.永恒；永生；不朽",
+        "mnemonicType": "联想"
       },
       {
         "word": "eternity",
@@ -3703,11 +4209,13 @@ window.GROUPS = [
       },
       {
         "word": "permeate",
-        "meaning": "vt. 弥漫、渗透、充满、影响、感染；vi. 透入、散布",
+        "meaning": "弥漫，渗透；（观点、信念、感情等）感染",
         "x": 64.113,
         "y": 81.154,
         "w": 8.604,
-        "h": 8.846
+        "h": 8.846,
+        "mnemonic": "per(每）+meat（肉）+e(联想“鹅”)→每次我在家炖鹅肉，香味都会“弥漫”于整个房间。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pot",
@@ -3717,7 +4225,9 @@ window.GROUPS = [
         "w": 13.956,
         "h": 26.923
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 3
   },
   {
     "id": 23,
@@ -3743,7 +4253,7 @@ window.GROUPS = [
       },
       {
         "word": "chaotic",
-        "meaning": "a. 混乱的、无秩序的",
+        "meaning": "adj.混乱的",
         "x": 31.733,
         "y": 13.613,
         "w": 7.307,
@@ -3751,11 +4261,13 @@ window.GROUPS = [
       },
       {
         "word": "tangle",
-        "meaning": "n. 缠结、纠结的一团、困惑、纠纷、混乱；vt. 使缠结、缠住；vi. 缠结、乱作一团",
+        "meaning": "n.乱糟糟的一堆；混乱；争吵v.(使)缠结",
         "x": 5.846,
         "y": 21.728,
         "w": 6.054,
-        "h": 5.497
+        "h": 5.497,
+        "mnemonic": "单词发音类似“探戈”→很多人在一起跳探戈，场面有点“混乱”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "chaos",
@@ -3767,71 +4279,87 @@ window.GROUPS = [
       },
       {
         "word": "chore",
-        "meaning": "n. 零工、家务",
+        "meaning": "日常事务；乏味无聊的工作",
         "x": 32.881,
         "y": 24.607,
         "w": 5.428,
-        "h": 5.497
+        "h": 5.497,
+        "mnemonic": "单词发音类似“瞧”>他每天瞧着妈妈做“日常事务”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "adjacent",
-        "meaning": "a. 毗连的、邻近的、连接的",
+        "meaning": "adj.毗连的，邻近的",
         "x": 47.808,
         "y": 28.796,
         "w": 8.038,
-        "h": 6.283
+        "h": 6.283,
+        "mnemonic": "单词发音类似“爱近身的”→爱身边的人→邻近的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "disorder",
-        "meaning": "n. 杂乱、混乱；vt. 扰乱、使失调",
+        "meaning": "n.混乱，骚乱；失调",
         "x": 21.294,
         "y": 32.461,
         "w": 7.724,
-        "h": 6.283
+        "h": 6.283,
+        "mnemonic": "dis-（否定前缀）+order（顺序）→没有顺序→混乱；失调",
+        "mnemonicType": "构词"
       },
       {
         "word": "joint",
-        "meaning": "n. 连接处、接合、关节；a. 共同的、联合的、连接的、合办的；vt. 连接、接合、使有接头；vi. 贴合、长节",
+        "meaning": "adj.联合的，共同的n.关节；接头；接合处",
         "x": 34.447,
         "y": 30.628,
         "w": 5.115,
-        "h": 6.545
+        "h": 6.545,
+        "mnemonic": "两根骨头连接（join)的地方就是关节 (joint)。",
+        "mnemonicType": "对照"
       },
       {
         "word": "blend",
-        "meaning": "vt. 混合；n. 混合",
+        "meaning": "v.使混合，融合n.混合物扣",
         "x": 31.211,
         "y": 45.55,
         "w": 6.054,
-        "h": 6.545
+        "h": 6.545,
+        "mnemonic": "b（联想“不”）+lend（借）→不要把书b（联想“不”）+lend（借）一不要把书借给他，因为他会把书弄混的→使混合",
+        "mnemonicType": "联想"
       },
       {
         "word": "compound",
-        "meaning": "n. 混合物、复合词、化合物、院子；a. 复合的、混合的、化合的；vi. 化合、和解、妥协；vt. 使复合、使化合",
+        "meaning": "n.混合物；化合物adj.复合的",
         "x": 39.457,
         "y": 44.764,
         "w": 10.647,
-        "h": 7.33
+        "h": 7.33,
+        "mnemonic": "com-（所有的）+pound（音似“泡的”） →我们早晨吃泡的牛奶、坚果等“混合物”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "hybrid",
-        "meaning": "n. 混血儿、杂种、混合物；a. 混合的、杂种的、混合语的",
+        "meaning": "n.杂种动物；杂交植物；（不同事物的）混合物",
         "x": 52.61,
         "y": 45.288,
         "w": 7.098,
-        "h": 6.545
+        "h": 6.545,
+        "mnemonic": "单词发音类似“海哺育的”→这是它在海边哺育的“杂种动物”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "statute",
-        "meaning": "n. 法令、成文法律、法规、章程、条例",
+        "meaning": "n.成文法；法规；章程，条例",
         "x": 78.392,
         "y": 44.503,
         "w": 6.576,
-        "h": 5.497
+        "h": 5.497,
+        "mnemonic": "sta（联想state）+tute（音似“突他”）→国家要突击检查他，需要有“法规”的依据。",
+        "mnemonicType": "联想"
       },
       {
         "word": "statutory",
-        "meaning": "a. 法令的、法定的、可依法惩处的",
+        "meaning": "adj.法定的；依法必须执",
         "x": 84.656,
         "y": 49.738,
         "w": 8.246,
@@ -3847,31 +4375,37 @@ window.GROUPS = [
       },
       {
         "word": "turmoil",
-        "meaning": "n. 骚动、混乱",
+        "meaning": "n.混乱；动乱；骚动；焦虑",
         "x": 38.413,
         "y": 54.45,
         "w": 7.411,
-        "h": 8.115
+        "h": 8.115,
+        "mnemonic": "音近词tomorrow→我猜明天（tomorrow）的现场可能是一片混乱（turmoil）",
+        "mnemonicType": "对照"
       },
       {
         "word": "status",
-        "meaning": "n. 状态、情形、地位、要人身份",
+        "meaning": "n.地位；身份；状况",
         "x": 78.497,
         "y": 53.927,
         "w": 5.428,
-        "h": 4.712
+        "h": 4.712,
+        "mnemonic": "stat（联想state）+us（我们）→在我们国家，我们的“地位”都是平等的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "stationary",
-        "meaning": "a. 不动的、静止的、不变的、固定的、停留的",
+        "meaning": "adj.不动的，静止的；固定的",
         "x": 52.401,
         "y": 57.068,
         "w": 8.455,
-        "h": 7.068
+        "h": 7.068,
+        "mnemonic": "sta（联想stay）+-tion（名词后缀）+ -ary（形容词后缀）→一个人一直待在一个地方，就是“不动的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "turbulence",
-        "meaning": "n. 混乱、动荡、骚乱、紊流",
+        "meaning": "n.骚乱；（空气或水的）湍流，紊流",
         "x": 23.173,
         "y": 62.042,
         "w": 9.812,
@@ -3879,19 +4413,23 @@ window.GROUPS = [
       },
       {
         "word": "statistic",
-        "meaning": "n. 统计量；a. 统计的、统计学的",
+        "meaning": "n.统计数字；统计资料；（一项）统计数据",
         "x": 78.288,
         "y": 60.209,
         "w": 7.411,
-        "h": 6.283
+        "h": 6.283,
+        "mnemonic": "单词发音类似“死待踢死踢磕”→做 “统计数据”工作的人为了处理复杂的数据，要一直待在那里，踢开各种困难，死磕数据。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "fluctuate",
-        "meaning": "vi. 变动、起伏、动摇；vt. 使波动、使动摇",
+        "meaning": "v.（大小、数量、质量等）波动，起伏只",
         "x": 38.413,
         "y": 63.613,
         "w": 8.559,
-        "h": 7.33
+        "h": 7.33,
+        "mnemonic": "flu（感冒）+c（音似“咳”）+t（联想 “他”）+uate→他感冒了，咳嗽得厉害，情绪“波动”也较大。",
+        "mnemonicType": "联想"
       },
       {
         "word": "station",
@@ -3903,15 +4441,17 @@ window.GROUPS = [
       },
       {
         "word": "statistical",
-        "meaning": "a. 统计的、统计上的、统计学的",
+        "meaning": "adj.统计的",
         "x": 82.881,
         "y": 65.707,
         "w": 9.081,
-        "h": 7.33
+        "h": 7.33,
+        "mnemonic": "单词发音类似“飞蛾死”→飞蛾扑火的劲头是“猛烈的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "fluctuation",
-        "meaning": "n. 变动、波动、动摇",
+        "meaning": "n.波动，起伏",
         "x": 52.401,
         "y": 69.895,
         "w": 10.23,
@@ -3919,11 +4459,13 @@ window.GROUPS = [
       },
       {
         "word": "turbulent",
-        "meaning": "a. 狂暴的、骚乱的、紊乱的",
+        "meaning": "adj.动荡的，动乱的；汹涌的",
         "x": 6.681,
         "y": 74.869,
         "w": 9.603,
-        "h": 6.021
+        "h": 6.021,
+        "mnemonic": "tur（音似“他”）+bu（联想“不”）+ lent（借）→在“动荡的”年代，他不愿意把自己的东西借出去，因为可能永远都要不回来了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "harsh",
@@ -3935,11 +4477,13 @@ window.GROUPS = [
       },
       {
         "word": "rigorous",
-        "meaning": "a. 严厉的、严酷的、严格的、苛刻的、严密的、精确的",
+        "meaning": "adj.缜密的；严酷的；严格的",
         "x": 48.852,
         "y": 79.843,
         "w": 7.829,
-        "h": 5.497
+        "h": 5.497,
+        "mnemonic": "ri（联想“日”）+go（去）+rous→日子一天天过去了，时间还是很“严酷的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "rigour",
@@ -3965,7 +4509,9 @@ window.GROUPS = [
         "w": 6.472,
         "h": 5.497
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 3
   },
   {
     "id": 24,
@@ -3975,7 +4521,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "bureaucratic",
-        "meaning": "a. 官僚的",
+        "meaning": "adj.官僚的",
         "x": 2.61,
         "y": 7.393,
         "w": 11.482,
@@ -3983,7 +4529,7 @@ window.GROUPS = [
       },
       {
         "word": "substitution",
-        "meaning": "n. 代替、替换、代替物",
+        "meaning": "n.替代；代替物",
         "x": 78.288,
         "y": 10.117,
         "w": 13.257,
@@ -3999,31 +4545,37 @@ window.GROUPS = [
       },
       {
         "word": "bureaucrat",
-        "meaning": "n. 官僚作风的人、官僚、官僚主义者",
+        "meaning": "n.官僚主义者；官僚",
         "x": 19.624,
         "y": 19.844,
         "w": 9.916,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "bureau（机构）+-crat（统治，管理）一官僚主义者",
+        "mnemonicType": "构词"
       },
       {
         "word": "bureau",
-        "meaning": "n. 局、办公处",
+        "meaning": "n.（美国政府部门的）局，处，科；办事处；机构",
         "x": 34.76,
         "y": 19.844,
         "w": 7.411,
-        "h": 10.117
+        "h": 10.117,
+        "mnemonic": "单词发音类似“不弱”→在“局”里办公的人，能力真不弱。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "agency",
-        "meaning": "n. 代理机构、经销商、中介",
+        "meaning": "n.代理机构；（政府的）专门机构",
         "x": 64.927,
         "y": 17.51,
         "w": 6.785,
-        "h": 8.171
+        "h": 8.171,
+        "mnemonic": "agen(t)（代理人）+c+-y（名词后缀） →代理机构I justcalled the travelagency.It's allset.我刚给旅行社打了电话。都安排好了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "agent",
-        "meaning": "n. 代理商、政府代表、动原、媒介",
+        "meaning": "n.代理人,经纪人n.代理人，经纪人",
         "x": 53.967,
         "y": 21.79,
         "w": 5.846,
@@ -4031,19 +4583,23 @@ window.GROUPS = [
       },
       {
         "word": "constitute",
-        "meaning": "vt. 构成、组成、任命",
+        "meaning": "v.组成，构成；设立；被视为，被算作",
         "x": 78.706,
         "y": 21.79,
         "w": 12.944,
-        "h": 11.284
+        "h": 11.284,
+        "mnemonic": "con-（一起）+stitute（=stand）→站在一起→组成，构成",
+        "mnemonicType": "构词"
       },
       {
         "word": "substitute",
-        "meaning": "n. 代理、代理人、代用品、代替者、代替物；vt. 代替；vi. 替代、取代、代用；a. 代替的、代用的、代用品的",
+        "meaning": "n.代替者，代替物v.（以......）代替，取代",
         "x": 64.927,
         "y": 29.183,
         "w": 9.395,
-        "h": 10.506
+        "h": 10.506,
+        "mnemonic": "sub-（下面）+stitute（=stand)→站在下面→候补→代替者",
+        "mnemonicType": "构词"
       },
       {
         "word": "constitution",
@@ -4063,19 +4619,23 @@ window.GROUPS = [
       },
       {
         "word": "council",
-        "meaning": "n. 会议、委员会",
+        "meaning": "n.政务委员会；地方议会",
         "x": 20.042,
         "y": 45.914,
         "w": 7.203,
-        "h": 8.56
+        "h": 8.56,
+        "mnemonic": "constitute相关substitute constitution constitutional扩政府机关相关constituent扩constituency commonwealth federal federation联想coun（联想con-，都）+cil（音似“搜”） →每次去“地方议会”，都会被搜身。",
+        "mnemonicType": "形近"
       },
       {
         "word": "headquarters",
-        "meaning": "n. 总部、司令部、总部人员",
+        "meaning": "n.总部，总公司；指挥部",
         "x": 30.689,
         "y": 45.136,
         "w": 13.048,
-        "h": 11.284
+        "h": 11.284,
+        "mnemonic": "head（头部）+quarter（四分之一）+s四分之一的人待在头部公司→总部，总公司",
+        "mnemonicType": "联想"
       },
       {
         "word": "constitutional",
@@ -4095,7 +4655,7 @@ window.GROUPS = [
       },
       {
         "word": "constituency",
-        "meaning": "n. 选民、顾客、读者",
+        "meaning": "n.选区；选区的选民；支持者",
         "x": 81.524,
         "y": 58.366,
         "w": 11.691,
@@ -4103,7 +4663,7 @@ window.GROUPS = [
       },
       {
         "word": "institutional",
-        "meaning": "a. 制度的、公共机构的、学会的",
+        "meaning": "adj.机构的；慈善机构的；惯例的",
         "x": 6.054,
         "y": 68.482,
         "w": 10.96,
@@ -4111,45 +4671,55 @@ window.GROUPS = [
       },
       {
         "word": "institution",
-        "meaning": "n. 机构、惯例、制度",
+        "meaning": "n.机构；制度",
         "x": 20.459,
         "y": 68.093,
         "w": 9.603,
-        "h": 8.949
+        "h": 8.949,
+        "mnemonic": "institut（e）（机构）+-ion（名词后缀） →机构",
+        "mnemonicType": "构词"
       },
       {
         "word": "institute",
-        "meaning": "n. 学会、学院、协会；vt. 创立、开始、制定、任命",
+        "meaning": "v.制定（体系；政策等）；实行n.学院；研究所；机构",
         "x": 35.177,
         "y": 69.65,
         "w": 8.351,
-        "h": 10.117
+        "h": 10.117,
+        "mnemonic": "in（里面）+stitute（=stand）→耸立在大学里的那个建筑物是他们“学院”的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "commonwealth",
-        "meaning": "n. 共和国；联邦；国民整体",
+        "meaning": "n.英联邦；联合体",
         "x": 52.296,
         "y": 81.323,
         "w": 14.614,
-        "h": 7.782
+        "h": 7.782,
+        "mnemonic": "common（共同的）+wealth（富裕）一）所有地方都追求共同富裕→英联邦；联合体",
+        "mnemonicType": "构词"
       },
       {
         "word": "federal",
-        "meaning": "a. 联邦的、联合的、同盟的",
+        "meaning": "adj.联邦政府的",
         "x": 70.772,
         "y": 80.934,
         "w": 6.994,
-        "h": 8.171
+        "h": 8.171,
+        "mnemonic": "feder（联盟，同盟）+-al（形容词后缀）→联邦政府的",
+        "mnemonicType": "构词"
       },
       {
         "word": "federation",
-        "meaning": "n. 联邦、联合、联盟",
+        "meaning": "n.联邦；联合会；联盟",
         "x": 84.551,
         "y": 80.156,
         "w": 9.708,
         "h": 9.728
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 4
   },
   {
     "id": 25,
@@ -4167,11 +4737,13 @@ window.GROUPS = [
       },
       {
         "word": "secretary",
-        "meaning": "n. 秘书、书记、大臣",
+        "meaning": "n.秘书；干事，文书；部长",
         "x": 62.739,
         "y": 14.894,
         "w": 9.023,
-        "h": 8.936
+        "h": 8.936,
+        "mnemonic": "secret(秘密）+-ary（表示人的后缀）→ 秘书secretarial/",
+        "mnemonicType": "构词"
       },
       {
         "word": "secretarial",
@@ -4183,7 +4755,7 @@ window.GROUPS = [
       },
       {
         "word": "administrative",
-        "meaning": "a. 管理的、行政的",
+        "meaning": "adj.管理的；行政的",
         "x": 4.034,
         "y": 20.0,
         "w": 13.482,
@@ -4191,15 +4763,17 @@ window.GROUPS = [
       },
       {
         "word": "minister",
-        "meaning": "n. 部长、牧师、公使；vi. 服侍、救助、主持宗教仪式",
+        "meaning": "n.（英国及其他许多国家的）部长；外交使节；大臣",
         "x": 40.764,
         "y": 30.638,
         "w": 7.962,
-        "h": 7.66
+        "h": 7.66,
+        "mnemonic": "mini（小的）+st（联想stand）+-er（表示人的后缀）→古代的“大臣”站在皇帝面前会自称“小人”",
+        "mnemonicType": "联想"
       },
       {
         "word": "administration",
-        "meaning": "n. 行政、管理、政府机关",
+        "meaning": "n.（企业、学校等的)管理部门，行政部门；行政",
         "x": 4.14,
         "y": 34.894,
         "w": 13.163,
@@ -4207,15 +4781,17 @@ window.GROUPS = [
       },
       {
         "word": "administer",
-        "meaning": "vt. 管理、料理、执行；vi. 执行遗产管理人的职责、给予帮助",
+        "meaning": ".管理；治理；执行",
         "x": 22.718,
         "y": 41.277,
         "w": 10.085,
-        "h": 9.362
+        "h": 9.362,
+        "mnemonic": "ad-（朝，向）+minister（部长）一部长所为→管理",
+        "mnemonicType": "构词"
       },
       {
         "word": "mayor",
-        "meaning": "n. 市长",
+        "meaning": "n.市长",
         "x": 64.862,
         "y": 38.723,
         "w": 6.476,
@@ -4231,19 +4807,23 @@ window.GROUPS = [
       },
       {
         "word": "harness",
-        "meaning": "n. 马具、挽具状带子、甲胄；vt. 给...上挽具、驾驭、披上甲胄、利用...以产生动力",
+        "meaning": "v.控制；给（马等）上挽具n.挽具，马具，系带",
         "x": 10.191,
         "y": 46.809,
         "w": 6.476,
-        "h": 9.362
+        "h": 9.362,
+        "mnemonic": "harne(音似honey）+ss(联想“蛇”)→想吃蜂蜜的两条蛇被他“控制”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "casualty",
-        "meaning": "n. 意外事故、伤亡、受害者",
+        "meaning": "n.伤员；受害者；急诊室",
         "x": 88.217,
         "y": 54.894,
         "w": 7.113,
-        "h": 10.638
+        "h": 10.638,
+        "mnemonic": "cas（e）（病例）+-ual（形容词后缀） +-ty（名词后缀）→伤员",
+        "mnemonicType": "构词"
       },
       {
         "word": "ministry",
@@ -4255,7 +4835,7 @@ window.GROUPS = [
       },
       {
         "word": "official",
-        "meaning": "n. 官员、公务员、职员；a. 公务的、官方的、正式的",
+        "meaning": "adj.公务的，公职的；正式的，官方的n.官员",
         "x": 62.527,
         "y": 60.426,
         "w": 7.325,
@@ -4263,13 +4843,17 @@ window.GROUPS = [
       },
       {
         "word": "casual",
-        "meaning": "a. 偶然的、不经意的、便装的；n. 临时工、待命士兵",
+        "meaning": "adj.随意的，偶然的；非正式的",
         "x": 75.902,
         "y": 60.851,
         "w": 6.263,
-        "h": 11.915
+        "h": 11.915,
+        "mnemonic": "casu（联想“卡苏”，人名）+-al（形容词后缀）→卡苏穿得很随意→随意的构词cas（e）（特殊情况）+-ual（形容词后缀）→发生特殊情况的→偶然的；随意的",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 4
   },
   {
     "id": 26,
@@ -4279,7 +4863,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "delegation",
-        "meaning": "n. 代表团、派遣代表团、代表的地位(或权力)",
+        "meaning": "n.代表团；委托",
         "x": 31.462,
         "y": 8.857,
         "w": 9.746,
@@ -4295,15 +4879,17 @@ window.GROUPS = [
       },
       {
         "word": "sovereign",
-        "meaning": "n. 元首、独立国；a. 具有主权的、至高无上的、国王的、完全的",
+        "meaning": "n.君主；元首adj.有主权的；权力至高无上的",
         "x": 74.153,
         "y": 7.429,
         "w": 10.758,
-        "h": 13.143
+        "h": 13.143,
+        "mnemonic": "sover-（=super-，在·…..….上面）+ reign（统治）→最上面的统治者→君主；元首",
+        "mnemonicType": "构词"
       },
       {
         "word": "sovereignty",
-        "meaning": "n. 主权、独立国",
+        "meaning": "n.主权；最高统治权",
         "x": 84.911,
         "y": 7.429,
         "w": 13.183,
@@ -4319,19 +4905,23 @@ window.GROUPS = [
       },
       {
         "word": "delegate",
-        "meaning": "n. 代表；vt. 委派...为代表",
+        "meaning": "n.代表；参会人员",
         "x": 49.258,
         "y": 20.286,
         "w": 8.581,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "dele（联想delete）+gate（门）→删除门，即清除壁垒→产生壁垒的时候，双方一般会派“代表”进行沟通。",
+        "mnemonicType": "联想"
       },
       {
         "word": "threshold",
-        "meaning": "n. 门槛、入口、开端、阈",
+        "meaning": "n.门槛，门口；起点；开端",
         "x": 30.191,
         "y": 23.429,
         "w": 8.898,
-        "h": 6.571
+        "h": 6.571,
+        "mnemonic": "thres(h)（打→根）+hold（支撑）→支thres（h）（打→根）+hold（支撑）→支撑在门下的根→门槛→起点",
+        "mnemonicType": "构词"
       },
       {
         "word": "propaganda",
@@ -4351,7 +4941,7 @@ window.GROUPS = [
       },
       {
         "word": "public",
-        "meaning": "n. 公众、民众；a. 公众的、公共的、公立的、公用的",
+        "meaning": "adj.大众的；公开的n.百姓；公众",
         "x": 3.178,
         "y": 32.857,
         "w": 6.356,
@@ -4359,19 +4949,23 @@ window.GROUPS = [
       },
       {
         "word": "propagate",
-        "meaning": "vt. 繁殖、传播、传送；vi. 繁殖、蔓延",
+        "meaning": "v.传播，宣传；繁殖",
         "x": 29.555,
         "y": 34.286,
         "w": 9.534,
-        "h": 7.429
+        "h": 7.429,
+        "mnemonic": "pro-（提前）+pa（联想“爸”）+gate（大门）→爸爸提前在大门口发传单，“宣传”垃圾分类。",
+        "mnemonicType": "联想"
       },
       {
         "word": "emperor",
-        "meaning": "n. 皇帝、君主",
+        "meaning": "n.皇帝",
         "x": 59.216,
         "y": 33.429,
         "w": 9.11,
-        "h": 7.429
+        "h": 7.429,
+        "mnemonic": "em（联想“俺妹”）+per（联想“怕”） +-or（表示人的后缀）→俺妹怕的人是“皇帝”",
+        "mnemonicType": "联想"
       },
       {
         "word": "imperialism",
@@ -4391,15 +4985,17 @@ window.GROUPS = [
       },
       {
         "word": "publicise",
-        "meaning": "vt. 公布、为...做广告、宣传",
+        "meaning": ".宣传，推广",
         "x": 15.361,
         "y": 39.714,
         "w": 7.839,
-        "h": 8.857
+        "h": 8.857,
+        "mnemonic": "public（公开的；公众）+-ise/-ize（动词后缀）→使·公开化→宣传，推广",
+        "mnemonicType": "构词"
       },
       {
         "word": "imperial",
-        "meaning": "a. 帝王的、宗主国的、至尊的、壮丽的；n. 特等品",
+        "meaning": "adj.帝国的，皇帝的",
         "x": 75.106,
         "y": 39.714,
         "w": 8.157,
@@ -4439,19 +5035,23 @@ window.GROUPS = [
       },
       {
         "word": "vote",
-        "meaning": "n. 投票、选举、选票、表决、选举权、得票数；vi. 投票、选举；vt. 投票选举、投票决定、公认、使投票",
+        "meaning": ".选票：投票权v.选举，投票",
         "x": 37.394,
         "y": 58.571,
         "w": 4.661,
-        "h": 6.286
+        "h": 6.286,
+        "mnemonic": "单词发音类似“我他”→我为他“投票”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "veto",
-        "meaning": "n. 否决权；vt. 否决、禁止",
+        "meaning": "n.否决权v.禁止；反对，否定",
         "x": 24.576,
         "y": 63.429,
         "w": 4.767,
-        "h": 6.0
+        "h": 6.0,
+        "mnemonic": "单词发音类似“未投”→未投票就是否决了→否决权；反对",
+        "mnemonicType": "谐音"
       },
       {
         "word": "civilisation",
@@ -4463,7 +5063,7 @@ window.GROUPS = [
       },
       {
         "word": "loyalty",
-        "meaning": "n. 忠贞、忠诚、忠实",
+        "meaning": "n.忠诚，忠实",
         "x": 23.623,
         "y": 71.714,
         "w": 6.886,
@@ -4487,7 +5087,7 @@ window.GROUPS = [
       },
       {
         "word": "salutation",
-        "meaning": "n. 招呼、寒喧、问候",
+        "meaning": "n.招呼；致意；打招呼；致意的动作",
         "x": 2.754,
         "y": 82.286,
         "w": 10.381,
@@ -4503,35 +5103,43 @@ window.GROUPS = [
       },
       {
         "word": "loyal",
-        "meaning": "a. 忠诚的、忠实的、忠贞的",
+        "meaning": "adj.忠诚的，忠实的",
         "x": 36.123,
         "y": 80.571,
         "w": 5.191,
-        "h": 7.429
+        "h": 7.429,
+        "mnemonic": "单词发音类似“老友”→老友一般都是很“忠诚的”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "royal",
-        "meaning": "n. 王室、皇族；a. 王室的、皇家的、盛大的、庄严的",
+        "meaning": "n.王室成员员adj.王室的；皇家的",
         "x": 24.576,
         "y": 82.571,
         "w": 5.614,
-        "h": 7.143
+        "h": 7.143,
+        "mnemonic": "单词发音类似“荣耀”→荣耀的→王室的；皇家的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "regime",
-        "meaning": "n. 政权、当权期间、政体、社会制度、体制、情态",
+        "meaning": "n.政权：政体：制度",
         "x": 46.716,
         "y": 81.429,
         "w": 7.097,
-        "h": 6.857
+        "h": 6.857,
+        "mnemonic": "单词发音类似“垒积木”→建立“制度” 也像搭建积木一样，要一层一层地建立起来。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "salute",
-        "meaning": "vi. 行礼、致意、问候、放礼炮；vt. 向...致意、迎接、赞扬；n. 招呼、敬礼、礼炮",
+        "meaning": "n.敬礼；致敬",
         "x": 14.407,
         "y": 86.571,
         "w": 4.979,
-        "h": 6.0
+        "h": 6.0,
+        "mnemonic": "sa（联想“啥”）+lu（联想“路”）+te（联想“他”）→为啥在路上见到他要“敬礼”？",
+        "mnemonicType": "联想"
       },
       {
         "word": "civic",
@@ -4541,7 +5149,9 @@ window.GROUPS = [
         "w": 4.873,
         "h": 6.286
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 4
   },
   {
     "id": 27,
@@ -4647,15 +5257,17 @@ window.GROUPS = [
       },
       {
         "word": "distribute",
-        "meaning": "vt. 分配、散布、分发",
+        "meaning": ".分发，分配",
         "x": 34.891,
         "y": 80.656,
         "w": 9.657,
-        "h": 7.541
+        "h": 7.541,
+        "mnemonic": "dis-（分开）+tribute（给）→分发，分配",
+        "mnemonicType": "构词"
       },
       {
         "word": "distributive",
-        "meaning": "a. 分发的、分配的、分布的；n. 分配词",
+        "meaning": "adj.经销的，分销的",
         "x": 51.298,
         "y": 80.0,
         "w": 10.384,
@@ -4663,7 +5275,7 @@ window.GROUPS = [
       },
       {
         "word": "distribution",
-        "meaning": "n. 分配",
+        "meaning": "n.分配，分发",
         "x": 65.317,
         "y": 80.328,
         "w": 10.488,
@@ -4677,7 +5289,9 @@ window.GROUPS = [
         "w": 13.915,
         "h": 22.951
       }
-    ]
+    ],
+    "unit": 2,
+    "lesson": 4
   },
   {
     "id": 28,
@@ -4687,7 +5301,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "admission",
-        "meaning": "n. 准许进入、入场费、录用、承认",
+        "meaning": "n.准许加人；承认；门票费",
         "x": 60.423,
         "y": 14.535,
         "w": 9.524,
@@ -4695,7 +5309,7 @@ window.GROUPS = [
       },
       {
         "word": "admittance",
-        "meaning": "n. 进入、进入权、准许进入",
+        "meaning": "n.进入权，进入",
         "x": 71.746,
         "y": 13.372,
         "w": 11.058,
@@ -4711,7 +5325,7 @@ window.GROUPS = [
       },
       {
         "word": "transmitter",
-        "meaning": "n. 传送者、传达人、(疾病的)传播者",
+        "meaning": "n.传送者；发射机",
         "x": 5.503,
         "y": 19.767,
         "w": 10.159,
@@ -4719,15 +5333,17 @@ window.GROUPS = [
       },
       {
         "word": "admit",
-        "meaning": "vt. 承认、接受、允许进入、容许；vi. 开向、容许、承认",
+        "meaning": "v.承认；准许·….进入；接收（入学）",
         "x": 48.042,
         "y": 29.651,
         "w": 6.032,
-        "h": 13.372
+        "h": 13.372,
+        "mnemonic": "ad-（一再地）+mit（送）→他一再给邻居送礼，邻居就收下并准许他进入了→准许进入",
+        "mnemonicType": "联想"
       },
       {
         "word": "acknowledgement",
-        "meaning": "n. 承认、确认、感谢、收到的通知",
+        "meaning": "n.承认；感谢，谢礼",
         "x": 78.519,
         "y": 33.721,
         "w": 17.249,
@@ -4735,7 +5351,7 @@ window.GROUPS = [
       },
       {
         "word": "transmission",
-        "meaning": "n. 传输、传送、变速器",
+        "meaning": "n.传送；传播",
         "x": 3.81,
         "y": 42.442,
         "w": 11.852,
@@ -4743,27 +5359,33 @@ window.GROUPS = [
       },
       {
         "word": "transmit",
-        "meaning": "vt. 传输、传染、传达、遗传、发射、传播；vi. 发射信号、留传下来",
+        "meaning": "v.传送，输送；传播；传染",
         "x": 22.54,
         "y": 48.256,
         "w": 8.783,
-        "h": 14.535
+        "h": 14.535,
+        "mnemonic": "trans-（从......到 *....）+m（联想妹”）+it（联想“它”）→纸条从妹妹手里传到它手里→传送",
+        "mnemonicType": "联想"
       },
       {
         "word": "acknowledge",
-        "meaning": "vt. 承认、告知收悉、答谢、报偿",
+        "meaning": ".承认；告知收到；（公开）感谢",
         "x": 61.905,
         "y": 44.186,
         "w": 11.958,
-        "h": 13.372
+        "h": 13.372,
+        "mnemonic": "ac-（一再地）+knowledge（知识）一他一再地“承认”知识是有用的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "freight",
-        "meaning": "n. 船货、运费、货运；vt. 装货、使充满、以货运运送、租(或出租)(船等)",
+        "meaning": "n.货物v.运送（货物）",
         "x": 10.37,
         "y": 63.372,
         "w": 6.455,
-        "h": 13.372
+        "h": 13.372,
+        "mnemonic": "航班（flight）经常运送货物（freight)",
+        "mnemonicType": "对照"
       },
       {
         "word": "permit",
@@ -4775,7 +5397,7 @@ window.GROUPS = [
       },
       {
         "word": "permission",
-        "meaning": "n. 许可、允许",
+        "meaning": "n.准许，许可，批准",
         "x": 59.259,
         "y": 65.698,
         "w": 10.265,
@@ -4783,7 +5405,7 @@ window.GROUPS = [
       },
       {
         "word": "permissible",
-        "meaning": "a. 可允许的、可容许程度的",
+        "meaning": "adj.容许的，许可的",
         "x": 71.64,
         "y": 65.116,
         "w": 10.899,
@@ -4791,13 +5413,15 @@ window.GROUPS = [
       },
       {
         "word": "permissive",
-        "meaning": "a. 许可的、获准的、宽容的、放任的、放纵的、允许选择的、自由的",
+        "meaning": "adj.放任的，纵容的，姑息的",
         "x": 84.656,
         "y": 63.953,
         "w": 10.265,
         "h": 16.279
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 1
   },
   {
     "id": 29,
@@ -4807,15 +5431,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "committee",
-        "meaning": "n. 委员会",
+        "meaning": "n.委员会",
         "x": 9.99,
         "y": 6.604,
         "w": 9.677,
-        "h": 6.289
+        "h": 6.289,
+        "mnemonic": "com-（共同）+mit（联想meet）+tee（联想team）→共同开会的一组成员→委员会",
+        "mnemonicType": "联想"
       },
       {
         "word": "commitment",
-        "meaning": "n. 委托、交押、承担义务、赞助",
+        "meaning": "n.承诺；奉献",
         "x": 64.412,
         "y": 9.748,
         "w": 11.342,
@@ -4823,11 +5449,13 @@ window.GROUPS = [
       },
       {
         "word": "commission",
-        "meaning": "n. 委任状、任官令、所委职责、佣金、犯、委托、所托之事；vt. 委任、委托制作、使服役",
+        "meaning": "n.委员会；佣金，回扣；（尤指艺术品）制作委托v.委托",
         "x": 9.365,
         "y": 16.981,
         "w": 11.03,
-        "h": 7.233
+        "h": 7.233,
+        "mnemonic": "com-（所有）+mission（任务）→把所有任务都送给它→委员会",
+        "mnemonicType": "联想"
       },
       {
         "word": "suicidal",
@@ -4839,19 +5467,23 @@ window.GROUPS = [
       },
       {
         "word": "dismissal",
-        "meaning": "n. 免职、解雇",
+        "meaning": "n.开除；不予理会",
         "x": 3.746,
         "y": 30.189,
         "w": 8.637,
-        "h": 6.604
+        "h": 6.604,
+        "mnemonic": "dismiss（开除）+-al（名词后缀）→开除",
+        "mnemonicType": "构词"
       },
       {
         "word": "dismiss",
-        "meaning": "vt. 解散、开除、解职；vi. 解散",
+        "meaning": "v.拒绝考虑；开除，解雇；解散",
         "x": 12.903,
         "y": 27.358,
         "w": 7.284,
-        "h": 7.547
+        "h": 7.547,
+        "mnemonic": "dis-（=away，离开）+miss（=mit，送）→送走→开除；解散",
+        "mnemonicType": "构词"
       },
       {
         "word": "submission",
@@ -4863,19 +5495,23 @@ window.GROUPS = [
       },
       {
         "word": "commit",
-        "meaning": "vt. 委托(托付)、犯罪、指派...作战、使承担义务",
+        "meaning": ".犯（罪或错误等）；承诺，保证 .犯（罪或错误等）：承诺，保证",
         "x": 48.491,
         "y": 28.616,
         "w": 8.012,
-        "h": 8.491
+        "h": 8.491,
+        "mnemonic": "com-（都）+mit（送）→我很喜欢他的这几本书，于是他“承诺”在我生日时把它们都送给我。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pesticide",
-        "meaning": "n. 杀虫剂",
+        "meaning": "n.杀虫剂，农药",
         "x": 76.379,
         "y": 28.302,
         "w": 8.533,
-        "h": 9.434
+        "h": 9.434,
+        "mnemonic": "pesti（音似“拍死它”）+cide（杀）→拍死、杀死它（害虫）→杀虫剂，农药",
+        "mnemonicType": "联想"
       },
       {
         "word": "precisely",
@@ -4887,27 +5523,33 @@ window.GROUPS = [
       },
       {
         "word": "mission",
-        "meaning": "n. 任务、代表团、使命、传教团；vt. 派遣、向...传教",
+        "meaning": "n.使命，任务；使团，代表团",
         "x": 12.799,
         "y": 38.994,
         "w": 7.388,
-        "h": 6.604
+        "h": 6.604,
+        "mnemonic": "miss（派）+-ion（名词后缀）→分派的事务→使命，任务",
+        "mnemonicType": "构词"
       },
       {
         "word": "submissive",
-        "meaning": "a. 服从的、顺从的",
+        "meaning": "adj.服从的，驯服的；听话的",
         "x": 26.639,
         "y": 42.138,
         "w": 10.718,
-        "h": 8.176
+        "h": 8.176,
+        "mnemonic": "submission n.屈服→submissiveadj服从的",
+        "mnemonicType": "对照"
       },
       {
         "word": "precise",
-        "meaning": "a. 精确的、严谨的、明确的",
+        "meaning": "adj.准确的，精确的；明确的",
         "x": 70.968,
         "y": 40.252,
         "w": 13.215,
-        "h": 8.491
+        "h": 8.491,
+        "mnemonic": "pre-（在·…..…·之前）+cise（=cide，切割）→提前切割好→精确的",
+        "mnemonicType": "构词"
       },
       {
         "word": "submit",
@@ -4919,15 +5561,17 @@ window.GROUPS = [
       },
       {
         "word": "suicide",
-        "meaning": "n. 自杀、自杀者；v. 自杀；a. 自杀的",
+        "meaning": "n.自杀",
         "x": 63.163,
         "y": 49.057,
         "w": 6.868,
-        "h": 6.604
+        "h": 6.604,
+        "mnemonic": "sui（自己）+cide（杀）→自杀",
+        "mnemonicType": "构词"
       },
       {
         "word": "precision",
-        "meaning": "n. 精密、精确、精确度、精度；a. 精密的、精确的",
+        "meaning": "n.精确，准确；细致",
         "x": 85.12,
         "y": 45.597,
         "w": 8.949,
@@ -4935,47 +5579,57 @@ window.GROUPS = [
       },
       {
         "word": "peak",
-        "meaning": "n. 山峰、巅、山顶、顶点、尖峰、帽舌；a. 最高的、最大值的；vi. 到达最高点、消瘦、变憔悴、逐渐缩小；vt. 使竖起、使达到最高点",
+        "meaning": "n.顶点，高峰v.达到高峰，达到最高值adj.最高度的，高峰时期的",
         "x": 8.533,
         "y": 52.201,
         "w": 4.995,
-        "h": 7.862
+        "h": 7.862,
+        "mnemonic": "单词发音类似“匹克”→奥林匹克是顶尖运动员的比赛→顶点",
+        "mnemonicType": "谐音"
       },
       {
         "word": "climax",
-        "meaning": "n. 高潮、极点、层进法；v. (使)达到顶点、(使)达到高潮",
+        "meaning": "n.顶点，高潮",
         "x": 14.776,
         "y": 52.201,
         "w": 6.66,
-        "h": 7.547
+        "h": 7.547,
+        "mnemonic": "cli（联想“可立”）+max（最大值）→ 可立在最大值了→终于站在最高处了→顶点",
+        "mnemonicType": "联想"
       },
       {
         "word": "concise",
-        "meaning": "a. 简洁的、简明的",
+        "meaning": "adj.简明的；简洁的",
         "x": 77.315,
         "y": 53.459,
         "w": 7.18,
-        "h": 6.604
+        "h": 6.604,
+        "mnemonic": "con-（表加强）+cise（=cide，切割，削减）→简明的",
+        "mnemonicType": "构词"
       },
       {
         "word": "summit",
-        "meaning": "n. 顶点、最高阶层、最高级会议；a. 政府首脑的、最高级的",
+        "meaning": "n.顶点；山顶；首脑会议；峰会",
         "x": 27.992,
         "y": 57.547,
         "w": 6.972,
-        "h": 5.66
+        "h": 5.66,
+        "mnemonic": "sum（形似sun）+mit（送）→送到太阳上去→顶点；峰会Let'stalkaboutthedayyoureachedthesummit ofMt.",
+        "mnemonicType": "联想"
       },
       {
         "word": "subtle",
-        "meaning": "a. 敏锐的、精细的、狡猾的、稀薄的、灵巧的、微妙的",
+        "meaning": "adj.微妙的，敏锐的",
         "x": 76.067,
         "y": 61.006,
         "w": 6.303,
-        "h": 11.635
+        "h": 11.635,
+        "mnemonic": "单词发音类似“杀头”→伴君如伴虎，大臣跟君主的关系是“微妙的”，事情办不好要被杀头。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "subtlety",
-        "meaning": "n. 微妙、精明",
+        "meaning": "n.微妙；狡猾；敏锐",
         "x": 82.37,
         "y": 61.006,
         "w": 8.473,
@@ -4983,7 +5637,7 @@ window.GROUPS = [
       },
       {
         "word": "emission",
-        "meaning": "n. 发射、射出、发行",
+        "meaning": "n.（光、热、气等的）发出，排；排放物",
         "x": 17.586,
         "y": 71.384,
         "w": 8.221,
@@ -4991,15 +5645,17 @@ window.GROUPS = [
       },
       {
         "word": "sacrifice",
-        "meaning": "n. 牺牲、供奉、祭品；vt. 牺牲、祭祀、贱卖；vi. 献祭",
+        "meaning": "n.牺牲；祭品v.牺牲；献祭",
         "x": 71.8,
         "y": 71.384,
         "w": 10.046,
-        "h": 13.208
+        "h": 13.208,
+        "mnemonic": "单词发音类似“杀可就非死”→读起来有种“为有牺牲多壮志，敢教日月换新天”的感觉→牺牲",
+        "mnemonicType": "谐音"
       },
       {
         "word": "sacrificial",
-        "meaning": "a. 牺牲的、献祭的、亏本的",
+        "meaning": "adj.用于祭献的",
         "x": 81.846,
         "y": 71.384,
         "w": 12.222,
@@ -5007,23 +5663,27 @@ window.GROUPS = [
       },
       {
         "word": "emit",
-        "meaning": "vt. 发出、放射、发表(意见等)、散发、发行",
+        "meaning": "v.发出；散发（光、热、声音、气等）",
         "x": 32.362,
         "y": 76.415,
         "w": 4.995,
-        "h": 8.491
+        "h": 8.491,
+        "mnemonic": "e-（向外）+mit(送）→发出，散发e-（向外）+mit（送）→发出，散发",
+        "mnemonicType": "构词"
       },
       {
         "word": "intermittent",
-        "meaning": "a. 间歇的、断断续续的",
+        "meaning": "adj.断断续续的，间歇的",
         "x": 56.712,
         "y": 76.73,
         "w": 12.071,
-        "h": 8.176
+        "h": 8.176,
+        "mnemonic": "inter-（在·…..…之间）+mit（t）（送）+ -ent（形容词后缀）→在....·之间来来回回地送→断断续续的，间歇的",
+        "mnemonicType": "构词"
       },
       {
         "word": "omission",
-        "meaning": "n. 省略、遗漏、疏忽",
+        "meaning": "n.省略；删除",
         "x": 5.827,
         "y": 82.39,
         "w": 8.533,
@@ -5031,21 +5691,25 @@ window.GROUPS = [
       },
       {
         "word": "omit",
-        "meaning": "vt. 省略、删除、疏忽、遗漏",
+        "meaning": ".删除：忽略：漏掉，遗漏",
         "x": 18.73,
         "y": 84.591,
         "w": 4.683,
-        "h": 6.918
+        "h": 6.918,
+        "mnemonic": "o（形似圈）+mit（送）一把圈中的送出去→删除；忽略",
+        "mnemonicType": "联想"
       },
       {
         "word": "deadly",
-        "meaning": "a. 致命的、致死的；adv. 非常、如死一般地",
+        "meaning": "adj.致命的；非常的adv.极其，非常",
         "x": 75.963,
         "y": 84.277,
         "w": 6.243,
         "h": 8.176
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 1
   },
   {
     "id": 30,
@@ -5055,23 +5719,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "maintenance",
-        "meaning": "n. 维护、保持、维修、生活费用、坚持、扶养",
+        "meaning": "n.维护；保养；维持；抚养费",
         "x": 13.603,
         "y": 10.556,
         "w": 11.319,
-        "h": 4.722
+        "h": 4.722,
+        "mnemonic": "main（主要的）+tenance（联想“特难吃”→她所购买的主要的食物特难吃，因为 “抚养费”不够“维持”生活。",
+        "mnemonicType": "联想"
       },
       {
         "word": "attain",
-        "meaning": "vt. 达到、获得；vi. 达到",
+        "meaning": "（通常指经过努力）获得；达到，实现",
         "x": 51.298,
         "y": 13.611,
         "w": 5.919,
-        "h": 6.389
+        "h": 6.389,
+        "mnemonic": "at-（一再地）+tain（拿）→当你“获得”了你特别喜欢的东西时，一定会天天拿着，爱不释手。",
+        "mnemonicType": "联想"
       },
       {
         "word": "attainment",
-        "meaning": "n. 达到",
+        "meaning": "n.成就；达到；获得",
         "x": 65.317,
         "y": 13.611,
         "w": 9.657,
@@ -5079,39 +5747,47 @@ window.GROUPS = [
       },
       {
         "word": "pastime",
-        "meaning": "n. 消遣、娱乐、游戏",
+        "meaning": "n.消遣，休闲活动",
         "x": 82.97,
         "y": 18.333,
         "w": 7.477,
-        "h": 6.944
+        "h": 6.944,
+        "mnemonic": "pas（联想past）+time（时光）→过去的时光很美好，因为我把大部分时间都用来学习而不是“消遣”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "mainstream",
-        "meaning": "n. 主流",
+        "meaning": "n.主流思想；主流群体",
         "x": 14.123,
         "y": 22.5,
         "w": 10.8,
-        "h": 4.722
+        "h": 4.722,
+        "mnemonic": "main（主要的）+stream（潮流）一主流思想；主流群体",
+        "mnemonicType": "构词"
       },
       {
         "word": "maintain",
-        "meaning": "vt. 维持、维修、保持、坚持、供养、主张",
+        "meaning": "v.维持，保持；保养；坚持（意见）",
         "x": 32.399,
         "y": 21.667,
         "w": 9.346,
-        "h": 7.5
+        "h": 7.5,
+        "mnemonic": "main（主要的）+tain（=take，拿）→ 家中主要的东西（钱财）由一家之主拿着，用以 “维持”一家人的生活。",
+        "mnemonicType": "联想"
       },
       {
         "word": "remainder",
-        "meaning": "n. 剩余物、其他人、残余、余数；v. 削价出售(图书)；a. 剩余的、出售削价剩书的",
+        "meaning": "n.剩余物，剩余部分；差数；余数",
         "x": 3.115,
         "y": 26.667,
         "w": 9.242,
-        "h": 6.111
+        "h": 6.111,
+        "mnemonic": "remain（剩下）+-（d)er（名词后缀）一剩余物，剩余部分",
+        "mnemonicType": "构词"
       },
       {
         "word": "entertainment",
-        "meaning": "n. 娱乐、款待、娱乐表演",
+        "meaning": "n.娱乐活动；招待",
         "x": 64.382,
         "y": 26.389,
         "w": 12.461,
@@ -5119,31 +5795,37 @@ window.GROUPS = [
       },
       {
         "word": "recreation",
-        "meaning": "n. 娱乐、消遣、休息、再创造",
+        "meaning": "n.消遣，娱乐",
         "x": 83.281,
         "y": 28.889,
         "w": 9.242,
-        "h": 6.111
+        "h": 6.111,
+        "mnemonic": "re-（重复）+creat（e）（创造）+-ion（名词后缀）→他重复创造好的作品供大众 “消遣”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "remnant",
-        "meaning": "n. 剩余、零料、遗迹；a. 剩余的、残余的",
+        "meaning": "n.残余部分，剩余部分",
         "x": 4.154,
         "y": 36.667,
         "w": 7.477,
-        "h": 5.0
+        "h": 5.0,
+        "mnemonic": "re-（重复）+m（联想“妹”）+nant（音似“拿它”）→妹妹重复去拿它（玩具）的“残余部分”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "remain",
-        "meaning": "vi. 保持、逗留、剩余",
+        "meaning": "v.继续；保持不变；剩下；留下",
         "x": 17.238,
         "y": 34.167,
         "w": 6.646,
-        "h": 5.833
+        "h": 5.833,
+        "mnemonic": "re-（重复）+main（主要的）→重复主要的→保持不变",
+        "mnemonicType": "联想"
       },
       {
         "word": "entertaining",
-        "meaning": "a. 使人愉快的、有趣的",
+        "meaning": "adj.娱乐的；使人愉快的",
         "x": 64.071,
         "y": 37.5,
         "w": 11.319,
@@ -5151,7 +5833,7 @@ window.GROUPS = [
       },
       {
         "word": "recreational",
-        "meaning": "a. 消遣的、娱乐的",
+        "meaning": "adj.娱乐的；消遣的",
         "x": 77.674,
         "y": 36.944,
         "w": 10.903,
@@ -5159,15 +5841,17 @@ window.GROUPS = [
       },
       {
         "word": "entertain",
-        "meaning": "vt. 娱乐、招待、怀抱；vi. 款待",
+        "meaning": "v.（尤指在自已家中）招待；使快乐，娱乐",
         "x": 47.04,
         "y": 40.833,
         "w": 9.138,
-        "h": 6.111
+        "h": 6.111,
+        "mnemonic": "enter（进入）+tain（拿）→一个同学进入教室就拿着麦克风唱歌，“娱乐”大家。",
+        "mnemonicType": "联想"
       },
       {
         "word": "retention",
-        "meaning": "n. 保持、留置、保留、保持力、保留物、记忆、停滞、固位",
+        "meaning": "n.保持；保留",
         "x": 9.761,
         "y": 46.944,
         "w": 8.515,
@@ -5183,7 +5867,7 @@ window.GROUPS = [
       },
       {
         "word": "amusement",
-        "meaning": "n. 兴味、娱乐、消遣",
+        "meaning": "n.娱乐；消遣活动",
         "x": 73.209,
         "y": 49.167,
         "w": 10.8,
@@ -5191,7 +5875,7 @@ window.GROUPS = [
       },
       {
         "word": "amusing",
-        "meaning": "a. 有趣的、引人发笑的",
+        "meaning": "adj.逗人笑的；有乐趣的；好笑的",
         "x": 85.877,
         "y": 48.611,
         "w": 8.1,
@@ -5199,15 +5883,17 @@ window.GROUPS = [
       },
       {
         "word": "amuse",
-        "meaning": "vt. 消遣、娱乐、使发笑",
+        "meaning": "v.逗乐，逗笑",
         "x": 62.409,
         "y": 52.5,
         "w": 6.023,
-        "h": 5.278
+        "h": 5.278,
+        "mnemonic": "a（一）+muse（联想“缪斯”）→缪斯是希腊神话中掌管艺术的神，通常会给人们带来欢乐→逗乐，逗笑",
+        "mnemonicType": "联想"
       },
       {
         "word": "detention",
-        "meaning": "n. 阻止、监禁、拘留",
+        "meaning": "n.拘留；课后留校",
         "x": 8.723,
         "y": 60.833,
         "w": 9.034,
@@ -5215,15 +5901,17 @@ window.GROUPS = [
       },
       {
         "word": "detain",
-        "meaning": "vt. 扣留、扣押、耽搁",
+        "meaning": "v.拘留；耽搁",
         "x": 22.845,
         "y": 61.111,
         "w": 6.646,
-        "h": 7.778
+        "h": 7.778,
+        "mnemonic": "de-（往下）+tain（拿）→把人或事情往下拿→拘留；耽搁",
+        "mnemonicType": "联想"
       },
       {
         "word": "amazing",
-        "meaning": "a. 令人惊异的",
+        "meaning": "adj.令人惊奇的；令人惊喜的",
         "x": 75.078,
         "y": 59.444,
         "w": 8.307,
@@ -5231,7 +5919,7 @@ window.GROUPS = [
       },
       {
         "word": "amazement",
-        "meaning": "n. 惊愕、惊异",
+        "meaning": "n.惊奇；惊",
         "x": 84.424,
         "y": 60.556,
         "w": 10.28,
@@ -5239,23 +5927,27 @@ window.GROUPS = [
       },
       {
         "word": "amaze",
-        "meaning": "vt. 使吃惊",
+        "meaning": "v.使惊奇：使惊",
         "x": 64.694,
         "y": 65.0,
         "w": 6.438,
-        "h": 5.556
+        "h": 5.556,
+        "mnemonic": "单词发音类似“啊妹子”>啊，妹子上大学后变化好大啊→使惊奇",
+        "mnemonicType": "谐音"
       },
       {
         "word": "startle",
-        "meaning": "n. 惊愕、惊恐；vt. 吃惊、使惊愕；vi. 惊起",
+        "meaning": "v.使惊吓，使吓一跳",
         "x": 77.155,
         "y": 68.611,
         "w": 6.231,
-        "h": 6.944
+        "h": 6.944,
+        "mnemonic": "start（开始）+le（联想“了”）→他一到学校，班主任就说考试开始了，把他吓了一跳 →使惊吓",
+        "mnemonicType": "联想"
       },
       {
         "word": "sustainability",
-        "meaning": "n. 持续性、能维持性、永续性",
+        "meaning": "n.可持续性",
         "x": 3.634,
         "y": 75.0,
         "w": 12.15,
@@ -5263,7 +5955,7 @@ window.GROUPS = [
       },
       {
         "word": "sustainable",
-        "meaning": "a. 足可支撑的、养得起的、可以忍受的",
+        "meaning": "adj.可持续的",
         "x": 19.003,
         "y": 75.833,
         "w": 9.969,
@@ -5271,29 +5963,35 @@ window.GROUPS = [
       },
       {
         "word": "sustain",
-        "meaning": "vt. 承受、支持、供养、继续、忍受、蒙受、证实、准许",
+        "meaning": "v.维持（生命、生存）；支持；支撑，承受住",
         "x": 33.956,
         "y": 76.111,
         "w": 6.957,
-        "h": 6.111
+        "h": 6.111,
+        "mnemonic": "sus-（=sub-，下面）+tain（拿）→从下面拿着→从下面支撑着→支持；支撑",
+        "mnemonicType": "构词"
       },
       {
         "word": "obtain",
-        "meaning": "vt. 获得、达到；vi. 流行、得到公认",
+        "meaning": "v.（尤指经努力）获得，赢得",
         "x": 45.794,
         "y": 76.389,
         "w": 6.542,
-        "h": 6.111
+        "h": 6.111,
+        "mnemonic": "ob-（表示方向）+tain（拿）→朝某个方向拿着一获得，赢得",
+        "mnemonicType": "联想"
       },
       {
         "word": "obtainment",
-        "meaning": "n. 获得",
+        "meaning": "n.获得",
         "x": 58.671,
         "y": 76.944,
         "w": 10.488,
         "h": 7.222
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 1
   },
   {
     "id": 31,
@@ -5303,23 +6001,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "disturbance",
-        "meaning": "n. 扰乱、不安、忧虑",
+        "meaning": "n.（受）干扰；骚乱",
         "x": 14.709,
         "y": 19.608,
         "w": 10.794,
-        "h": 12.745
+        "h": 12.745,
+        "mnemonic": "disturb（打扰）+-ance（名词后缀）→ 干扰；骚乱",
+        "mnemonicType": "构词"
       },
       {
         "word": "disturb",
-        "meaning": "vt. 扰乱、妨碍、使不安",
+        "meaning": "v.打扰；弄乱；使不安v.打扰：弄乱：使不安",
         "x": 31.111,
         "y": 19.118,
         "w": 7.513,
-        "h": 13.235
+        "h": 13.235,
+        "mnemonic": "单词发音类似“弟，是他不”→“打扰弟弟学习的人是他不？Don'tdisturb thepapers onmydesk.别把我桌上的论文弄乱了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "defendant",
-        "meaning": "n. 被告",
+        "meaning": "n.被告人",
         "x": 2.116,
         "y": 25.0,
         "w": 9.206,
@@ -5327,15 +6029,17 @@ window.GROUPS = [
       },
       {
         "word": "intrude",
-        "meaning": "vi. 闯入、侵入；vt. 强加于",
+        "meaning": ".闯入，侵入；打扰",
         "x": 62.963,
         "y": 20.588,
         "w": 7.513,
-        "h": 12.745
+        "h": 12.745,
+        "mnemonic": "in-（里面）+tru（联想true）+de（联想“弟”）→弟弟真的在屋里面，他没打声招呼就“闯入”了屋里。",
+        "mnemonicType": "联想"
       },
       {
         "word": "intrusion",
-        "meaning": "n. 闯入、侵扰",
+        "meaning": "n.侵扰性的事物；扰乱",
         "x": 76.508,
         "y": 22.059,
         "w": 8.36,
@@ -5343,7 +6047,7 @@ window.GROUPS = [
       },
       {
         "word": "intruder",
-        "meaning": "n. 侵入者、干扰者、妨碍者",
+        "meaning": "n.闯人者，侵人者",
         "x": 88.042,
         "y": 20.588,
         "w": 7.725,
@@ -5351,7 +6055,7 @@ window.GROUPS = [
       },
       {
         "word": "offender",
-        "meaning": "n. 罪犯、无礼的人、得罪人的人",
+        "meaning": "n.罪犯；妨害.....·的人（或事物）",
         "x": 3.492,
         "y": 48.529,
         "w": 8.36,
@@ -5359,7 +6063,7 @@ window.GROUPS = [
       },
       {
         "word": "offensive",
-        "meaning": "a. 令人不快的、侮辱的、攻击性的",
+        "meaning": "n.进攻；攻击adj.冒犯的；攻击性的；令人不适的",
         "x": 14.709,
         "y": 48.039,
         "w": 9.206,
@@ -5375,23 +6079,27 @@ window.GROUPS = [
       },
       {
         "word": "offend",
-        "meaning": "v. 犯罪、冒犯、违反、进攻",
+        "meaning": "v.得罪；冒犯；违反；犯罪",
         "x": 38.73,
         "y": 56.863,
         "w": 6.772,
-        "h": 11.765
+        "h": 11.765,
+        "mnemonic": "off（离开）+end（最后）→他最后离开了，因为他感觉到被“冒犯”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "invade",
-        "meaning": "vt. 侵入、拥入、侵略、侵袭",
+        "meaning": ".侵略，入侵；涌入",
         "x": 54.18,
         "y": 60.784,
         "w": 6.984,
-        "h": 13.235
+        "h": 13.235,
+        "mnemonic": "有人入侵（invade），快点逃走（evade）",
+        "mnemonicType": "对照"
       },
       {
         "word": "invasion",
-        "meaning": "n. 侵犯、侵入、侵害",
+        "meaning": "n.侵略；入侵",
         "x": 67.302,
         "y": 60.784,
         "w": 8.254,
@@ -5399,7 +6107,7 @@ window.GROUPS = [
       },
       {
         "word": "invasive",
-        "meaning": "a. 侵入的、侵略性的、攻击性的",
+        "meaning": "adj.侵人的；侵袭的",
         "x": 78.519,
         "y": 60.294,
         "w": 7.937,
@@ -5407,7 +6115,7 @@ window.GROUPS = [
       },
       {
         "word": "invader",
-        "meaning": "n. 侵略者",
+        "meaning": "n.武装入侵的军队（或国家)；侵略者",
         "x": 89.418,
         "y": 58.824,
         "w": 7.302,
@@ -5415,7 +6123,7 @@ window.GROUPS = [
       },
       {
         "word": "defensive",
-        "meaning": "a. 防卫的、防备用的、自卫的；n. 守势、防卫姿势、防卫物",
+        "meaning": "adj.防御的；自卫的",
         "x": 2.434,
         "y": 69.608,
         "w": 9.206,
@@ -5431,13 +6139,17 @@ window.GROUPS = [
       },
       {
         "word": "defend",
-        "meaning": "vt. 防护、辩护、防卫",
+        "meaning": "v.防御；保卫",
         "x": 24.339,
         "y": 73.529,
         "w": 6.455,
-        "h": 10.784
+        "h": 10.784,
+        "mnemonic": "de（音似“弟”）+f（联想“飞”）+end（最后）一弟弟飞奔过来“保卫”我们，坚持到最后",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 2
   },
   {
     "id": 32,
@@ -5447,7 +6159,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "guardian",
-        "meaning": "n. 看守者、监护人、保护人；a. 保护的",
+        "meaning": "n.保护者；监护人",
         "x": 64.382,
         "y": 4.348,
         "w": 8.619,
@@ -5455,39 +6167,47 @@ window.GROUPS = [
       },
       {
         "word": "disregard",
-        "meaning": "n. 忽视、漠视；vt. 忽视、不顾",
+        "meaning": "n.忽视v.不理会；漠视",
         "x": 77.882,
         "y": 7.453,
         "w": 7.892,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "dis-（表否定）+regard（注视）→不注视→漠视",
+        "mnemonicType": "构词"
       },
       {
         "word": "shield",
-        "meaning": "n. 盾、防卫物、保护者、屏蔽；vt. 保护、遮蔽、屏蔽、庇护、挡开、避开；vi. 起保护作用",
+        "meaning": "n.盾（牌）；保护人；掩护物v.保护",
         "x": 20.768,
         "y": 11.18,
         "w": 6.023,
-        "h": 4.555
+        "h": 4.555,
+        "mnemonic": "shi（音似she）+eld（联想elder）→她老了，需要人“保护”",
+        "mnemonicType": "联想"
       },
       {
         "word": "helmet",
-        "meaning": "n. 钢盔、盔、防护帽；vt. 给...戴头盔",
+        "meaning": "n.头盔，防护帽",
         "x": 28.868,
         "y": 10.973,
         "w": 7.187,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "hel（联想help，帮助）+me（我）+t（联想“头”）→“头盔”能帮助我保护头部。",
+        "mnemonicType": "联想"
       },
       {
         "word": "safeguard",
-        "meaning": "n. 保卫、保护措施、防护设施；vt. 保卫、保护",
+        "meaning": "n.保障条款；保护措施v.保护，保卫",
         "x": 36.055,
         "y": 10.973,
         "w": 10.882,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "safe（安全的）+guard（保卫）-保卫",
+        "mnemonicType": "构词"
       },
       {
         "word": "guard",
-        "meaning": "n. 守卫者、警戒、护卫队、防护装置；vt. 保卫、看守、当心；vi. 防止、警惕、警卫、看守",
+        "meaning": "n.卫兵，警卫；警戒，保卫v.守卫，防守",
         "x": 53.79,
         "y": 11.387,
         "w": 5.815,
@@ -5495,15 +6215,17 @@ window.GROUPS = [
       },
       {
         "word": "regard",
-        "meaning": "n. 关心、注意、尊敬、关系、问候；vt. 视为、注意、考虑、和...有关、看待；vi. 注视、注意",
+        "meaning": "n.关注；尊重v.将.....认为；看待；注视",
         "x": 65.42,
         "y": 11.801,
         "w": 5.4,
-        "h": 5.176
+        "h": 5.176,
+        "mnemonic": "re（字母音似“阿姨”）+gard（联想guard)→阿姨每次出门都向警卫打招呼，以示 “尊重”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "regarding",
-        "meaning": "prep. 关于",
+        "meaning": "prep.关于，至于",
         "x": 78.609,
         "y": 14.079,
         "w": 9.034,
@@ -5511,7 +6233,7 @@ window.GROUPS = [
       },
       {
         "word": "hazardous",
-        "meaning": "a. 危险的、冒险的、碰运气的",
+        "meaning": "adj.危险的；有害的",
         "x": 35.306,
         "y": 19.876,
         "w": 8.619,
@@ -5519,7 +6241,7 @@ window.GROUPS = [
       },
       {
         "word": "regardless",
-        "meaning": "a. 不管、不注意、不顾",
+        "meaning": "adv.不顾；不管怎样",
         "x": 78.609,
         "y": 19.876,
         "w": 9.553,
@@ -5527,19 +6249,23 @@ window.GROUPS = [
       },
       {
         "word": "hazard",
-        "meaning": "n. 冒险、危险、机会；vt. 冒...的危险、赌运气、使冒危险",
+        "meaning": "n.危险，危害v.冒....的风险",
         "x": 23.78,
         "y": 25.259,
         "w": 6.334,
-        "h": 4.555
+        "h": 4.555,
+        "mnemonic": "单词发音类似“害咱的”→这种行为会危害咱们的利益，所以千万别冒险→危害；冒.….……·的风险",
+        "mnemonicType": "谐音"
       },
       {
         "word": "harass",
-        "meaning": "vt. 使困扰、使烦恼、折磨",
+        "meaning": "v.侵扰；骚扰；不断攻击（敌人）",
         "x": 37.279,
         "y": 27.536,
         "w": 6.127,
-        "h": 4.555
+        "h": 4.555,
+        "mnemonic": "单词发音类似“害汝思”→他的“骚扰”害你思路被打断。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "harassment",
@@ -5551,19 +6277,23 @@ window.GROUPS = [
       },
       {
         "word": "gamble",
-        "meaning": "n. 赌博、冒险；v. 赌博、孤注一掷",
+        "meaning": "n.冒险v.冒险；赌博",
         "x": 37.175,
         "y": 33.333,
         "w": 7.373,
-        "h": 6.004
+        "h": 6.004,
+        "mnemonic": "单词发音类似“干部”→这部电影讲述了一个干部“冒险”实施禁毒行动的故事。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "jeopardy",
-        "meaning": "n. 危难、危险",
+        "meaning": "n.危险，风险；危险处境",
         "x": 46.21,
         "y": 35.404,
         "w": 8.619,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "单词发音类似“姐怕弟”→姐姐为弟弟担惊受怕，因为他处境很“危险”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "jeopardise",
@@ -5575,11 +6305,13 @@ window.GROUPS = [
       },
       {
         "word": "stake",
-        "meaning": "n. 桩、炮烙刑、木柱、赌注、奖金；vt. 打桩、用桩撑、下赌注、资助；vi. 打赌",
+        "meaning": "n.股份；赌注v.以.....打赌；拿......冒险",
         "x": 25.753,
         "y": 35.611,
         "w": 5.296,
-        "h": 5.176
+        "h": 5.176,
+        "mnemonic": "s（联想“蛇”）+take（拿）→拿蛇很危险，不要拿生命作“赌注险，不要拿生命作“赌注”",
+        "mnemonicType": "联想"
       },
       {
         "word": "perilous",
@@ -5591,7 +6323,7 @@ window.GROUPS = [
       },
       {
         "word": "fortunate",
-        "meaning": "a. 幸运的、幸福的",
+        "meaning": "adj.幸运的；吉利的",
         "x": 70.613,
         "y": 40.787,
         "w": 11.215,
@@ -5599,47 +6331,57 @@ window.GROUPS = [
       },
       {
         "word": "peril",
-        "meaning": "n. 危险、冒...之险、险境、险因；vt. 置...于险境、冒险、危及",
+        "meaning": "n.巨大的危险，危难",
         "x": 47.664,
         "y": 45.342,
         "w": 5.088,
-        "h": 6.211
+        "h": 6.211,
+        "mnemonic": "单词发音类似“派弱”→派弱者应战，团队会陷入“危难”之中。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "fortune",
-        "meaning": "n. 财富、运气、兴隆、大量财产、好运、命运",
+        "meaning": "n.机会，运气；巨款；命运",
         "x": 61.059,
         "y": 48.033,
         "w": 7.373,
-        "h": 6.004
+        "h": 6.004,
+        "mnemonic": "for（为了）+tune（联想“吃”）→为了孩子吃得好一些，父母去大城市碰“运气”找工作。",
+        "mnemonicType": "联想"
       },
       {
         "word": "misfortune",
-        "meaning": "n. 不幸、灾祸、坏运气",
+        "meaning": "n.不幸；不幸的事故；厄运",
         "x": 74.662,
         "y": 49.482,
         "w": 9.138,
-        "h": 4.555
+        "h": 4.555,
+        "mnemonic": "mis-（否定前缀）+fortune（运气）一不幸；厄运",
+        "mnemonicType": "构词"
       },
       {
         "word": "endanger",
-        "meaning": "vt. 危及",
+        "meaning": "v.危及，危害",
         "x": 5.4,
         "y": 57.143,
         "w": 9.553,
-        "h": 5.797
+        "h": 5.797,
+        "mnemonic": "en-（使）+danger（危险）→危及",
+        "mnemonicType": "构词"
       },
       {
         "word": "mislead",
-        "meaning": "vt. 误导",
+        "meaning": "误导，引入歧途",
         "x": 61.475,
         "y": 56.315,
         "w": 7.477,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "mis-（错误）+lead（领导）→误导，引入歧途",
+        "mnemonicType": "构词"
       },
       {
         "word": "misleading",
-        "meaning": "a. 引入歧途的、使人误解的、骗人的",
+        "meaning": "adj.误导的；引人歧途的",
         "x": 72.69,
         "y": 57.764,
         "w": 10.488,
@@ -5647,31 +6389,37 @@ window.GROUPS = [
       },
       {
         "word": "steer",
-        "meaning": "vt. 引导、驾驶、航行、控制；vi. 驾驶、掌舵、行驶；n. 驾驶指示、劝告",
+        "meaning": "驾驶；引导",
         "x": 89.512,
         "y": 56.522,
         "w": 4.05,
-        "h": 4.555
+        "h": 4.555,
+        "mnemonic": "st（联想street）+ee（形似两只眼晴）+ r（联想“人”）→刚学会“驾驶”的人在街上开车时，常会瞪着两只眼晴紧张地看着前方。",
+        "mnemonicType": "联想"
       },
       {
         "word": "venture",
-        "meaning": "n. 冒险、风险；vt. 敢于、冒...的危险；vi. 冒险",
+        "meaning": ".投机活动；冒险事业，企业v.冒险：小心地说：董慎地做",
         "x": 24.403,
         "y": 60.248,
         "w": 7.373,
-        "h": 4.348
+        "h": 4.348,
+        "mnemonic": "vent（联想went）+（t）ure联想（true）他真的去“冒险”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "adventure",
-        "meaning": "n. 冒险、冒险经历；v. 冒险",
+        "meaning": ".冒险，奇遇；大胆开拓冒险，奇遇；大胆开拓",
         "x": 39.979,
         "y": 66.874,
         "w": 9.657,
-        "h": 5.59
+        "h": 5.59,
+        "mnemonic": "ad-（=to，朝向）+venture（冒险）→ 冒险",
+        "mnemonicType": "构词"
       },
       {
         "word": "adventurer",
-        "meaning": "n. 冒险家、投机者",
+        "meaning": "n.冒险者；冒险家",
         "x": 54.309,
         "y": 65.217,
         "w": 9.969,
@@ -5695,7 +6443,7 @@ window.GROUPS = [
       },
       {
         "word": "ventilation",
-        "meaning": "n. 通风、空气流通、公开讨论",
+        "meaning": "n.通风；通风系统",
         "x": 66.044,
         "y": 76.19,
         "w": 10.073,
@@ -5703,23 +6451,27 @@ window.GROUPS = [
       },
       {
         "word": "vent",
-        "meaning": "n. 排气口、出口、通风孔、发泄；vt. 发泄、排出、给...开孔",
+        "meaning": "n.（空气、气体、液体的）出口，进口v.发泄（感情尤指愤怒）",
         "x": 40.706,
         "y": 79.71,
         "w": 4.361,
-        "h": 4.141
+        "h": 4.141,
+        "mnemonic": "音近词went→我心情不好，去（went）发泄（vent）一下。",
+        "mnemonicType": "对照"
       },
       {
         "word": "ventilate",
-        "meaning": "vt. 使空气流通、使通风、公开讨论、公开",
+        "meaning": "v.使通风；（用呼吸机）给·...供氧",
         "x": 53.479,
         "y": 80.331,
         "w": 7.269,
-        "h": 4.555
+        "h": 4.555,
+        "mnemonic": "vent（联想went）+i（我）+late（晚）→ 我去晚了，热得不行，需要打开窗户透透气一使通风",
+        "mnemonicType": "联想"
       },
       {
         "word": "circulation",
-        "meaning": "n. 流通、循环、发行量",
+        "meaning": "n.血液循环；流通；发行量",
         "x": 79.958,
         "y": 78.882,
         "w": 11.319,
@@ -5727,31 +6479,37 @@ window.GROUPS = [
       },
       {
         "word": "circulate",
-        "meaning": "v. (使)流通、(使)循环、(使)传播",
+        "meaning": "v.（使）循环；传播",
         "x": 68.016,
         "y": 84.265,
         "w": 7.373,
-        "h": 5.59
+        "h": 5.59,
+        "mnemonic": "circul（联想circle）+-ate（动词后缀） →使环绕→循环；传播",
+        "mnemonicType": "联想"
       },
       {
         "word": "circuit",
-        "meaning": "n. 电路、环(行)道、巡回",
+        "meaning": "n.环形道路：环行；电路；巡回",
         "x": 80.478,
         "y": 85.093,
         "w": 8.204,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "circu（联想circle）+it（它）→它是圆形或环形的→环形道路；环行",
+        "mnemonicType": "联想"
       },
       {
         "word": "experience",
-        "meaning": "n. 经历、经验、体验；vt. 经历、经验、体验",
+        "meaning": ".经验；经历；体验v.经历，体验",
         "x": 24.195,
         "y": 90.683,
         "w": 9.761,
-        "h": 4.141
+        "h": 4.141,
+        "mnemonic": "ex-（出）+per(每）+（r)i（联想“日”）+ -ence（后缀）→每日都出去“经历”不同的事，以获得更多的人生“经验”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "experienced",
-        "meaning": "a. 富有经验的、老练的、熟练的",
+        "meaning": "adj.有经验的，熟练为；有阅历的",
         "x": 39.668,
         "y": 88.613,
         "w": 11.215,
@@ -5759,13 +6517,17 @@ window.GROUPS = [
       },
       {
         "word": "whirl",
-        "meaning": "n. 回旋、旋转、急走、眩晕；vt. 使旋转、使回旋、卷走；vi. 回旋、旋转、急走、发晕",
+        "meaning": "n.旋转；接连不断的活动v.旋转；恍惚；（思绪）混乱",
         "x": 82.762,
         "y": 90.683,
         "w": 4.465,
-        "h": 4.969
+        "h": 4.969,
+        "mnemonic": "音近词world→地球（world）是宇宙的一部分，是旋转（whirl）的。",
+        "mnemonicType": "对照"
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 2
   },
   {
     "id": 33,
@@ -5775,31 +6537,37 @@ window.GROUPS = [
     "words": [
       {
         "word": "pretext",
-        "meaning": "n. 借口、托词；v. 以...为借口",
+        "meaning": "n.借口，托辞",
         "x": 19.476,
         "y": 9.118,
         "w": 7.539,
-        "h": 6.765
+        "h": 6.765,
+        "mnemonic": "pre-（预先）+text（文本）→预先准备好的文本→借口",
+        "mnemonicType": "联想"
       },
       {
         "word": "protest",
-        "meaning": "n. 抗议、反对、抗议书、断言；v. 反对、抗议、断言",
+        "meaning": "n.抗议，反对；抗议活动",
         "x": 26.702,
         "y": 9.412,
         "w": 8.796,
-        "h": 6.765
+        "h": 6.765,
+        "mnemonic": "pro-（提前）+test（考试）→老师把考试时间提前了，学生们表示“抗议”，以争取更多的复习时间。",
+        "mnemonicType": "联想"
       },
       {
         "word": "contest",
-        "meaning": "n. 竞赛、争论；vt. 竞争、争取、争辩；vi. 竞争",
+        "meaning": "n.竞争；比赛",
         "x": 43.141,
         "y": 10.882,
         "w": 6.702,
-        "h": 5.0
+        "h": 5.0,
+        "mnemonic": "con-（一起）+test（考试）→当一起考试的时候，我们之间是“竞争”关系。",
+        "mnemonicType": "联想"
       },
       {
         "word": "contestant",
-        "meaning": "n. 竞争者",
+        "meaning": "n.比赛者；竞争者",
         "x": 56.649,
         "y": 8.529,
         "w": 9.529,
@@ -5807,7 +6575,7 @@ window.GROUPS = [
       },
       {
         "word": "provocation",
-        "meaning": "n. 激怒、刺激、挑拨",
+        "meaning": "n.挑畔，激怒",
         "x": 43.77,
         "y": 21.176,
         "w": 11.309,
@@ -5815,7 +6583,7 @@ window.GROUPS = [
       },
       {
         "word": "provocative",
-        "meaning": "a. 激发感情的、挑拨的、刺激的；n. 刺激物、挑拨物、兴奋剂",
+        "meaning": "adj.挑畔的，激起争端的",
         "x": 59.476,
         "y": 21.765,
         "w": 10.89,
@@ -5831,15 +6599,17 @@ window.GROUPS = [
       },
       {
         "word": "evoke",
-        "meaning": "vt. 唤起、引起、召(魂)",
+        "meaning": "v.引起，唤起（感情、记忆或形象）",
         "x": 44.712,
         "y": 33.235,
         "w": 5.969,
-        "h": 7.059
+        "h": 7.059,
+        "mnemonic": "e（字母音似“姨”）+voke（联想“我刺”）→姨和我都出去刺（打）他，“引起”了他的愤怒。",
+        "mnemonicType": "联想"
       },
       {
         "word": "advocate",
-        "meaning": "n. 提倡者、拥护者；vt. 主张、提倡",
+        "meaning": "n.支持者；辩护律师",
         "x": 44.503,
         "y": 44.118,
         "w": 8.586,
@@ -5855,27 +6625,33 @@ window.GROUPS = [
       },
       {
         "word": "profound",
-        "meaning": "a. 极深的、深厚的、深刻的、渊博的",
+        "meaning": "adj.巨大的；深远的；知识渊博的",
         "x": 27.853,
         "y": 57.059,
         "w": 9.529,
-        "h": 8.529
+        "h": 8.529,
+        "mnemonic": "pro-（提前）+found（建立）→提前建立的学校根基深厚，影响就是“巨大的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "profile",
-        "meaning": "n. 侧面、轮廓、传略；vt. 描绘...轮廓、写...的传略",
+        "meaning": "n.概述，简介；侧面轮廓，轮廓；面部的侧影",
         "x": 40.524,
         "y": 57.941,
         "w": 6.911,
-        "h": 7.941
+        "h": 7.941,
+        "mnemonic": "pro-（前面）+file（文件）→前面文件中有项目“简介”",
+        "mnemonicType": "联想"
       },
       {
         "word": "previous",
-        "meaning": "a. 早先的、前面的、过急的",
+        "meaning": "adj.先前的，以前的",
         "x": 50.471,
         "y": 57.941,
         "w": 8.691,
-        "h": 7.647
+        "h": 7.647,
+        "mnemonic": "pre-（在·….之前）+vi（音似we）+ -ous（形容词后缀）→之前的我们→先前的，以前的",
+        "mnemonicType": "联想"
       },
       {
         "word": "prevalence",
@@ -5887,15 +6663,17 @@ window.GROUPS = [
       },
       {
         "word": "prevalent",
-        "meaning": "a. 普遍的、流行的",
+        "meaning": "adj.普遍存在的；盛行的，流行的",
         "x": 21.675,
         "y": 79.118,
         "w": 9.529,
-        "h": 8.235
+        "h": 8.235,
+        "mnemonic": "pre-（提前）+va（音似“我”）+lent（lend的过去式，借）→我提前借到“普遍存在的”案例书籍学习。prevalence/",
+        "mnemonicType": "联想"
       },
       {
         "word": "available",
-        "meaning": "a. 可利用的、可获得的、有效的",
+        "meaning": "adj.可获得的，可购得的；丁找到的；有空的",
         "x": 66.492,
         "y": 79.118,
         "w": 9.11,
@@ -5903,7 +6681,7 @@ window.GROUPS = [
       },
       {
         "word": "availability",
-        "meaning": "n. 有效性、可利用性、可利用的人",
+        "meaning": ".可用性；实用性",
         "x": 75.183,
         "y": 79.412,
         "w": 12.356,
@@ -5911,19 +6689,23 @@ window.GROUPS = [
       },
       {
         "word": "prevail",
-        "meaning": "vi. 获胜、流行、盛行",
+        "meaning": "盛行，流行；获胜，战胜，压倒",
         "x": 45.026,
         "y": 85.294,
         "w": 6.911,
-        "h": 7.353
+        "h": 7.353,
+        "mnemonic": "pre-（在·….……·之前）+vail（力量，强大）→盛行",
+        "mnemonicType": "构词"
       },
       {
         "word": "avail",
-        "meaning": "vi. 有用、有利；vt. 有利于；n. 效用、利益",
+        "meaning": ".效用；利益v.有帮助，有益：利用",
         "x": 57.487,
         "y": 82.647,
         "w": 5.026,
-        "h": 7.647
+        "h": 7.647,
+        "mnemonic": "available adj.可获得的一avail n.&v",
+        "mnemonicType": "对照"
       },
       {
         "word": "pop",
@@ -5933,7 +6715,9 @@ window.GROUPS = [
         "w": 3.77,
         "h": 5.294
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 3
   },
   {
     "id": 34,
@@ -5943,7 +6727,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "proficiency",
-        "meaning": "n. 精通、熟练、精练",
+        "meaning": "n.精通，熟练",
         "x": 51.306,
         "y": 14.173,
         "w": 11.076,
@@ -5951,23 +6735,27 @@ window.GROUPS = [
       },
       {
         "word": "sufficient",
-        "meaning": "a. 充分的、足够的",
+        "meaning": "adj.足够的，充足的",
         "x": 65.308,
         "y": 14.567,
         "w": 9.509,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "单词发音类似“血费心”>如果你为一件事费尽心血，那就很有可能做得足够好一足够的，充足的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "suffice",
-        "meaning": "vi. 足够、有能力；vt. 满足",
+        "meaning": "v.足够，足以",
         "x": 82.132,
         "y": 14.567,
         "w": 6.688,
-        "h": 9.055
+        "h": 9.055,
+        "mnemonic": "sufficient adj.足够的，充足的→ suffice v.",
+        "mnemonicType": "对照"
       },
       {
         "word": "deficiency",
-        "meaning": "n. 缺乏、不足",
+        "meaning": "n.缺乏；缺点",
         "x": 25.705,
         "y": 35.039,
         "w": 9.718,
@@ -5975,23 +6763,27 @@ window.GROUPS = [
       },
       {
         "word": "artificial",
-        "meaning": "a. 人造的、假的、非原地产的",
+        "meaning": "adj.人工的，人为的；虚假的",
         "x": 39.707,
         "y": 32.283,
         "w": 8.882,
-        "h": 10.236
+        "h": 10.236,
+        "mnemonic": "art（艺术）+i（形似人）+ficial（音似 “费心”）→艺术是人费心创造出来的→人工的",
+        "mnemonicType": "联想"
       },
       {
         "word": "efficient",
-        "meaning": "a. 有效率的、能干的",
+        "meaning": "adj.效率高的；有能力的",
         "x": 51.202,
         "y": 34.646,
         "w": 8.15,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "单词发音类似“一飞身他”→别人爬楼梯来上课，而他一飞身就上来了，说明他是 “效率高的”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "efficiency",
-        "meaning": "n. 效率、效能、功效",
+        "meaning": "n.效率",
         "x": 65.517,
         "y": 32.283,
         "w": 9.3,
@@ -5999,7 +6791,7 @@ window.GROUPS = [
       },
       {
         "word": "flawless",
-        "meaning": "a. 无瑕疵的、无缺点的",
+        "meaning": "adj.完美的；无瑕的",
         "x": 37.722,
         "y": 48.425,
         "w": 8.046,
@@ -6007,7 +6799,7 @@ window.GROUPS = [
       },
       {
         "word": "handicapped",
-        "meaning": "a. 残疾的",
+        "meaning": "adj.有生理缺陷的，残疾的",
         "x": 66.666,
         "y": 48.425,
         "w": 10.763,
@@ -6015,43 +6807,53 @@ window.GROUPS = [
       },
       {
         "word": "deficient",
-        "meaning": "a. 不足的、不充分的、有缺陷的",
+        "meaning": "adj.缺乏的；有缺陷的",
         "x": 10.449,
         "y": 52.756,
         "w": 8.673,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "单词发音类似“弟费心的”→弟弟做什么都不费心思，做的事总是“有缺陷的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "flaw",
-        "meaning": "n. 缺点、裂纹、瑕疵、一阵狂风",
+        "meaning": "n.瑕疵，缺点；错误；缺陷",
         "x": 27.795,
         "y": 52.362,
         "w": 4.493,
-        "h": 9.055
+        "h": 9.055,
+        "mnemonic": "f（联想false，错误的）+law（法律）→ 法律意义上的“瑕疵”可能会引发错误决策。",
+        "mnemonicType": "联想"
       },
       {
         "word": "setback",
-        "meaning": "n. 挫折、退步、逆流",
+        "meaning": "n.挫折，阻碍",
         "x": 43.26,
         "y": 58.268,
         "w": 7.524,
-        "h": 10.236
+        "h": 10.236,
+        "mnemonic": "set（设置）+back（后退）→游戏中设置的让玩家后退的是“挫折”",
+        "mnemonicType": "联想"
       },
       {
         "word": "handicap",
-        "meaning": "n. 障碍、困难、不利条件；vt. 加障碍于、妨碍",
+        "meaning": "n.残疾，生理缺陷；障碍v.妨碍",
         "x": 52.769,
         "y": 55.906,
         "w": 8.986,
-        "h": 12.205
+        "h": 12.205,
+        "mnemonic": "hand（手）+i（我）+cap（帽子）→我手上总盖着一个帽子，是为了遮掩手上的“残疾”",
+        "mnemonicType": "联想"
       },
       {
         "word": "drawback",
-        "meaning": "n. 缺点、退税",
+        "meaning": "n.缺点；不利条件",
         "x": 27.064,
         "y": 64.173,
         "w": 9.091,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "draw（拖）+back（后面）→做事时拖你后腿的往往是自身的“缺点”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "infringement",
@@ -6063,45 +6865,57 @@ window.GROUPS = [
       },
       {
         "word": "breach",
-        "meaning": "n. 裂口、违背、破坏、违反、突破、破裂；vt. 攻破、突破；vi. 跳出水面",
+        "meaning": "v.违背：违反；破坏",
         "x": 52.456,
         "y": 68.898,
         "w": 6.374,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "brea（联想break，破坏）+ch一违反；破坏",
+        "mnemonicType": "联想"
       },
       {
         "word": "infringe",
-        "meaning": "v. 破坏、侵犯、违反",
+        "meaning": "违反（法律），侵犯（他人权利）",
         "x": 60.92,
         "y": 68.898,
         "w": 7.732,
-        "h": 9.055
+        "h": 9.055,
+        "mnemonic": "in（里面）+fr（联想“夫人”）+inge→ 夫人被关在里面，因为她“违反”了法律。",
+        "mnemonicType": "联想"
       },
       {
         "word": "fault",
-        "meaning": "n. 过错、故障、毛病；vt. 挑剔；vi. 产生断层、弄错",
+        "meaning": ".责任；过失；缺点；故障v.找出缺点",
         "x": 26.959,
         "y": 76.772,
         "w": 4.911,
-        "h": 10.236
+        "h": 10.236,
+        "mnemonic": "fau（音似for）+1（联想“了”）+t（联想“他”→为了他的“过失”，我也负了相应“责任”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "default",
-        "meaning": "n. 违约、不履行责任、缺席、默认值；v. 疏怠职责、缺席、拖欠、默认",
+        "meaning": ".违约：拖欠：（术语）默认v.违约：不履行义务",
         "x": 39.08,
         "y": 75.197,
         "w": 6.792,
-        "h": 9.055
+        "h": 9.055,
+        "mnemonic": "de（音似“弟”）+fault（错误）→弟弟的错误在于“违约”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "proficient",
-        "meaning": "n. 高手、专家；a. 精通的、熟练的",
+        "meaning": "adj.熟练的；精通的；训练有素的",
         "x": 8.464,
         "y": 15.354,
         "w": 13.584,
-        "h": 22.441
+        "h": 22.441,
+        "mnemonic": "pro-（提前）+ficient（音似“费心地”)→ 他比其他同学提前一年费心地背单词，对单词的掌握必然是“熟练的”。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 3
   },
   {
     "id": 35,
@@ -6111,7 +6925,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "reference",
-        "meaning": "n. 参考、索引、参照；vt. 给...加上参考资料；vt. 引用；vi. 引用",
+        "meaning": "n.谈及：参考，参考书目",
         "x": 9.499,
         "y": 10.198,
         "w": 8.873,
@@ -6119,7 +6933,7 @@ window.GROUPS = [
       },
       {
         "word": "inference",
-        "meaning": "n. 推论",
+        "meaning": "n.推断，推理，推论",
         "x": 42.484,
         "y": 10.765,
         "w": 8.873,
@@ -6127,11 +6941,13 @@ window.GROUPS = [
       },
       {
         "word": "refer",
-        "meaning": "vt. 提交、归诸于、把...提交、使求助于；vi. 提到、涉及、查阅、查询、咨询",
+        "meaning": "v.提到，谈及：参考，涉及",
         "x": 22.651,
         "y": 15.581,
         "w": 5.741,
-        "h": 7.932
+        "h": 7.932,
+        "mnemonic": "re-（重复）+fer（音似“佛”）→他反复地“提到”佛。",
+        "mnemonicType": "联想"
       },
       {
         "word": "denotation",
@@ -6151,71 +6967,87 @@ window.GROUPS = [
       },
       {
         "word": "denote",
-        "meaning": "vt. 指示、表示",
+        "meaning": "v.意指；表示，代表",
         "x": 53.758,
         "y": 18.697,
         "w": 6.263,
-        "h": 6.232
+        "h": 6.232,
+        "mnemonic": "单词发音类似“弟闹他”→他“代表闹情绪的弟弟去与人交涉。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "implication",
-        "meaning": "n. 牵连、含义、暗示",
+        "meaning": "n.可能的影响（后果）；含意，暗示；牵涉，牵连",
         "x": 57.724,
         "y": 27.479,
         "w": 10.543,
-        "h": 6.799
+        "h": 6.799,
+        "mnemonic": "imply v.暗示→implication n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "infer",
-        "meaning": "vt. 推论出、推断；vi. 作推论",
+        "meaning": "v.推断；暗示",
         "x": 31.106,
         "y": 32.295,
         "w": 5.324,
-        "h": 7.365
+        "h": 7.365,
+        "mnemonic": "in（里面）+fer（音似“佛”）→佛的心里在想什么，我们不知道，只能“推断”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "explicit",
-        "meaning": "a. 详述的、清楚的、直言的",
+        "meaning": "adj.清楚明确的；直截了当的",
         "x": 70.355,
         "y": 37.394,
         "w": 6.367,
-        "h": 8.215
+        "h": 8.215,
+        "mnemonic": "ex-（向外）+plicit（联想implicit）一不含蓄的→清楚明确的；直截了当的",
+        "mnemonicType": "联想"
       },
       {
         "word": "exquisite",
-        "meaning": "a. 精致的、细腻的、敏锐的",
+        "meaning": "adj.精美的，精致的;雅致的;敏锐的adj.精美的，精致的；雅致的；敏锐的",
         "x": 82.777,
         "y": 35.977,
         "w": 7.724,
-        "h": 5.949
+        "h": 5.949,
+        "mnemonic": "）n+（b）snb+（）-x容词后缀）→他出去探寻，发现无比“精致的” 东西。",
+        "mnemonicType": "联想"
       },
       {
         "word": "implicit",
-        "meaning": "a. 暗示的、含蓄的、固有的、绝对的",
+        "meaning": "adj.含蓄的；内含的；隐含其中的",
         "x": 57.307,
         "y": 40.51,
         "w": 7.516,
-        "h": 7.932
+        "h": 7.932,
+        "mnemonic": "imply v.暗示→implicit adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "imply",
-        "meaning": "vt. 暗示、意味",
+        "meaning": "v.暗示，暗指；意味着",
         "x": 46.138,
         "y": 44.193,
         "w": 5.741,
-        "h": 8.499
+        "h": 8.499,
+        "mnemonic": "i（我）+m（联想“妹”）+ply（音似“扑来”→我妹妹扑过来，“暗示”她受了委屈。",
+        "mnemonicType": "联想"
       },
       {
         "word": "elicit",
-        "meaning": "vt. 引出、推导出、引起",
+        "meaning": "引出；探出",
         "x": 70.668,
         "y": 45.892,
         "w": 4.175,
-        "h": 7.649
+        "h": 7.649,
+        "mnemonic": "e-（出）+licit（引诱）→引出；探出",
+        "mnemonicType": "联想"
       },
       {
         "word": "manifestation",
-        "meaning": "n. 显示、证明、示威运动",
+        "meaning": "n.显示；表明；表示",
         "x": 78.81,
         "y": 49.575,
         "w": 13.257,
@@ -6223,15 +7055,17 @@ window.GROUPS = [
       },
       {
         "word": "manifest",
-        "meaning": "n. 载货单、运货单、旅客名单；a. 显然的、明白的；vi. 显示、出现；vt. 表明、表现、证明",
+        "meaning": "表明；显现adj.明显的；显而易见的（船、飞机的）旅客名单；货单",
         "x": 59.395,
         "y": 53.258,
         "w": 8.351,
-        "h": 6.799
+        "h": 6.799,
+        "mnemonic": "ma（联想“妈”）+ni（联想“你”）+fest（音似“烦死他”）→妈妈和你都烦死他了，这是很“明显的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "conference",
-        "meaning": "n. 会议",
+        "meaning": "n.会议；商讨会",
         "x": 6.263,
         "y": 56.941,
         "w": 10.334,
@@ -6239,23 +7073,27 @@ window.GROUPS = [
       },
       {
         "word": "confer",
-        "meaning": "vt. 授予、带来；vi. 协商",
+        "meaning": "v.协商；授予（奖项、学位、荣誉或权利）",
         "x": 22.338,
         "y": 59.207,
         "w": 6.367,
-        "h": 6.232
+        "h": 6.232,
+        "mnemonic": "con-（所有）+fer（音似“佛”）→所有这类情况都可以佛系地“协商”解决。",
+        "mnemonicType": "联想"
       },
       {
         "word": "indicate",
-        "meaning": "vt. 显示、象征、指示、指出",
+        "meaning": "表明，显示；指出；指示",
         "x": 47.182,
         "y": 64.023,
         "w": 7.724,
-        "h": 7.082
+        "h": 7.082,
+        "mnemonic": "单词发音类似“硬递给他”妈妈把书硬递给他，“指示”他今天要看完。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "indication",
-        "meaning": "n. 指示、象征、暗示",
+        "meaning": "n.表明；显示；象征",
         "x": 59.812,
         "y": 62.89,
         "w": 9.603,
@@ -6263,19 +7101,23 @@ window.GROUPS = [
       },
       {
         "word": "indicative",
-        "meaning": "a. 指示的、象征的、表示...的",
+        "meaning": "adj.象征的；表明的，指示的n.（动词的）陈述语气",
         "x": 70.564,
         "y": 63.173,
         "w": 9.603,
-        "h": 7.649
+        "h": 7.649,
+        "mnemonic": "indicate v.表明；指示→indicativeadj",
+        "mnemonicType": "对照"
       },
       {
         "word": "indicator",
-        "meaning": "n. 指示器、指示剂、指标",
+        "meaning": "n.指示物；指示者；指针：（汽车的）转向指示灯",
         "x": 81.211,
         "y": 64.306,
         "w": 8.664,
-        "h": 6.799
+        "h": 6.799,
+        "mnemonic": "indicate v.表明；指示→indicator n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "fertiliser",
@@ -6287,23 +7129,27 @@ window.GROUPS = [
       },
       {
         "word": "fertile",
-        "meaning": "a. 可繁殖的、肥沃的、生产多的",
+        "meaning": "adj.肥沃的；能结果的",
         "x": 31.106,
         "y": 75.637,
         "w": 6.472,
-        "h": 8.499
+        "h": 8.499,
+        "mnemonic": "单词发音类似“佛头”→《西游记》中有一棵“能结果的”树，树上结了很多人参果，长得酷似佛头。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "demonstrate",
-        "meaning": "vt. 示范、证明；vi. 示威",
+        "meaning": ".证明，说明；演示；示威游行；表现",
         "x": 47.182,
         "y": 75.071,
         "w": 11.378,
-        "h": 6.799
+        "h": 6.799,
+        "mnemonic": "demon（精力充沛的人）+st（联想street）+rate（速度）→一群精力充沛的人在街上快速狂奔，“证明”自己的能力。",
+        "mnemonicType": "联想"
       },
       {
         "word": "demonstration",
-        "meaning": "n. 示范、实证",
+        "meaning": "n.论证；示范；游行示威；表露",
         "x": 63.361,
         "y": 73.371,
         "w": 13.152,
@@ -6311,7 +7157,7 @@ window.GROUPS = [
       },
       {
         "word": "demonstrative",
-        "meaning": "a. 说明的、指示的",
+        "meaning": "adj.感情外露的；指示的n.指示代词；限定词",
         "x": 78.601,
         "y": 73.938,
         "w": 12.839,
@@ -6319,7 +7165,7 @@ window.GROUPS = [
       },
       {
         "word": "fertility",
-        "meaning": "n. 肥沃、丰饶、生产力",
+        "meaning": "n.富饶；能生育性；可繁殖性",
         "x": 16.597,
         "y": 82.72,
         "w": 7.098,
@@ -6327,11 +7173,13 @@ window.GROUPS = [
       },
       {
         "word": "illustrate",
-        "meaning": "vt. 举例说明、作图解、阐明；vi. 举例说明",
+        "meaning": "v.（用示例、图画等）说明，解释",
         "x": 47.077,
         "y": 85.836,
         "w": 8.455,
-        "h": 7.649
+        "h": 7.649,
+        "mnemonic": "ill（有病的）+us（我们）+trate（音同trait，特征）→他向我们举例“说明”有这种病的人的特征。",
+        "mnemonicType": "联想"
       },
       {
         "word": "illustration",
@@ -6343,13 +7191,15 @@ window.GROUPS = [
       },
       {
         "word": "illustrative",
-        "meaning": "a. 说明的、解说的、作例证的",
+        "meaning": "adj.说明的；解释性的",
         "x": 72.338,
         "y": 84.986,
         "w": 10.125,
         "h": 6.799
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 3
   },
   {
     "id": 36,
@@ -6359,7 +7209,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "deducible",
-        "meaning": "a. 可推论的",
+        "meaning": "adj.可推论的",
         "x": 40.167,
         "y": 11.438,
         "w": 9.205,
@@ -6367,11 +7217,13 @@ window.GROUPS = [
       },
       {
         "word": "deduce",
-        "meaning": "vt. 推论、演绎出",
+        "meaning": "v.推论，推断，演绎",
         "x": 26.569,
         "y": 19.608,
         "w": 7.427,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "de（音似“弟”）+du（联想“读”）+ce（音似“思”）→弟弟边读书边思考，最终“推断” 出了问题的答案。",
+        "mnemonicType": "联想"
       },
       {
         "word": "deduction",
@@ -6399,23 +7251,27 @@ window.GROUPS = [
       },
       {
         "word": "deduct",
-        "meaning": "vt. 扣除、减去",
+        "meaning": "v.扣除，减去",
         "x": 41.946,
         "y": 27.124,
         "w": 6.799,
-        "h": 8.497
+        "h": 8.497,
+        "mnemonic": "de-（往下）+duct（音似“打个它”）→ 往下打个它（价格）→扣除，减去",
+        "mnemonicType": "联想"
       },
       {
         "word": "conduct",
-        "meaning": "n. 行为、举动、指导；vt. 为人、指挥、管理、实施；vi. 领导、传导、指挥",
+        "meaning": "v.组织；实施；引导；举止；指挥",
         "x": 56.381,
         "y": 32.353,
         "w": 8.264,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "con-（所有）+duct（音似“打个他”）→ 所有人都打他，这种“行为”是不对的，要加以 “引导”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "conductor",
-        "meaning": "n. 领导者、指挥者、售票员、向导",
+        "meaning": "n.（管弦乐队、合唱队等的)指挥；列车长；售票员",
         "x": 63.598,
         "y": 32.026,
         "w": 11.559,
@@ -6423,15 +7279,17 @@ window.GROUPS = [
       },
       {
         "word": "conducive",
-        "meaning": "a. 有益于...的、有助于...的、助长的",
+        "meaning": "adj.有助于......，有益于",
         "x": 75.157,
         "y": 32.026,
         "w": 11.663,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "引导（conduct）你好好学习是有益于（conducive）你的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "introduction",
-        "meaning": "n. 介绍、传入、采用、初步",
+        "meaning": "n.介绍；采用；引|进",
         "x": 49.477,
         "y": 43.464,
         "w": 11.715,
@@ -6447,15 +7305,17 @@ window.GROUPS = [
       },
       {
         "word": "induce",
-        "meaning": "vt. 引诱、招致、归纳出、感应",
+        "meaning": "v.劝诱，诱使：引起",
         "x": 50.0,
         "y": 55.882,
         "w": 6.59,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "in（里面）+du（联想“毒”）+ce（音似 “死”）→潘金莲被王婆“劝诱”，在家里毒死武大郎。",
+        "mnemonicType": "联想"
       },
       {
         "word": "inducement",
-        "meaning": "n. 诱因、动机、吸引力、刺激物",
+        "meaning": "n.引诱；刺激；诱因",
         "x": 58.577,
         "y": 55.229,
         "w": 14.121,
@@ -6479,35 +7339,43 @@ window.GROUPS = [
       },
       {
         "word": "seduce",
-        "meaning": "vt. 唆使、怂恿、引诱、诱奸",
+        "meaning": "v.引诱，诱惑；诱奸；勾引",
         "x": 25.837,
         "y": 75.163,
         "w": 7.113,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "se-（分开）+duce（引导）→引l诱seductive/",
+        "mnemonicType": "构词"
       },
       {
         "word": "temptation",
-        "meaning": "n. 诱惑、诱惑物",
+        "meaning": ".引诱，诱惑",
         "x": 67.573,
         "y": 77.124,
         "w": 10.042,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "tempt（诱惑）+-ation（名词后缀）一引诱，诱惑",
+        "mnemonicType": "构词"
       },
       {
         "word": "lure",
-        "meaning": "n. 饵、诱惑；vt. 引诱、诱惑",
+        "meaning": ".引诱，诱惑；吸引",
         "x": 48.222,
         "y": 83.987,
         "w": 4.184,
-        "h": 8.17
+        "h": 8.17,
+        "mnemonic": "单词发音类似“路饵”>路上的诱饵引诱”了贪吃的老鼠。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tempt",
-        "meaning": "vt. 诱惑、引诱、引起...的兴趣、吸引、冒...风险",
+        "meaning": ".引诱，诱惑；怂；利诱",
         "x": 55.753,
         "y": 84.967,
         "w": 5.858,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "单词发音类似“甜蜜扑他”→甜蜜的回忆扑向他，企图“引诱”他安于现状。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "attempt",
@@ -6517,7 +7385,9 @@ window.GROUPS = [
         "w": 11.611,
         "h": 8.497
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 3
   },
   {
     "id": 37,
@@ -6527,7 +7397,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "objective",
-        "meaning": "n. 目的、目标、宗旨、宾格、实物；a. 客观的、如实的、无偏见的、宾格的",
+        "meaning": "n.目标，目的adj.客观的，就事论事的；客观存在的，基于事实的",
         "x": 62.617,
         "y": 14.226,
         "w": 8.619,
@@ -6535,7 +7405,7 @@ window.GROUPS = [
       },
       {
         "word": "injection",
-        "meaning": "n. 注射、注射剂",
+        "meaning": "n.注射；（液体）注人",
         "x": 2.077,
         "y": 19.665,
         "w": 8.515,
@@ -6543,31 +7413,37 @@ window.GROUPS = [
       },
       {
         "word": "inject",
-        "meaning": "vt. 注射、注入、使入轨",
+        "meaning": "v.（给…...）注射（药物等）；（给……....）投入（资金）",
         "x": 17.965,
         "y": 20.921,
         "w": 5.919,
-        "h": 11.715
+        "h": 11.715,
+        "mnemonic": "in（里面）+ject（扔，投掷）→向里面扔→注射；投入",
+        "mnemonicType": "构词"
       },
       {
         "word": "project",
-        "meaning": "n. 计划、设计、事业；vt. 计划、设计、投掷、发射、使凸出、放映；vi. 凸出",
+        "meaning": "n.项目；方案；工程；计划 v.预计，推想；计划；表现（自己）",
         "x": 26.584,
         "y": 20.921,
         "w": 7.269,
-        "h": 12.552
+        "h": 12.552,
+        "mnemonic": "pro-（前面）+ject（扔，投掷）→投掷到前面→方案；计划",
+        "mnemonicType": "构词"
       },
       {
         "word": "object",
-        "meaning": "n. 物体、目标、目的、对象、宾语、客体；vi. 反对、抱反感；vt. 提出...来反对",
+        "meaning": "n.物品，东西；对象；宾语 v.反对",
         "x": 48.91,
         "y": 25.105,
         "w": 6.542,
-        "h": 12.971
+        "h": 12.971,
+        "mnemonic": "ob-（表示方向）+ject（扔，投掷）→人们将“东西”扔向了自已“反对”的人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "stuffy",
-        "meaning": "a. 闷热的、窒息的、乏味的、固步自封的、自以为是的",
+        "meaning": "adj.闷热的；一本正经的，古板的",
         "x": 74.455,
         "y": 26.36,
         "w": 5.504,
@@ -6575,7 +7451,7 @@ window.GROUPS = [
       },
       {
         "word": "stuffing",
-        "meaning": "n. 填塞物、填料",
+        "meaning": "n.填料；填充物",
         "x": 81.931,
         "y": 25.941,
         "w": 7.788,
@@ -6583,7 +7459,7 @@ window.GROUPS = [
       },
       {
         "word": "stuff",
-        "meaning": "n. 原料、要素、东西、材料、素质、织品、废物、废话；vt. 装填；vi. 狼吞虎咽",
+        "meaning": "n.东西，物品；事情v.装满；给.....·装馅；吃撑",
         "x": 62.617,
         "y": 39.749,
         "w": 4.881,
@@ -6591,7 +7467,7 @@ window.GROUPS = [
       },
       {
         "word": "staff",
-        "meaning": "n. 全体人员、工作班子、棍棒、杆、拐杖、支柱、权杖；a. 职员的、雇员的、参谋的；vt. 为...配备人员",
+        "meaning": "n.全体职员;拐杖",
         "x": 75.286,
         "y": 42.259,
         "w": 4.777,
@@ -6599,15 +7475,17 @@ window.GROUPS = [
       },
       {
         "word": "personnel",
-        "meaning": "n. 人员、人事部门、人事科(处)",
+        "meaning": "n.（组织或军队中的）人员，职员；人事部庄",
         "x": 86.085,
         "y": 45.607,
         "w": 9.346,
-        "h": 10.46
+        "h": 10.46,
+        "mnemonic": "person（人，个体）+-（n）el（名词后缀）→与人有关的事物或团队→人员，职员；人事部",
+        "mnemonicType": "构词"
       },
       {
         "word": "rejection",
-        "meaning": "n. 拒绝、抛弃、驳回、被抛弃的东西、呕出物",
+        "meaning": "n.拒绝；不录用",
         "x": 4.154,
         "y": 53.556,
         "w": 8.619,
@@ -6615,23 +7493,27 @@ window.GROUPS = [
       },
       {
         "word": "reject",
-        "meaning": "n. 被拒之人、被弃之物、不合格品、次品；vt. 拒绝、抵制、否决、驳回、丢弃、呕出",
+        "meaning": "v.拒收；不录用；不予考虑，拒绝接受 n.废品；不合格者，被拒收者",
         "x": 18.069,
         "y": 53.975,
         "w": 5.711,
-        "h": 10.042
+        "h": 10.042,
+        "mnemonic": "re-（回）+ject（扔，投掷）→往回扔→ 拒绝接受；拒收",
+        "mnemonicType": "构词"
       },
       {
         "word": "subject",
-        "meaning": "n. 科目、主题、臣民、主语、题目、(事物的)经受者、学科、受治疗者、原因、理由；a. 服从的、易患...的、隶属的、受支配的；adv. 在...条件下；vt. 使隶属、使受到",
+        "meaning": "v.使顺从，使臣服 ； n.主题；科目；（研究、采访等",
         "x": 48.91,
         "y": 55.23,
         "w": 7.684,
-        "h": 12.552
+        "h": 12.552,
+        "mnemonic": "devise vis（e）相关revision打revise visual/vi3ual/ adj.视力的，视觉的n.视觉资料构词vis（看）+-（u）al（形容词后缀）→视力的，视觉的",
+        "mnemonicType": "形近"
       },
       {
         "word": "subjective",
-        "meaning": "a. 主观的、个人的",
+        "meaning": "adj.主观的；主语的",
         "x": 61.786,
         "y": 55.649,
         "w": 9.45,
@@ -6639,15 +7521,17 @@ window.GROUPS = [
       },
       {
         "word": "refusal",
-        "meaning": "n. 拒绝、推却、优先决定权",
+        "meaning": "n.拒绝，回绝",
         "x": 10.903,
         "y": 72.803,
         "w": 6.646,
-        "h": 9.205
+        "h": 9.205,
+        "mnemonic": "refuse v.拒绝，回绝一refusaln",
+        "mnemonicType": "对照"
       },
       {
         "word": "refuse",
-        "meaning": "vt. 拒绝、谢绝；vi. 拒绝；n. 废物；a. 扔掉的、无用的",
+        "meaning": "n.废弃物，垃圾",
         "x": 22.015,
         "y": 75.314,
         "w": 6.023,
@@ -6663,13 +7547,15 @@ window.GROUPS = [
       },
       {
         "word": "ejection",
-        "meaning": "n. 驱逐、喷出、排出物",
+        "meaning": "n.驱逐；喷射",
         "x": 59.605,
         "y": 77.824,
         "w": 7.684,
         "h": 12.552
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 4
   },
   {
     "id": 38,
@@ -6679,11 +7565,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "visualise",
-        "meaning": "vt. 使可见、使具体化、使具形象；vt.vi. 设想、想象；vi. 显现",
+        "meaning": "v.想象，构思，设想",
         "x": 13.257,
         "y": 18.878,
         "w": 8.246,
-        "h": 11.735
+        "h": 11.735,
+        "mnemonic": "visual（视觉的）+-ise/-ize（动词后缀）→他通过“想象”使未来的生活情景可视化。",
+        "mnemonicType": "构词"
       },
       {
         "word": "visual",
@@ -6695,19 +7583,23 @@ window.GROUPS = [
       },
       {
         "word": "envisage",
-        "meaning": "vt. 面对、正视、想象",
+        "meaning": "v.设想，展望",
         "x": 53.34,
         "y": 16.327,
         "w": 8.351,
-        "h": 13.776
+        "h": 13.776,
+        "mnemonic": "en-（进入）+vis（看）+-age（后缀）→ 使进入看的状态→设想",
+        "mnemonicType": "构词"
       },
       {
         "word": "device",
-        "meaning": "n. 装置、设计、策略、发明物、设备",
+        "meaning": "装置，仪器；手段",
         "x": 13.152,
         "y": 45.918,
         "w": 6.263,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "de（音似“弟”）+vi（形似罗马数字6）+ce（联想“车”）→弟弟用六辆车拉 “仪器”",
+        "mnemonicType": "联想"
       },
       {
         "word": "devise",
@@ -6727,7 +7619,7 @@ window.GROUPS = [
       },
       {
         "word": "visionary",
-        "meaning": "a. 幻像的、幻想的、梦想的；n. 有眼力的人、空想家、梦想者",
+        "meaning": "adj.有眼力的，有远见卓识的n.有眼力的人，有远见卓识的人",
         "x": 64.927,
         "y": 41.327,
         "w": 8.455,
@@ -6735,15 +7627,17 @@ window.GROUPS = [
       },
       {
         "word": "visible",
-        "meaning": "a. 看得见的、明显的、显然的；n. 可见物",
+        "meaning": "adj.看得见的，可见的；明显的",
         "x": 53.549,
         "y": 69.388,
         "w": 6.472,
-        "h": 11.224
+        "h": 11.224,
+        "mnemonic": "vis（看）+-ible（可以…..…·的）→看得见的，可见的",
+        "mnemonicType": "构词"
       },
       {
         "word": "visibility",
-        "meaning": "n. 可见性、能见度、能见距离",
+        "meaning": "n.可见度，能见度；可见性，明显性",
         "x": 65.344,
         "y": 64.796,
         "w": 8.351,
@@ -6759,21 +7653,25 @@ window.GROUPS = [
       },
       {
         "word": "revise",
-        "meaning": "n. 校订、修正、改样；vt. 校订、修正、校正",
+        "meaning": "改变，修改；复习：修订（文稿）",
         "x": 27.349,
         "y": 70.918,
         "w": 6.159,
-        "h": 11.224
+        "h": 11.224,
+        "mnemonic": "re-（重复）+vise（看）→重复看是为了“复习了“复习” 97",
+        "mnemonicType": "联想"
       },
       {
         "word": "invisible",
-        "meaning": "a. 看不见的、无形的",
+        "meaning": "adj.看不见的；无形的",
         "x": 76.514,
         "y": 66.327,
         "w": 8.246,
         "h": 12.245
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 4
   },
   {
     "id": 39,
@@ -6783,7 +7681,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "interviewee",
-        "meaning": "n. 被接见者、被采访者、被面试者",
+        "meaning": "n.参加面试者；被采访者",
         "x": 4.079,
         "y": 11.039,
         "w": 11.088,
@@ -6791,7 +7689,7 @@ window.GROUPS = [
       },
       {
         "word": "supervision",
-        "meaning": "n. 监督、管理",
+        "meaning": "n.监督；管理；指导",
         "x": 53.347,
         "y": 8.442,
         "w": 10.983,
@@ -6799,11 +7697,13 @@ window.GROUPS = [
       },
       {
         "word": "interviewer",
-        "meaning": "n. 会见者、面谈者、进行面试者",
+        "meaning": "n.主持面试者；访者",
         "x": 19.351,
         "y": 12.662,
         "w": 10.46,
-        "h": 6.818
+        "h": 6.818,
+        "mnemonic": "vis（看）+-ion（名词后缀）→视力；幻想",
+        "mnemonicType": "构词"
       },
       {
         "word": "superiority",
@@ -6823,7 +7723,7 @@ window.GROUPS = [
       },
       {
         "word": "interfere",
-        "meaning": "vi. 妨碍、冲突、干涉、抵触",
+        "meaning": "v.干涉，干预",
         "x": 18.305,
         "y": 25.974,
         "w": 8.264,
@@ -6831,27 +7731,33 @@ window.GROUPS = [
       },
       {
         "word": "interview",
-        "meaning": "n. 面谈、访问、接见、面试；vt. 接见、对...进行面谈(试)",
+        "meaning": "n.&v.面试；采访；会见",
         "x": 35.46,
         "y": 24.675,
         "w": 9.31,
-        "h": 7.468
+        "h": 7.468,
+        "mnemonic": "inter-（相互）+view（看）→相互看→ 面试；采访",
+        "mnemonicType": "构词"
       },
       {
         "word": "supervisor",
-        "meaning": "n. 管理者、监督者、指导者、视导员",
+        "meaning": "监督人；指导者；主管",
         "x": 53.661,
         "y": 22.403,
         "w": 10.042,
-        "h": 8.442
+        "h": 8.442,
+        "mnemonic": "supervis（e）（监督）+-or（表示人的后缀）→监督人",
+        "mnemonicType": "构词"
       },
       {
         "word": "inferior",
-        "meaning": "a. 次等的、较差的、下方的、下级的；n. 部下、次品、下标(符号)",
+        "meaning": "adj.级别低的，下级的；较差的，次的n.（能力或也位）低于他人者；下属，下级",
         "x": 70.188,
         "y": 26.623,
         "w": 7.322,
-        "h": 7.468
+        "h": 7.468,
+        "mnemonic": "in（里面）+fer（音似“废”）+i（我）+ -or（后缀）→他一个人每天在家里荒废日子，论为了“低于他人者”",
+        "mnemonicType": "联想"
       },
       {
         "word": "inferiority",
@@ -6863,11 +7769,13 @@ window.GROUPS = [
       },
       {
         "word": "superior",
-        "meaning": "n. 长者、占优势的人、上级；a. 上级的、出众的、高傲的",
+        "meaning": "adj.（在品质上）更好的；更强的；（在级别、重要性职位上）更高的n.级别（或地位、职位）更高的；上级，上司",
         "x": 56.067,
         "y": 33.117,
         "w": 7.845,
-        "h": 7.468
+        "h": 7.468,
+        "mnemonic": "super（在..….上面）+i（我）+-or（后缀）→职级在我上面的人→上级，上司",
+        "mnemonicType": "联想"
       },
       {
         "word": "intervention",
@@ -6887,23 +7795,27 @@ window.GROUPS = [
       },
       {
         "word": "superb",
-        "meaning": "a. 极度的、华丽的、极好的",
+        "meaning": "adj.极佳的，卓越的，出色的",
         "x": 69.77,
         "y": 41.558,
         "w": 6.485,
-        "h": 8.117
+        "h": 8.117,
+        "mnemonic": "super（超越）+b（联想“不\"）→不能再超越的→极佳的",
+        "mnemonicType": "联想"
       },
       {
         "word": "supervise",
-        "meaning": "v. 监督、管理、指导",
+        "meaning": "v.监督；管理；指导",
         "x": 38.389,
         "y": 44.805,
         "w": 9.31,
-        "h": 7.792
+        "h": 7.792,
+        "mnemonic": "super-（在…....上）+vise（看）→在上面看→监督",
+        "mnemonicType": "构词"
       },
       {
         "word": "interactive",
-        "meaning": "a. 相互作用的、相互影响的",
+        "meaning": "adj.交互的；合作的；相互影响的，互相配合的",
         "x": 4.498,
         "y": 49.026,
         "w": 10.042,
@@ -6911,7 +7823,7 @@ window.GROUPS = [
       },
       {
         "word": "supremacy",
-        "meaning": "n. 至高无上、霸权地位、优势、至上",
+        "meaning": "n.至高无上；最大力；最高地位",
         "x": 82.845,
         "y": 48.052,
         "w": 9.205,
@@ -6919,23 +7831,27 @@ window.GROUPS = [
       },
       {
         "word": "interact",
-        "meaning": "vi. 互相影响、交互作用；n. 幕间剧、幕间休息",
+        "meaning": "v.交流；交往；相互影响；相互作用D",
         "x": 19.142,
         "y": 57.143,
         "w": 7.531,
-        "h": 8.117
+        "h": 8.117,
+        "mnemonic": "inter-（相互）+act（行动）→相互地或行动→交流；相互影响",
+        "mnemonicType": "构词"
       },
       {
         "word": "supreme",
-        "meaning": "n. 至高、霸权；a. 至高的、终极的、极端的、最大的",
+        "meaning": "adj.（权力、重要性或影响力）最高的，至高无上的（程度）很大的",
         "x": 69.142,
         "y": 54.545,
         "w": 8.159,
-        "h": 6.818
+        "h": 6.818,
+        "mnemonic": "supre（联想super，超越）+me（我）一超越自我→最高的",
+        "mnemonicType": "联想"
       },
       {
         "word": "interaction",
-        "meaning": "n. 交互作用、交感",
+        "meaning": "n.相互作用；交流；互动",
         "x": 4.289,
         "y": 60.714,
         "w": 10.356,
@@ -6943,7 +7859,7 @@ window.GROUPS = [
       },
       {
         "word": "superstitious",
-        "meaning": "a. 迷信的",
+        "meaning": "adj.迷信的",
         "x": 83.368,
         "y": 62.338,
         "w": 11.82,
@@ -6951,39 +7867,47 @@ window.GROUPS = [
       },
       {
         "word": "superstition",
-        "meaning": "n. 迷信",
+        "meaning": "n.迷信",
         "x": 69.038,
         "y": 67.208,
         "w": 10.879,
-        "h": 7.468
+        "h": 7.468,
+        "mnemonic": "super（在.....上）+stit（站）+-ion（名词后缀）→站在我们理性之上的观念→迷信It's all superstition，and there's nothing to it.这都是迷信，不是真的。",
+        "mnemonicType": "构词"
       },
       {
         "word": "monitor",
-        "meaning": "n. 监督器、级长、监听员、班长、监视器、告诫物；v. 监视、监听、监督",
+        "meaning": "班长，监督员：显示器，监视器v.监视，监督；检；监听",
         "x": 56.695,
         "y": 73.701,
         "w": 7.322,
-        "h": 6.494
+        "h": 6.494,
+        "mnemonic": "monit（警告）+-or（后缀）→班长；监督员；监视器",
+        "mnemonicType": "构词"
       },
       {
         "word": "religion",
-        "meaning": "n. 宗教、信仰",
+        "meaning": "n.宗教，宗教信仰",
         "x": 85.356,
         "y": 73.701,
         "w": 6.59,
-        "h": 8.442
+        "h": 8.442,
+        "mnemonic": "re（字母音似“阿姨”）+ligion（音似 “历尽”）→阿姨历尽沧桑之后，开始研究“宗教”。呆",
+        "mnemonicType": "联想"
       },
       {
         "word": "preview",
-        "meaning": "n. 事先查看、预览；vt. 事先查看、预演",
+        "meaning": "v.预演；预展；写预评n.预映；预展",
         "x": 14.749,
         "y": 76.948,
         "w": 8.054,
-        "h": 9.091
+        "h": 9.091,
+        "mnemonic": "pre-（提前）+view（看）→预演；预展月",
+        "mnemonicType": "构词"
       },
       {
         "word": "religious",
-        "meaning": "a. 宗教性的、虔诚的、宗教上的、严谨的；n. 修道士、出家人",
+        "meaning": "adj.宗教的；虔诚的",
         "x": 79.812,
         "y": 85.065,
         "w": 7.531,
@@ -7005,7 +7929,9 @@ window.GROUPS = [
         "w": 6.224,
         "h": 23.377
       }
-    ]
+    ],
+    "unit": 3,
+    "lesson": 4
   },
   {
     "id": 40,
@@ -7015,7 +7941,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "scholarly",
-        "meaning": "a. 学者派头的、学者风度的、有学问的、博学的、好学的",
+        "meaning": "adj.学术性的；有学问的",
         "x": 35.032,
         "y": 8.544,
         "w": 8.599,
@@ -7023,7 +7949,7 @@ window.GROUPS = [
       },
       {
         "word": "scholarship",
-        "meaning": "n. 学问、学术成就、奖学金",
+        "meaning": "n.奖学金；学问；学术研究",
         "x": 46.709,
         "y": 8.861,
         "w": 10.403,
@@ -7031,7 +7957,7 @@ window.GROUPS = [
       },
       {
         "word": "scholastic",
-        "meaning": "a. 学校的、学校教育的、学者的、学究的；n. 经院哲学家、学究、墨守成规者、学生",
+        "meaning": "adj.学校的；教育的；学业的",
         "x": 59.766,
         "y": 8.861,
         "w": 9.236,
@@ -7039,31 +7965,37 @@ window.GROUPS = [
       },
       {
         "word": "scholar",
-        "meaning": "n. 学者、奖学金获得者、有文化者、学习者",
+        "meaning": "n.学者；奖学金获得者",
         "x": 21.656,
         "y": 16.772,
         "w": 7.643,
-        "h": 7.595
+        "h": 7.595,
+        "mnemonic": "单词发音类似“死靠了”→他要想有出路，就得靠努力学习知识，成为“学者”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "expertise",
-        "meaning": "n. 专家意见、专门技术",
+        "meaning": "n.专门知识，专门技能：专长",
         "x": 47.24,
         "y": 19.62,
         "w": 9.236,
-        "h": 8.544
+        "h": 8.544,
+        "mnemonic": "expert（专家）+-ise（名词后缀）→专门知识，专门技能",
+        "mnemonicType": "构词"
       },
       {
         "word": "expert",
-        "meaning": "n. 专家、行家；a. 老练的、内行的、专门的",
+        "meaning": "n.专家，行家adj.专家的，内行的",
         "x": 37.473,
         "y": 24.051,
         "w": 6.263,
-        "h": 6.962
+        "h": 6.962,
+        "mnemonic": "ex-（往外）+pert（音似“破它”）→往外突破它→专家I don'tpretendtobeanexpertonthesubject. 我不想妄称自已是该学科的专家。",
+        "mnemonicType": "联想"
       },
       {
         "word": "tutorial",
-        "meaning": "n. 个别指导、论文、学习指南、指导手册；a. 个别指导的、家庭教师的、辅导的",
+        "meaning": "n.个别辅导时间，辅导课adj.导师的；私人教师的；辅导的",
         "x": 87.367,
         "y": 24.051,
         "w": 7.219,
@@ -7071,23 +8003,27 @@ window.GROUPS = [
       },
       {
         "word": "mentor",
-        "meaning": "n. 指导者、良师益友",
+        "meaning": "n.导师；顾问",
         "x": 61.996,
         "y": 28.797,
         "w": 7.537,
-        "h": 6.646
+        "h": 6.646,
+        "mnemonic": "ment（联想mental）+-or（表示人的后缀）→在思想上指导我们的人是那个“导师”",
+        "mnemonicType": "联想"
       },
       {
         "word": "tutor",
-        "meaning": "n. 家庭教师、导师、助教、监护人；vt. 当...的教师、教、指导、约束、克制；vi. 当家庭教师、受家庭教师的指导",
+        "meaning": "n.导师，家庭教师v.辅导",
         "x": 76.752,
         "y": 27.848,
         "w": 4.883,
-        "h": 6.646
+        "h": 6.646,
+        "mnemonic": "tu（联想“土”）+tor（音似“特”）→毕业后，我们有时会带着土特产去看望“导师”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "professional",
-        "meaning": "n. 专业人才；a. 专业的、职业的",
+        "meaning": "adj.专业的；职业的n.专业人员，内行；职业选手",
         "x": 35.669,
         "y": 38.924,
         "w": 14.437,
@@ -7095,7 +8031,7 @@ window.GROUPS = [
       },
       {
         "word": "occupational",
-        "meaning": "a. 职业的、军事占领的",
+        "meaning": "adj.职业的",
         "x": 55.52,
         "y": 44.304,
         "w": 12.208,
@@ -7103,7 +8039,7 @@ window.GROUPS = [
       },
       {
         "word": "occupy",
-        "meaning": "vt. 占领、占(时间、空间等)、住进、担任、使从事、使全神贯注",
+        "meaning": "v.使用，占用；忙着（做某事）",
         "x": 69.002,
         "y": 45.57,
         "w": 6.688,
@@ -7127,19 +8063,23 @@ window.GROUPS = [
       },
       {
         "word": "professor",
-        "meaning": "n. 教授",
+        "meaning": "n.教授；（大学的）讲师，教员",
         "x": 6.688,
         "y": 48.418,
         "w": 9.66,
-        "h": 8.861
+        "h": 8.861,
+        "mnemonic": "pro-（在前）+fess（说话）+-or（表示人的后缀)→教授；讲师人的后缀）一教授；讲师",
+        "mnemonicType": "构词"
       },
       {
         "word": "profession",
-        "meaning": "n. 职业、表白、声明",
+        "meaning": "n.职业；行业；表白",
         "x": 22.93,
         "y": 48.101,
         "w": 10.403,
-        "h": 9.494
+        "h": 9.494,
+        "mnemonic": "教授（professor）就是在某个行业（profession）特别专业的人。",
+        "mnemonicType": "对照"
       },
       {
         "word": "occupation",
@@ -7151,39 +8091,47 @@ window.GROUPS = [
       },
       {
         "word": "preoccupy",
-        "meaning": "vt. 抢先占领、使全神贯注",
+        "meaning": "v.使全神贯注；使日夜思考；使忧心",
         "x": 57.219,
         "y": 56.329,
         "w": 10.191,
-        "h": 8.861
+        "h": 8.861,
+        "mnemonic": "pre-（预先）+occupy（占据）→预先占据注意力→使全神贯注；使忧心仲仲",
+        "mnemonicType": "构词"
       },
       {
         "word": "colleague",
-        "meaning": "n. 同事、同僚",
+        "meaning": "n.同事；同僚",
         "x": 19.745,
         "y": 63.924,
         "w": 9.236,
-        "h": 8.544
+        "h": 8.544,
+        "mnemonic": "他们是在同一所大学（college）里工作的同事（colleague）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "confession",
-        "meaning": "n. 承认、坦白、招供",
+        "meaning": "n.供认，坦白；承认",
         "x": 40.446,
         "y": 61.392,
         "w": 10.51,
-        "h": 8.228
+        "h": 8.228,
+        "mnemonic": "con-（都）+fess（说）+-ion（名词后缀）→供认，坦白；承认",
+        "mnemonicType": "构词"
       },
       {
         "word": "faculty",
-        "meaning": "n. 才能、能力、全体教员、(大学的)系",
+        "meaning": "n.（高等院校的）系，院；全体教师；天赋；才能",
         "x": 5.945,
         "y": 65.506,
         "w": 7.113,
-        "h": 8.544
+        "h": 8.544,
+        "mnemonic": "fa（联想“发”）+cu（联想“醋”）+1（联想“了”）+-ty（名词后缀）→学“院”给“全体教师”发了一箱醋。",
+        "mnemonicType": "联想"
       },
       {
         "word": "confess",
-        "meaning": "v. 承认、坦白、忏悔、供认",
+        "meaning": "v.供认；承认（错误或罪行）；忏悔",
         "x": 56.157,
         "y": 69.937,
         "w": 7.537,
@@ -7191,29 +8139,37 @@ window.GROUPS = [
       },
       {
         "word": "seminar",
-        "meaning": "n. 研究班、专题讨论会",
+        "meaning": "n.（大学教师带领学生作专题讨论的）研讨课；研讨会",
         "x": 1.592,
         "y": 82.278,
         "w": 8.386,
-        "h": 7.278
+        "h": 7.278,
+        "mnemonic": "单词发音类似“私密呢”→他们正在研讨会”上讨论一些私密的问题呢。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "workshop",
-        "meaning": "n. 工场、车间、研讨会",
+        "meaning": "n.研讨会；讲习班；车间，工场，作坊",
         "x": 17.304,
         "y": 82.278,
         "w": 9.554,
-        "h": 8.861
+        "h": 8.861,
+        "mnemonic": "work（工作）+shop（工坊）→车间，工场",
+        "mnemonicType": "构词"
       },
       {
         "word": "forum",
-        "meaning": "n. 论坛、公开讨论的广场、法庭、讨论会",
+        "meaning": "n.论坛，讨论会",
         "x": 33.333,
         "y": 80.38,
         "w": 6.157,
-        "h": 6.962
+        "h": 6.962,
+        "mnemonic": "fo（联想for）+rum（音似room）→他为了找个合适的房间备考，去学校“论坛”上浏览合租信息。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 1
   },
   {
     "id": 41,
@@ -7223,7 +8179,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "academician",
-        "meaning": "n. 学会会员、院士、学究、大学生、学者",
+        "meaning": "n.院士；学会会员",
         "x": 31.256,
         "y": 8.0,
         "w": 11.63,
@@ -7231,11 +8187,13 @@ window.GROUPS = [
       },
       {
         "word": "academy",
-        "meaning": "n. 学院、院校、学会",
+        "meaning": "n.专科院校；（艺术、文学、科学等的）研究院；学会",
         "x": 46.625,
         "y": 8.267,
         "w": 8.411,
-        "h": 6.4
+        "h": 6.4,
+        "mnemonic": "a（一）+cade（音似“开导”）+my（我的）→一个开导我的地方→研究院；学会",
+        "mnemonicType": "联想"
       },
       {
         "word": "vaccinate",
@@ -7255,27 +8213,33 @@ window.GROUPS = [
       },
       {
         "word": "academic",
-        "meaning": "a. 学院的、学术的、不切实际的；n. 大学生、大学教师、学者、学会会员",
+        "meaning": "n.大学教师adj.学术的，学业的",
         "x": 12.876,
         "y": 18.4,
         "w": 9.45,
-        "h": 7.2
+        "h": 7.2,
+        "mnemonic": "单词发音类似“挨个点名”→有的“大学教师”一上课先挨个点名。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "vaccine",
-        "meaning": "n. 牛痘苗、疫苗；a. 疫苗的、牛痘的",
+        "meaning": "n.疫苗",
         "x": 47.248,
         "y": 17.867,
         "w": 7.061,
-        "h": 4.8
+        "h": 4.8,
+        "mnemonic": "单词发音类似“完可神”→打完“疫苗”就能预防疾病，可神了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "epidemic",
-        "meaning": "n. 传染病、流行病；a. 流行的、传染性的",
+        "meaning": "n.传染病；（坏事）泛滥，蔓延正adj.流行的",
         "x": 30.945,
         "y": 26.133,
         "w": 8.619,
-        "h": 7.2
+        "h": 7.2,
+        "mnemonic": "epi（音似“爱陪”）+demic（联想academic）→很多学生爱陪同学搞学术研究，这是很“流行的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "immunity",
@@ -7287,19 +8251,23 @@ window.GROUPS = [
       },
       {
         "word": "immunise",
-        "meaning": "vt. 使免除、使免疫",
+        "meaning": ".（尤指通过注射疫苗）使免疫",
         "x": 70.613,
         "y": 25.6,
         "w": 8.93,
-        "h": 5.333
+        "h": 5.333,
+        "mnemonic": "immun（e）（有免疫力的）+-ise/-ize（动词后缀）→使免疫",
+        "mnemonicType": "构词"
       },
       {
         "word": "immune",
-        "meaning": "a. 免疫的、免除的、不受影响的；n. 免疫者",
+        "meaning": "adj.有免疫力的；不受影响的；豁免的",
         "x": 47.456,
         "y": 32.0,
         "w": 7.788,
-        "h": 5.6
+        "h": 5.6,
+        "mnemonic": "i（我）+mmune（联想“木讷”）→我比较木讷，不易受外界影响→不受影响的You'lleventuallybecome immunetocriticism. 尔终有一日会不再在意批评。immunity/1'mju:nati/n.免疫力",
+        "mnemonicType": "联想"
       },
       {
         "word": "insulate",
@@ -7327,15 +8295,17 @@ window.GROUPS = [
       },
       {
         "word": "section",
-        "meaning": "n. 区段、部分、区域、节、截面、处、科、区、扇区；vt. 把...分段、把...切片；vi. 被切成片",
+        "meaning": "n.部分；部门：（书、报等的）节v.切开；做切片",
         "x": 21.703,
         "y": 50.133,
         "w": 7.061,
-        "h": 6.4
+        "h": 6.4,
+        "mnemonic": "sect（切）+-ion（后缀）→分开的部分 →部分；部门；节",
+        "mnemonicType": "构词"
       },
       {
         "word": "segmental",
-        "meaning": "a. 部分的、断节的",
+        "meaning": "adj.音段的",
         "x": 60.644,
         "y": 46.133,
         "w": 9.657,
@@ -7343,31 +8313,37 @@ window.GROUPS = [
       },
       {
         "word": "sector",
-        "meaning": "n. 扇形、部门、部分、函数尺、象限仪、段、区段；vt. 把...分成扇形",
+        "meaning": "n.（尤指商业、贸易等的）部门；行业；区域",
         "x": 35.826,
         "y": 51.2,
         "w": 6.023,
-        "h": 5.6
+        "h": 5.6,
+        "mnemonic": "单词发音类似“塞个他”→领导把他塞到自己的“部门”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "segment",
-        "meaning": "n. 片段、部分、分节、段；v. 分割、分裂",
+        "meaning": "n.部分；瓣；弓形",
         "x": 46.521,
         "y": 50.4,
         "w": 7.996,
-        "h": 6.4
+        "h": 6.4,
+        "mnemonic": "seg（分开）+-ment（后缀）→部分；分割",
+        "mnemonicType": "构词"
       },
       {
         "word": "senior",
-        "meaning": "n. 年长者、资深者、毕业班学生；a. 年长的、高级的、资深的",
+        "meaning": "adj.级别（或地位）高的；资深的；年长的n.毕业班学生；老年人",
         "x": 28.037,
         "y": 65.6,
         "w": 6.231,
-        "h": 5.867
+        "h": 5.867,
+        "mnemonic": "单词发音类似“似泥人”→那个“毕业班学生”呆板得像泥人一样。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "seniority",
-        "meaning": "n. 长辈、老资格",
+        "meaning": "n.资历；年长；级别高",
         "x": 40.81,
         "y": 65.333,
         "w": 7.892,
@@ -7375,15 +8351,17 @@ window.GROUPS = [
       },
       {
         "word": "bachelor",
-        "meaning": "n. 单身汉、学士",
+        "meaning": "n.未婚男子，单身汉；学士",
         "x": 36.033,
         "y": 74.933,
         "w": 8.204,
-        "h": 6.4
+        "h": 6.4,
+        "mnemonic": "bache（联想“爸车”）+1（形似1）+-or（表示人的后缀）→爸爸车里坐着一个人，他是个“单身汉”",
+        "mnemonicType": "联想"
       },
       {
         "word": "mastery",
-        "meaning": "n. 征服、统治权、优势、精通、掌握",
+        "meaning": "n.精通；熟练掌握",
         "x": 53.167,
         "y": 75.2,
         "w": 7.061,
@@ -7391,15 +8369,17 @@ window.GROUPS = [
       },
       {
         "word": "undergraduate",
-        "meaning": "n. 大学本科生、大学肄业生；a. 大学生的",
+        "meaning": "n.（在读的）大学本科生首",
         "x": 14.226,
         "y": 82.933,
         "w": 14.434,
-        "h": 5.867
+        "h": 5.867,
+        "mnemonic": "under（在·....以下）+graduate（毕业)→没有毕业→(在读的)大学本科生等",
+        "mnemonicType": "构词"
       },
       {
         "word": "master",
-        "meaning": "n. 主人、硕士、大师、母机；a. 主人的、主要的；vt. 征服、控制、精通",
+        "meaning": "n.大师，能手；主人，雇主；硕士v.精通；掌握；部控制",
         "x": 36.345,
         "y": 86.667,
         "w": 6.231,
@@ -7407,11 +8387,13 @@ window.GROUPS = [
       },
       {
         "word": "masterpiece",
-        "meaning": "n. 杰作、名著",
+        "meaning": "n.代表作；杰作；名著",
         "x": 54.309,
         "y": 86.133,
         "w": 10.696,
-        "h": 5.333
+        "h": 5.333,
+        "mnemonic": "master（大师）+piece（一件作品）→ 大师的一件作品→杰作",
+        "mnemonicType": "构词"
       },
       {
         "word": "grasp",
@@ -7421,7 +8403,9 @@ window.GROUPS = [
         "w": 5.088,
         "h": 4.8
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 1
   },
   {
     "id": 42,
@@ -7431,7 +8415,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "privacy",
-        "meaning": "n. 隐私、隐居、秘密",
+        "meaning": "n.隐私；私密",
         "x": 34.04,
         "y": 12.308,
         "w": 7.529,
@@ -7463,7 +8447,7 @@ window.GROUPS = [
       },
       {
         "word": "maturity",
-        "meaning": "n. 成熟、完备、到期",
+        "meaning": "n.成熟（期）：到期（应付款）",
         "x": 83.881,
         "y": 23.077,
         "w": 7.847,
@@ -7471,7 +8455,7 @@ window.GROUPS = [
       },
       {
         "word": "private",
-        "meaning": "a. 私人的、秘密的、私立的、隐蔽的；n. 士兵、隐士、阴部",
+        "meaning": "adj.私有的；秘密的，私人的",
         "x": 19.936,
         "y": 29.231,
         "w": 7.423,
@@ -7479,51 +8463,63 @@ window.GROUPS = [
       },
       {
         "word": "whisper",
-        "meaning": "n. 耳语、密谈、谣传、沙沙声；vi. 耳语、密谈、沙沙地响；vt. 低声说",
+        "meaning": "n.耳语，低语；谣言v.耳语，低语，小声说",
         "x": 48.78,
         "y": 35.769,
         "w": 7.847,
-        "h": 11.154
+        "h": 11.154,
+        "mnemonic": "whi（音似we）+sper（音似“撕破”）→ “我们撕破脸了。”她在我耳边“小声说”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "mature",
-        "meaning": "a. 成熟的、到期的、充分考虑的；vt. 使成熟；vi. 成熟、到期",
+        "meaning": "adj.成熟的；理智的，明白事理的；成年的；老练的",
         "x": 71.686,
         "y": 33.462,
         "w": 6.575,
-        "h": 6.923
+        "h": 6.923,
+        "mnemonic": "ma（联想“妈”）+ture（联想true）一做了妈妈以后，她才真的成熟了→成熟的",
+        "mnemonicType": "联想"
       },
       {
         "word": "premature",
-        "meaning": "a. 早产的、过早的、不成熟的；n. 早产儿、过早发生的事物",
+        "meaning": "adj.过早的；早产的；仓促的",
         "x": 83.987,
         "y": 32.308,
         "w": 9.756,
-        "h": 10.0
+        "h": 10.0,
+        "mnemonic": "pre-（在前）+mature（成熟的）→在成熟之前的→过早的；早产的",
+        "mnemonicType": "构词"
       },
       {
         "word": "mutter",
-        "meaning": "n. 喃喃低语；vi. 喃喃自语、作低沉声；vt. 出怨言、抱怨地说",
+        "meaning": "n.嘀咕；低语声v.嘀咕；（私下）抱怨，发牢骚",
         "x": 58.537,
         "y": 37.692,
         "w": 6.469,
-        "h": 8.077
+        "h": 8.077,
+        "mnemonic": "单词发音类似“妈特”→妈妈年龄大了，特别喜欢“嘀咕”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "gossip",
-        "meaning": "n. 闲聊、随笔、流言、爱讲闲话的人；vi. 说闲话、闲聊",
+        "meaning": "n.流言语；闲聊；爱说长道短的人v.说闲话",
         "x": 34.677,
         "y": 44.231,
         "w": 6.681,
-        "h": 11.154
+        "h": 11.154,
+        "mnemonic": "单词发音类似“搞事婆”→她像个搞事婆，喜欢在人背后“说闲话”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "image",
-        "meaning": "n. 影像、肖像、想象、图像、形象、翻版；vt. 作...的像、反映、想象、象征；n. 图像",
+        "meaning": "n.图像，影像；形象，声誉",
         "x": 49.311,
         "y": 54.231,
         "w": 6.045,
-        "h": 8.846
+        "h": 8.846,
+        "mnemonic": "i（我）+m（联想“妈”）+age（年龄）→ 我对妈妈年轻时在灯下补衣服的“形象”记忆犹新。",
+        "mnemonicType": "联想"
       },
       {
         "word": "imaging",
@@ -7535,19 +8531,23 @@ window.GROUPS = [
       },
       {
         "word": "adolescence",
-        "meaning": "n. 青春期",
+        "meaning": "n.青春期；青春",
         "x": 9.544,
         "y": 59.231,
         "w": 11.771,
-        "h": 8.462
+        "h": 8.462,
+        "mnemonic": "adolescent n.青少年→adolescence n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "idle",
-        "meaning": "a. 懒惰的、闲散的、停顿的、空闲的、无用的；vi. 无所事事、闲散、浪费、空转；vt. 虚度、使闲散、使空转；n. 空转、空闲时间",
+        "meaning": "v.无所事事：（发动机）空转adj.不工作的；空闲的；无所事事的",
         "x": 23.542,
         "y": 57.692,
         "w": 4.242,
-        "h": 9.231
+        "h": 9.231,
+        "mnemonic": "单词发音类似“爱逗”→在这儿逗留的是个“空闲的”人。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "idly",
@@ -7567,15 +8567,17 @@ window.GROUPS = [
       },
       {
         "word": "moral",
-        "meaning": "n. 道德、品行、寓意；a. 道德的、品性端正的、精神上的",
+        "meaning": "n.道德准则（标准）；寓意；教育意义adj.道德（上）的；品行端正的记",
         "x": 48.993,
         "y": 72.308,
         "w": 6.045,
-        "h": 10.385
+        "h": 10.385,
+        "mnemonic": "m（联想“妈”）+oral（口头的）→妈妈口头上教育我们要遵守“道德准则” morality/",
+        "mnemonicType": "联想"
       },
       {
         "word": "mortality",
-        "meaning": "n. 必死的命运、死亡数目、死亡率",
+        "meaning": "n.死亡数量；死亡率",
         "x": 72.11,
         "y": 71.923,
         "w": 8.696,
@@ -7583,37 +8585,47 @@ window.GROUPS = [
       },
       {
         "word": "campus",
-        "meaning": "n. 校园、大学生活",
+        "meaning": "n.（大学、学院的）校园，校区",
         "x": 6.575,
         "y": 77.692,
         "w": 7.847,
-        "h": 9.231
+        "h": 9.231,
+        "mnemonic": "camp（露营）+us（我们）→我们一起在“校园”里露营。",
+        "mnemonicType": "联想"
       },
       {
         "word": "campaign",
-        "meaning": "n. 战役、运动、竞选运动；vi. 参加运动、作战",
+        "meaning": "n.运动；战役v.参加运动，领导运动",
         "x": 21.845,
         "y": 77.308,
         "w": 9.332,
-        "h": 10.385
+        "h": 10.385,
+        "mnemonic": "单词发音类似“肯拼”→在这场“战役”中，每个战士都肯为国拼命。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "mortal",
-        "meaning": "n. 生物、人类；a. 不免一死的、人类的、临终的",
+        "meaning": "adj.凡人的；终有一死的；致命的n.凡人，普通人",
         "x": 61.612,
         "y": 78.077,
         "w": 6.575,
-        "h": 10.385
+        "h": 10.385,
+        "mnemonic": "单词发音类似“没头”→干活没有头脑是他“致命的”缺点。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "adolescent",
-        "meaning": "a. 青春期的、青少年的；n. 青少年",
+        "meaning": "n.青少年",
         "x": 5.938,
         "y": 16.923,
         "w": 13.15,
-        "h": 24.231
+        "h": 24.231,
+        "mnemonic": "ado（音似“爱逗”）+lescent（音似lesson）→课后爱逗狗的是那个“青少年”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 1
   },
   {
     "id": 43,
@@ -7623,27 +8635,33 @@ window.GROUPS = [
     "words": [
       {
         "word": "scope",
-        "meaning": "n. 范围、机会、广度、眼界、观察仪器、导弹射程",
+        "meaning": "n.（活动、书籍等的）范围，领域；机会",
         "x": 32.45,
         "y": 16.064,
         "w": 5.726,
-        "h": 8.032
+        "h": 8.032,
+        "mnemonic": "那个美女（s）能解决（cope）这个领域（scope）的问题。",
+        "mnemonicType": "对照"
       },
       {
         "word": "terrain",
-        "meaning": "n. 地带、地区、地形、领域、范围",
+        "meaning": "n.地形，地势",
         "x": 40.615,
         "y": 14.458,
         "w": 7.529,
-        "h": 9.237
+        "h": 9.237,
+        "mnemonic": "ter（音似“特”）+rain（雨）→一场特别大的雨改变了这里的“地形”",
+        "mnemonicType": "联想"
       },
       {
         "word": "realm",
-        "meaning": "n. 王国、领土、领域",
+        "meaning": "n.领域；王国",
         "x": 50.901,
         "y": 14.859,
         "w": 6.045,
-        "h": 8.434
+        "h": 8.434,
+        "mnemonic": "他认为，真正的（real）男人（man）会在某个领域（realm）做出成绩。",
+        "mnemonicType": "对照"
       },
       {
         "word": "spherical",
@@ -7663,7 +8681,7 @@ window.GROUPS = [
       },
       {
         "word": "surroundings",
-        "meaning": "n. 环境、周围的事物",
+        "meaning": "n.环境",
         "x": 78.685,
         "y": 37.751,
         "w": 12.301,
@@ -7671,39 +8689,47 @@ window.GROUPS = [
       },
       {
         "word": "surround",
-        "meaning": "vt. 包围、环绕、围绕；n. 围绕物",
+        "meaning": ".围绕；围住",
         "x": 64.475,
         "y": 41.767,
         "w": 8.908,
-        "h": 10.843
+        "h": 10.843,
+        "mnemonic": "sur-（上面）+round（环绕）一从上面环绕着→围绕：围住",
+        "mnemonicType": "构词"
       },
       {
         "word": "sphere",
-        "meaning": "n. 球、球面、球体、天体、地球仪、范围；vt. 包围、使成球体、放入球内",
+        "meaning": "n.球形；范围，领域",
         "x": 10.498,
         "y": 53.012,
         "w": 6.893,
-        "h": 9.639
+        "h": 9.639,
+        "mnemonic": "s（联想“蛇”）+p（联想“趴”）+here（这儿）→那条蛇趴在这儿，宣告这是它的势力 “范围”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "hemisphere",
-        "meaning": "n. 半球、地球的半面、大脑半球",
+        "meaning": "n.（地球或大脑的）半球",
         "x": 25.451,
         "y": 51.807,
         "w": 11.241,
-        "h": 12.048
+        "h": 12.048,
+        "mnemonic": "hemi-（半）+sphere（球）→半球hemi-（半）+sphere（球）一半球",
+        "mnemonicType": "构词"
       },
       {
         "word": "circumstance",
-        "meaning": "n. 环境、状况、事件",
+        "meaning": "n.环境；境遇；状况；命运；客观环境",
         "x": 45.175,
         "y": 52.61,
         "w": 12.301,
-        "h": 8.032
+        "h": 8.032,
+        "mnemonic": "circum（联想circle）+st（联想stand）+ -ance(名词后缀)→周围站立的事物等→环境",
+        "mnemonicType": "联想"
       },
       {
         "word": "moody",
-        "meaning": "a. 心情不稳的、郁郁寡欢的、喜怒无常的",
+        "meaning": "adj.情绪多变的，喜怒无常的",
         "x": 63.415,
         "y": 59.036,
         "w": 6.151,
@@ -7711,45 +8737,55 @@ window.GROUPS = [
       },
       {
         "word": "mood",
-        "meaning": "n. 心情、气氛、生气、基调",
+        "meaning": "n.情绪；气氛，氛围",
         "x": 47.296,
         "y": 63.454,
         "w": 6.045,
-        "h": 10.843
+        "h": 10.843,
+        "mnemonic": "convers aversion avert convert形近inversion invert",
+        "mnemonicType": "形近"
       },
       {
         "word": "atmosphere",
-        "meaning": "n. 大气、空气、气氛",
+        "meaning": "n.大气层；气氛，氛围；气体",
         "x": 25.345,
         "y": 69.88,
         "w": 10.71,
-        "h": 9.237
+        "h": 9.237,
+        "mnemonic": "atmo（联想“阿童木”）+sphere（领域）他说阿童木的活动领域是整个“大气层”",
+        "mnemonicType": "联想"
       },
       {
         "word": "domain",
-        "meaning": "n. 领域、领土、产业、范围",
+        "meaning": "n.（知识、活动的）领域，范围；领土",
         "x": 8.908,
         "y": 75.502,
         "w": 7.953,
-        "h": 9.237
+        "h": 9.237,
+        "mnemonic": "do（做）+main（主要的）→我们的成绩主要是在这个“领域”内做出来的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "climate",
-        "meaning": "n. 气候、社会趋势、气候区",
+        "meaning": "n.气候（区）；环境气氛；风气，氛围",
         "x": 44.963,
         "y": 79.116,
         "w": 7.211,
-        "h": 9.639
+        "h": 9.639,
+        "mnemonic": "c（形似半圆）+li（联想“立”）+mate（伙伴）→伙伴们在我周围站立成了半圆，营造出节日的“氛围”",
+        "mnemonicType": "联想"
       },
       {
         "word": "climatic",
-        "meaning": "a. 气候的",
+        "meaning": "adj.气候的",
         "x": 62.354,
         "y": 75.904,
         "w": 7.741,
         "h": 9.237
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 2
   },
   {
     "id": 44,
@@ -7759,23 +8795,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "widespread",
-        "meaning": "a. 充分伸展的、广布的、普及的、流传广的",
+        "meaning": "adj.分布广的；普遍的，广泛的",
         "x": 2.492,
         "y": 6.593,
         "w": 9.761,
-        "h": 5.495
+        "h": 5.495,
+        "mnemonic": "wide（广）+spread（传播）→分布广的；普遍的；广泛的",
+        "mnemonicType": "构词"
       },
       {
         "word": "universal",
-        "meaning": "a. 全世界的、普遍的、宇宙的、通用的；n. 一般概念",
+        "meaning": "adj.普遍的；全体的，全世界的",
         "x": 19.107,
         "y": 9.615,
         "w": 8.411,
-        "h": 6.044
+        "h": 6.044,
+        "mnemonic": "universe n.宇宙→universal adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "universe",
-        "meaning": "n. 宇宙、星系、(思想等)范围",
+        "meaning": "n.宇宙；天地万物，万象",
         "x": 34.372,
         "y": 8.791,
         "w": 8.515,
@@ -7783,15 +8823,17 @@ window.GROUPS = [
       },
       {
         "word": "controversy",
-        "meaning": "n. 论争、辩论、论战、争论",
+        "meaning": "争议，论战；辩论",
         "x": 55.348,
         "y": 10.44,
         "w": 11.319,
-        "h": 6.593
+        "h": 6.593,
+        "mnemonic": "contro-（相反）+vers（e)（转）+-y（名词后缀）→相反的观点来回转→争议；论战",
+        "mnemonicType": "构词"
       },
       {
         "word": "controversial",
-        "meaning": "a. 争论的、论争的、被议论的",
+        "meaning": "adj.引|起争论的，有争议的",
         "x": 73.416,
         "y": 10.165,
         "w": 11.838,
@@ -7799,7 +8841,7 @@ window.GROUPS = [
       },
       {
         "word": "anniversary",
-        "meaning": "n. 周年纪念",
+        "meaning": "n.周年纪念日",
         "x": 30.737,
         "y": 22.527,
         "w": 11.734,
@@ -7807,7 +8849,7 @@ window.GROUPS = [
       },
       {
         "word": "reversal",
-        "meaning": "n. 翻转、颠倒、反转",
+        "meaning": "n.颠倒；彻底转变；倒退",
         "x": 71.443,
         "y": 21.429,
         "w": 7.684,
@@ -7815,23 +8857,27 @@ window.GROUPS = [
       },
       {
         "word": "annual",
-        "meaning": "n. 年刊、年报；a. 每年的、一年一次的、全年的、一年生的",
+        "meaning": "adj.每年的，一年一次的n.年刊；一年生植物",
         "x": 16.303,
         "y": 23.901,
         "w": 6.542,
-        "h": 7.692
+        "h": 7.692,
+        "mnemonic": "单词发音类似“按年”→按年计次数即“每年的”次数。TheConsumerTechnologyAssociationisthe sponsoroftheannualConsumerElectronicsShow. 消费者技术协会是每年消费电子展的赞助商。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "reverse",
-        "meaning": "n. 相反、背面、倒退、挫折、失败；a. 反面的、相反的、反向的、颠倒的；vt. 使颠倒、使逆转、使倒退、使反向；vi. 倒退、反向、倒转、反转",
+        "meaning": "n.相反的情况（或事物）；倒挡v.颠倒：彻底转变使反转：倒车；交换英adj.相反的",
         "x": 55.348,
         "y": 29.396,
         "w": 7.373,
-        "h": 5.769
+        "h": 5.769,
+        "mnemonic": "re-（回，反）+verse（转）→往回转一彻底转变，使反转",
+        "mnemonicType": "构词"
       },
       {
         "word": "diversity",
-        "meaning": "n. 差异、多样性",
+        "meaning": "n.差异；不同；多样性",
         "x": 4.154,
         "y": 36.264,
         "w": 8.1,
@@ -7839,7 +8885,7 @@ window.GROUPS = [
       },
       {
         "word": "diversify",
-        "meaning": "vt. 使多样化、使变化",
+        "meaning": "v.（使）多样化，变化",
         "x": 15.161,
         "y": 36.813,
         "w": 8.307,
@@ -7847,7 +8893,7 @@ window.GROUPS = [
       },
       {
         "word": "reversible",
-        "meaning": "a. 可逆的、可撤消的；n. 双面可用织物",
+        "meaning": "adj.可逆的；可翻转的；可两面穿的，正反两用的",
         "x": 71.547,
         "y": 34.615,
         "w": 9.346,
@@ -7855,11 +8901,13 @@ window.GROUPS = [
       },
       {
         "word": "diverse",
-        "meaning": "a. 不同的、变化多的",
+        "meaning": "adj.各种各样的，形形色色的",
         "x": 31.672,
         "y": 42.857,
         "w": 7.58,
-        "h": 7.692
+        "h": 7.692,
+        "mnemonic": "di-（表加强）+verse（转化）→转化成不同的样子→各种各样的",
+        "mnemonicType": "构词"
       },
       {
         "word": "adverse",
@@ -7879,31 +8927,37 @@ window.GROUPS = [
       },
       {
         "word": "adversary",
-        "meaning": "n. 敌手、对手；a. 敌手的、敌对的",
+        "meaning": "n.（辩论、战斗中的）敌手，对手",
         "x": 83.697,
         "y": 45.055,
         "w": 11.111,
-        "h": 8.242
+        "h": 8.242,
+        "mnemonic": "advers（e）（反面的）+-ary（名词后及缀）→敌手，对手",
+        "mnemonicType": "构词"
       },
       {
         "word": "diversion",
-        "meaning": "n. 转移",
+        "meaning": "n.转移，转向；消遣，娱乐；转移视线（或注意力）的",
         "x": 3.219,
         "y": 48.077,
         "w": 8.723,
-        "h": 6.868
+        "h": 6.868,
+        "mnemonic": "di-（分开）+vers（转）+-ion（名词后缀）→转移，转向",
+        "mnemonicType": "构词"
       },
       {
         "word": "divert",
-        "meaning": "vt. 转移、使欢娱；vi. 转移",
+        "meaning": "v.使转向；使绕道；改变；转移（某人）的注意力",
         "x": 16.822,
         "y": 50.275,
         "w": 5.919,
-        "h": 6.868
+        "h": 6.868,
+        "mnemonic": "di-（分开）+vert（转）→分开并转向另外的方向→使转向",
+        "mnemonicType": "构词"
       },
       {
         "word": "conversion",
-        "meaning": "n. 转变、转换、改变宗教信仰、换位法",
+        "meaning": "n.转变，转换；转化",
         "x": 3.842,
         "y": 61.264,
         "w": 10.073,
@@ -7911,23 +8965,27 @@ window.GROUPS = [
       },
       {
         "word": "conversation",
-        "meaning": "n. 会话、说话、交谈",
+        "meaning": "（非正式的）交谈，谈话",
         "x": 21.184,
         "y": 63.187,
         "w": 11.63,
-        "h": 5.769
+        "h": 5.769,
+        "mnemonic": "conver（音似“看我”）+sa（音似say）+ tion（音似“什”）→请先看看我说过什么，再和我“交谈”",
+        "mnemonicType": "联想"
       },
       {
         "word": "versatile",
-        "meaning": "a. 多才多艺的、万用的、万向的",
+        "meaning": "adj.多才多艺的；多功能的",
         "x": 55.14,
         "y": 63.187,
         "w": 8.515,
-        "h": 6.593
+        "h": 6.593,
+        "mnemonic": "vers（转）+atile→能转得开的→多才多艺的",
+        "mnemonicType": "联想"
       },
       {
         "word": "convertible",
-        "meaning": "a. 可改变的、可交换的；n. 有活动篷的汽车",
+        "meaning": "adj.可改变的；可转换的",
         "x": 3.634,
         "y": 68.681,
         "w": 10.592,
@@ -7935,15 +8993,17 @@ window.GROUPS = [
       },
       {
         "word": "converse",
-        "meaning": "n. 相反的事物、倒、逆向；a. 相反的、逆向的、颠倒的；vi. 交谈、谈话",
+        "meaning": "v.交谈，谈话",
         "x": 39.252,
         "y": 69.505,
         "w": 8.93,
-        "h": 6.593
+        "h": 6.593,
+        "mnemonic": "con-（一起）+verse（转换）→一起互相转换思想→交谈",
+        "mnemonicType": "构词"
       },
       {
         "word": "aversion",
-        "meaning": "n. 厌恶、讨厌的事、讨厌的人",
+        "meaning": "n.厌恶；憎恶",
         "x": 2.388,
         "y": 78.571,
         "w": 7.996,
@@ -7951,11 +9011,13 @@ window.GROUPS = [
       },
       {
         "word": "avert",
-        "meaning": "vt. 转开、避免、防止",
+        "meaning": "v.防止；避免（危险、坏事）；转移目光；背过脸",
         "x": 11.838,
         "y": 76.374,
         "w": 4.984,
-        "h": 6.044
+        "h": 6.044,
+        "mnemonic": "a-（=away）+vert（转）→避免；转移目光",
+        "mnemonicType": "构词"
       },
       {
         "word": "convert",
@@ -7975,11 +9037,13 @@ window.GROUPS = [
       },
       {
         "word": "vocal",
-        "meaning": "a. 嗓音的、声音的、有声的、歌唱的；n. 元音、声乐作品",
+        "meaning": "adj.嗓音的；发声的；歌唱的，直言不讳的",
         "x": 80.997,
         "y": 78.846,
         "w": 6.023,
-        "h": 6.044
+        "h": 6.044,
+        "mnemonic": "voc（联想voice）+-al（形容词后缀） →嗓音的",
+        "mnemonicType": "联想"
       },
       {
         "word": "verse",
@@ -7991,7 +9055,7 @@ window.GROUPS = [
       },
       {
         "word": "inversion",
-        "meaning": "n. 倒转、倒置、倒装",
+        "meaning": "n.倒置；颠倒；倒转",
         "x": 2.596,
         "y": 86.813,
         "w": 8.411,
@@ -7999,13 +9063,17 @@ window.GROUPS = [
       },
       {
         "word": "invert",
-        "meaning": "a. 转化的；vt. 使反转、使颠倒、使转化；n. 颠倒的事物",
+        "meaning": "v.（使）倒转，颠倒，倒置",
         "x": 11.215,
         "y": 84.615,
         "w": 5.711,
-        "h": 6.044
+        "h": 6.044,
+        "mnemonic": "in-（表加强）+vert（转）→彻底改变 →颠倒",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 2
   },
   {
     "id": 45,
@@ -8015,7 +9083,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "innovation",
-        "meaning": "n. 改革、创新",
+        "meaning": "n.创造，创新，改革",
         "x": 23.449,
         "y": 10.638,
         "w": 9.884,
@@ -8023,7 +9091,7 @@ window.GROUPS = [
       },
       {
         "word": "innovative",
-        "meaning": "a. 革新的、创新的、富有革新精神的",
+        "meaning": "adj.革新的；创",
         "x": 10.726,
         "y": 10.638,
         "w": 9.989,
@@ -8039,7 +9107,7 @@ window.GROUPS = [
       },
       {
         "word": "legendary",
-        "meaning": "a. 传说的、传奇中说的、传奇般的、传说中的、著名的",
+        "meaning": "adj.传奇的；传说的",
         "x": 11.672,
         "y": 20.973,
         "w": 9.253,
@@ -8047,7 +9115,7 @@ window.GROUPS = [
       },
       {
         "word": "revolution",
-        "meaning": "n. 革命、大变革、旋转、转数、循环",
+        "meaning": "n.革命，巨变；大变革",
         "x": 57.413,
         "y": 17.933,
         "w": 10.41,
@@ -8055,31 +9123,37 @@ window.GROUPS = [
       },
       {
         "word": "legend",
-        "meaning": "n. 传说、传奇文学、图例",
+        "meaning": "n.传说，传奇",
         "x": 25.552,
         "y": 24.316,
         "w": 6.625,
-        "h": 7.903
+        "h": 7.903,
+        "mnemonic": "传奇人物",
+        "mnemonicType": "故事"
       },
       {
         "word": "innovate",
-        "meaning": "vi. 改革、创新",
+        "meaning": "v.创新，改革",
         "x": 39.117,
         "y": 22.492,
         "w": 9.043,
-        "h": 8.815
+        "h": 8.815,
+        "mnemonic": "in-（入）+nov（新）+-ate（动词后缀）→ 使新事物进入→创新，改革",
+        "mnemonicType": "构词"
       },
       {
         "word": "revolt",
-        "meaning": "n. 叛乱、反抗、反感；vi. 叛乱、反抗、起义、厌恶、反感；vt. 使反感、使恶心",
+        "meaning": "n.反抗：起义：造反v.叛逆；反抗，反叛",
         "x": 75.499,
         "y": 26.748,
         "w": 5.994,
-        "h": 7.599
+        "h": 7.599,
+        "mnemonic": "re-（回）+volt（转）→往回转，反转过来（对抗自已人）→反抗，反叛",
+        "mnemonicType": "构词"
       },
       {
         "word": "renovation",
-        "meaning": "n. 革新、刷新、修理",
+        "meaning": "n.修复；翻新；重新粉刷",
         "x": 8.202,
         "y": 33.739,
         "w": 10.41,
@@ -8087,19 +9161,23 @@ window.GROUPS = [
       },
       {
         "word": "renovate",
-        "meaning": "vt. 更新、革新、刷新、修复、使恢复活力",
+        "meaning": "v.修复；翻新；重新粉刷",
         "x": 23.344,
         "y": 36.778,
         "w": 8.202,
-        "h": 6.687
+        "h": 6.687,
+        "mnemonic": "re-（再）+nov(新）+-ate（动词后缀）一使再次变新→翻新",
+        "mnemonicType": "构词"
       },
       {
         "word": "renaissance",
-        "meaning": "n. 复活、复兴、文艺复兴；a. 文艺复兴的",
+        "meaning": "n.（尤指某种艺术形式、音乐形式等的）复兴",
         "x": 61.935,
         "y": 38.602,
         "w": 11.672,
-        "h": 7.295
+        "h": 7.295,
+        "mnemonic": "re（字母音似“阿姨”）+nai（联想（，）+（，轻时候的穿着神似，说明了中式审美的“复兴”",
+        "mnemonicType": "联想"
       },
       {
         "word": "evolutionary",
@@ -8111,7 +9189,7 @@ window.GROUPS = [
       },
       {
         "word": "evolution",
-        "meaning": "n. 进化、发展、进展、(气体)放出、开方",
+        "meaning": "n.进化，演变；发展",
         "x": 24.08,
         "y": 51.368,
         "w": 8.833,
@@ -8119,7 +9197,7 @@ window.GROUPS = [
       },
       {
         "word": "revival",
-        "meaning": "n. 复兴、复活、恢复精神、苏醒",
+        "meaning": "n.复兴；复苏；再流行；重演",
         "x": 67.087,
         "y": 55.927,
         "w": 6.835,
@@ -8127,7 +9205,7 @@ window.GROUPS = [
       },
       {
         "word": "involvement",
-        "meaning": "n. 卷入、牵连、包含、困窘",
+        "meaning": "n.参与，加入；插手",
         "x": 7.676,
         "y": 61.702,
         "w": 11.462,
@@ -8135,35 +9213,43 @@ window.GROUPS = [
       },
       {
         "word": "evolve",
-        "meaning": "vi. 进展、进化、展开；vt. 使发展、使推断出、使进化",
+        "meaning": "v.进化；逐步发展；逐渐演变",
         "x": 40.063,
         "y": 63.526,
         "w": 6.414,
-        "h": 6.687
+        "h": 6.687,
+        "mnemonic": "survivor survive扩survival构词e-（向外）+volve（转）→向外回转→ 螺旋式上升→进化；逐步发展",
+        "mnemonicType": "形近"
       },
       {
         "word": "revive",
-        "meaning": "vt. 使苏醒、使复兴、使振奋、回想起、重播；vi. 苏醒、复活、复兴、恢复精神",
+        "meaning": ".（使）苏醒，使复苏；重新上演",
         "x": 54.259,
         "y": 64.438,
         "w": 6.414,
-        "h": 7.599
+        "h": 7.599,
+        "mnemonic": "re-（重新）+vive（=live）→重新活过来→(使）苏醒；使复苏",
+        "mnemonicType": "构词"
       },
       {
         "word": "involve",
-        "meaning": "vt. 包括、使陷于、潜心于、包围",
+        "meaning": ".涉及；包含；需要；参与",
         "x": 20.61,
         "y": 68.693,
         "w": 7.466,
-        "h": 8.511
+        "h": 8.511,
+        "mnemonic": "in-（=in）+volve（转）→转入→涉及；包含",
+        "mnemonicType": "构词"
       },
       {
         "word": "vivid",
-        "meaning": "a. 生动的、鲜明的、鲜艳的、活泼的、逼真的、清晰的",
+        "meaning": "adj.生动的，逼真的；鲜艳的",
         "x": 69.821,
         "y": 68.693,
         "w": 5.468,
-        "h": 7.599
+        "h": 7.599,
+        "mnemonic": "单词发音类似“娓娓的”→娓娓动听的→生动的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "involved",
@@ -8175,7 +9261,7 @@ window.GROUPS = [
       },
       {
         "word": "survivor",
-        "meaning": "n. 生还者、幸存者",
+        "meaning": "n.生还者，幸存者",
         "x": 83.386,
         "y": 73.252,
         "w": 7.992,
@@ -8183,29 +9269,35 @@ window.GROUPS = [
       },
       {
         "word": "revolve",
-        "meaning": "v. (使)旋转、反复考虑、循环出现",
+        "meaning": ".旋转；环绕",
         "x": 20.61,
         "y": 80.243,
         "w": 7.361,
-        "h": 7.599
+        "h": 7.599,
+        "mnemonic": "re-（再）+volve（转）→旋转；环绕",
+        "mnemonicType": "构词"
       },
       {
         "word": "survive",
-        "meaning": "vt. 比...活得长、生存、生还、幸免于；vi. 活下来、幸存",
+        "meaning": ".生存，幸存，生还",
         "x": 69.926,
         "y": 81.155,
         "w": 7.256,
-        "h": 7.295
+        "h": 7.295,
+        "mnemonic": "sur-（超过）+vive（=live）→超过（困境）生存下来→幸存",
+        "mnemonicType": "构词"
       },
       {
         "word": "survival",
-        "meaning": "n. 生存、残存、幸存者；a. 赖以生存的",
+        "meaning": "n.幸存；存活；残存物",
         "x": 83.386,
         "y": 83.283,
         "w": 7.992,
         "h": 8.207
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 2
   },
   {
     "id": 46,
@@ -8215,7 +9307,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "reformation",
-        "meaning": "n. 改革、改正、重新形成、重新组成",
+        "meaning": "n.改革，改进",
         "x": 1.869,
         "y": 13.084,
         "w": 10.903,
@@ -8231,23 +9323,27 @@ window.GROUPS = [
       },
       {
         "word": "formulate",
-        "meaning": "vt. 用公式表示、明确叙述、制订",
+        "meaning": "v.制定；规划；构想；确切表达",
         "x": 68.951,
         "y": 16.355,
         "w": 8.93,
-        "h": 11.215
+        "h": 11.215,
+        "mnemonic": "for（音似four）+mu（联想“母”）+ late（晚）→开家长会时，四个妈妈迟到了，她们确切表达”了理由。formulation/",
+        "mnemonicType": "联想"
       },
       {
         "word": "reform",
-        "meaning": "n. 改革、改正、改造；vt. 改革、改过、革新、重整；vi. 革新、改过",
+        "meaning": "n.改革，改良v.改革，改进；改造（行为）",
         "x": 20.561,
         "y": 21.963,
         "w": 7.269,
-        "h": 10.748
+        "h": 10.748,
+        "mnemonic": "re-（再）+form（形成）→再形成一种形态→改革，改进",
+        "mnemonicType": "构词"
       },
       {
         "word": "platform",
-        "meaning": "n. 站台、月台、讲台、论坛、平台",
+        "meaning": "n.站台；讲台；舞台；平台址",
         "x": 40.187,
         "y": 23.364,
         "w": 9.034,
@@ -8255,7 +9351,7 @@ window.GROUPS = [
       },
       {
         "word": "formula",
-        "meaning": "n. 客套语、公式、准则",
+        "meaning": "n.公式；配方",
         "x": 51.61,
         "y": 23.832,
         "w": 8.307,
@@ -8263,7 +9359,7 @@ window.GROUPS = [
       },
       {
         "word": "reformist",
-        "meaning": "n. 改良主义者、改革者",
+        "meaning": "n.改良者，改革者adj.主张改革的，改革派的；改良主义的",
         "x": 3.738,
         "y": 29.439,
         "w": 9.138,
@@ -8271,7 +9367,7 @@ window.GROUPS = [
       },
       {
         "word": "formality",
-        "meaning": "n. 礼节、拘谨、正式手续",
+        "meaning": "n.正式手续；例行公事",
         "x": 82.555,
         "y": 27.103,
         "w": 8.723,
@@ -8287,7 +9383,7 @@ window.GROUPS = [
       },
       {
         "word": "conformity",
-        "meaning": "n. 遵照、适合、一致、相似",
+        "meaning": "n.（对社会规则的）遵从，遵守",
         "x": 2.181,
         "y": 47.664,
         "w": 10.28,
@@ -8295,7 +9391,7 @@ window.GROUPS = [
       },
       {
         "word": "conform",
-        "meaning": "vt. 使一致、使遵守、使符合；vi. 一致、符合、适应",
+        "meaning": "v.遵守，遵从；相一致，相吻合各",
         "x": 19.626,
         "y": 50.467,
         "w": 8.204,
@@ -8303,15 +9399,17 @@ window.GROUPS = [
       },
       {
         "word": "inform",
-        "meaning": "vt. 通知、使了解、使充满；vi. 提供资料、告发",
+        "meaning": "通知，通告；了解，熟悉",
         "x": 43.302,
         "y": 50.467,
         "w": 7.269,
-        "h": 12.617
+        "h": 12.617,
+        "mnemonic": "information n.信息→inform v.",
+        "mnemonicType": "对照"
       },
       {
         "word": "information",
-        "meaning": "n. 消息、知识、通知、情报、信息、问讯处、起诉",
+        "meaning": "n.信息，消息，情报；资料",
         "x": 57.84,
         "y": 51.869,
         "w": 10.8,
@@ -8335,7 +9433,7 @@ window.GROUPS = [
       },
       {
         "word": "uniformity",
-        "meaning": "n. 无差异、同样、划一、一致",
+        "meaning": "n.一致；统一",
         "x": 1.869,
         "y": 70.561,
         "w": 9.761,
@@ -8343,7 +9441,7 @@ window.GROUPS = [
       },
       {
         "word": "uniform",
-        "meaning": "n. 制服；a. 统一的、一律的、始终如一的",
+        "meaning": "n.校服；制服",
         "x": 19.315,
         "y": 71.963,
         "w": 8.515,
@@ -8351,11 +9449,13 @@ window.GROUPS = [
       },
       {
         "word": "perform",
-        "meaning": "vt. 进行、履行、完成、执行、表演；vi. 行动、工作、执行、演出",
+        "meaning": "演出，表演；做；执行；工作，运转",
         "x": 44.548,
         "y": 72.897,
         "w": 8.827,
-        "h": 14.486
+        "h": 14.486,
+        "mnemonic": "每一个（per）人都来表演（perform）",
+        "mnemonicType": "对照"
       },
       {
         "word": "performance",
@@ -8381,7 +9481,9 @@ window.GROUPS = [
         "w": 14.123,
         "h": 29.439
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 2
   },
   {
     "id": 47,
@@ -8391,15 +9493,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "inspector",
-        "meaning": "n. 检查员、巡视员",
+        "meaning": "n.检查员，视察员，巡视员；（警察）巡官",
         "x": 2.954,
         "y": 10.105,
         "w": 8.966,
-        "h": 9.059
+        "h": 9.059,
+        "mnemonic": "inspect（仔细检查；视察）+-or（表示人的后缀）→检查员，视察员",
+        "mnemonicType": "构词"
       },
       {
         "word": "inspection",
-        "meaning": "n. 检验、检查、视察",
+        "meaning": "n.视察；检查",
         "x": 13.819,
         "y": 10.801,
         "w": 9.916,
@@ -8407,15 +9511,17 @@ window.GROUPS = [
       },
       {
         "word": "spectator",
-        "meaning": "n. 观众、目击者、旁观者",
+        "meaning": "n.观看者，观众",
         "x": 52.637,
         "y": 18.118,
         "w": 8.966,
-        "h": 7.317
+        "h": 7.317,
+        "mnemonic": "spect（看）+at（在）+-or（表示人的后缀）→在看比赛的人→观看者，观众",
+        "mnemonicType": "联想"
       },
       {
         "word": "expectation",
-        "meaning": "n. 期待、指望、展望",
+        "meaning": "n.预料；预期；期望",
         "x": 2.954,
         "y": 23.693,
         "w": 10.549,
@@ -8423,23 +9529,27 @@ window.GROUPS = [
       },
       {
         "word": "inspect",
-        "meaning": "vt. 检查、检阅、检验；vi. 检查",
+        "meaning": "v.仔细检查，检验；视察",
         "x": 32.806,
         "y": 21.603,
         "w": 7.278,
-        "h": 10.453
+        "h": 10.453,
+        "mnemonic": "in-（入）+spect(看）→看入内部→仔细检查；视察",
+        "mnemonicType": "构词"
       },
       {
         "word": "expectancy",
-        "meaning": "n. 期待、期望的事物、嘱望、希望、期望、预期",
+        "meaning": "n.预期；期待；期望",
         "x": 2.743,
         "y": 31.359,
         "w": 10.549,
-        "h": 9.756
+        "h": 9.756,
+        "mnemonic": "expect（预期；期待）+-ancy（名词后缀)→预期；期待缀）→预期；期待",
+        "mnemonicType": "构词"
       },
       {
         "word": "respectable",
-        "meaning": "a. 值得尊重的、人格高尚的、相当数量的；n. 品格高尚的人",
+        "meaning": "adj.体面的；值得尊的",
         "x": 72.679,
         "y": 28.223,
         "w": 10.443,
@@ -8447,7 +9557,7 @@ window.GROUPS = [
       },
       {
         "word": "expect",
-        "meaning": "vt. 预期、盼望、期待",
+        "meaning": "v.预期；期待；要求，期望；猜想",
         "x": 18.565,
         "y": 32.404,
         "w": 6.224,
@@ -8463,35 +9573,43 @@ window.GROUPS = [
       },
       {
         "word": "respect",
-        "meaning": "n. 尊敬、尊重、问候；vt. 尊敬、注意、遵守",
+        "meaning": "尊敬；方面v.尊敬；遵守",
         "x": 58.861,
         "y": 36.237,
         "w": 7.278,
-        "h": 9.408
+        "h": 9.408,
+        "mnemonic": "re-（再；反复）+spect（看）→反复看（对方）→尊敬",
+        "mnemonicType": "构词"
       },
       {
         "word": "longevity",
-        "meaning": "n. 长命、长寿、寿命",
+        "meaning": "n.长寿；持续时间",
         "x": 6.751,
         "y": 42.857,
         "w": 8.755,
-        "h": 9.408
+        "h": 9.408,
+        "mnemonic": "long（长的）+ev（=age）+-ity（名词后缀)→长寿",
+        "mnemonicType": "构词"
       },
       {
         "word": "prolong",
-        "meaning": "vt. 延长、拖延、拖长",
+        "meaning": "v.延长",
         "x": 20.148,
         "y": 45.296,
         "w": 8.228,
-        "h": 9.408
+        "h": 9.408,
+        "mnemonic": "pro-（往前）+long（长）→往前变长 →延长",
+        "mnemonicType": "构词"
       },
       {
         "word": "lengthy",
-        "meaning": "a. 冗长的、漫长的",
+        "meaning": "adj.长时间的；冗长的",
         "x": 29.008,
         "y": 45.993,
         "w": 7.595,
-        "h": 9.408
+        "h": 9.408,
+        "mnemonic": "length（长度）+-y（形容词后缀）→长时间的；见长的",
+        "mnemonicType": "构词"
       },
       {
         "word": "respective",
@@ -8511,31 +9629,37 @@ window.GROUPS = [
       },
       {
         "word": "spectacle",
-        "meaning": "n. 引人羡慕的东西、景象、眼镜、场面、公开展示",
+        "meaning": "壮观的场面（景象）",
         "x": 63.186,
         "y": 59.93,
         "w": 9.283,
-        "h": 9.408
+        "h": 9.408,
+        "mnemonic": "spec（t)（看）+tacle（音似“特酷”）一我们看到“壮观的场面”会觉得特别酷。",
+        "mnemonicType": "联想"
       },
       {
         "word": "aspect",
-        "meaning": "n. 外观、方面、面貌、方向",
+        "meaning": "n.方面；方位；外观，外表",
         "x": 30.274,
         "y": 63.763,
         "w": 6.54,
-        "h": 7.666
+        "h": 7.666,
+        "mnemonic": "a（一）+spect（看）→看一眼，只能了解事物的一个“方面”",
+        "mnemonicType": "联想"
       },
       {
         "word": "spectacular",
-        "meaning": "a. 公开展示的、惊人的、壮观的；n. 奇观、惊人之举、展览物",
+        "meaning": "adj.壮观的；令人惊叹的n.壮观的场面；精彩的演",
         "x": 79.008,
         "y": 60.627,
         "w": 10.654,
-        "h": 9.408
+        "h": 9.408,
+        "mnemonic": "spec（t）（看）+tacular（音似“太酷了”→看起来太酷了→壮观的；令人惊叹的",
+        "mnemonicType": "联想"
       },
       {
         "word": "suspicious",
-        "meaning": "a. 可疑的、多疑的、怀疑的",
+        "meaning": "adj.怀疑的；可疑的",
         "x": 6.435,
         "y": 69.686,
         "w": 10.021,
@@ -8543,7 +9667,7 @@ window.GROUPS = [
       },
       {
         "word": "prosper",
-        "meaning": "vi. 繁荣、兴隆、成功；vt. 使成功、使昌盛",
+        "meaning": "v.繁荣，兴旺，发达",
         "x": 78.903,
         "y": 75.261,
         "w": 7.068,
@@ -8551,15 +9675,17 @@ window.GROUPS = [
       },
       {
         "word": "susceptible",
-        "meaning": "a. 易受影响的、易感动的、容许...的",
+        "meaning": "adj.易受影响的；易得病的",
         "x": 4.536,
         "y": 82.23,
         "w": 10.443,
-        "h": 8.362
+        "h": 8.362,
+        "mnemonic": "sus-（在下）+cept（拿）+-ible（能的）→能被拿下的→易受影响的",
+        "mnemonicType": "构词"
       },
       {
         "word": "suspicion",
-        "meaning": "n. 怀疑、觉察、嫌疑",
+        "meaning": "n.怀疑，嫌疑为",
         "x": 22.996,
         "y": 82.23,
         "w": 8.861,
@@ -8567,11 +9693,13 @@ window.GROUPS = [
       },
       {
         "word": "suspect",
-        "meaning": "n. 被怀疑者、嫌疑犯；a. 令人怀疑的、不可信的、可疑的；v. 怀疑、猜想",
+        "meaning": "n.犯罪嫌疑人adj.可疑的；有违法嫌敬疑的；不可信的",
         "x": 37.553,
         "y": 81.533,
         "w": 7.7,
-        "h": 8.362
+        "h": 8.362,
+        "mnemonic": "sus-（在下）+spect（看）→在下面看→ ad暗暗打量→怀疑；犯罪嫌疑人",
+        "mnemonicType": "构词"
       },
       {
         "word": "prosperity",
@@ -8589,7 +9717,9 @@ window.GROUPS = [
         "w": 10.127,
         "h": 7.317
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 3
   },
   {
     "id": 48,
@@ -8607,23 +9737,27 @@ window.GROUPS = [
       },
       {
         "word": "substance",
-        "meaning": "n. 物质、实质、主旨、资产、本质、牢固",
+        "meaning": "n.物质；主旨；实质",
         "x": 71.474,
         "y": 10.4,
         "w": 9.263,
-        "h": 10.4
+        "h": 10.4,
+        "mnemonic": "sub-（在下）+stance（观点）→站在（观点等的）下面→物质；主旨",
+        "mnemonicType": "构词"
       },
       {
         "word": "spectrum",
-        "meaning": "n. 光谱、范围、系列",
+        "meaning": "n.（观点、人、情况等的）范围，幅度；光谱，频谱",
         "x": 15.263,
         "y": 16.8,
         "w": 9.263,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "spec（t）（看）+trum（音似“戳目”）- 这部分“光谱”的光会看得戳目（刺眼）。",
+        "mnemonicType": "联想"
       },
       {
         "word": "substantial",
-        "meaning": "n. 重要材料(或事物)、有实际价值的东西；a. 实质上的、物质的、有内容的、结实的",
+        "meaning": "adj.大量的；重大的",
         "x": 81.263,
         "y": 14.4,
         "w": 12.947,
@@ -8631,27 +9765,33 @@ window.GROUPS = [
       },
       {
         "word": "perspective",
-        "meaning": "n. 远景、透视感、(观察问题的)视角、透视法、看法、透视图；a. 透视的、透视法的",
+        "meaning": "n.角度，观点，看法；透视法；景观",
         "x": 39.474,
         "y": 22.4,
         "w": 10.737,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "per（透过）+spect（看）+-ive（名词后缀）→看透了→观点，看法",
+        "mnemonicType": "构词"
       },
       {
         "word": "stereotype",
-        "meaning": "n. 铅版、陈规、老套；vt. 使用铅版、把...印制成盲文、套用老套、使一成不变",
+        "meaning": "n.刻板印象，老一套v.对....形成模式化（或类型化）的看法",
         "x": 71.684,
         "y": 24.0,
         "w": 9.895,
-        "h": 11.2
+        "h": 11.2,
+        "mnemonic": "ste（音似“死呆”）+reo（音似real）+ type(类型)→如果认为他真的是死呆类型的人，那就是“刻板印象”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "prototype",
-        "meaning": "n. 原型",
+        "meaning": "n.原型，雏形",
         "x": 82.421,
         "y": 29.6,
         "w": 12.421,
-        "h": 9.2
+        "h": 9.2,
+        "mnemonic": "proto-（最初的，原始的）+type（类型)→原型，雏形",
+        "mnemonicType": "构词"
       },
       {
         "word": "conspicuous",
@@ -8663,11 +9803,13 @@ window.GROUPS = [
       },
       {
         "word": "standpoint",
-        "meaning": "n. 立场、观点",
+        "meaning": "n.立场，观点",
         "x": 58.737,
         "y": 33.6,
         "w": 9.474,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "stand（站）+point（点）→立场，观点",
+        "mnemonicType": "构词"
       },
       {
         "word": "speculation",
@@ -8687,31 +9829,37 @@ window.GROUPS = [
       },
       {
         "word": "prospective",
-        "meaning": "a. 预期的、将来的",
+        "meaning": "adj.有望的；预期的；潜在的",
         "x": 4.316,
         "y": 56.8,
         "w": 10.526,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "prospect（展望）+-ive（形容词后缀）有望的；潜在的3 I had a phone call from a prospective client oday.我今天接到一个潜在客户打来的电话。",
+        "mnemonicType": "构词"
       },
       {
         "word": "prospect",
-        "meaning": "n. 景色、展望；vt. 勘探、勘察；vi. 勘探、有前途",
+        "meaning": "n.前景，展望；希望；可能性",
         "x": 20.316,
         "y": 58.4,
         "w": 8.316,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "pro-（往前）+spect（看）→前景，展望I'mveryexcitedattheprospectofjoiningthe eam.我对加入这个团队的前景感到非常兴奋。",
+        "mnemonicType": "构词"
       },
       {
         "word": "speculate",
-        "meaning": "vi. 深思、推测、投机",
+        "meaning": "v.猜测，推测；投机",
         "x": 44.211,
         "y": 56.4,
         "w": 9.368,
-        "h": 10.4
+        "h": 10.4,
+        "mnemonic": "spec（联想spect，看）+u（联想you）+ late（迟）→他看完你的信迟迟未动，开始“推测”后面的事。speculation/",
+        "mnemonicType": "联想"
       },
       {
         "word": "articulation",
-        "meaning": "n. 关节、接合、连贯、发音、表达",
+        "meaning": "n.表达；说话；发音；青晰",
         "x": 78.737,
         "y": 61.6,
         "w": 10.947,
@@ -8719,15 +9867,17 @@ window.GROUPS = [
       },
       {
         "word": "articulate",
-        "meaning": "a. 发音清晰的、口才好的；vt. 明白地说、以关节连接、使成为系统的整体",
+        "meaning": "v.清楚地表达；口齿清楚地讲",
         "x": 65.684,
         "y": 66.0,
         "w": 8.842,
-        "h": 8.4
+        "h": 8.4,
+        "mnemonic": "art（艺术）+i（我）+culate→我能用艺术性的语言把事物表达出来，他说我是“能说会道的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scornful",
-        "meaning": "a. 轻蔑的",
+        "meaning": "adj.轻蔑的，鄙视的",
         "x": 3.053,
         "y": 75.2,
         "w": 7.684,
@@ -8735,37 +9885,45 @@ window.GROUPS = [
       },
       {
         "word": "scorn",
-        "meaning": "n. 轻蔑、藐视、嘲笑、被嘲弄的人；vt. 轻蔑、不屑做",
+        "meaning": "n.&v.轻视，鄙视，蔑视",
         "x": 15.158,
         "y": 78.8,
         "w": 5.474,
-        "h": 8.4
+        "h": 8.4,
+        "mnemonic": "吃着人家的玉米（corn）还鄙视（scorn）人家，这是不对的。a",
+        "mnemonicType": "对照"
       },
       {
         "word": "despise",
-        "meaning": "vt. 轻视",
+        "meaning": "v.鄙视，蔑视",
         "x": 28.526,
         "y": 79.2,
         "w": 7.474,
-        "h": 11.2
+        "h": 11.2,
+        "mnemonic": "de-（向下）+spise（=spect，看）→向下看→鄙视，蔑视",
+        "mnemonicType": "构词"
       },
       {
         "word": "retrospect",
-        "meaning": "n. 回顾、追忆、回溯；v. 回顾、追忆",
+        "meaning": ".回顾，回想，追溯往事",
         "x": 43.895,
         "y": 81.6,
         "w": 9.895,
-        "h": 8.4
+        "h": 8.4,
+        "mnemonic": "retro-（向后）+spect（看）→回顾",
+        "mnemonicType": "构词"
       },
       {
         "word": "retrospective",
-        "meaning": "a. 回顾的、怀旧的、在后面的；n. 回顾展",
+        "meaning": "adj.回顾的；有追朔效力的",
         "x": 60.421,
         "y": 80.8,
         "w": 12.0,
         "h": 10.4
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 3
   },
   {
     "id": 49,
@@ -8775,7 +9933,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "portrait",
-        "meaning": "n. 肖像、人像、半身像、描写、竖排格式",
+        "meaning": "n.（人的）肖像，画像；（对物的)描绘",
         "x": 14.911,
         "y": 10.244,
         "w": 7.299,
@@ -8783,7 +9941,7 @@ window.GROUPS = [
       },
       {
         "word": "description",
-        "meaning": "n. 描述、说明、种类",
+        "meaning": "n.描写（文字）；形容；说明；类型",
         "x": 56.83,
         "y": 9.268,
         "w": 9.906,
@@ -8791,7 +9949,7 @@ window.GROUPS = [
       },
       {
         "word": "descriptive",
-        "meaning": "a. 描述的、叙述的",
+        "meaning": "adj.描写的；叙述的；说明的",
         "x": 69.656,
         "y": 8.78,
         "w": 9.802,
@@ -8799,7 +9957,7 @@ window.GROUPS = [
       },
       {
         "word": "portrayal",
-        "meaning": "n. 描绘、描写、画像、肖像",
+        "meaning": "n.描绘；描写",
         "x": 13.452,
         "y": 28.293,
         "w": 8.759,
@@ -8807,11 +9965,13 @@ window.GROUPS = [
       },
       {
         "word": "describe",
-        "meaning": "vt. 描述、描绘、画",
+        "meaning": "v.描述，形容，描写",
         "x": 41.293,
         "y": 32.195,
         "w": 8.342,
-        "h": 12.683
+        "h": 12.683,
+        "mnemonic": "de-（往下）+scribe（写）→写下来→描述",
+        "mnemonicType": "构词"
       },
       {
         "word": "depict",
@@ -8823,31 +9983,37 @@ window.GROUPS = [
       },
       {
         "word": "portray",
-        "meaning": "vt. 描绘、描写、描绘...的肖像",
+        "meaning": "v.描写，描绘；画（人物、景象等）；扮演（角色）",
         "x": 30.448,
         "y": 32.683,
         "w": 7.612,
-        "h": 12.683
+        "h": 12.683,
+        "mnemonic": "por（音似“破”）+tray（音似tree）一他能把一棵残破的树“描绘”得活灵活现。",
+        "mnemonicType": "联想"
       },
       {
         "word": "carve",
-        "meaning": "v. 雕刻、切开",
+        "meaning": "v.雕，刻",
         "x": 4.693,
         "y": 44.878,
         "w": 4.588,
-        "h": 10.732
+        "h": 10.732,
+        "mnemonic": "他在山洞（cave）的壁上雕刻（carve了一朵花。",
+        "mnemonicType": "对照"
       },
       {
         "word": "sculpture",
-        "meaning": "n. 雕刻、雕塑；vt. 雕刻、雕塑；vi. 当雕刻师",
+        "meaning": "n.雕像；雕塑品",
         "x": 15.224,
         "y": 46.341,
         "w": 8.759,
-        "h": 13.659
+        "h": 13.659,
+        "mnemonic": "sculp（音似“思刻”）+-ture（名词后缀）→他思考片刻后雕刻出来一个“雕像”",
+        "mnemonicType": "联想"
       },
       {
         "word": "prescription",
-        "meaning": "n. 处方、命令、指定",
+        "meaning": "n.处方，药方；（医生开的)处方药",
         "x": 80.501,
         "y": 40.0,
         "w": 11.157,
@@ -8855,23 +10021,27 @@ window.GROUPS = [
       },
       {
         "word": "ascribe",
-        "meaning": "vt. 归因于、归咎于",
+        "meaning": "v.把......归因于",
         "x": 57.247,
         "y": 47.805,
         "w": 6.778,
-        "h": 12.195
+        "h": 12.195,
+        "mnemonic": "a-（=to）+scribe（写，记）→把记在某人头上→把···归因于学",
+        "mnemonicType": "构词"
       },
       {
         "word": "prescribe",
-        "meaning": "v. 规定、指定、嘱咐、开处方",
+        "meaning": "v.给·...开药（开处方）；规定",
         "x": 66.945,
         "y": 46.341,
         "w": 8.863,
-        "h": 14.146
+        "h": 14.146,
+        "mnemonic": "pre-（在前）+scribe（写）→拿药前，（请医生）提前写好处方→给·…·开药（开of处方)",
+        "mnemonicType": "构词"
       },
       {
         "word": "carving",
-        "meaning": "n. 雕刻品、雕刻、雕刻术",
+        "meaning": "n.雕刻品；雕刻图案；雕像",
         "x": 11.366,
         "y": 64.878,
         "w": 7.612,
@@ -8879,7 +10049,7 @@ window.GROUPS = [
       },
       {
         "word": "subscriber",
-        "meaning": "n. 签署者、捐献者、订户",
+        "meaning": "n.订阅人；消费者；用户",
         "x": 70.282,
         "y": 63.415,
         "w": 10.532,
@@ -8895,13 +10065,15 @@ window.GROUPS = [
       },
       {
         "word": "subscribe",
-        "meaning": "vt. 捐献、签署；vi. 赞成、同意、捐款、预订、认购",
+        "meaning": "v.订购;订阅;申请;报名;认购(股份)",
         "x": 57.247,
         "y": 68.78,
         "w": 9.176,
         "h": 14.634
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 3
   },
   {
     "id": 50,
@@ -8927,7 +10099,7 @@ window.GROUPS = [
       },
       {
         "word": "manual",
-        "meaning": "n. 手册、指南；a. 手的、手动的、手工的、体力的",
+        "meaning": "adj.手工的；手动的；体力的n.说明书，使用手册",
         "x": 37.539,
         "y": 13.77,
         "w": 7.195,
@@ -8935,7 +10107,7 @@ window.GROUPS = [
       },
       {
         "word": "scripture",
-        "meaning": "n. 圣经、圣经的一节、圣经的一句、铭文",
+        "meaning": "n.（某宗教的）经文，经籍；《圣经》",
         "x": 17.727,
         "y": 18.033,
         "w": 8.968,
@@ -8959,11 +10131,13 @@ window.GROUPS = [
       },
       {
         "word": "manufacture",
-        "meaning": "n. 产品、制造；vt. 制造、假造；vi. 制造",
+        "meaning": "用机器）大量生产，成批制造n.大量制造；批生产",
         "x": 37.435,
         "y": 25.902,
         "w": 11.783,
-        "h": 8.197
+        "h": 8.197,
+        "mnemonic": "manu（手）+fact（做）+-ure（后缀）→手工制作→大量生产；成批制造",
+        "mnemonicType": "构词"
       },
       {
         "word": "emancipation",
@@ -8975,31 +10149,37 @@ window.GROUPS = [
       },
       {
         "word": "manoeuvre",
-        "meaning": "n. 调遣、演习、策略；vi. 调动、演习、用策略；vt. 调动、操纵",
+        "meaning": "n.机动动作；策略，手段v.操纵，控制",
         "x": 68.405,
         "y": 29.18,
         "w": 10.323,
-        "h": 7.541
+        "h": 7.541,
+        "mnemonic": "ma（联想“妈”）+no（不）+euvre（：work)→妈妈从不“操纵”我的工作，只是给我提建议。",
+        "mnemonicType": "联想"
       },
       {
         "word": "facility",
-        "meaning": "n. 容易、灵巧、设备",
+        "meaning": "n.设备，设施；天赋，才能",
         "x": 55.579,
         "y": 32.787,
         "w": 6.986,
-        "h": 8.197
+        "h": 8.197,
+        "mnemonic": "facil(e)（容易的）+-ity（名词后缀）- 做事容易的能力→天赋，才能",
+        "mnemonicType": "构词"
       },
       {
         "word": "manuscript",
-        "meaning": "n. 手稿、原稿、底稿；a. 手写的",
+        "meaning": "n.手稿，原稿；手抄本",
         "x": 19.395,
         "y": 41.311,
         "w": 11.053,
-        "h": 7.541
+        "h": 7.541,
+        "mnemonic": "manu（=hand）+script（讲稿）→手写的讲稿→手稿，原稿",
+        "mnemonicType": "构词"
       },
       {
         "word": "facilitate",
-        "meaning": "vt. 使容易、促进、帮助",
+        "meaning": "v.促进，促使；使便利",
         "x": 67.987,
         "y": 40.0,
         "w": 8.551,
@@ -9007,7 +10187,7 @@ window.GROUPS = [
       },
       {
         "word": "facilitation",
-        "meaning": "[医] 容易化、助长、接通[作用]",
+        "meaning": "n.促进",
         "x": 78.415,
         "y": 40.328,
         "w": 10.219,
@@ -9015,7 +10195,7 @@ window.GROUPS = [
       },
       {
         "word": "affectionate",
-        "meaning": "a. 深情的、充满情爱的",
+        "meaning": "adj.表示关爱的",
         "x": 47.341,
         "y": 46.23,
         "w": 13.452,
@@ -9023,15 +10203,17 @@ window.GROUPS = [
       },
       {
         "word": "infect",
-        "meaning": "vt. 传染、感染",
+        "meaning": "v.传染；影响",
         "x": 52.555,
         "y": 57.705,
         "w": 5.735,
-        "h": 7.869
+        "h": 7.869,
+        "mnemonic": "in-（入）+fect（做→起作用）→进入（肌体）起作用一传染",
+        "mnemonicType": "构词"
       },
       {
         "word": "infection",
-        "meaning": "n. 传染、影响、传染病",
+        "meaning": "n.传染；（身体某部位的）感染",
         "x": 63.399,
         "y": 55.738,
         "w": 8.446,
@@ -9039,7 +10221,7 @@ window.GROUPS = [
       },
       {
         "word": "infectious",
-        "meaning": "a. 有传染性的、易传染的",
+        "meaning": "adj.传染性的；感染的直",
         "x": 73.201,
         "y": 55.41,
         "w": 9.489,
@@ -9047,15 +10229,17 @@ window.GROUPS = [
       },
       {
         "word": "affection",
-        "meaning": "n. 影响、病、喜爱、情感、倾向",
+        "meaning": "n.感情；喜爱；爱情",
         "x": 36.705,
         "y": 61.967,
         "w": 8.759,
-        "h": 8.525
+        "h": 8.525,
+        "mnemonic": "af-（=to）+fect（做）+-ion（名词后缀）→做某事可能会对其产生“感情”。",
+        "mnemonicType": "构词"
       },
       {
         "word": "defective",
-        "meaning": "a. 有缺陷的、欠缺的；n. 有缺陷的人、不完全变化词",
+        "meaning": "adj.有缺点的；有缺陷的；有毛病的",
         "x": 63.399,
         "y": 67.213,
         "w": 9.072,
@@ -9063,11 +10247,13 @@ window.GROUPS = [
       },
       {
         "word": "transcript",
-        "meaning": "n. 抄本、副本、成绩单",
+        "meaning": "n.抄本；誉本",
         "x": 20.021,
         "y": 73.77,
         "w": 9.802,
-        "h": 7.869
+        "h": 7.869,
+        "mnemonic": "trans-（转移）+（s）cript（写）→把讲稿通过抄写转移→抄本；誉本TheWhiteHousepostedatranscriptofthespeech例onitswebsite.白宫在其网站上发布了讲话稿。",
+        "mnemonicType": "构词"
       },
       {
         "word": "defect",
@@ -9087,7 +10273,7 @@ window.GROUPS = [
       },
       {
         "word": "effective",
-        "meaning": "a. 有效的、有力的、实际的；n. 有生力量",
+        "meaning": "adj.有效的；产生预期效果的",
         "x": 62.669,
         "y": 84.918,
         "w": 7.925,
@@ -9095,21 +10281,25 @@ window.GROUPS = [
       },
       {
         "word": "void",
-        "meaning": "n. 空虚、空间、空白、空隙、空虚感；a. 空的、无效的、无人的、没有的、无用的",
+        "meaning": "adj.无效的；缺乏.....·的n.空虚感；空白无效",
         "x": 76.746,
         "y": 83.279,
         "w": 3.754,
-        "h": 7.213
+        "h": 7.213,
+        "mnemonic": "vo（音似“我”）+id（联想“身份”）→我的身份是“无效的”，这让我有一种“空虚感”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "script",
-        "meaning": "n. 手迹、手稿、正本、手写体；vt. 改编为演出本",
+        "meaning": "n.剧本，讲稿：笔迹，手迹v.写剧本",
         "x": 6.048,
         "y": 52.459,
         "w": 11.783,
         "h": 21.967
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 3
   },
   {
     "id": 51,
@@ -9119,7 +10309,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "fake",
-        "meaning": "n. 假货、欺骗、诡计；a. 假的；vt. 假造、仿造；vi. 伪装",
+        "meaning": "n.假货；骗子adj.假的v.伪造",
         "x": 21.933,
         "y": 12.863,
         "w": 4.886,
@@ -9127,7 +10317,7 @@ window.GROUPS = [
       },
       {
         "word": "deceit",
-        "meaning": "n. 欺骗、谎言",
+        "meaning": "n.欺骗，欺诈b",
         "x": 44.699,
         "y": 12.448,
         "w": 6.029,
@@ -9135,7 +10325,7 @@ window.GROUPS = [
       },
       {
         "word": "deception",
-        "meaning": "n. 欺骗、诡计",
+        "meaning": "n.欺骗（行为）",
         "x": 54.678,
         "y": 12.033,
         "w": 9.044,
@@ -9143,7 +10333,7 @@ window.GROUPS = [
       },
       {
         "word": "deceptive",
-        "meaning": "a. 迷惑的、虚伪的、欺诈的",
+        "meaning": "adj.欺骗性的；误导的",
         "x": 67.568,
         "y": 12.448,
         "w": 8.836,
@@ -9151,11 +10341,13 @@ window.GROUPS = [
       },
       {
         "word": "deceive",
-        "meaning": "v. 欺骗、行骗",
+        "meaning": "v.欺骗；误导",
         "x": 30.249,
         "y": 26.556,
         "w": 7.277,
-        "h": 9.959
+        "h": 9.959,
+        "mnemonic": "单词发音类似“弟媳妇”→这部电影里，主角的弟媳妇是个骗子，“欺骗”了弟弟。n",
+        "mnemonicType": "谐音"
       },
       {
         "word": "perception",
@@ -9175,31 +10367,37 @@ window.GROUPS = [
       },
       {
         "word": "perceive",
-        "meaning": "vt. 感觉、认知、理解、意识到",
+        "meaning": "v.看待；察觉，发觉",
         "x": 48.025,
         "y": 33.61,
         "w": 8.108,
-        "h": 9.129
+        "h": 9.129,
+        "mnemonic": "单词发音类似“破媳妇”→他想破坏媳妇的计划，被媳妇“察觉”到了。perceivedachangeinhisbehaviour.我注意到他的举止有些改变。perception/",
+        "mnemonicType": "谐音"
       },
       {
         "word": "conception",
-        "meaning": "n. 观念、概念",
+        "meaning": "构思，设想；概念",
         "x": 60.083,
         "y": 43.154,
         "w": 10.499,
-        "h": 10.788
+        "h": 10.788,
+        "mnemonic": "conceive v.设想-conception n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "conceive",
-        "meaning": "vt. 构思、认为；vi. 怀孕",
+        "meaning": "v.设想，构思；怀孕",
         "x": 48.233,
         "y": 48.963,
         "w": 8.316,
-        "h": 9.129
+        "h": 9.129,
+        "mnemonic": "con-（一起）+ceive（音似“媳妇”）→ con-（一起）+ceive（音似“媳妇”）一他和媳妇一起“设想”着“怀孕”生子的美好生活。",
+        "mnemonicType": "联想"
       },
       {
         "word": "detection",
-        "meaning": "n. 发现、察觉、探测",
+        "meaning": "n.探测；察觉；发现",
         "x": 44.595,
         "y": 63.485,
         "w": 8.628,
@@ -9215,21 +10413,27 @@ window.GROUPS = [
       },
       {
         "word": "detect",
-        "meaning": "vt. 发现、察觉、探测",
+        "meaning": "发现；查明；侦察出",
         "x": 32.952,
         "y": 70.539,
         "w": 6.341,
-        "h": 9.959
+        "h": 9.959,
+        "mnemonic": "de-（往下）+tect（音似“探个它”）→ 向地下钻孔勘探是为了“查明”地层构造。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scout",
-        "meaning": "n. 守候、侦察、搜索、侦察员、侦察机；vi. 守候、侦察、巡视、嘲笑；vt. 侦察、跟踪、发现、监视、嘲弄",
+        "meaning": "侦察员；侦察机（舰）v.搜索，侦察",
         "x": 45.842,
         "y": 80.083,
         "w": 5.094,
-        "h": 7.054
+        "h": 7.054,
+        "mnemonic": "sc（联想“死看”）+out（出去）→侦察",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 52,
@@ -9239,15 +10443,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "appealing",
-        "meaning": "a. 有感染力的、动人的、恳求的",
+        "meaning": "adj.有吸引力的；令人感趣的；恳求的",
         "x": 14.974,
         "y": 12.23,
         "w": 8.691,
-        "h": 7.554
+        "h": 7.554,
+        "mnemonic": "a（一）+（p)pal（音似“炮”)→春节放鞭炮，婴儿就会被吓着→使惊骇",
+        "mnemonicType": "联想"
       },
       {
         "word": "criminal",
-        "meaning": "n. 罪犯、犯人、刑事；a. 犯了罪的、刑事的、有罪的",
+        "meaning": "n.罪犯，犯罪者adj.犯罪的，犯法的",
         "x": 65.026,
         "y": 9.353,
         "w": 8.168,
@@ -9255,15 +10461,17 @@ window.GROUPS = [
       },
       {
         "word": "appeal",
-        "meaning": "n. 恳求、诉请、上诉、吸引力；vi. 呼吁、诉请、要求、上诉、有吸引力；vt. 将...上诉",
+        "meaning": "n.呼吁，恳求；上诉v.有吸引力；呼吁；上诉",
         "x": 32.356,
         "y": 17.266,
         "w": 7.016,
-        "h": 10.432
+        "h": 10.432,
+        "mnemonic": "ap-（=to）+peal（音同peel，剥皮）一古代有些贪官污吏被抓起来后，百姓会“恳求官府将之剥皮。",
+        "mnemonicType": "联想"
       },
       {
         "word": "appalling",
-        "meaning": "a. 骇人的、令人震惊的",
+        "meaning": "adj.令人震惊的；极为劣的",
         "x": 3.665,
         "y": 23.022,
         "w": 8.901,
@@ -9271,7 +10479,7 @@ window.GROUPS = [
       },
       {
         "word": "guilty",
-        "meaning": "a. 犯罪的、有过失的、自觉有错的、心虚的",
+        "meaning": "adj.内疚的；有罪责的",
         "x": 75.079,
         "y": 20.504,
         "w": 5.969,
@@ -9287,15 +10495,17 @@ window.GROUPS = [
       },
       {
         "word": "crime",
-        "meaning": "n. 犯罪、罪行、罪恶",
+        "meaning": "n.犯罪，犯罪行为",
         "x": 51.832,
         "y": 26.619,
         "w": 6.178,
-        "h": 8.633
+        "h": 8.633,
+        "mnemonic": "cri（音同cry）+me（我）→那个罪犯被审判的时候向我痛哭流涕，悔恨他的“犯罪行为”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "guilt",
-        "meaning": "n. 罪行、内疚",
+        "meaning": "n.内疚；犯罪，罪行",
         "x": 65.236,
         "y": 24.46,
         "w": 5.34,
@@ -9303,7 +10513,7 @@ window.GROUPS = [
       },
       {
         "word": "discrimination",
-        "meaning": "n. 差别、岐视、辨别力",
+        "meaning": "n.区别对待；歧；辨别力",
         "x": 82.723,
         "y": 29.856,
         "w": 13.194,
@@ -9311,11 +10521,13 @@ window.GROUPS = [
       },
       {
         "word": "accusation",
-        "meaning": "n. 控告、指控、指责",
+        "meaning": "n.控告，起诉；告发",
         "x": 11.937,
         "y": 39.209,
         "w": 10.157,
-        "h": 9.353
+        "h": 9.353,
+        "mnemonic": "b（音似“不\"）+la（联想“拉”）+me（我）→一旦弟弟在马路上乱跑，不想拉着我，我就会“责备”他。ho吁",
+        "mnemonicType": "联想"
       },
       {
         "word": "discriminate",
@@ -9335,11 +10547,13 @@ window.GROUPS = [
       },
       {
         "word": "accuse",
-        "meaning": "vt. 指责、控告、归咎于；vi. 指责、控告",
+        "meaning": ".控告，控诉；遣责",
         "x": 30.052,
         "y": 47.482,
         "w": 6.492,
-        "h": 6.475
+        "h": 6.475,
+        "mnemonic": "ac-（一再地）+cuse（联想、curse，诅咒）→一再地诅咒他人这种行为应受“遣责”",
+        "mnemonicType": "联想"
       },
       {
         "word": "blame",
@@ -9351,7 +10565,7 @@ window.GROUPS = [
       },
       {
         "word": "prisoner",
-        "meaning": "n. 囚犯、犯人、战俘",
+        "meaning": "n.囚犯，犯人；羁押候审者",
         "x": 69.738,
         "y": 59.353,
         "w": 8.063,
@@ -9375,7 +10589,7 @@ window.GROUPS = [
       },
       {
         "word": "prison",
-        "meaning": "n. 监狱、监禁、拘留所；vt. 监禁",
+        "meaning": "监狱，牢笼；监禁",
         "x": 56.335,
         "y": 69.784,
         "w": 6.702,
@@ -9383,15 +10597,17 @@ window.GROUPS = [
       },
       {
         "word": "verdict",
-        "meaning": "n. 裁决、判决、判断性意见、定论、结论",
+        "meaning": "n.（法庭作出的）裁定，裁决；决定；意见",
         "x": 29.319,
         "y": 75.899,
         "w": 7.225,
-        "h": 8.633
+        "h": 8.633,
+        "mnemonic": "单词发音类似“我抵抗它”→我对“裁决”不服，想提起诉讼进行抵抗。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "imprisonment",
-        "meaning": "n. 监禁、下狱、坐牢",
+        "meaning": "n.监禁",
         "x": 83.455,
         "y": 74.46,
         "w": 12.565,
@@ -9415,13 +10631,15 @@ window.GROUPS = [
       },
       {
         "word": "indict",
-        "meaning": "vt. 起诉、控告、指控",
+        "meaning": "v.控告，起诉",
         "x": 17.801,
         "y": 82.734,
         "w": 5.759,
         "h": 8.633
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 53,
@@ -9431,11 +10649,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "blackmail",
-        "meaning": "n. 勒索；vt. 勒索",
+        "meaning": "n.&v.勒索，敲诈；胁迫",
         "x": 30.199,
         "y": 17.703,
         "w": 10.136,
-        "h": 12.44
+        "h": 12.44,
+        "mnemonic": "black（黑色的）+mail（邮件）→黑色的邮件不要打开，可能被“敲诈” 构词dis-（分开）+crimin（区别）+-ate（动词后缀）→区分，辨别",
+        "mnemonicType": "联想"
       },
       {
         "word": "robbery",
@@ -9447,7 +10667,7 @@ window.GROUPS = [
       },
       {
         "word": "hacker",
-        "meaning": "[计] 计算机窃贼、计算机新技术挑战者、黑客",
+        "meaning": "n.黑客",
         "x": 5.642,
         "y": 34.45,
         "w": 5.643,
@@ -9455,31 +10675,37 @@ window.GROUPS = [
       },
       {
         "word": "rob",
-        "meaning": "v. 抢夺、抢掠、剥夺",
+        "meaning": "v.抢劫，掠夺；盗取",
         "x": 62.487,
         "y": 31.579,
         "w": 3.971,
-        "h": 11.962
+        "h": 11.962,
+        "mnemonic": "单词发音类似“弱不”→弱不禁风的她遭到了“抢劫” 联想g（联想“哥”）+rab（联想rob)→抢劫ts. 哥哥的人被“抓住”了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "snap",
-        "meaning": "vt. 使突然中断、猛咬、争夺、拉断、使有啪啪声、厉声说、突然射击、用快照拍摄；vi. 咬、扑、抓、折断、劈啪地响、厉声说、砰然关上；n. 猛咬、猛扑、劈啪声、申斥、快照、活力、一般时期的寒冷天气、揿钮；a. 突然的、装搭扣的；adv. 猛地",
+        "meaning": "n.（尤指关上或断裂的声音）啪嗒声，咔声v.拍照；（使）断裂adj.仓促的",
         "x": 92.476,
         "y": 35.885,
         "w": 3.762,
-        "h": 10.526
+        "h": 10.526,
+        "mnemonic": "单词发音类似“四男扑”→四个小男孩突然扑过去抢木棍，把木棍弄断了→仓促p的；使断裂",
+        "mnemonicType": "谐音"
       },
       {
         "word": "hack",
-        "meaning": "n. 劈、砍、砍痕、出租车、干咳、晒架、鹤嘴锄；vt. 劈、砍、出租、用旧；vi. 劈、砍、干咳、驾驶出租车；a. 出租的",
+        "meaning": "n.砍，劈；入侵v.砍，劈；非法侵入（他人的计算系统）",
         "x": 15.883,
         "y": 44.976,
         "w": 5.225,
-        "h": 12.919
+        "h": 12.919,
+        "mnemonic": "单词发音类似“黑客”→电脑黑客就是“非法侵入”他人计算机系统的人。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "hijack",
-        "meaning": "vt. 抢劫、劫持、敲诈",
+        "meaning": "v.劫持；操纵",
         "x": 28.004,
         "y": 45.933,
         "w": 6.27,
@@ -9487,7 +10713,7 @@ window.GROUPS = [
       },
       {
         "word": "kidnap",
-        "meaning": "vt. 绑架、诱拐、拐骗",
+        "meaning": "n.劫持；绑架",
         "x": 40.543,
         "y": 42.584,
         "w": 7.524,
@@ -9511,15 +10737,17 @@ window.GROUPS = [
       },
       {
         "word": "database",
-        "meaning": "n. 数据库",
+        "meaning": "n.（储存在计算机中的）数据库",
         "x": 1.358,
         "y": 48.804,
         "w": 8.464,
-        "h": 10.526
+        "h": 10.526,
+        "mnemonic": "data（数据）+base（基础）→数据库",
+        "mnemonicType": "构词"
       },
       {
         "word": "smuggling",
-        "meaning": "n. 走私",
+        "meaning": "n.走私（罪）",
         "x": 13.584,
         "y": 66.507,
         "w": 9.613,
@@ -9527,7 +10755,7 @@ window.GROUPS = [
       },
       {
         "word": "smuggler",
-        "meaning": "n. 走私者、走私船",
+        "meaning": "n.走私者",
         "x": 25.078,
         "y": 65.55,
         "w": 9.091,
@@ -9535,19 +10763,23 @@ window.GROUPS = [
       },
       {
         "word": "smuggle",
-        "meaning": "vt. 偷运、走私、私运；vi. 走私",
+        "meaning": "v.走私，偷运",
         "x": 39.185,
         "y": 68.421,
         "w": 8.464,
-        "h": 12.44
+        "h": 12.44,
+        "mnemonic": "单词发音类似“私马哥”→“走私”马匹的哥哥被逮捕了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "penalty",
-        "meaning": "n. 处罚、刑罚、罚款、罚球、报应、不利结果、妨碍",
+        "meaning": "n.惩罚，处罚；害处e",
         "x": 61.755,
         "y": 66.986,
         "w": 7.628,
-        "h": 14.354
+        "h": 14.354,
+        "mnemonic": "pena（音似“拍那”）+1+ty（音似 “提”）→这架飞机上是不允许拍这拍那的，经提醒后不改的乘客会受到“处罚”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "penalise",
@@ -9557,7 +10789,9 @@ window.GROUPS = [
         "w": 8.255,
         "h": 14.354
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 54,
@@ -9575,11 +10809,13 @@ window.GROUPS = [
       },
       {
         "word": "sue",
-        "meaning": "vt. 控告、起诉、请求；vi. 提出诉讼、提出请求",
+        "meaning": "v.控告；提起诉讼",
         "x": 33.021,
         "y": 22.093,
         "w": 3.542,
-        "h": 7.364
+        "h": 7.364,
+        "mnemonic": "单词发音类似“诉”→提起诉讼",
+        "mnemonicType": "谐音"
       },
       {
         "word": "evidence",
@@ -9591,7 +10827,7 @@ window.GROUPS = [
       },
       {
         "word": "evident",
-        "meaning": "a. 显然的、明显的",
+        "meaning": "adj.明显的，显然的",
         "x": 75.0,
         "y": 20.155,
         "w": 7.292,
@@ -9599,7 +10835,7 @@ window.GROUPS = [
       },
       {
         "word": "lawsuit",
-        "meaning": "n. 诉讼",
+        "meaning": "n.诉讼，起诉",
         "x": 16.979,
         "y": 27.907,
         "w": 7.083,
@@ -9607,15 +10843,17 @@ window.GROUPS = [
       },
       {
         "word": "proof",
-        "meaning": "n. 证据、证明、试验、检验、考验；a. 不能透入的、证明用的、防...的、耐...的；vt. 检验、试验、校对、使不被穿透",
+        "meaning": "n.证据；证明adj.能抵御的，能防范的v.把（某材料）作防水（油）处理",
         "x": 17.5,
         "y": 41.085,
         "w": 6.146,
-        "h": 12.016
+        "h": 12.016,
+        "mnemonic": "prove v.证明→proof n.&adj.&v",
+        "mnemonicType": "对照"
       },
       {
         "word": "approval",
-        "meaning": "n. 赞成、批准",
+        "meaning": "n.赞成；同意；批准",
         "x": 2.917,
         "y": 46.512,
         "w": 8.75,
@@ -9623,11 +10861,13 @@ window.GROUPS = [
       },
       {
         "word": "rebel",
-        "meaning": "n. 叛徒、反叛者；vi. 造反、反抗、抵抗、反感；a. 造反的、反抗的",
+        "meaning": "n.反叛者",
         "x": 61.562,
         "y": 44.574,
         "w": 5.625,
-        "h": 10.465
+        "h": 10.465,
+        "mnemonic": "re-（再次）+bel（联想bell)→警铃再次响了，警察抓到了反复闹事的“反叛者” 16",
+        "mnemonicType": "联想"
       },
       {
         "word": "rebellion",
@@ -9647,31 +10887,37 @@ window.GROUPS = [
       },
       {
         "word": "prove",
-        "meaning": "vt. 证明、查验、检验、勘探、显示；vi. 证明是",
+        "meaning": "v.证明，证实；显示",
         "x": 31.562,
         "y": 49.225,
         "w": 5.938,
-        "h": 8.14
+        "h": 8.14,
+        "mnemonic": "pro-（向前）+ve（音似“五”）→要向前推进这件事，需要先“证实”这五点。",
+        "mnemonicType": "联想"
       },
       {
         "word": "sanction",
-        "meaning": "n. 核准、制裁、处罚、约束力；vt. 制定制裁规则、认可、核准、同意",
+        "meaning": "批准，同意：制裁v.批准，同意",
         "x": 3.229,
         "y": 61.628,
         "w": 7.083,
-        "h": 8.14
+        "h": 8.14,
+        "mnemonic": "sanc（音似“赛课”）+-tion（名词后缀）→学校里开展课程比赛要经过校领导的 “批准”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "approve",
-        "meaning": "vt. 赞同、核准、为...提供证据；vi. 赞许",
+        "meaning": "赞成，同意；批准",
         "x": 15.938,
         "y": 58.915,
         "w": 7.604,
-        "h": 9.69
+        "h": 9.69,
+        "mnemonic": "ap-（=to）+prove（证明）→对... 出具证明→赞成，批准",
+        "mnemonicType": "构词"
       },
       {
         "word": "validity",
-        "meaning": "n. 有效性、正确性",
+        "meaning": "n.有效；合法性；（正式的）认可",
         "x": 74.167,
         "y": 62.791,
         "w": 7.083,
@@ -9679,7 +10925,7 @@ window.GROUPS = [
       },
       {
         "word": "validate",
-        "meaning": "vt. 使有效、使生效、确认、证实、验证",
+        "meaning": "v.证实；使生效；使合法化；使得到认同",
         "x": 83.75,
         "y": 61.628,
         "w": 7.604,
@@ -9687,23 +10933,27 @@ window.GROUPS = [
       },
       {
         "word": "witness",
-        "meaning": "n. 证人、目击者、证据、证词；vt. 目击、作证、证明、表明；vi. 作证人、作为证据",
+        "meaning": "n.证人，目击者；证据v.目击；为·..作证",
         "x": 3.333,
         "y": 72.093,
         "w": 7.396,
-        "h": 10.465
+        "h": 10.465,
+        "mnemonic": "证人（witness）需要有一定的智力（wit)水平。",
+        "mnemonicType": "对照"
       },
       {
         "word": "valid",
-        "meaning": "a. 有确实根据的、有法律效力的、正当的、正确的",
+        "meaning": "adj.有效的；合理的，正当的",
         "x": 62.188,
         "y": 70.93,
         "w": 5.521,
-        "h": 10.078
+        "h": 10.078,
+        "mnemonic": "单词发音类似“玩累的”→娃玩了一SS整天累了，休息一下是“合理的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "testify",
-        "meaning": "v. 证明、作证、声明、表明",
+        "meaning": ".(尤指出庭)作证，证明 .（尤指出庭）作证，证明",
         "x": 16.354,
         "y": 76.744,
         "w": 5.833,
@@ -9711,11 +10961,13 @@ window.GROUPS = [
       },
       {
         "word": "testimony",
-        "meaning": "n. 证言、证据、声明",
+        "meaning": ".证据；（尤指法庭上的）证词",
         "x": 28.229,
         "y": 75.969,
         "w": 9.688,
-        "h": 10.853
+        "h": 10.853,
+        "mnemonic": "test（检验）+i+mony（音似“摸你”）→我摸你的衣兜是为了检验他的“证词是否正确。",
+        "mnemonicType": "联想"
       },
       {
         "word": "invalid",
@@ -9725,7 +10977,9 @@ window.GROUPS = [
         "w": 6.458,
         "h": 8.527
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 55,
@@ -9743,15 +10997,17 @@ window.GROUPS = [
       },
       {
         "word": "execute",
-        "meaning": "vt. 执行、实行、完成、处死、制成",
+        "meaning": "（尤指依法）处决；执行",
         "x": 51.724,
         "y": 13.128,
         "w": 7.315,
-        "h": 5.028
+        "h": 5.028,
+        "mnemonic": "ex-（往外）+e+cute（可爱的）→这个看似可爱的人实际上是个罪犯，大家要求把他拉出去“处决”",
+        "mnemonicType": "联想"
       },
       {
         "word": "execution",
-        "meaning": "n. 实行、完成、执行、死刑",
+        "meaning": "n.处决；实施",
         "x": 64.054,
         "y": 13.128,
         "w": 9.091,
@@ -9759,31 +11015,37 @@ window.GROUPS = [
       },
       {
         "word": "executive",
-        "meaning": "n. 执行部门、执行委员会、执行者、经理主管人员；a. 执行的、善于执行的、善于经营的",
+        "meaning": "经理，主管；行政领导adj.行政的，管理的",
         "x": 75.758,
         "y": 13.408,
         "w": 8.777,
-        "h": 5.587
+        "h": 5.587,
+        "mnemonic": "execute v.（尤指依法）处决；执行→ executive n.&adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "illegal",
-        "meaning": "a. 违法的、不合规定的",
+        "meaning": "adj.不合法的；非法的n.非法移民；非法劳工",
         "x": 19.645,
         "y": 19.553,
         "w": 6.061,
-        "h": 7.263
+        "h": 7.263,
+        "mnemonic": "il-（否定前缀）+legal（合法的）→不合法的；非法的n",
+        "mnemonicType": "构词"
       },
       {
         "word": "legal",
-        "meaning": "a. 法律的、法定的、合法的",
+        "meaning": "adj.与法律有关的；合法的",
         "x": 33.96,
         "y": 19.832,
         "w": 5.329,
-        "h": 7.542
+        "h": 7.542,
+        "mnemonic": "单词发音类似“立个”→立个法律→ 与法律有关的；合法的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "legitimacy",
-        "meaning": "n. 合法、正统、正当",
+        "meaning": "n.合法性",
         "x": 2.299,
         "y": 26.257,
         "w": 9.404,
@@ -9791,7 +11053,7 @@ window.GROUPS = [
       },
       {
         "word": "prosecution",
-        "meaning": "n. 执行、经营、起诉",
+        "meaning": "n.（被）起诉，检举，诉原告",
         "x": 67.398,
         "y": 25.419,
         "w": 10.763,
@@ -9799,23 +11061,27 @@ window.GROUPS = [
       },
       {
         "word": "legitimate",
-        "meaning": "a. 合法的、正当的、婚生的；vt. 认为正当、立为嫡嗣、使合法",
+        "meaning": "adj.正当合理的；合法的例h",
         "x": 16.196,
         "y": 28.492,
         "w": 9.718,
-        "h": 9.777
+        "h": 9.777,
+        "mnemonic": "leg（=law）+iti+mate（伙伴）→他学su法律的伙伴教育他要做“合法的”事。",
+        "mnemonicType": "联想"
       },
       {
         "word": "prosecute",
-        "meaning": "vt. 告发、起诉、彻底进行、执行、从事；vi. 告发、起诉、作检察官",
+        "meaning": "起诉，控告；检举",
         "x": 51.933,
         "y": 30.726,
         "w": 9.509,
-        "h": 5.866
+        "h": 5.866,
+        "mnemonic": "pro-（往前）+secute（联想secure）→ 要想保护人民的安全，就要提前“检举”可能危害人民的事。",
+        "mnemonicType": "联想"
       },
       {
         "word": "persecution",
-        "meaning": "n. 虐待、迫害运动、迫害、烦扰",
+        "meaning": "n.迫害，残害；骚扰",
         "x": 80.877,
         "y": 33.24,
         "w": 9.822,
@@ -9823,15 +11089,17 @@ window.GROUPS = [
       },
       {
         "word": "persecute",
-        "meaning": "vt. 迫害、虐待、困扰、同...捣乱",
+        "meaning": "迫害，残害；骚扰",
         "x": 67.503,
         "y": 36.313,
         "w": 8.882,
-        "h": 6.704
+        "h": 6.704,
+        "mnemonic": "per-（始终，完全）+secute（跟随）→ 始终跟随（并加以伤害）→迫害，残害；骚扰",
+        "mnemonicType": "构词"
       },
       {
         "word": "legislator",
-        "meaning": "n. 立法者、立法官、立法委员",
+        "meaning": "n.立法委员",
         "x": 2.194,
         "y": 41.62,
         "w": 8.673,
@@ -9839,7 +11107,7 @@ window.GROUPS = [
       },
       {
         "word": "legislation",
-        "meaning": "n. 立法、法律",
+        "meaning": "n.法律；立法",
         "x": 13.689,
         "y": 41.62,
         "w": 9.822,
@@ -9847,11 +11115,13 @@ window.GROUPS = [
       },
       {
         "word": "subsequent",
-        "meaning": "a. 后来的、接下去的",
+        "meaning": "adj.随后的；后来的",
         "x": 86.521,
         "y": 43.296,
         "w": 9.509,
-        "h": 7.263
+        "h": 7.263,
+        "mnemonic": "sub-（下面）+sequent（连续的）→下面连续的→随后的；后来的",
+        "mnemonicType": "构词"
       },
       {
         "word": "consequent",
@@ -9863,7 +11133,7 @@ window.GROUPS = [
       },
       {
         "word": "legislative",
-        "meaning": "n. 立法机构；a. 立法的、有立法权的",
+        "meaning": "adj.立法的，制定法律的",
         "x": 13.689,
         "y": 52.793,
         "w": 9.822,
@@ -9871,7 +11141,7 @@ window.GROUPS = [
       },
       {
         "word": "legislate",
-        "meaning": "vi. 制定法律；vt. 用立法规定",
+        "meaning": ".制定法律，立法例",
         "x": 30.408,
         "y": 56.425,
         "w": 8.255,
@@ -9879,11 +11149,13 @@ window.GROUPS = [
       },
       {
         "word": "consequence",
-        "meaning": "n. 结果、重要性",
+        "meaning": "n.结果，后果；重要性",
         "x": 51.933,
         "y": 59.497,
         "w": 12.226,
-        "h": 6.425
+        "h": 6.425,
+        "mnemonic": "con-（一起）+sequence（连续）→一起连续发生的事→结果17词以群记 “审判”",
+        "mnemonicType": "构词"
       },
       {
         "word": "consequently",
@@ -9895,7 +11167,7 @@ window.GROUPS = [
       },
       {
         "word": "enactment",
-        "meaning": "n. 制定、条例、法规、法令、颁布、规定",
+        "meaning": "n.（法律的）制定，颁市；法律",
         "x": 3.135,
         "y": 64.246,
         "w": 9.822,
@@ -9903,7 +11175,7 @@ window.GROUPS = [
       },
       {
         "word": "enact",
-        "meaning": "vt. 制定法律、扮演、颁布",
+        "meaning": "v.扮演；通过（法律）；实施",
         "x": 16.928,
         "y": 67.318,
         "w": 5.016,
@@ -9911,21 +11183,25 @@ window.GROUPS = [
       },
       {
         "word": "sequence",
-        "meaning": "n. 序列、续发事件、顺序、连续；vt. 按顺序排好",
+        "meaning": "n.一系列；顺序，次序v.按顺序排列",
         "x": 70.951,
         "y": 68.994,
         "w": 8.464,
-        "h": 5.866
+        "h": 5.866,
+        "mnemonic": "se（联想see）+quen（联想queen）+ ce（走）→他看见女王后面的人在有“顺序”地排队往前走。",
+        "mnemonicType": "联想"
       },
       {
         "word": "sequential",
-        "meaning": "a. 继续的、后果的",
+        "meaning": "adj.按次序的；顺序的；月列的",
         "x": 84.431,
         "y": 65.642,
         "w": 8.568,
         "h": 7.542
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 56,
@@ -9943,7 +11219,7 @@ window.GROUPS = [
       },
       {
         "word": "juror",
-        "meaning": "n. 陪审员、审查委员",
+        "meaning": "n.陪审团成员；陪审员",
         "x": 70.304,
         "y": 12.95,
         "w": 4.932,
@@ -9951,7 +11227,7 @@ window.GROUPS = [
       },
       {
         "word": "jury",
-        "meaning": "n. 陪审团、评判委员会；a. 应急的",
+        "meaning": "n.陪审团",
         "x": 58.552,
         "y": 18.345,
         "w": 5.037,
@@ -9959,7 +11235,7 @@ window.GROUPS = [
       },
       {
         "word": "judge",
-        "meaning": "n. 法官、裁判员、审判官、鉴定人；vt. 审理、鉴定、判断、判决、裁定；vi. 下判断、作评价",
+        "meaning": "n.法官；裁判员；鉴定人、v.判断，断定",
         "x": 29.171,
         "y": 23.022,
         "w": 6.086,
@@ -9967,23 +11243,27 @@ window.GROUPS = [
       },
       {
         "word": "judiciary",
-        "meaning": "a. 司法的、法院的、法官的；n. 司法部、司法系统、法官",
+        "meaning": "n.审判人员；司法部门；司法系统",
         "x": 71.249,
         "y": 24.82,
         "w": 8.709,
-        "h": 10.072
+        "h": 10.072,
+        "mnemonic": "judic(i)（判断，审判）+-ary（名词后缀）→审判人员；司法部门；司法系统",
+        "mnemonicType": "构词"
       },
       {
         "word": "jurisdiction",
-        "meaning": "n. 司法权、审判权、管辖权",
+        "meaning": "n.司法权，审判权；管辖权；管辖范围",
         "x": 82.162,
         "y": 25.18,
         "w": 11.123,
-        "h": 9.353
+        "h": 9.353,
+        "mnemonic": "juris（法律）+dict（说，宣称）+-ion（名词后缀）→依据法律宣称或判断的权力范围→司法权",
+        "mnemonicType": "构词"
       },
       {
         "word": "judicial",
-        "meaning": "a. 法庭的、公正的、审判上的、司法的",
+        "meaning": "adj.审判的；法庭的，法官的；司法的",
         "x": 11.647,
         "y": 28.777,
         "w": 7.87,
@@ -9991,11 +11271,13 @@ window.GROUPS = [
       },
       {
         "word": "outlaw",
-        "meaning": "n. 被剥夺法律保护的人、罪犯；vt. 使...失去法律保护、将...逐出社会、宣告非法、取缔",
+        "meaning": "宣布···不合法，使····成为非法n.亡命徒，逃犯",
         "x": 58.552,
         "y": 41.727,
         "w": 7.03,
-        "h": 8.273
+        "h": 8.273,
+        "mnemonic": "out（在...….之外，超出）+law（法律） →超出法律允许范围→宣布.·.不合法；逃犯",
+        "mnemonicType": "构词"
       },
       {
         "word": "attorney",
@@ -10015,19 +11297,23 @@ window.GROUPS = [
       },
       {
         "word": "justify",
-        "meaning": "vt. 替...辩护、证明；vi. 证明合法",
+        "meaning": "v.证明.....是正当的；为....辩",
         "x": 15.95,
         "y": 45.324,
         "w": 7.03,
-        "h": 11.511
+        "h": 11.511,
+        "mnemonic": "just（公正的）+-ify（动词后缀）→使公正→证明·…·是正当的",
+        "mnemonicType": "构词"
       },
       {
         "word": "entrust",
-        "meaning": "vt. 信托、交托、委托",
+        "meaning": "委托，托付",
         "x": 84.575,
         "y": 42.446,
         "w": 6.611,
-        "h": 7.554
+        "h": 7.554,
+        "mnemonic": "en-（使）+trust（信任）→使.....·处于被信任的状态→委托，托付",
+        "mnemonicType": "构词"
       },
       {
         "word": "justice",
@@ -10055,23 +11341,27 @@ window.GROUPS = [
       },
       {
         "word": "adjust",
-        "meaning": "vt. 调整、使适应于、校准；vi. 适应于、被调节、相互熟悉而适应",
+        "meaning": "v.适应；调整，调节；（使）习惯",
         "x": 17.104,
         "y": 61.871,
         "w": 5.981,
-        "h": 8.993
+        "h": 8.993,
+        "mnemonic": "ad-（=to）+just（正好）→使·....·达到正好→调整",
+        "mnemonicType": "构词"
       },
       {
         "word": "trial",
-        "meaning": "n. 审判、试验、艰苦、麻烦事、考验；a. 审讯的、试验性的",
+        "meaning": ".审判；试验，试用v.测试，试验",
         "x": 58.972,
         "y": 61.511,
         "w": 4.722,
-        "h": 7.914
+        "h": 7.914,
+        "mnemonic": "审判（trial)就是在试图（try）确定被告人有罪。",
+        "mnemonicType": "对照"
       },
       {
         "word": "condemn",
-        "meaning": "vt. 判刑、责备、谴责",
+        "meaning": ".遣责；宣判；证明·..有罪",
         "x": 70.724,
         "y": 60.432,
         "w": 8.604,
@@ -10079,15 +11369,17 @@ window.GROUPS = [
       },
       {
         "word": "courtesy",
-        "meaning": "n. 礼貌、谦恭、好意",
+        "meaning": "n.礼貌，彬彬有礼adj.（公司）免费提供的；礼节",
         "x": 16.999,
         "y": 76.619,
         "w": 7.87,
-        "h": 9.353
+        "h": 9.353,
+        "mnemonic": "court(法庭）+（e）sy（音似say）→他在法庭上讲话时很有“礼貌”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "court",
-        "meaning": "n. 法院、庭院、奉承；vt. 献殷勤、追求、招致；vi. 求爱",
+        "meaning": "n.法院，法庭；球场n.法院，法庭：球场v.讨好，争取；招致；恋爱v.讨好，争取：招致：恋爱",
         "x": 31.794,
         "y": 77.698,
         "w": 5.876,
@@ -10095,21 +11387,25 @@ window.GROUPS = [
       },
       {
         "word": "warrant",
-        "meaning": "n. 授权、正当理由、根据、证明、批准、凭证、令状、委任状；vt. 授权给、保证、担保、批准、使有正当理由",
+        "meaning": "n.授权令；许可；正当理由v.需要：值得；保证（其物是真的）",
         "x": 49.318,
         "y": 77.698,
         "w": 8.395,
-        "h": 8.273
+        "h": 8.273,
+        "mnemonic": "ten（十）+ant（蚂蚁）→十个像蚂蚁一样生活忙碌的低收入者是他的“租户”",
+        "mnemonicType": "联想"
       },
       {
         "word": "warranty",
-        "meaning": "n. 正当理由、授权、担保、保证、根据",
+        "meaning": "n.（商品）保用卡，保修单",
         "x": 64.008,
         "y": 79.496,
         "w": 7.975,
         "h": 7.194
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 57,
@@ -10127,7 +11423,7 @@ window.GROUPS = [
       },
       {
         "word": "abundance",
-        "meaning": "n. 丰富、充足、大量",
+        "meaning": "n.大量，充裕",
         "x": 45.673,
         "y": 12.785,
         "w": 10.219,
@@ -10135,27 +11431,33 @@ window.GROUPS = [
       },
       {
         "word": "sample",
-        "meaning": "n. 样品、范例、样本；vt. 抽样、尝试",
+        "meaning": "n.样本，样品v.抽样检验；取样；尝试，体验",
         "x": 55.787,
         "y": 24.658,
         "w": 10.532,
-        "h": 11.416
+        "h": 11.416,
+        "mnemonic": "我们要简单（simple）测试一下这批机器的样品（sample）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "carton",
-        "meaning": "n. 硬纸盒、纸板箱",
+        "meaning": "n.（尤指装食品或液体的）硬纸盒，塑料罐；硬纸盒（或塑料盒）所装物品",
         "x": 70.907,
         "y": 21.461,
         "w": 5.318,
-        "h": 10.959
+        "h": 10.959,
+        "mnemonic": "car（汽车）+ton（吨）→汽车上拉着一吨“塑料罐”",
+        "mnemonicType": "联想"
       },
       {
         "word": "ample",
-        "meaning": "a. 大量的、充足的、丰富的",
+        "meaning": "adj.足够的，丰裕的；硕大的",
         "x": 47.55,
         "y": 37.443,
         "w": 6.152,
-        "h": 12.785
+        "h": 12.785,
+        "mnemonic": "war（战争）+r+ant（蚂蚁）→动物大战中，蚂蚁有“授权令”",
+        "mnemonicType": "联想"
       },
       {
         "word": "scarcely",
@@ -10167,39 +11469,47 @@ window.GROUPS = [
       },
       {
         "word": "scarcity",
-        "meaning": "n. 缺乏、不足、缺少",
+        "meaning": "n.缺乏，稀少",
         "x": 78.728,
         "y": 35.616,
         "w": 7.299,
-        "h": 10.959
+        "h": 10.959,
+        "mnemonic": "scarc（e）（缺乏的，稀少的）+-ity（名词后缀）→缺乏，稀少",
+        "mnemonicType": "构词"
       },
       {
         "word": "abundant",
-        "meaning": "a. 丰富的、充分的、大量的",
+        "meaning": "adj.大量的，充裕的",
         "x": 31.387,
         "y": 41.096,
         "w": 9.698,
-        "h": 10.502
+        "h": 10.502,
+        "mnemonic": "a（一）+bund（音似“帮的”）+ant（蚂蚁）→一大帮蚂蚁→大量的",
+        "mnemonicType": "联想"
       },
       {
         "word": "scarce",
-        "meaning": "a. 难得的、稀罕的、缺乏的",
+        "meaning": "adj.缺乏的，稀少的",
         "x": 59.541,
         "y": 43.379,
         "w": 5.214,
-        "h": 10.502
+        "h": 10.502,
+        "mnemonic": "s（联想“女孩”）+car（车）+ce（走）→ 女孩发现，那里的出租车是非常“稀少的”，只好叫朋友开车接她走了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scar",
-        "meaning": "n. 疤痕、伤痕、悬崖；vi. 结疤、愈合、痊愈；vt. 使有伤痕",
+        "meaning": "伤疤，伤痕v.在.....上结疤",
         "x": 71.428,
         "y": 51.142,
         "w": 3.441,
-        "h": 9.589
+        "h": 9.589,
+        "mnemonic": "s（联想“死”）+car（车）→他从车下死里逃生，但是留下了“伤疤”",
+        "mnemonicType": "联想"
       },
       {
         "word": "quantitative",
-        "meaning": "a. 数量的、定量的",
+        "meaning": "adj.数量的；量化的；定量的",
         "x": 60.375,
         "y": 63.47,
         "w": 11.157,
@@ -10207,7 +11517,7 @@ window.GROUPS = [
       },
       {
         "word": "quantity",
-        "meaning": "n. 量、数量、总量",
+        "meaning": ".数量；众多",
         "x": 47.654,
         "y": 78.539,
         "w": 7.195,
@@ -10215,7 +11525,7 @@ window.GROUPS = [
       },
       {
         "word": "qualitative",
-        "meaning": "a. 性质的、质的、定性的",
+        "meaning": "adj.质量的；定性的；性质的",
         "x": 74.87,
         "y": 73.516,
         "w": 10.115,
@@ -10237,7 +11547,9 @@ window.GROUPS = [
         "w": 15.641,
         "h": 36.073
       }
-    ]
+    ],
+    "unit": 4,
+    "lesson": 4
   },
   {
     "id": 58,
@@ -10247,7 +11559,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "certification",
-        "meaning": "n. 证明",
+        "meaning": "n.证明；鉴定",
         "x": 49.635,
         "y": 15.341,
         "w": 11.053,
@@ -10255,31 +11567,37 @@ window.GROUPS = [
       },
       {
         "word": "certificate",
-        "meaning": "n. 证书、证明书；vt. 发给证明书、用证书批准、用证书证明",
+        "meaning": "n.证明（书）；（毕业）文凭；合格证书",
         "x": 33.16,
         "y": 35.795,
         "w": 9.906,
-        "h": 12.5
+        "h": 12.5,
+        "mnemonic": "合格证书（certificate）是能证明（certify）一个人部分能力的东西。",
+        "mnemonicType": "对照"
       },
       {
         "word": "ascertain",
-        "meaning": "vt. 确定、查明",
+        "meaning": "v.查明，弄清",
         "x": 10.323,
         "y": 45.455,
         "w": 9.176,
-        "h": 14.773
+        "h": 14.773,
+        "mnemonic": "as-（一再地）+certain（确定）→一再地确定某件事→查明，弄清",
+        "mnemonicType": "构词"
       },
       {
         "word": "diplomat",
-        "meaning": "n. 外交官、有外交手腕的人",
+        "meaning": "n.外交官；善于交际的人，圆通的人",
         "x": 62.774,
         "y": 44.886,
         "w": 8.133,
-        "h": 12.5
+        "h": 12.5,
+        "mnemonic": "diploma（毕业文凭）+t（联想 “他”）→他拿到毕业文凭以后成了一名“外交官”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "diplomatic",
-        "meaning": "a. 外交的、老练的",
+        "meaning": "adj.外交的；有手腕的；圆通的",
         "x": 77.268,
         "y": 42.045,
         "w": 9.593,
@@ -10287,15 +11605,17 @@ window.GROUPS = [
       },
       {
         "word": "diploma",
-        "meaning": "n. 文凭、毕业证书",
+        "meaning": "n.文凭课程；毕业文凭",
         "x": 50.052,
         "y": 51.705,
         "w": 7.404,
-        "h": 13.068
+        "h": 13.068,
+        "mnemonic": "diplomat diplomatic用关diploma diplomacy thesis谐音单词发音类似“弟扑了妈”→弟弟拿到“毕业文凭”后，激动地扑向了妈妈。",
+        "mnemonicType": "形近"
       },
       {
         "word": "diplomacy",
-        "meaning": "n. 外交、外交手腕、交际手段",
+        "meaning": "n.外交；外交技巧；外交手腕",
         "x": 77.164,
         "y": 61.364,
         "w": 9.802,
@@ -10303,21 +11623,27 @@ window.GROUPS = [
       },
       {
         "word": "thesis",
-        "meaning": "n. 论题、论文",
+        "meaning": "n.论文，毕业论文；论题",
         "x": 49.844,
         "y": 72.159,
         "w": 5.631,
-        "h": 13.636
+        "h": 13.636,
+        "mnemonic": "the（这，那）+s（联想“蛇”）+i（形似一个人）十s（联想“蛇”）→那个学生写了一篇人与蛇的“论文”",
+        "mnemonicType": "联想"
       },
       {
         "word": "certify",
-        "meaning": "v. 证明、保证",
+        "meaning": "v.（尤指书面）证明，证实",
         "x": 21.794,
         "y": 36.364,
         "w": 9.802,
-        "h": 26.705
+        "h": 26.705,
+        "mnemonic": "cert（联想certain）+-ify（动词后缀） →使确定→证明，证实",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 5,
+    "lesson": 1
   },
   {
     "id": 59,
@@ -10327,15 +11653,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "clarify",
-        "meaning": "vi. 澄清、阐明；vt. 使明晰",
+        "meaning": "澄清，阐明",
         "x": 55.659,
         "y": 6.32,
         "w": 6.438,
-        "h": 9.665
+        "h": 9.665,
+        "mnemonic": "clar（=clear）+-ify（动词后缀）→使清楚→澄清，阐明",
+        "mnemonicType": "构词"
       },
       {
         "word": "clarification",
-        "meaning": "n. 澄清、净化",
+        "meaning": "n.澄清，阐明",
         "x": 68.328,
         "y": 5.576,
         "w": 11.111,
@@ -10351,7 +11679,7 @@ window.GROUPS = [
       },
       {
         "word": "verification",
-        "meaning": "n. 证实、查证、证明属实",
+        "meaning": "n.核实；查对；核准",
         "x": 8.307,
         "y": 12.268,
         "w": 10.488,
@@ -10359,15 +11687,17 @@ window.GROUPS = [
       },
       {
         "word": "verify",
-        "meaning": "vt. 证明、查证、证实、检验、校验",
+        "meaning": "v.核实，证实，证明",
         "x": 23.884,
         "y": 11.896,
         "w": 5.504,
-        "h": 8.55
+        "h": 8.55,
+        "mnemonic": "veri（联想very，恰好的）+fy（联想 “反应”→恰好他反应快，“证明”了自己。",
+        "mnemonicType": "联想"
       },
       {
         "word": "classified",
-        "meaning": "a. 分类的、被归入某类的、被指定为机密的",
+        "meaning": "adj.分类的，归类的；（资料、文件等）机密的",
         "x": 71.34,
         "y": 19.331,
         "w": 9.034,
@@ -10375,7 +11705,7 @@ window.GROUPS = [
       },
       {
         "word": "rectification",
-        "meaning": "n. 改正、矫正、整流",
+        "meaning": "n.纠正",
         "x": 6.334,
         "y": 30.112,
         "w": 11.423,
@@ -10383,11 +11713,13 @@ window.GROUPS = [
       },
       {
         "word": "rectify",
-        "meaning": "vt. 订正、矫正、改正、调正、校正、精馏、整流",
+        "meaning": "v.矫正，纠正，改正",
         "x": 23.053,
         "y": 30.855,
         "w": 6.334,
-        "h": 8.55
+        "h": 8.55,
+        "mnemonic": "rect（联想correct）+-ify（动词后缀）使正确→矫正，纠正",
+        "mnemonicType": "联想"
       },
       {
         "word": "classical",
@@ -10399,11 +11731,13 @@ window.GROUPS = [
       },
       {
         "word": "classify",
-        "meaning": "vt. 分类、归类、分等",
+        "meaning": "将····分类，将·····归入一类（一个等级",
         "x": 55.763,
         "y": 36.803,
         "w": 6.957,
-        "h": 9.294
+        "h": 9.294,
+        "mnemonic": "class（种类，等级）+-ify（动词后缀） →使分类，使等级化→将…··归入一类（一个等级）",
+        "mnemonicType": "构词"
       },
       {
         "word": "classic",
@@ -10423,7 +11757,7 @@ window.GROUPS = [
       },
       {
         "word": "simplicity",
-        "meaning": "n. 单纯、简朴、朴素、坦率、天真",
+        "meaning": "n.简单；淳朴",
         "x": 15.888,
         "y": 48.699,
         "w": 9.138,
@@ -10431,11 +11765,13 @@ window.GROUPS = [
       },
       {
         "word": "simplify",
-        "meaning": "vt. 单一化、简单化",
+        "meaning": "v.使简化",
         "x": 31.568,
         "y": 48.327,
         "w": 7.788,
-        "h": 10.037
+        "h": 10.037,
+        "mnemonic": "simpl（e)（简单的）+-ify（动词后缀） →使简化",
+        "mnemonicType": "构词"
       },
       {
         "word": "grade",
@@ -10471,11 +11807,13 @@ window.GROUPS = [
       },
       {
         "word": "purify",
-        "meaning": "vi. 变纯净；vt. 使纯净、净化、提纯、精炼",
+        "meaning": "v.使（某物）洁净，净化",
         "x": 31.464,
         "y": 71.747,
         "w": 6.542,
-        "h": 11.524
+        "h": 11.524,
+        "mnemonic": "pur（e)（纯净的）+-ify（动词后缀）→ 净化classify形近classic扩classical近义grade ratification rating ratio形近ration",
+        "mnemonicType": "构词"
       },
       {
         "word": "ratify",
@@ -10517,7 +11855,9 @@ window.GROUPS = [
         "w": 6.542,
         "h": 10.781
       }
-    ]
+    ],
+    "unit": 5,
+    "lesson": 1
   },
   {
     "id": 60,
@@ -10527,31 +11867,37 @@ window.GROUPS = [
     "words": [
       {
         "word": "block",
-        "meaning": "n. 街区、木块、石块、块；vt. 阻塞、封锁、使成块状",
+        "meaning": "n.大块；街区；大楼：阻碍物v.阻碍；堵塞天",
         "x": 40.291,
         "y": 9.477,
         "w": 5.504,
-        "h": 7.843
+        "h": 7.843,
+        "mnemonic": "单词发音类似“不劳嗑”→他俩不劳嗑了，因为有人“阻碍”了他们的交流。n",
+        "mnemonicType": "谐音"
       },
       {
         "word": "bloc",
-        "meaning": "n. 集团",
+        "meaning": "n.集团，阵营",
         "x": 51.298,
         "y": 9.477,
         "w": 4.777,
-        "h": 8.17
+        "h": 8.17,
+        "mnemonic": "这个街区（block）是该集团（bloc）的地盘。",
+        "mnemonicType": "对照"
       },
       {
         "word": "accompany",
-        "meaning": "vt. 陪伴、伴随、补充、为...伴奏；vi. 伴奏、伴唱",
+        "meaning": "v.陪伴；伴随；为.....伴奏",
         "x": 22.741,
         "y": 14.379,
         "w": 10.177,
-        "h": 6.536
+        "h": 6.536,
+        "mnemonic": "ac-（=to）+company（陪伴）→陪伴 ···去）→陪伴；伴随",
+        "mnemonicType": "构词"
       },
       {
         "word": "affirmation",
-        "meaning": "n. 肯定、断言、证实",
+        "meaning": "n.断言；肯定",
         "x": 81.931,
         "y": 13.072,
         "w": 10.592,
@@ -10559,7 +11905,7 @@ window.GROUPS = [
       },
       {
         "word": "companionship",
-        "meaning": "n. 交往、友谊、一群同伴",
+        "meaning": "n.友情，交谊",
         "x": 4.57,
         "y": 20.588,
         "w": 13.084,
@@ -10567,31 +11913,37 @@ window.GROUPS = [
       },
       {
         "word": "firm",
-        "meaning": "n. 公司、商号；a. 坚定的、坚强的、牢固的、结实的、坚硬的、坚挺的、严格的、确定的；vt. 使牢固、使坚定；vi. 变稳固、变坚实；adv. 稳固地",
+        "meaning": "n.商行，公司adj.牢固的，坚固的；坚定的，坚决的",
         "x": 61.267,
         "y": 22.876,
         "w": 4.881,
-        "h": 7.843
+        "h": 7.843,
+        "mnemonic": "公司（firm）需要形成（form）一个牢ds固的（firm）支撑体系。",
+        "mnemonicType": "对照"
       },
       {
         "word": "companion",
-        "meaning": "n. 朋友、陪伴、指南、升降口围罩；vt. 陪伴",
+        "meaning": "伴侣，同伴；陪伴",
         "x": 23.053,
         "y": 24.837,
         "w": 9.969,
-        "h": 7.19
+        "h": 7.19,
+        "mnemonic": "公司（company）的陪伴（companion）使我梦想渐近，未来可期。",
+        "mnemonicType": "对照"
       },
       {
         "word": "affirm",
-        "meaning": "v. 断言、确认",
+        "meaning": "v.肯定属实；申明；断言",
         "x": 71.34,
         "y": 22.549,
         "w": 6.542,
-        "h": 8.497
+        "h": 8.497,
+        "mnemonic": "af-（=to）+firm（坚定的）→对是肯定的→肯定属实；断言",
+        "mnemonicType": "构词"
       },
       {
         "word": "affirmative",
-        "meaning": "a. 肯定的、赞成的、积极的；n. 肯定语",
+        "meaning": "n.肯定；同意adj.肯定的；同意的",
         "x": 82.035,
         "y": 24.837,
         "w": 10.384,
@@ -10599,15 +11951,17 @@ window.GROUPS = [
       },
       {
         "word": "multiple",
-        "meaning": "n. 倍数、并联；a. 多样的、许多的、多功能的",
+        "meaning": "adj.数量多的；多种的n.倍数",
         "x": 12.98,
         "y": 32.353,
         "w": 7.788,
-        "h": 7.843
+        "h": 7.843,
+        "mnemonic": "multiply v.成倍增加→multipleadj",
+        "mnemonicType": "对照"
       },
       {
         "word": "company",
-        "meaning": "n. 公司、友伴、交往、连队、朋友、一群；vt. 陪伴；vi. 交往",
+        "meaning": "n.公司；陪伴；剧团；同伴",
         "x": 40.395,
         "y": 31.699,
         "w": 9.034,
@@ -10615,7 +11969,7 @@ window.GROUPS = [
       },
       {
         "word": "multiplication",
-        "meaning": "n. 乘法、增加、乘法运算",
+        "meaning": "n.乘；相乘；增加",
         "x": 8.204,
         "y": 43.791,
         "w": 12.669,
@@ -10623,23 +11977,27 @@ window.GROUPS = [
       },
       {
         "word": "multiply",
-        "meaning": "v. 繁殖、乘、增加",
+        "meaning": "乘；（使）成倍增加；（使）大大增加；繁殖",
         "x": 25.234,
         "y": 41.503,
         "w": 7.58,
-        "h": 7.843
+        "h": 7.843,
+        "mnemonic": "multi-（多）+ply（音似“扑来”）→多多地扑来→繁殖",
+        "mnemonicType": "联想"
       },
       {
         "word": "enterprise",
-        "meaning": "n. 企业、事业心、进取心、干事业",
+        "meaning": "n.公司，企业",
         "x": 62.305,
         "y": 48.039,
         "w": 9.969,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "enter（进来）+prise（联想praise）→ “公司”的老板一进来就表扬他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "enterprising",
-        "meaning": "a. 有魄力的、有进取心的、有事业心的",
+        "meaning": "adj.有事业心的；有进取心的；有创业精神的",
         "x": 77.155,
         "y": 47.386,
         "w": 11.007,
@@ -10647,7 +12005,7 @@ window.GROUPS = [
       },
       {
         "word": "multitude",
-        "meaning": "n. 多数、群众",
+        "meaning": "n.众多，大量；群众，民众",
         "x": 23.676,
         "y": 52.288,
         "w": 9.138,
@@ -10655,7 +12013,7 @@ window.GROUPS = [
       },
       {
         "word": "affiliation",
-        "meaning": "n. 联系、从属关系",
+        "meaning": "n.隶属关系；隶属，从属",
         "x": 26.999,
         "y": 66.993,
         "w": 8.93,
@@ -10679,15 +12037,17 @@ window.GROUPS = [
       },
       {
         "word": "affiliate",
-        "meaning": "vt. 使紧密联系、使附属、接纳、收养；vi. 发生联系、参加",
+        "meaning": "n.附属机构，分公司",
         "x": 41.121,
         "y": 73.856,
         "w": 7.788,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "af-（=to）+fili（联想“费力”）+-ate（后缀）→使费力地依附到→附属机构：使隶属",
+        "mnemonicType": "联想"
       },
       {
         "word": "entrepreneur",
-        "meaning": "n. 企业家、主办人",
+        "meaning": "n.创业者，企业家",
         "x": 61.475,
         "y": 75.49,
         "w": 12.461,
@@ -10695,7 +12055,7 @@ window.GROUPS = [
       },
       {
         "word": "entrepreneurial",
-        "meaning": "a. 创业的、具有企业精神的；企业性质的",
+        "meaning": "adj.创业的；企业家的",
         "x": 78.92,
         "y": 73.856,
         "w": 13.707,
@@ -10703,13 +12063,17 @@ window.GROUPS = [
       },
       {
         "word": "auxiliary",
-        "meaning": "n. 辅助者、辅助物、附属机构、助动词；a. 辅助的、备用的",
+        "meaning": "adj.辅助的；备用的n.助动词；辅助人员",
         "x": 27.726,
         "y": 79.739,
         "w": 8.1,
-        "h": 7.516
+        "h": 7.516,
+        "mnemonic": "aux（联想“奥克斯”）+i（我）+li（音似“里”）+-ary（后缀）→奥克斯空调在我屋里起到“辅助的”降温作用。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 5,
+    "lesson": 4
   },
   {
     "id": 61,
@@ -10719,15 +12083,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "commerce",
-        "meaning": "n. 商业、商务、贸易",
+        "meaning": "n.商业，贸易",
         "x": 36.383,
         "y": 12.928,
         "w": 9.771,
-        "h": 6.464
+        "h": 6.464,
+        "mnemonic": "com-（都）+merce（音似“没死”）一商场如大海，一旦翻船就都会被淹没→商业，贸n",
+        "mnemonicType": "联想"
       },
       {
         "word": "commercial",
-        "meaning": "a. 商业的、商用的、商品化的；n. 商业广告节目",
+        "meaning": "n.商业广告adj.商业的，贸易的",
         "x": 51.767,
         "y": 11.027,
         "w": 10.707,
@@ -10743,7 +12109,7 @@ window.GROUPS = [
       },
       {
         "word": "commodity",
-        "meaning": "n. 农产品、商品、有用的物品",
+        "meaning": "n.商品；有用的东西，有使用价值的事物",
         "x": 36.383,
         "y": 30.038,
         "w": 10.499,
@@ -10751,19 +12117,23 @@ window.GROUPS = [
       },
       {
         "word": "merchant",
-        "meaning": "n. 商人、店主；a. 商业的、商人的",
+        "meaning": "n.商人，批发商",
         "x": 49.896,
         "y": 28.517,
         "w": 9.459,
-        "h": 9.886
+        "h": 9.886,
+        "mnemonic": "单词发音类似“摸钱他”→他是个“商人”，每天摸钱，和钱打交道。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "merchandise",
-        "meaning": "n. 商品、货物；v. 交易、买卖",
+        "meaning": "n.商品，货品",
         "x": 65.489,
         "y": 28.517,
         "w": 11.435,
-        "h": 8.365
+        "h": 8.365,
+        "mnemonic": "单词发音类似“摸钱袋子”→他在买商品”前，先摸钱袋子商品”前，先摸钱袋子。hase形近entail ordable affordability",
+        "mnemonicType": "谐音"
       },
       {
         "word": "retail",
@@ -10775,7 +12145,7 @@ window.GROUPS = [
       },
       {
         "word": "retailer",
-        "meaning": "n. 零售商人、传播的人",
+        "meaning": "n.零售商",
         "x": 72.245,
         "y": 44.487,
         "w": 6.861,
@@ -10783,27 +12153,33 @@ window.GROUPS = [
       },
       {
         "word": "wholesale",
-        "meaning": "n. 批发；a. 批发的、大规模的；adv. 大规模、照批发方式；vi. 经营批发业、批发；vt. 批发",
+        "meaning": ".批发adj.大规模的；批发的adv.批量地",
         "x": 47.505,
         "y": 48.289,
         "w": 8.94,
-        "h": 8.365
+        "h": 8.365,
+        "mnemonic": "whole（整个的）+sale（出售）→整个出售→批发",
+        "mnemonicType": "构词"
       },
       {
         "word": "sale",
-        "meaning": "n. 出售、卖、拍卖、销售额、廉价出售",
+        "meaning": "出售，销售：销售量：特价销售",
         "x": 36.694,
         "y": 57.034,
         "w": 4.158,
-        "h": 9.125
+        "h": 9.125,
+        "mnemonic": "sell v.出售，售卖一sale n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "purchase",
-        "meaning": "n. 购买、购买品、紧握、绞辘；vt. 购买、赢得、努力取得、用滑轮起(锚等)",
+        "meaning": "n.买；购买的物品v.买，购买",
         "x": 47.505,
         "y": 61.217,
         "w": 8.42,
-        "h": 10.646
+        "h": 10.646,
+        "mnemonic": "单词发音类似“破车子”→既然车子破旧了，那就“买”辆新的吧。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "entail",
@@ -10815,15 +12191,17 @@ window.GROUPS = [
       },
       {
         "word": "afford",
-        "meaning": "vt. 买得起、足以、给予",
+        "meaning": "v.买得起；（有时间）做；承担得起（后果）",
         "x": 36.486,
         "y": 77.567,
         "w": 6.549,
-        "h": 9.506
+        "h": 9.506,
+        "mnemonic": "af-（一再地）+ford（音似“福特”）一他一再地提福特车是因为“买得起”它。",
+        "mnemonicType": "联想"
       },
       {
         "word": "affordable",
-        "meaning": "[计] 普及型",
+        "meaning": "adj.便宜的；负担得起的",
         "x": 48.753,
         "y": 77.947,
         "w": 9.356,
@@ -10837,7 +12215,9 @@ window.GROUPS = [
         "w": 11.435,
         "h": 10.266
       }
-    ]
+    ],
+    "unit": 5,
+    "lesson": 4
   },
   {
     "id": 62,
@@ -10871,23 +12251,27 @@ window.GROUPS = [
       },
       {
         "word": "compete",
-        "meaning": "vi. 竞争、对抗",
+        "meaning": "v.参加比赛；竞争",
         "x": 22.49,
         "y": 18.204,
         "w": 8.159,
-        "h": 5.097
+        "h": 5.097,
+        "mnemonic": "com（联想company）+pete（联想pk)→公司之间p pk，就是“竞争”",
+        "mnemonicType": "联想"
       },
       {
         "word": "competent",
-        "meaning": "a. 能干的、胜任的、有效的、足够的",
+        "meaning": "adj.有能力的，能胜任的n",
         "x": 37.238,
         "y": 18.447,
         "w": 9.519,
-        "h": 5.097
+        "h": 5.097,
+        "mnemonic": "compet（e）（竞争）+-ent（形容词后缀）→有能力的He's very competent inhiswork.他工作十分",
+        "mnemonicType": "构词"
       },
       {
         "word": "competence",
-        "meaning": "n. 胜任、职称、能力",
+        "meaning": "n.能力；技能",
         "x": 46.653,
         "y": 15.291,
         "w": 14.958,
@@ -10895,15 +12279,17 @@ window.GROUPS = [
       },
       {
         "word": "versus",
-        "meaning": "prep. 对...",
+        "meaning": "prep.（比赛或诉讼中）.....对",
         "x": 37.029,
         "y": 29.369,
         "w": 6.172,
-        "h": 5.097
+        "h": 5.097,
+        "mnemonic": "各种比赛中经常出现的VS就是versus的缩写。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cooperation",
-        "meaning": "n. 合作、协力、配合",
+        "meaning": "n.合作，协作",
         "x": 34.623,
         "y": 38.35,
         "w": 10.774,
@@ -10911,23 +12297,27 @@ window.GROUPS = [
       },
       {
         "word": "cooperative",
-        "meaning": "a. 合作的；合作社的",
+        "meaning": "合作企业；合作性组织adj.合作的，同心协力1；协助的，配合的",
         "x": 48.326,
         "y": 39.32,
         "w": 10.46,
-        "h": 5.097
+        "h": 5.097,
+        "mnemonic": "）co-（一起）+operat（e）（经营）+-ive co-（一起）+operat（e）（经营）+-ive（后缀）→一起经营的→合作的（企业）",
+        "mnemonicType": "构词"
       },
       {
         "word": "cooperate",
-        "meaning": "vi. 合作、协力、配合",
+        "meaning": "合作；协作",
         "x": 18.305,
         "y": 46.602,
         "w": 9.623,
-        "h": 5.097
+        "h": 5.097,
+        "mnemonic": "co-（一起）+operate（经营）→合作",
+        "mnemonicType": "构词"
       },
       {
         "word": "collaboration",
-        "meaning": "n. 合作、勾结",
+        "meaning": "n.合作，协作",
         "x": 48.64,
         "y": 46.117,
         "w": 14.12,
@@ -10943,23 +12333,27 @@ window.GROUPS = [
       },
       {
         "word": "collaborate",
-        "meaning": "vi. 合作、勾结",
+        "meaning": "合作，协作",
         "x": 35.774,
         "y": 53.641,
         "w": 10.356,
-        "h": 6.311
+        "h": 6.311,
+        "mnemonic": "col-（=con-，一起）+labor（劳动）+ -ate（动词后缀）→一起劳动→合作，协作",
+        "mnemonicType": "构词"
       },
       {
         "word": "elaborate",
-        "meaning": "a. 精细的、详尽的、精心计划(或制作)的；vt. 详细地说明、用心地制作、发挥；vi. 变复杂、作详细说明",
+        "meaning": "adj.精心制作的；详细的 v.详细描述；精心制作",
         "x": 48.536,
         "y": 53.641,
         "w": 12.295,
-        "h": 9.223
+        "h": 9.223,
+        "mnemonic": "e-（出）+labor（劳动）+-ate（后缀）→ 辛苦做出（的）→精心制作（的）",
+        "mnemonicType": "联想"
       },
       {
         "word": "elaboration",
-        "meaning": "n. 苦心经营、精巧",
+        "meaning": "n.精心制作（或计划）；精致；详尽阐述",
         "x": 60.831,
         "y": 53.641,
         "w": 14.274,
@@ -10967,7 +12361,7 @@ window.GROUPS = [
       },
       {
         "word": "operative",
-        "meaning": "a. 动作的、运转的、有效的、关键的、手术的；n. 技工、侦探",
+        "meaning": "n.工人，（尤指）技术工人；特工（adj.运作中的；可使用的",
         "x": 48.222,
         "y": 63.835,
         "w": 9.623,
@@ -10975,7 +12369,7 @@ window.GROUPS = [
       },
       {
         "word": "operation",
-        "meaning": "n. 操作、动作、手术、运算、作用、业务",
+        "meaning": "n.手术；（有组织的）活动，行动；企业，公司",
         "x": 57.845,
         "y": 63.835,
         "w": 9.728,
@@ -10983,7 +12377,7 @@ window.GROUPS = [
       },
       {
         "word": "operational",
-        "meaning": "a. 操作的、运作的",
+        "meaning": "adj.操作的，运转的，运营的；业务的",
         "x": 69.038,
         "y": 64.806,
         "w": 10.146,
@@ -10991,7 +12385,7 @@ window.GROUPS = [
       },
       {
         "word": "operator",
-        "meaning": "n. 操作员、行家、经纪人、算子、运算符",
+        "meaning": "n.操作人员",
         "x": 80.335,
         "y": 65.049,
         "w": 7.95,
@@ -10999,7 +12393,7 @@ window.GROUPS = [
       },
       {
         "word": "operate",
-        "meaning": "v. 操作、运转、动手术、活动",
+        "meaning": "v.经营，营业；操作；动手术",
         "x": 35.669,
         "y": 69.66,
         "w": 6.799,
@@ -11007,15 +12401,17 @@ window.GROUPS = [
       },
       {
         "word": "incorporate",
-        "meaning": "a. 合并的、组成公司的、一体化的；vt. 吸收、合并、使组成公司、体现；vi. 合并、混合、组成公司",
+        "meaning": "v.将......并入，包含",
         "x": 49.791,
         "y": 70.388,
         "w": 10.565,
-        "h": 6.553
+        "h": 6.553,
+        "mnemonic": "in（入）+corporate（公司的）→使进入公司的里面→将····并入",
+        "mnemonicType": "联想"
       },
       {
         "word": "incorporation",
-        "meaning": "n. 包含、结合、编入、团体组织",
+        "meaning": "n.纳人，合并；公司，团体组织",
         "x": 64.854,
         "y": 74.029,
         "w": 12.657,
@@ -11023,15 +12419,17 @@ window.GROUPS = [
       },
       {
         "word": "corporation",
-        "meaning": "n. 公司、合作、法人团体",
+        "meaning": "n.(大)公司，企业",
         "x": 62.134,
         "y": 81.068,
         "w": 13.18,
-        "h": 6.796
+        "h": 6.796,
+        "mnemonic": "cor-（联想con-，一起）+por（音似破”）+-ation（名词后缀）→“公司”领导要求大家一起攻破难关。",
+        "mnemonicType": "联想"
       },
       {
         "word": "corporate",
-        "meaning": "a. 社团的、合伙的、公司的",
+        "meaning": "adj.公司的；团体的；全体的",
         "x": 49.895,
         "y": 84.951,
         "w": 8.682,
@@ -11039,13 +12437,17 @@ window.GROUPS = [
       },
       {
         "word": "board",
-        "meaning": "n. 木板、甲板、膳食、会议桌；vt. 乘船、供膳食、用板覆盖；vi. 搭伙",
+        "meaning": "n.板，木板；董事会v.登上（公共汽车，飞机等）",
         "x": 65.69,
         "y": 88.592,
         "w": 4.812,
-        "h": 6.311
+        "h": 6.311,
+        "mnemonic": "黑板（blackboard）就是黑色的板 (board)。",
+        "mnemonicType": "对照"
       }
-    ]
+    ],
+    "unit": 5,
+    "lesson": 4
   },
   {
     "id": 63,
@@ -11063,11 +12465,13 @@ window.GROUPS = [
       },
       {
         "word": "allowance",
-        "meaning": "n. 津贴、零用钱、限额、折扣、允许；vt. 定量供应",
+        "meaning": "n.津贴，补贴；零用钱",
         "x": 36.164,
         "y": 9.449,
         "w": 9.958,
-        "h": 6.299
+        "h": 6.299,
+        "mnemonic": "allow（允许）+an（一）+ce（联想“侧”）领导允许员工在办公室一侧领“津贴”",
+        "mnemonicType": "联想"
       },
       {
         "word": "bonus",
@@ -11079,15 +12483,17 @@ window.GROUPS = [
       },
       {
         "word": "privilege",
-        "meaning": "n. 特权、特别恩典、基本权利、特免；vt. 给与...特权、特免",
+        "meaning": "n.特殊待遇；权势v.给予特权；特别优待",
         "x": 61.321,
         "y": 9.711,
         "w": 8.386,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "pri-（联想pre-，提前）+vi（音似“为\"）+ le(联想“了”）+ge（联想“哥”)→为了让哥哥满意，提前给他“特殊待遇”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "privileged",
-        "meaning": "a. 有特权的、有特别恩典的",
+        "meaning": "adj.有特权的,受特别优待的;荣幸的adj.有特权的，受特别优待的；荣幸的",
         "x": 74.214,
         "y": 6.824,
         "w": 9.434,
@@ -11103,19 +12509,23 @@ window.GROUPS = [
       },
       {
         "word": "dividend",
-        "meaning": "n. 被除数、股利",
+        "meaning": "n.红利；股息，股利",
         "x": 32.495,
         "y": 22.572,
         "w": 8.91,
-        "h": 6.299
+        "h": 6.299,
+        "mnemonic": "divid（e）（分配）+end（最后）→公司最后总得分配点“红利”",
+        "mnemonicType": "联想"
       },
       {
         "word": "bypass",
-        "meaning": "n. 旁路；vt. 省略、绕过、忽视、回避",
+        "meaning": "n.旁路v.避开，绕...... 而行；绕过（规定、制度或",
         "x": 57.862,
         "y": 21.522,
         "w": 6.604,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "by-（在旁边）+pass（通过）→在旁边通过→避开；绕过",
+        "mnemonicType": "构词"
       },
       {
         "word": "whereby",
@@ -11127,7 +12537,7 @@ window.GROUPS = [
       },
       {
         "word": "avenue",
-        "meaning": "n. 大街、途径、林荫路",
+        "meaning": "n.大街；林荫道",
         "x": 44.34,
         "y": 29.921,
         "w": 6.813,
@@ -11135,23 +12545,27 @@ window.GROUPS = [
       },
       {
         "word": "freeway",
-        "meaning": "n. 高速公路",
+        "meaning": "（美国）高速公路",
         "x": 57.547,
         "y": 30.184,
         "w": 8.071,
-        "h": 7.612
+        "h": 7.612,
+        "mnemonic": "free（自由的）+way（道路）→自由通行、可以高速行驶的道路→高速公路",
+        "mnemonicType": "构词"
       },
       {
         "word": "aisle",
-        "meaning": "n. 走廊、侧廊、过道",
+        "meaning": "走道，过道",
         "x": 67.086,
         "y": 31.234,
         "w": 4.822,
-        "h": 6.037
+        "h": 6.037,
+        "mnemonic": "ai（联想“挨”）+s（联想“试”）+le（联想“了”→学生们站在“过道”里，一个挨着一个，准备进考场考试了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "revengeful",
-        "meaning": "a. 报复的、一心想报仇的",
+        "meaning": "adj.渴望复仇的，一心报",
         "x": 55.87,
         "y": 39.895,
         "w": 10.063,
@@ -11159,63 +12573,77 @@ window.GROUPS = [
       },
       {
         "word": "revenue",
-        "meaning": "n. 收入、岁入、税收、税务局",
+        "meaning": "n.税收收入；收入，收益n",
         "x": 27.044,
         "y": 45.144,
         "w": 8.071,
-        "h": 4.987
+        "h": 4.987,
+        "mnemonic": "re（字母音似“阿姨”）+venue（联想venus，维纳斯）→阿姨想变成像维纳斯一样美丽的女人，于是利用“收入”提升自己的形象。",
+        "mnemonicType": "联想"
       },
       {
         "word": "revenge",
-        "meaning": "n. 报仇、复仇、报复；vt. 报仇、报复",
+        "meaning": "n.报复，报仇v.报复，为.....·报仇",
         "x": 44.235,
         "y": 44.094,
         "w": 7.547,
-        "h": 5.512
+        "h": 5.512,
+        "mnemonic": "re-（回）+venge（音似“文姬”，人名） →文姬被伤害了，多年后回来“报仇”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "inventory",
-        "meaning": "n. 详细目录、存货清单；vt. 列入详细目录、清点存货",
+        "meaning": "n.清单；存货，库存v.开列清单",
         "x": 42.348,
         "y": 51.706,
         "w": 9.015,
-        "h": 7.349
+        "h": 7.349,
+        "mnemonic": "invent（发明）+-ory（表示场所的后缀）→他发明了一个放“存货”的智能仓库。",
+        "mnemonicType": "联想"
       },
       {
         "word": "deadline",
-        "meaning": "n. 最后期限、截止期限",
+        "meaning": "n.截止日期，最后期限",
         "x": 39.518,
         "y": 61.68,
         "w": 8.176,
-        "h": 7.087
+        "h": 7.087,
+        "mnemonic": "dead（死）+line（线）→死亡的线，禁止越过→截止日期本单元已学习16 132",
+        "mnemonicType": "构词"
       },
       {
         "word": "skyline",
-        "meaning": "n. 天涯、地平线、空中轮廓线",
+        "meaning": "n.轮廓线，天际线",
         "x": 50.0,
         "y": 61.942,
         "w": 7.233,
-        "h": 7.087
+        "h": 7.087,
+        "mnemonic": "sky（天空）+line（线）→天空与地面（或海面）在视野中相交形成的分界线→天际线on",
+        "mnemonicType": "构词"
       },
       {
         "word": "streamline",
-        "meaning": "n. 流线、流线型；vt. 使成流线型、使合理化",
+        "meaning": "v.使成流线型；使（系统、机构等）效率更高；精简",
         "x": 59.539,
         "y": 62.467,
         "w": 10.063,
-        "h": 6.824
+        "h": 6.824,
+        "mnemonic": "stream（流）+line（线）一使成流线型",
+        "mnemonicType": "构词"
       },
       {
         "word": "guideline",
-        "meaning": "n. 指导路线、方针、指标",
+        "meaning": "n.指导方针，指导原则，行动纲领，准则",
         "x": 20.755,
         "y": 71.391,
         "w": 9.434,
-        "h": 7.087
+        "h": 7.087,
+        "mnemonic": "guide（指导）+line（线）→指导原则：准则ne",
+        "mnemonicType": "构词"
       },
       {
         "word": "underlying",
-        "meaning": "a. 在下面的",
+        "meaning": "adj.根本的；潜在的，隐含的",
         "x": 72.013,
         "y": 71.916,
         "w": 10.063,
@@ -11223,11 +12651,13 @@ window.GROUPS = [
       },
       {
         "word": "underlie",
-        "meaning": "vt. 位于...之下、成为...的基础",
+        "meaning": "构成…..的基础；作为….的原因",
         "x": 60.587,
         "y": 76.115,
         "w": 7.862,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "under（在....下面）+lie（位于）→位于·..··的下面→构成··.·的基础",
+        "mnemonicType": "构词"
       },
       {
         "word": "under",
@@ -11239,15 +12669,17 @@ window.GROUPS = [
       },
       {
         "word": "align",
-        "meaning": "vi. 排列、排成一行、结盟；vt. 使结盟、使成一行、校正",
+        "meaning": "v.（尤指）成一直线；使一致；与...·结盟v.（尤指）成一直线；使一致；与..结盟",
         "x": 69.497,
         "y": 80.052,
         "w": 8.176,
-        "h": 8.661
+        "h": 8.661,
+        "mnemonic": "a-（表示强调）+lign（联想line，线）→ 成一直线；使一致",
+        "mnemonicType": "联想"
       },
       {
         "word": "alignment",
-        "meaning": "n. 队列、结盟、校正",
+        "meaning": "n.排成直线；结盟",
         "x": 77.673,
         "y": 80.052,
         "w": 13.941,
@@ -11263,37 +12695,47 @@ window.GROUPS = [
       },
       {
         "word": "undermine",
-        "meaning": "vt. 在...下面挖、渐渐破坏、暗地里破坏",
+        "meaning": "v.逐渐削弱；从根基处破坏",
         "x": 60.482,
         "y": 89.239,
         "w": 9.958,
-        "h": 6.037
+        "h": 6.037,
+        "mnemonic": "under（在·.....下面）+mine（挖掘）一在下方挖掘→从根基处破坏",
+        "mnemonicType": "构词"
       },
       {
         "word": "undergo",
-        "meaning": "vt. 遭受、经历、忍受",
+        "meaning": "v.经历，遭受",
         "x": 71.593,
         "y": 89.501,
         "w": 7.921,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "under（在......下面）+go（走）→在下面走过→经历，遭受",
+        "mnemonicType": "构词"
       },
       {
         "word": "undertake",
-        "meaning": "vt. 试图、从事、保证、承担、同意、接受",
+        "meaning": "v.承担，担任；从事；答应",
         "x": 79.514,
         "y": 89.501,
         "w": 10.213,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "under（在·.....下面）+take（拿着）→ 在下边拿着→承担",
+        "mnemonicType": "构词"
       },
       {
         "word": "subsidy",
-        "meaning": "n. 补助金、津贴",
+        "meaning": "n.补贴，补助金，津贴",
         "x": 6.394,
         "y": 32.021,
         "w": 12.998,
-        "h": 15.223
+        "h": 15.223,
+        "mnemonic": "sub（联想“叔伯”）+si（联想“死”）+ dy→叔伯在战争中牺牲，国家给家属发放了些“补贴”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 5,
+    "lesson": 4
   },
   {
     "id": 64,
@@ -11303,23 +12745,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "recipe",
-        "meaning": "n. 食谱、处方、秘诀",
+        "meaning": "n.烹饪法，食谱；秘诀",
         "x": 34.418,
         "y": 13.147,
         "w": 5.666,
-        "h": 7.171
+        "h": 7.171,
+        "mnemonic": "re（字母音似“阿姨”）+ci（联想“此”） +pe（音似“批”）→此批菜是新上的，阿姨的食谱”上没有。0D",
+        "mnemonicType": "联想"
       },
       {
         "word": "reciprocal",
-        "meaning": "a. 互惠的、相互的、相等的、倒数的、彼此相反的；n. 倒数、互相起作用的事物",
+        "meaning": "adj.互惠的，相互的",
         "x": 45.435,
         "y": 13.147,
         "w": 8.919,
-        "h": 7.968
+        "h": 7.968,
+        "mnemonic": "美食社区里，大家本着互惠的（reciprocal）精神分享食谱（recipe）。n",
+        "mnemonicType": "对照"
       },
       {
         "word": "dioxide",
-        "meaning": "n. 二氧化物",
+        "meaning": "二氧化物",
         "x": 75.446,
         "y": 19.522,
         "w": 10.493,
@@ -11327,31 +12773,37 @@ window.GROUPS = [
       },
       {
         "word": "edible",
-        "meaning": "n. 食品、食物；a. 可食用的",
+        "meaning": "adj.可以食用的例",
         "x": 33.998,
         "y": 30.677,
         "w": 6.296,
-        "h": 9.562
+        "h": 9.562,
+        "mnemonic": "单词发音类似“俺爹饱”→俺爹食用pr健了太多食物，吃饱了→可以食用的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "poison",
-        "meaning": "n. 毒药、毒、毒物、有毒害的事物；vt. 毒害、毒杀、使中毒；vi. 放毒、下毒",
+        "meaning": "n.毒药，毒素v.毒害，下毒",
         "x": 41.658,
         "y": 30.677,
         "w": 7.135,
-        "h": 10.757
+        "h": 10.757,
+        "mnemonic": "单词发音类似“泼一身”→他被泼了",
+        "mnemonicType": "谐音"
       },
       {
         "word": "toxic",
-        "meaning": "a. 有毒的、中毒的",
+        "meaning": "有毒的，引起中毒的",
         "x": 67.996,
         "y": 28.685,
         "w": 4.932,
-        "h": 7.968
+        "h": 7.968,
+        "mnemonic": "单词发音类似“逃课seek”→他逃课去寻找一种“有毒的”奇异植物。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "poisonous",
-        "meaning": "a. 有毒的、恶毒的、讨厌的",
+        "meaning": "adj.有毒的",
         "x": 53.725,
         "y": 32.669,
         "w": 9.444,
@@ -11359,7 +12811,7 @@ window.GROUPS = [
       },
       {
         "word": "cocaine",
-        "meaning": "n. 可卡因、古柯碱",
+        "meaning": "可卡因",
         "x": 33.998,
         "y": 50.996,
         "w": 7.66,
@@ -11367,15 +12819,17 @@ window.GROUPS = [
       },
       {
         "word": "fibre",
-        "meaning": "n. 纤维、构造、纤维制品",
+        "meaning": "（食物的）纤维素；（布绳的）纤维",
         "x": 43.861,
         "y": 50.598,
         "w": 5.352,
-        "h": 9.96
+        "h": 9.96,
+        "mnemonic": "单词发音类似“帆布”→这个帆布袋是由棉“纤维”制成的。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "vitamin",
-        "meaning": "n. 维生素",
+        "meaning": "n.维生素",
         "x": 50.892,
         "y": 51.394,
         "w": 7.87,
@@ -11383,7 +12837,7 @@ window.GROUPS = [
       },
       {
         "word": "well-being",
-        "meaning": "a. 安宁的、康乐的",
+        "meaning": "n.健康，舒适，幸福；（国家的）繁荣",
         "x": 63.589,
         "y": 50.598,
         "w": 10.283,
@@ -11407,13 +12861,15 @@ window.GROUPS = [
       },
       {
         "word": "calorie",
-        "meaning": "n. 卡路里（热量单位）",
+        "meaning": "n.卡路里，热量",
         "x": 43.966,
         "y": 81.275,
         "w": 6.925,
         "h": 11.155
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 65,
@@ -11423,7 +12879,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "nutrient",
-        "meaning": "a. 营养的、滋养的；n. 营养物、滋养物",
+        "meaning": "n.营养素，营养物",
         "x": 39.058,
         "y": 9.122,
         "w": 7.33,
@@ -11431,15 +12887,17 @@ window.GROUPS = [
       },
       {
         "word": "nourish",
-        "meaning": "vt. 滋养、使健壮、怀有",
+        "meaning": "v.滋养；培养（感情、观念或信念）；保持，怀有",
         "x": 52.251,
         "y": 8.446,
         "w": 7.12,
-        "h": 7.095
+        "h": 7.095,
+        "mnemonic": "护士（nurse）对待病人像滋养（nourish）花一样。dietary/'daiatari/adj.饮食的",
+        "mnemonicType": "对照"
       },
       {
         "word": "nourishment",
-        "meaning": "n. 滋养品、养料、营养",
+        "meaning": "n.营养；营养品",
         "x": 64.608,
         "y": 11.149,
         "w": 10.785,
@@ -11447,31 +12905,37 @@ window.GROUPS = [
       },
       {
         "word": "nutrition",
-        "meaning": "n. 营养、营养学",
+        "meaning": "n.营养，滋养；营养学",
         "x": 25.445,
         "y": 17.23,
         "w": 8.796,
-        "h": 7.432
+        "h": 7.432,
+        "mnemonic": "单词发音类似“牛吹神”→“营养”品再牛也不能被吹成神药。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "foster",
-        "meaning": "a. 收养的、养育的；vt. 养育、抚育、培养、鼓励、抱(希望)",
+        "meaning": ".促进，培养；抚育，照料",
         "x": 52.042,
         "y": 15.541,
         "w": 6.073,
-        "h": 10.473
+        "h": 10.473,
+        "mnemonic": "fo（音似four）+ster（联想sister）→ 爸爸妈妈把四个姐妹“培养”得很好。",
+        "mnemonicType": "联想"
       },
       {
         "word": "rear",
-        "meaning": "n. 后面、背后、后方；a. 后面的、背面的、后方的；vt. 养育、培养、饲养、举起、树立、栽种；vi. 高耸、暴跳",
+        "meaning": "v.抚养，培养adj.后面的n.后面",
         "x": 52.251,
         "y": 26.351,
         "w": 3.979,
-        "h": 6.757
+        "h": 6.757,
+        "mnemonic": "rea（联想real）+r（形似花）→他衣服的“后面”真的有朵花的“后面”真的有朵花。",
+        "mnemonicType": "联想"
       },
       {
         "word": "nurture",
-        "meaning": "n. 养育、营养物、培育；vt. 养育、供给营养物、教养",
+        "meaning": "v.养育，培育，培养（感情等）；帮助",
         "x": 39.686,
         "y": 29.73,
         "w": 6.702,
@@ -11479,7 +12943,7 @@ window.GROUPS = [
       },
       {
         "word": "cultivation",
-        "meaning": "n. 教化、培养、耕作",
+        "meaning": "n.耕种，种植；（品质或技巧的)培养",
         "x": 62.723,
         "y": 30.405,
         "w": 12.251,
@@ -11487,23 +12951,27 @@ window.GROUPS = [
       },
       {
         "word": "cultivate",
-        "meaning": "vt. 培养、耕作",
+        "meaning": ".耕作；培育，培养",
         "x": 52.251,
         "y": 33.784,
         "w": 7.958,
-        "h": 7.095
+        "h": 7.095,
+        "mnemonic": "为了使孩子们有文化（culture），家长和老师都需要用心培养（cultivate）他们。",
+        "mnemonicType": "对照"
       },
       {
         "word": "pasta",
-        "meaning": "n. 意大利面食",
+        "meaning": "n.意大利面食",
         "x": 25.131,
         "y": 40.203,
         "w": 5.864,
-        "h": 8.784
+        "h": 8.784,
+        "mnemonic": "pas(t)（过去的）+ta（联想“他”)→过去的他喜欢吃“意大利面食”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pastry",
-        "meaning": "n. 油酥点心、面粉糕饼",
+        "meaning": "n.油酥面团；油酥糕点",
         "x": 35.497,
         "y": 41.216,
         "w": 6.073,
@@ -11511,19 +12979,23 @@ window.GROUPS = [
       },
       {
         "word": "breed",
-        "meaning": "n. 种类、品种；v. 养育、引起、饲养、繁殖",
+        "meaning": "v.饲养，培育；孕育",
         "x": 52.147,
         "y": 41.892,
         "w": 5.654,
-        "h": 9.122
+        "h": 9.122,
+        "mnemonic": "单词发音类似“哺育的”→饲养，培育；孕育",
+        "mnemonicType": "谐音"
       },
       {
         "word": "beverage",
-        "meaning": "n. 饮料",
+        "meaning": "n.（除水以外的）饮料",
         "x": 25.026,
         "y": 57.095,
         "w": 9.319,
-        "h": 10.135
+        "h": 10.135,
+        "mnemonic": "be（是）+ver（音似“我”）+age（年龄）→这种“饮料”是我这个年龄可以喝的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cocktail",
@@ -11543,11 +13015,13 @@ window.GROUPS = [
       },
       {
         "word": "perfume",
-        "meaning": "n. 香水、香气、(悦人的)气氛、美名；vt. 洒香水于、薰香、使充满香气",
+        "meaning": ".香水：芳香；香料",
         "x": 51.518,
         "y": 69.257,
         "w": 8.168,
-        "h": 9.797
+        "h": 9.797,
+        "mnemonic": "per（每一）+fu（联想“服”）+me（我）→每一次为客户服务，我都向他们推荐这款“香水”",
+        "mnemonicType": "联想"
       },
       {
         "word": "cafeteria",
@@ -11567,15 +13041,17 @@ window.GROUPS = [
       },
       {
         "word": "scent",
-        "meaning": "n. 气味、香味、香水、踪迹、痕迹、线索、嗅觉；vt. 闻出、嗅、发觉、使充满气味；vi. 嗅猎、发出气味",
+        "meaning": ".香味；臭气，气味v.闻到；预感",
         "x": 40.524,
         "y": 82.77,
         "w": 5.34,
-        "h": 7.095
+        "h": 7.095,
+        "mnemonic": "他按下香薰机开关，香味（scent）便向四周发送（sent）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "fragrance",
-        "meaning": "n. 芬芳、香味",
+        "meaning": "n.香气；香味",
         "x": 64.921,
         "y": 84.122,
         "w": 8.586,
@@ -11597,7 +13073,9 @@ window.GROUPS = [
         "w": 7.539,
         "h": 9.122
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 66,
@@ -11607,7 +13085,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "territorial",
-        "meaning": "a. 领土的、土地的、地方的、区域性的；n. 本土自卫队队员",
+        "meaning": "adj.领土的；领域性的",
         "x": 7.917,
         "y": 24.444,
         "w": 8.646,
@@ -11615,27 +13093,33 @@ window.GROUPS = [
       },
       {
         "word": "territory",
-        "meaning": "n. 领土、领地、版图、地区、活动范围",
+        "meaning": "n.领土；地盘",
         "x": 21.458,
         "y": 22.222,
         "w": 8.333,
-        "h": 21.481
+        "h": 21.481,
+        "mnemonic": "te（联想“特”）+（r）ri（联想“日”）+t（联想“提”）+-ory（表示地方的后缀）→特别的日子里提到的地方是自己的“领土”",
+        "mnemonicType": "联想"
       },
       {
         "word": "gallery",
-        "meaning": "n. 走廊、最高楼座、画廊、收集、图库",
+        "meaning": "n.画廊；走廊",
         "x": 60.938,
         "y": 22.222,
         "w": 6.771,
-        "h": 19.259
+        "h": 19.259,
+        "mnemonic": "gall（音似“盖了”）+-ery（表示地方的后缀）→他盖了很长的一个地方，用作“画廊”",
+        "mnemonicType": "联想"
       },
       {
         "word": "grocery",
-        "meaning": "n. 食品杂货店、食品杂货业",
+        "meaning": "n.食品杂货店",
         "x": 70.938,
         "y": 27.407,
         "w": 7.083,
-        "h": 14.074
+        "h": 14.074,
+        "mnemonic": "gro（音似“割肉”）+c（联想“车”）+ -ery(表示地方的后缀）→我开车去“食品杂货店”割一些肉。",
+        "mnemonicType": "联想"
       },
       {
         "word": "grocer",
@@ -11647,23 +13131,27 @@ window.GROUPS = [
       },
       {
         "word": "lavatory",
-        "meaning": "n. 洗脸盆、厕所",
+        "meaning": "n.洗手间，厕所",
         "x": 9.688,
         "y": 60.741,
         "w": 8.229,
-        "h": 20.0
+        "h": 20.0,
+        "mnemonic": "la（联想“拉”）+va（音似“我”）+t（联想“吐”）+-ory（表示地方的后缀）→我吃坏东西拉肚子，还一直呕吐，赶紧跑去“洗手间”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "dormitory",
-        "meaning": "n. 宿舍",
+        "meaning": "n.集体宿舍；学生宿舍",
         "x": 20.104,
         "y": 60.741,
         "w": 10.0,
-        "h": 21.481
+        "h": 21.481,
+        "mnemonic": "dor（音似“捣”）+m（联想“门\"）+it+ -ory(表示地方的后缀)→晚上宿管阿姨把门锁了，学生回“集体宿舍”要捣（敲）门。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scenery",
-        "meaning": "n. 风景、景色、舞台布景",
+        "meaning": "n.风景，景色；舞台布景",
         "x": 60.938,
         "y": 62.222,
         "w": 7.5,
@@ -11671,13 +13159,17 @@ window.GROUPS = [
       },
       {
         "word": "nursery",
-        "meaning": "n. 托儿所、苗圃、温床",
+        "meaning": "n.托儿所，幼儿园；儿童房",
         "x": 70.625,
         "y": 66.667,
         "w": 7.396,
-        "h": 14.074
+        "h": 14.074,
+        "mnemonic": "nurs（e)（看护）+-ery（表示地方的后缀）→看护的地方→托儿所",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 67,
@@ -11687,7 +13179,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "locality",
-        "meaning": "n. 地方、所在、位置",
+        "meaning": "n.地区；地方，地点",
         "x": 40.919,
         "y": 6.944,
         "w": 7.411,
@@ -11695,7 +13187,7 @@ window.GROUPS = [
       },
       {
         "word": "location",
-        "meaning": "n. 位置、场所、特定区域",
+        "meaning": "n.位置，地点；定位",
         "x": 50.418,
         "y": 7.639,
         "w": 10.021,
@@ -11703,15 +13195,17 @@ window.GROUPS = [
       },
       {
         "word": "local",
-        "meaning": "a. 地方性的、当地的、局部的、乡土的、本地的；n. 当地居民、本地新闻、局部",
+        "meaning": "n.本地人adj.当地的",
         "x": 30.48,
         "y": 14.236,
         "w": 5.115,
-        "h": 7.639
+        "h": 7.639,
+        "mnemonic": "单词发音类似“崂嗑”→我在外地想找个劳嗑的人，一问都是“本地人”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "allocation",
-        "meaning": "n. 配置、分配、拨给",
+        "meaning": "n.分配；配置",
         "x": 64.927,
         "y": 12.847,
         "w": 8.455,
@@ -11719,35 +13213,43 @@ window.GROUPS = [
       },
       {
         "word": "locate",
-        "meaning": "vt. 找出、设于、位于；vi. 定居",
+        "meaning": "v.找出.....的具体位置；把.....设置在；位于",
         "x": 41.232,
         "y": 19.792,
         "w": 6.681,
-        "h": 10.417
+        "h": 10.417,
+        "mnemonic": "单词发音类似“姥刺他”→姥姥刺（打）他，要先找到他→找出·..的具体位置",
+        "mnemonicType": "谐音"
       },
       {
         "word": "allocate",
-        "meaning": "vt. 分派、分配",
+        "meaning": "v.分配，调拨",
         "x": 53.549,
         "y": 15.972,
         "w": 6.576,
-        "h": 9.028
+        "h": 9.028,
+        "mnemonic": "all（所有）+（l)ocate（找出·…..…的具体位置）→找出所有人的位置，再确定把东西分配”给谁。",
+        "mnemonicType": "联想"
       },
       {
         "word": "situation",
-        "meaning": "n. 情形、境遇、位置",
+        "meaning": ".情况，状况；位置",
         "x": 61.378,
         "y": 23.958,
         "w": 10.856,
-        "h": 6.944
+        "h": 6.944,
+        "mnemonic": "situat（e）（使位于·....）+-ion（名词后缀）→位置",
+        "mnemonicType": "构词"
       },
       {
         "word": "situate",
-        "meaning": "vt. 使位于、使处于",
+        "meaning": "v.使位于.....把..跟...联系起来考虑",
         "x": 54.175,
         "y": 28.125,
         "w": 5.532,
-        "h": 7.292
+        "h": 7.292,
+        "mnemonic": "situ（表地点，位置）+-ate（动词后缀）→使在····地点或位置→使位于····",
+        "mnemonicType": "构词"
       },
       {
         "word": "urban",
@@ -11775,11 +13277,13 @@ window.GROUPS = [
       },
       {
         "word": "suburb",
-        "meaning": "n. 市郊住宅区、郊区、边缘",
+        "meaning": "n.市郊，郊区",
         "x": 30.376,
         "y": 62.153,
         "w": 7.724,
-        "h": 9.028
+        "h": 9.028,
+        "mnemonic": "sub-（=near）+urb（=city）→在城市附近→郊区",
+        "mnemonicType": "构词"
       },
       {
         "word": "suburban",
@@ -11791,7 +13295,7 @@ window.GROUPS = [
       },
       {
         "word": "downtown",
-        "meaning": "n. 市中心区；a. 市中心的；adv. 往闹市区",
+        "meaning": "adv.在市中心adj.市中心的",
         "x": 30.585,
         "y": 79.167,
         "w": 10.334,
@@ -11799,29 +13303,35 @@ window.GROUPS = [
       },
       {
         "word": "metropolitan",
-        "meaning": "n. 大都市居民、都主教、宗主国的公民；a. 大都市的、都主教区的、宗主国的",
+        "meaning": "adj.大城市的，大都会的；本土的",
         "x": 45.094,
         "y": 78.472,
         "w": 12.735,
-        "h": 9.375
+        "h": 9.375,
+        "mnemonic": "me（我）+tro+polit（联想politics）+ -an（形容词后缀）→身在“大城市的”我常关注政治事务。",
+        "mnemonicType": "联想"
       },
       {
         "word": "continent",
-        "meaning": "n. 大陆、洲；a. 自制的",
+        "meaning": "n.大陆，洲",
         "x": 61.9,
         "y": 77.778,
         "w": 9.708,
-        "h": 9.375
+        "h": 9.375,
+        "mnemonic": "con-（所有）+tin（音似“听”）+ent（联想enter)→把所有听装的罐头都搬进这块 “大陆”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "continental",
-        "meaning": "a. 大陆的、洲的；n. 欧洲大陆人",
+        "meaning": "adj.大陆的；大洲的",
         "x": 76.305,
         "y": 77.431,
         "w": 10.334,
         "h": 8.681
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 68,
@@ -11831,19 +13341,23 @@ window.GROUPS = [
     "words": [
       {
         "word": "currency",
-        "meaning": "n. 货币、通货、流通、通用",
+        "meaning": "n.流行；通货；货币",
         "x": 34.724,
         "y": 8.054,
         "w": 8.863,
-        "h": 5.145
+        "h": 5.145,
+        "mnemonic": "curren(t)（流行的）+-cy（名词后缀）→ 流行",
+        "mnemonicType": "构词"
       },
       {
         "word": "current",
-        "meaning": "n. 涌流、趋势、流；a. 流通的、现在的、当前的、流行的",
+        "meaning": "adj.当前的；流行的n.（海洋或江河的）水流电流",
         "x": 49.531,
         "y": 8.949,
         "w": 6.569,
-        "h": 4.027
+        "h": 4.027,
+        "mnemonic": "cur（联想care）+rent（租房）→他关心“当前的”租房价格。",
+        "mnemonicType": "联想"
       },
       {
         "word": "currently",
@@ -11855,7 +13369,7 @@ window.GROUPS = [
       },
       {
         "word": "monetary",
-        "meaning": "a. 货币的、金钱的",
+        "meaning": "adj.货币的,钱的(尤指一国的货币)",
         "x": 34.828,
         "y": 20.582,
         "w": 9.489,
@@ -11863,7 +13377,7 @@ window.GROUPS = [
       },
       {
         "word": "harmony",
-        "meaning": "n. 协调、和睦、调和",
+        "meaning": "n.融洽，和谐",
         "x": 61.105,
         "y": 18.568,
         "w": 8.863,
@@ -11879,7 +13393,7 @@ window.GROUPS = [
       },
       {
         "word": "harmonious",
-        "meaning": "a. 和睦的、调和的、和谐的、协调的",
+        "meaning": "adj.和谐的，协调的",
         "x": 75.183,
         "y": 21.477,
         "w": 10.115,
@@ -11887,27 +13401,33 @@ window.GROUPS = [
       },
       {
         "word": "loan",
-        "meaning": "n. 贷款、借出；v. 借、供应货款、借给",
+        "meaning": "n.贷款",
         "x": 34.619,
         "y": 32.886,
         "w": 4.901,
-        "h": 5.593
+        "h": 5.593,
+        "mnemonic": "单词发音类似“楼”→一般人买楼房需要“贷款”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "landlord",
-        "meaning": "n. 房东、地主",
+        "meaning": "n.地主；房东；店主",
         "x": 44.526,
         "y": 32.662,
         "w": 8.238,
-        "h": 6.04
+        "h": 6.04,
+        "mnemonic": "单词发音类似“懒得劳动”→有些“地主”只收租金，懒得去劳动。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "estate",
-        "meaning": "n. 不动产、(人生的)阶段、阶层、财产",
+        "meaning": "n.住宅区；工业区；（通常指农村的）大片私有土地；个人财产（尤指遗产）",
         "x": 54.432,
         "y": 33.781,
         "w": 5.839,
-        "h": 5.369
+        "h": 5.369,
+        "mnemonic": "单词发音类似“爱死它的”→有些人最爱的是自已的“个人财产”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "wealthy",
@@ -11919,31 +13439,37 @@ window.GROUPS = [
       },
       {
         "word": "wealth",
-        "meaning": "n. 财富、资源、财产、丰富、富裕、大量",
+        "meaning": "n.财产，财富；大量",
         "x": 34.724,
         "y": 47.651,
         "w": 6.778,
-        "h": 4.922
+        "h": 4.922,
+        "mnemonic": "单词发音类似“威尔士”→威尔士这个国家有“大量”的城堡，“财产”丰富个国家有“大量”的城堡，“财产”丰富。wealthy/welθi/adj.富有的，富裕的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "treasure",
-        "meaning": "n. 宝物、财富；vt. 珍爱、重视、秘藏",
+        "meaning": ".珠宝；财富v.珍视；珍藏",
         "x": 46.715,
         "y": 52.349,
         "w": 7.716,
-        "h": 5.145
+        "h": 5.145,
+        "mnemonic": "单词发音类似“揣掖”→他揣着掖着，不想让外人看见他珍爱的财宝→财富；珍视",
+        "mnemonicType": "谐音"
       },
       {
         "word": "decent",
-        "meaning": "a. 有分寸的、得体的、大方的",
+        "meaning": "adj.体面的；像样的；正派的",
         "x": 62.043,
         "y": 58.837,
         "w": 5.527,
-        "h": 6.488
+        "h": 6.488,
+        "mnemonic": "de（音似“弟”）+cent（分）→弟弟捡到一分钱，把它交给警察，这是很“正派的”行为。",
+        "mnemonicType": "联想"
       },
       {
         "word": "enrich",
-        "meaning": "vt. 使富足、使肥沃",
+        "meaning": ".充实，使丰富；使富有",
         "x": 34.828,
         "y": 61.745,
         "w": 6.465,
@@ -11951,47 +13477,57 @@ window.GROUPS = [
       },
       {
         "word": "incentive",
-        "meaning": "n. 动机；a. 激励的",
+        "meaning": ".激励；刺激；动力",
         "x": 47.967,
         "y": 61.745,
         "w": 8.759,
-        "h": 5.369
+        "h": 5.369,
+        "mnemonic": "in（里面）+cent（分）+-ive（名词后缀）→家里穷到只剩一分钱了，这“激励”他奋发图强。",
+        "mnemonicType": "联想"
       },
       {
         "word": "accent",
-        "meaning": "n. 重音、口音、特点、注重点；vt. 重读、加重音号于、强调",
+        "meaning": "n.口音；重音；强调；特点v.强调；重读；带......口音讲话",
         "x": 70.386,
         "y": 60.179,
         "w": 6.361,
-        "h": 4.698
+        "h": 4.698,
+        "mnemonic": "ac-（一再地）+cent（分）→他一再地把一分钱硬币含在嘴里练习一种特殊的“口音”",
+        "mnemonicType": "联想"
       },
       {
         "word": "appropriate",
-        "meaning": "a. 适当的",
+        "meaning": "adj.适当的，合适的",
         "x": 62.878,
         "y": 68.009,
         "w": 10.532,
-        "h": 5.817
+        "h": 5.817,
+        "mnemonic": "ap-（一再地）+propri（=proper）+ -ate（形容词后缀）→适当的，合适的",
+        "mnemonicType": "构词"
       },
       {
         "word": "property",
-        "meaning": "n. 财产、所有权、性质、属性",
+        "meaning": "n.所有物；财产；不动产，房地产",
         "x": 34.724,
         "y": 74.049,
         "w": 8.551,
-        "h": 5.369
+        "h": 5.369,
+        "mnemonic": "proper（合适的）+-ty（名词后缀）→ 有些人觉得“财产”多的人才是合适的朋友。",
+        "mnemonicType": "联想"
       },
       {
         "word": "outfit",
-        "meaning": "n. 用具、配备、机构；vt. 配备、供应；vi. 得到装备",
+        "meaning": "n.全套服装；全套装备备v.装备；供给服装",
         "x": 83.942,
         "y": 72.483,
         "w": 4.588,
-        "h": 4.698
+        "h": 4.698,
+        "mnemonic": "out（外面）+fit（合身）→去外面时需要换一套合身的衣服→全套服装",
+        "mnemonicType": "联想"
       },
       {
         "word": "proper",
-        "meaning": "a. 适当的、固有的、高尚的、专属的；adv. 完全地、彻底地",
+        "meaning": "adj.正确的；恰当的；符合规则的",
         "x": 49.322,
         "y": 75.391,
         "w": 6.152,
@@ -11999,15 +13535,17 @@ window.GROUPS = [
       },
       {
         "word": "suitable",
-        "meaning": "a. 适当的、相配的",
+        "meaning": "adj.合适的，适宜的",
         "x": 62.878,
         "y": 76.51,
         "w": 7.821,
-        "h": 5.817
+        "h": 5.817,
+        "mnemonic": "suit（适合）+-able（形容词后缀）→合适的，适宜的",
+        "mnemonicType": "构词"
       },
       {
         "word": "suit",
-        "meaning": "n. 套装、诉讼、请求、起诉、套、组；vt. 适合、使适应；vi. 合适、相称",
+        "meaning": "n.套装；西服：诉讼v.适合；合（某人）心意",
         "x": 74.0,
         "y": 78.3,
         "w": 3.7,
@@ -12015,15 +13553,17 @@ window.GROUPS = [
       },
       {
         "word": "possess",
-        "meaning": "vt. 持有、占有、拥有、克制、支配、迷住",
+        "meaning": "v.拥有，具有",
         "x": 34.619,
         "y": 86.801,
         "w": 7.404,
-        "h": 5.145
+        "h": 5.145,
+        "mnemonic": "po（联想“魄”）+ss（联想“美女”）+e+ SS(联想“美女”)→即使陷入落魄的困境，这些美女内心仍“拥有”希望。",
+        "mnemonicType": "联想"
       },
       {
         "word": "possession",
-        "meaning": "n. 拥有、占有、所有、财产、领土、领地、自制、着迷",
+        "meaning": "n.拥有；财产",
         "x": 46.924,
         "y": 87.248,
         "w": 10.115,
@@ -12031,7 +13571,7 @@ window.GROUPS = [
       },
       {
         "word": "possessive",
-        "meaning": "n. 所有格；a. 所有的、占有的",
+        "meaning": "adj.要求悉心关爱的；占有欲强的",
         "x": 60.167,
         "y": 87.696,
         "w": 9.802,
@@ -12039,13 +13579,17 @@ window.GROUPS = [
       },
       {
         "word": "suite",
-        "meaning": "n. 随员、套房、(一)组、(一)套、组曲、继之而来的事",
+        "meaning": "n.套房（尤指酒店的豪华套房）；一套家具；一批随员",
         "x": 84.151,
         "y": 87.248,
         "w": 3.858,
-        "h": 4.698
+        "h": 4.698,
+        "mnemonic": "suit（套装）+e→套房；一套家具",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 69,
@@ -12055,7 +13599,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "funding",
-        "meaning": "[经] 债务转期",
+        "meaning": "n.专款，拨款",
         "x": 18.276,
         "y": 7.692,
         "w": 7.269,
@@ -12063,31 +13607,37 @@ window.GROUPS = [
       },
       {
         "word": "fund",
-        "meaning": "n. 基金、资金、存款、财源、贮藏；vt. 提供资金、积累",
+        "meaning": "n.基金；资金v.为..提供资金",
         "x": 31.983,
         "y": 17.949,
         "w": 4.881,
-        "h": 8.059
+        "h": 8.059,
+        "mnemonic": "他发现了（found）很多资金（fund）",
+        "mnemonicType": "对照"
       },
       {
         "word": "refund",
-        "meaning": "n. 偿还；vt. 付还、偿还借款；vi. 归还、偿还",
+        "meaning": "n.退款，返还款 v.退还，退（款）",
         "x": 18.692,
         "y": 23.077,
         "w": 6.75,
-        "h": 9.89
+        "h": 9.89,
+        "mnemonic": "re-（回）+fund（资金）→退还，退（款）",
+        "mnemonicType": "构词"
       },
       {
         "word": "profit",
-        "meaning": "n. 利润、赢利、利益；vi. 有益、获利、赚钱；vt. 有益于",
+        "meaning": ".利润；好处v.获益，得到好处",
         "x": 59.502,
         "y": 20.147,
         "w": 6.231,
-        "h": 10.256
+        "h": 10.256,
+        "mnemonic": "pro-（提前）+fi（音似“肥”）+t（联想 “他”）→他提前比别人肥（胖）了，大概是因为他得到了很多“好处”",
+        "mnemonicType": "联想"
       },
       {
         "word": "profitable",
-        "meaning": "a. 有利润的、有利益的、赚钱的",
+        "meaning": "adj.有利润的；有益的",
         "x": 71.236,
         "y": 21.978,
         "w": 9.034,
@@ -12095,7 +13645,7 @@ window.GROUPS = [
       },
       {
         "word": "financial",
-        "meaning": "a. 财政的、金融的",
+        "meaning": "adj.财务的；金融的",
         "x": 15.265,
         "y": 37.363,
         "w": 8.411,
@@ -12103,7 +13653,7 @@ window.GROUPS = [
       },
       {
         "word": "beneficial",
-        "meaning": "a. 有益的、受益的",
+        "meaning": "adj.有利的",
         "x": 71.547,
         "y": 38.095,
         "w": 9.138,
@@ -12111,31 +13661,37 @@ window.GROUPS = [
       },
       {
         "word": "finance",
-        "meaning": "n. 财政、财务；vt. 供给...经费、负担经费；vi. 筹措资金",
+        "meaning": "n.资金；金融；财务v.提供资金",
         "x": 29.283,
         "y": 44.689,
         "w": 7.788,
-        "h": 9.89
+        "h": 9.89,
+        "mnemonic": "单词发音类似“犯难死”→没有足够的“资金”维持公司的运营，这让他犯了难。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "benefit",
-        "meaning": "n. 利益；vt. 有益于；vi. 受益",
+        "meaning": "优势；益处v.使受益",
         "x": 59.605,
         "y": 43.956,
         "w": 7.061,
-        "h": 8.425
+        "h": 8.425,
+        "mnemonic": "单词发音类似“比你肥”→他找了份比你的工作肥（好处多）的工作，说明他有“优势”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "crisis",
-        "meaning": "n. 危机、危险期、紧要关头",
+        "meaning": "n.危机，危急关头",
         "x": 18.38,
         "y": 52.015,
         "w": 5.088,
-        "h": 7.692
+        "h": 7.692,
+        "mnemonic": "cri（联想cry）+sis（联想“死”）→他遇到了“危机”，要哭死了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "beneficiary",
-        "meaning": "n. 受惠者、受益人；a. 受封的",
+        "meaning": "n.受益者；遗产继承人",
         "x": 71.443,
         "y": 50.916,
         "w": 10.384,
@@ -12143,7 +13699,7 @@ window.GROUPS = [
       },
       {
         "word": "budgetary",
-        "meaning": "a. 预算的",
+        "meaning": "adj.预算的",
         "x": 4.361,
         "y": 60.073,
         "w": 9.034,
@@ -12151,31 +13707,37 @@ window.GROUPS = [
       },
       {
         "word": "budget",
-        "meaning": "n. 预算；vi. 编预算；vt. 编入预算、安排；a. 廉价的",
+        "meaning": "n.预算v.编入预算",
         "x": 20.145,
         "y": 68.498,
         "w": 7.373,
-        "h": 10.256
+        "h": 10.256,
+        "mnemonic": "bu（音似“爸”）+d+get（得到）→爸爸得到了很多“预算”",
+        "mnemonicType": "联想"
       },
       {
         "word": "mortgage",
-        "meaning": "n. 抵押、约束性义务、抵押借款；vt. 抵押、以...作担保、把...许给",
+        "meaning": "按揭（由银行等提供房产抵押借款）；按揭贷款（向银行等）抵押（房产）",
         "x": 28.764,
         "y": 69.597,
         "w": 9.657,
-        "h": 9.89
+        "h": 9.89,
+        "mnemonic": "mortga（音似“摩给”）+ge（联想 “哥”）→我把最爱的摩托给哥哥，当作“抵押”",
+        "mnemonicType": "联想"
       },
       {
         "word": "premium",
-        "meaning": "n. 额外补贴、奖金、奖赏、保险费",
+        "meaning": "n.保险费；额外费用",
         "x": 59.605,
         "y": 68.864,
         "w": 9.034,
-        "h": 9.524
+        "h": 9.524,
+        "mnemonic": "pre-（提前）+m（联想“妹\"）+i（我）+ u（字母音似you）+m（联想“妈”）→妹妹、我、你和妈妈都提前交了“保险费”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pension",
-        "meaning": "n. 养老金、退休金、津贴、年金、抚恤金、膳宿学校、膳宿费；vt. 发给退休金、用津贴拉拢",
+        "meaning": "n.养老金，追n.养老金，退休金退休金",
         "x": 70.82,
         "y": 69.231,
         "w": 7.892,
@@ -12191,13 +13753,17 @@ window.GROUPS = [
       },
       {
         "word": "target",
-        "meaning": "n. 目标、靶子、指标；vt. 对准、订指标",
+        "meaning": "对象，目标",
         "x": 7.788,
         "y": 76.19,
         "w": 5.711,
-        "h": 8.425
+        "h": 8.425,
+        "mnemonic": "ta（联想“他”）+r（联想“人”）+get（达到）→他达到了“目标”，令人刮目相看。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 70,
@@ -12207,7 +13773,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "expensive",
-        "meaning": "a. 贵的、奢华的、费用浩大的、乱化钱的",
+        "meaning": "adj.昂贵的，花钱多的，价格高的",
         "x": 4.683,
         "y": 9.967,
         "w": 9.261,
@@ -12215,31 +13781,37 @@ window.GROUPS = [
       },
       {
         "word": "dispense",
-        "meaning": "vt. 分发、分配；vi. 特许、豁免",
+        "meaning": "v.分配，分发；提供",
         "x": 5.931,
         "y": 20.93,
         "w": 8.117,
-        "h": 9.967
+        "h": 9.967,
+        "mnemonic": "dis-（分开）+pens（钢笔）+e→分开给钢笔→分配，分发",
+        "mnemonicType": "联想"
       },
       {
         "word": "expense",
-        "meaning": "n. 费用、代价、开支、损失",
+        "meaning": "n.费用，花费",
         "x": 20.187,
         "y": 23.588,
         "w": 7.804,
-        "h": 6.977
+        "h": 6.977,
+        "mnemonic": "expensive adj.昂贵的；花钱多的→ expense n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "livestock",
-        "meaning": "n. 家畜",
+        "meaning": "n.牲畜，家畜",
         "x": 47.555,
         "y": 29.236,
         "w": 8.637,
-        "h": 8.97
+        "h": 8.97,
+        "mnemonic": "live（活着的）+stock（家畜）→牲畜，家畜",
+        "mnemonicType": "构词"
       },
       {
         "word": "expenditure",
-        "meaning": "n. 开支、费用、用光、消费额",
+        "meaning": "n.花费，开支；耗费",
         "x": 3.226,
         "y": 34.219,
         "w": 10.614,
@@ -12247,31 +13819,37 @@ window.GROUPS = [
       },
       {
         "word": "stock",
-        "meaning": "n. 树干、祖先、血统、原料、备料、库存、牲畜、股票、股份、保留剧目；a. 存货的、常备的、平凡的、普通的、股票的、保留剧目的、繁殖用的；vt. 装把手于、进货、备有、放牧；vi. 出新芽、备货、囤积",
+        "meaning": "n.（商店的）现货，存货；股票；家畜v.储存n",
         "x": 34.547,
         "y": 36.213,
         "w": 5.411,
-        "h": 7.641
+        "h": 7.641,
+        "mnemonic": "商店（store）储存（stock）了很多现货 (stock）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "stack",
-        "meaning": "n. 堆叠、堆、大量、书库、枪架、烟囱、堆积、存贮栈；vt. 堆积、堆满、暗中对...做手脚；vi. 堆起",
+        "meaning": "n.一叠；大量v.（使）放成整齐的一叠（或一、一堆)",
         "x": 47.555,
         "y": 42.193,
         "w": 5.307,
-        "h": 8.97
+        "h": 8.97,
+        "mnemonic": "s（联想“美女”）+tack（音似“待客”）→ 美女结婚时要招待“大量”客人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "evaluate",
-        "meaning": "vt. 评估、评价、赋值",
+        "meaning": "v.评价，评估",
         "x": 56.296,
         "y": 55.482,
         "w": 11.134,
-        "h": 7.973
+        "h": 7.973,
+        "mnemonic": "e-（出）+valu（e）（价值）+-ate（动词后缀）→说出物品的价值→评价，评估",
+        "mnemonicType": "构词"
       },
       {
         "word": "evaluation",
-        "meaning": "n. 评估、估价、求值",
+        "meaning": "n.估计；评价，评估",
         "x": 66.285,
         "y": 52.492,
         "w": 14.048,
@@ -12279,7 +13857,7 @@ window.GROUPS = [
       },
       {
         "word": "value",
-        "meaning": "n. 价值、价格、购买力、评价、估价、计算结果；vt. 评价、估价、重视",
+        "meaning": "n.价值；价值观",
         "x": 49.324,
         "y": 58.804,
         "w": 5.307,
@@ -12295,7 +13873,7 @@ window.GROUPS = [
       },
       {
         "word": "valuable",
-        "meaning": "a. 有价值的、贵重的、宝贵的、可估价的",
+        "meaning": "adj.宝贵的；贵重的",
         "x": 34.443,
         "y": 67.442,
         "w": 8.533,
@@ -12319,39 +13897,47 @@ window.GROUPS = [
       },
       {
         "word": "monopoly",
-        "meaning": "n. 垄断、专卖权、独占事业",
+        "meaning": "n.垄断；垄断者；垄断商品",
         "x": 20.499,
         "y": 75.083,
         "w": 9.469,
-        "h": 8.306
+        "h": 8.306,
+        "mnemonic": "mon（音似“莫”）+no（没有）+poly（音似“魄力”）→想把事业做大，形成“垄断”地位，就不能没有魄力。",
+        "mnemonicType": "联想"
       },
       {
         "word": "emphasis",
-        "meaning": "n. 强调、加强、重点、强语气",
+        "meaning": "强调；重视；重要性",
         "x": 49.428,
         "y": 78.405,
         "w": 8.533,
-        "h": 6.977
+        "h": 6.977,
+        "mnemonic": "emphasise v.强调；重视→emphasis n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "synthesis",
-        "meaning": "n. 综合、组织、综合体",
+        "meaning": "综合；结合",
         "x": 63.58,
         "y": 74.086,
         "w": 7.804,
-        "h": 10.631
+        "h": 10.631,
+        "mnemonic": "联想syn（音似“神”）+the（那）+sis（联想sister）→神和那个姐姐“结合”在一起，打败了坏人。",
+        "mnemonicType": "合成"
       },
       {
         "word": "synthetic",
-        "meaning": "n. 合成物质；a. 综合(性)的、人造的、合成的",
+        "meaning": "adj.人造的",
         "x": 75.754,
         "y": 78.405,
         "w": 8.429,
-        "h": 7.309
+        "h": 7.309,
+        "mnemonic": "的；综合的n.合成物；合成剂",
+        "mnemonicType": "合成"
       },
       {
         "word": "policy",
-        "meaning": "n. 政策、方针、策略、保险单",
+        "meaning": "n.政策，方针；原则",
         "x": 7.18,
         "y": 81.063,
         "w": 6.035,
@@ -12367,21 +13953,27 @@ window.GROUPS = [
       },
       {
         "word": "highlight",
-        "meaning": "n. 加亮区、精彩场面；vt. 加亮、使显著、以强光照射、突出",
+        "meaning": ".最突出（或最精彩、最激动人心）的部分v.突出；强调",
         "x": 60.146,
         "y": 85.05,
         "w": 11.342,
-        "h": 7.309
+        "h": 7.309,
+        "mnemonic": "high（高）+light(光)→突出",
+        "mnemonicType": "构词"
       },
       {
         "word": "limelight",
-        "meaning": "n. 石灰光、石灰光灯、以石灰光灯照射的舞台；vt. 使受到注目、使显露头角",
+        "meaning": "n.公众关注的焦点",
         "x": 77.107,
         "y": 87.375,
         "w": 7.596,
-        "h": 8.306
+        "h": 8.306,
+        "mnemonic": "li（联想“立”）+me（我）+light（灯光）→我站立在灯光之下，成为“公众关注的焦点”。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 1
   },
   {
     "id": 71,
@@ -12399,15 +13991,17 @@ window.GROUPS = [
       },
       {
         "word": "grave",
-        "meaning": "n. 墓穴、坟墓、终结、死亡；a. 庄重的、严肃的、重大的、低沉的；vt. 雕刻",
+        "meaning": "n.坟墓adj.严重的；严肃的",
         "x": 27.339,
         "y": 18.375,
         "w": 5.821,
-        "h": 7.774
+        "h": 7.774,
+        "mnemonic": "gr（联想“官人”）+ave（音似“爱我”） →官人爱我终生→“生同念，死同穴”→坟墓",
+        "mnemonicType": "联想"
       },
       {
         "word": "aggravation",
-        "meaning": "n. 恶化、加重、恼怒",
+        "meaning": "n.恶化；加剧",
         "x": 54.054,
         "y": 22.615,
         "w": 11.123,
@@ -12415,19 +14009,23 @@ window.GROUPS = [
       },
       {
         "word": "aggravate",
-        "meaning": "vt. 使恶化、使更严重、加重",
+        "meaning": "v.使严重，使恶化；激怒",
         "x": 40.333,
         "y": 27.562,
         "w": 9.044,
-        "h": 6.714
+        "h": 6.714,
+        "mnemonic": "ag-（一再地）+grav（e）（严重的）+ -ate（动词后缀）→使严重",
+        "mnemonicType": "构词"
       },
       {
         "word": "grant",
-        "meaning": "n. 授予、授予物、允许；vt. 允许、承认、授与",
+        "meaning": "n.拨款，补助金v.给予；准予；承认",
         "x": 26.923,
         "y": 41.696,
         "w": 5.925,
-        "h": 9.187
+        "h": 9.187,
+        "mnemonic": "gr（联想“官人\"）+ant（蚂蚁）→大雨来临，官人打开门，“准予”蚂蚁进来躲雨。",
+        "mnemonicType": "联想"
       },
       {
         "word": "granted",
@@ -12439,7 +14037,7 @@ window.GROUPS = [
       },
       {
         "word": "grief",
-        "meaning": "n. 伤心、忧愁、悲痛、不幸、灾难",
+        "meaning": "n.悲伤,悲痛",
         "x": 54.262,
         "y": 50.53,
         "w": 4.782,
@@ -12455,31 +14053,37 @@ window.GROUPS = [
       },
       {
         "word": "grind",
-        "meaning": "n. 磨、碾、苦差、摩擦声、用功的学生；vt. 磨擦、磨碎、磨光、折磨、压榨；vi. 磨、磨碎、苦干",
+        "meaning": "v.磨碎；使锋利n.刺耳的摩擦声；苦差事",
         "x": 27.027,
         "y": 62.898,
         "w": 6.029,
-        "h": 10.247
+        "h": 10.247,
+        "mnemonic": "gr（联想“官人\"）+in（里面）+d（联想 “刀”）→官人在家里磨刀→磨碎；使锋利",
+        "mnemonicType": "联想"
       },
       {
         "word": "grid",
-        "meaning": "n. 格子、栅格",
+        "meaning": "n.网格；输电网",
         "x": 35.239,
         "y": 64.311,
         "w": 4.366,
-        "h": 7.774
+        "h": 7.774,
+        "mnemonic": "gr（联想“官人\"）+id（联想identity） →把官人的身份输入电脑，出来很多“网格” 可以分析他的身份信息。",
+        "mnemonicType": "联想"
       },
       {
         "word": "grieve",
-        "meaning": "vt. 使悲伤；vi. 悲痛、伤心",
+        "meaning": "v.悲伤，悲痛；使伤心",
         "x": 41.892,
         "y": 64.664,
         "w": 6.237,
-        "h": 7.42
+        "h": 7.42,
+        "mnemonic": "gr（联想“官人”）+i（字母音似“爱”）+ eve（联想Eve，“夏娃”）→凡间的官人爱上了夏娃，这使亚当和夏娃都很“悲伤”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "relief",
-        "meaning": "n. 减轻、解除、救济、安慰、调剂、浮雕、换班、(地势的)起伏",
+        "meaning": "n.宽慰；救济；（焦虑、痛苦等的）减",
         "x": 66.008,
         "y": 68.551,
         "w": 5.821,
@@ -12487,29 +14091,37 @@ window.GROUPS = [
       },
       {
         "word": "relieve",
-        "meaning": "vt. 减轻、救济、解除、使免除、换...的班、使得到调剂、使不单调、衬托、使显著；vi. 救济、当替补投手、呈鲜明突出",
+        "meaning": ".减轻，缓和（不快或痛苦）",
         "x": 54.054,
         "y": 79.152,
         "w": 6.653,
-        "h": 8.481
+        "h": 8.481,
+        "mnemonic": "re（字母音似“阿姨”）+li（联想“立”）+ eve(联想Eve，“夏娃”)→阿姨看到夏娃很难过，就站立在夏娃身边安慰她，“缓和”她的痛苦。",
+        "mnemonicType": "联想"
       },
       {
         "word": "alleviation",
-        "meaning": "n. 减轻、缓和、镇痛物",
+        "meaning": "n.减轻，缓解",
         "x": 77.339,
         "y": 77.032,
         "w": 12.37,
-        "h": 9.894
+        "h": 9.894,
+        "mnemonic": "count（计算）+-er（名词后缀）→计算器",
+        "mnemonicType": "构词"
       },
       {
         "word": "alleviate",
-        "meaning": "vt. 减轻、使缓和",
+        "meaning": ".减轻，缓解",
         "x": 67.048,
         "y": 83.746,
         "w": 7.173,
-        "h": 9.541
+        "h": 9.541,
+        "mnemonic": "al-（=to）+levi（联想时装品牌",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 2
   },
   {
     "id": 72,
@@ -12519,15 +14131,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "calculate",
-        "meaning": "v. 计算、预测、计划、打算",
+        "meaning": "v.计算，核算；估计，推测",
         "x": 33.648,
         "y": 7.932,
         "w": 8.91,
-        "h": 6.799
+        "h": 6.799,
+        "mnemonic": "calcu（音似“开口”）+late（晚的）→他开口晚是因为把时间“计算”错了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "calculator",
-        "meaning": "n. 计算者、计算器",
+        "meaning": "n.计算机，计算器",
         "x": 47.065,
         "y": 8.499,
         "w": 9.329,
@@ -12535,7 +14149,7 @@ window.GROUPS = [
       },
       {
         "word": "calculation",
-        "meaning": "n. 计算、考虑、计算的结果",
+        "meaning": "n.计算",
         "x": 59.329,
         "y": 7.932,
         "w": 10.482,
@@ -12543,7 +14157,7 @@ window.GROUPS = [
       },
       {
         "word": "calculating",
-        "meaning": "a. 计算的、(贬)专为自己打算的、深谋远虑的",
+        "meaning": "adj.精明的",
         "x": 72.956,
         "y": 8.215,
         "w": 10.273,
@@ -12551,7 +14165,7 @@ window.GROUPS = [
       },
       {
         "word": "accounting",
-        "meaning": "n. 会计学、帐单、清帐",
+        "meaning": "n.会计",
         "x": 56.394,
         "y": 17.28,
         "w": 10.063,
@@ -12567,7 +14181,7 @@ window.GROUPS = [
       },
       {
         "word": "accountant",
-        "meaning": "n. 会计人员、会计师",
+        "meaning": "会计，会计师",
         "x": 56.499,
         "y": 25.779,
         "w": 10.063,
@@ -12575,11 +14189,13 @@ window.GROUPS = [
       },
       {
         "word": "accountable",
-        "meaning": "a. 负有责任的、可说明的、可解释的",
+        "meaning": "adj.负有责任的",
         "x": 56.289,
         "y": 31.728,
         "w": 11.006,
-        "h": 7.082
+        "h": 7.082,
+        "mnemonic": "他对此事是负有责任的（accountable），所以需要解释（accountfor）一下。",
+        "mnemonicType": "对照"
       },
       {
         "word": "account",
@@ -12591,7 +14207,7 @@ window.GROUPS = [
       },
       {
         "word": "accountability",
-        "meaning": "n. 负有责任、可说明性",
+        "meaning": "n.负有责任",
         "x": 69.287,
         "y": 34.278,
         "w": 15.409,
@@ -12599,15 +14215,17 @@ window.GROUPS = [
       },
       {
         "word": "discount",
-        "meaning": "n. 折扣、贴现率；vt. 打折扣；vi. 贴现",
+        "meaning": "n.折扣v.打折，打折出售",
         "x": 55.66,
         "y": 39.66,
         "w": 8.176,
-        "h": 7.365
+        "h": 7.365,
+        "mnemonic": "dis-（否定前缀）+count（计算）→没有计算在内的→打折",
+        "mnemonicType": "构词"
       },
       {
         "word": "counter",
-        "meaning": "n. 计算器、计算者、柜台、筹码；a. 反方向的、相反的；adv. 反方向地、相反地",
+        "meaning": "n.（商店、银行等的）柜台：计算器v.反驳n adv.相反地，反对地",
         "x": 24.319,
         "y": 51.275,
         "w": 7.862,
@@ -12615,23 +14233,27 @@ window.GROUPS = [
       },
       {
         "word": "counterpart",
-        "meaning": "n. 副本、复本、配对物、相应物",
+        "meaning": "n.职位（或作用）相当的人；对应的事物",
         "x": 44.13,
         "y": 51.841,
         "w": 10.587,
-        "h": 5.666
+        "h": 5.666,
+        "mnemonic": "counter（相对）+part（部分）→对应的事物",
+        "mnemonicType": "构词"
       },
       {
         "word": "counterfeit",
-        "meaning": "n. 赝品、伪造品；a. 假冒的、假装的；v. 仿造、伪装、假装",
+        "meaning": "v.伪造；仿造造n.仿造品adj.伪造的",
         "x": 56.289,
         "y": 50.992,
         "w": 10.168,
-        "h": 6.516
+        "h": 6.516,
+        "mnemonic": "counter（相反）+feit（音似“肥他”）→ 相反，他眼中的肥差竟是“伪造”的陷阱。构词counter（相反）+act（行动，动作）→ 相反地行动→抵制；抵抗",
+        "mnemonicType": "联想"
       },
       {
         "word": "counteraction",
-        "meaning": "n. 抵消、反作用、中和",
+        "meaning": "n.抵制；抵消；抵抗",
         "x": 56.289,
         "y": 59.49,
         "w": 15.094,
@@ -12647,15 +14269,17 @@ window.GROUPS = [
       },
       {
         "word": "boycott",
-        "meaning": "n. 联合抵制；vt. 联合抵制",
+        "meaning": "n.抵制行动v.拒绝购买：抵制",
         "x": 59.434,
         "y": 70.538,
         "w": 6.394,
-        "h": 7.365
+        "h": 7.365,
+        "mnemonic": "boy（男孩）+cott（音似“可他”）→姐姐对这个男孩很好，可他还是“抵制”跟她一起回家。",
+        "mnemonicType": "联想"
       },
       {
         "word": "confrontation",
-        "meaning": "n. 对抗；对质；面对",
+        "meaning": "n.对抗；冲突",
         "x": 68.868,
         "y": 79.32,
         "w": 14.675,
@@ -12663,21 +14287,27 @@ window.GROUPS = [
       },
       {
         "word": "confront",
-        "meaning": "vt. 使面对、对抗、遭遇、使对质、比较",
+        "meaning": "v.面对；对抗",
         "x": 58.596,
         "y": 82.436,
         "w": 7.338,
-        "h": 6.516
+        "h": 6.516,
+        "mnemonic": "con-（共同）+front（前面，面向）→面对；对抗",
+        "mnemonicType": "构词"
       },
       {
         "word": "encounter",
-        "meaning": "n. 相会、相遇、遭遇；vt. 遇见、邂逅、会战；vi. 偶然相遇",
+        "meaning": "v.遭遇：偶然碰到n.相遇，邂逅；遭遇",
         "x": 44.235,
         "y": 86.119,
         "w": 8.91,
-        "h": 4.816
+        "h": 4.816,
+        "mnemonic": "en-（使）+counter（相对）→使相对→ 相遇",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 2
   },
   {
     "id": 73,
@@ -12687,15 +14317,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "transplant",
-        "meaning": "vt. 使移居、移植、使迁移；vi. 移居、耐移植；n. 移居者、移植",
+        "meaning": "v.移种；移植；（使）迁移",
         "x": 56.146,
         "y": 6.545,
         "w": 10.0,
-        "h": 9.455
+        "h": 9.455,
+        "mnemonic": "trans-（从......到 .…..…）+plant（种植)→移种；移植植）→移种；移植",
+        "mnemonicType": "构词"
       },
       {
         "word": "transplantation",
-        "meaning": "n. 移植、移民、移植术",
+        "meaning": "n.移栽，移中，移植",
         "x": 71.146,
         "y": 5.455,
         "w": 13.333,
@@ -12703,15 +14335,17 @@ window.GROUPS = [
       },
       {
         "word": "transaction",
-        "meaning": "n. 交易、办理、学报、和解协议",
+        "meaning": "n.交易",
         "x": 19.792,
         "y": 11.273,
         "w": 10.938,
-        "h": 7.273
+        "h": 7.273,
+        "mnemonic": "trans-（从.....到......）+act（行动）+ -ion（名词后缀）→交易",
+        "mnemonicType": "构词"
       },
       {
         "word": "transition",
-        "meaning": "n. 转变、转换、变迁、过渡时期、临时转调",
+        "meaning": "n.过渡；变迁",
         "x": 8.438,
         "y": 28.727,
         "w": 8.854,
@@ -12719,15 +14353,17 @@ window.GROUPS = [
       },
       {
         "word": "transfer",
-        "meaning": "n. 迁移、移动、传递、转让、转移、过户、汇兑、换车；vt. 使转移、调转、调任、改变、传递、转让；vi. 转移、转学、转职、换车",
+        "meaning": "v.（使）转移；搬迁；调动",
         "x": 56.042,
         "y": 25.455,
         "w": 8.125,
-        "h": 9.091
+        "h": 9.091,
+        "mnemonic": "trans-（从......到 .…..….）+fer（音似佛”)→唐僧师徒把佛经从西天取回了大唐→ 转移；搬迁",
+        "mnemonicType": "联想"
       },
       {
         "word": "transference",
-        "meaning": "n. 转移、调动、转让",
+        "meaning": "n.转移；调动",
         "x": 69.271,
         "y": 26.545,
         "w": 10.938,
@@ -12743,7 +14379,7 @@ window.GROUPS = [
       },
       {
         "word": "transitional",
-        "meaning": "a. 变迁的、过渡期的",
+        "meaning": "adj.变迁的，过渡期的",
         "x": 6.771,
         "y": 42.182,
         "w": 10.417,
@@ -12751,15 +14387,17 @@ window.GROUPS = [
       },
       {
         "word": "transient",
-        "meaning": "n. 瞬、短期居留者、过境鸟、瞬变现象；a. 短暂的、易变的、瞬变的、路过的",
+        "meaning": "adj.短暂的；临时的n.过往旅客：临时工",
         "x": 56.146,
         "y": 45.455,
         "w": 8.958,
-        "h": 8.364
+        "h": 8.364,
+        "mnemonic": "trans-（从.....到......）+i（我）+ent（联想enter）→我从这儿进来后很快便出去了 →短暂的；临时的",
+        "mnemonicType": "联想"
       },
       {
         "word": "transparency",
-        "meaning": "n. 透明、透明度、透过性、透明物、清晰",
+        "meaning": "n.透明；易懂",
         "x": 73.542,
         "y": 48.364,
         "w": 11.667,
@@ -12775,7 +14413,7 @@ window.GROUPS = [
       },
       {
         "word": "transformation",
-        "meaning": "n. 变形、变质、变化、改革、变换",
+        "meaning": "n.变化，改革",
         "x": 2.917,
         "y": 66.545,
         "w": 13.229,
@@ -12783,37 +14421,47 @@ window.GROUPS = [
       },
       {
         "word": "transform",
-        "meaning": "vt. 使转换、改变、改造、使...变形；vi. 改变、转化、变换",
+        "meaning": "v.使改变形态",
         "x": 20.833,
         "y": 64.364,
         "w": 10.0,
-        "h": 9.455
+        "h": 9.455,
+        "mnemonic": "trans-（从......到 .…....）+form（形式）→从这种形式到那种形式→使改变形态",
+        "mnemonicType": "构词"
       },
       {
         "word": "transparent",
-        "meaning": "a. 透明的、显然的、清晰的",
+        "meaning": "adj.透明的；易懂的",
         "x": 56.146,
         "y": 64.0,
         "w": 11.667,
-        "h": 9.091
+        "h": 9.091,
+        "mnemonic": "父母（parent)对彼此很了解，信息是透明的（transparent）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "apparent",
-        "meaning": "a. 清晰可见的、显然的、表面上的",
+        "meaning": "adj.明显的；显而易见的",
         "x": 73.75,
         "y": 62.909,
         "w": 8.125,
-        "h": 10.182
+        "h": 10.182,
+        "mnemonic": "ap（联想“安排”）+parent（父母）→ 父母安排他做家务，显然是想锻炼他→明显的",
+        "mnemonicType": "联想"
       },
       {
         "word": "opaque",
-        "meaning": "n. 不透明物；a. 不透明的、不传热的、不传导的、阴暗的",
+        "meaning": "adj.不透明的；难理解的",
         "x": 74.167,
         "y": 78.545,
         "w": 6.771,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "单词发音类似“欧佩克”→OPEC，石油输出国组织→石油的价格是“不透明的”",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 2
   },
   {
     "id": 74,
@@ -12823,15 +14471,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "consume",
-        "meaning": "vt. 消耗、消费、消灭；vi. 耗尽、毁灭",
+        "meaning": "v.消耗，耗费",
         "x": 23.462,
         "y": 9.972,
         "w": 8.342,
-        "h": 4.843
+        "h": 4.843,
+        "mnemonic": "con-（所有）+sume（音似“输me”）→ 游戏最后所有人都输了，只有我凭“消耗”策略胜出。",
+        "mnemonicType": "联想"
       },
       {
         "word": "consumer",
-        "meaning": "n. 消费者",
+        "meaning": "n.消费者",
         "x": 36.913,
         "y": 9.402,
         "w": 9.281,
@@ -12839,7 +14489,7 @@ window.GROUPS = [
       },
       {
         "word": "consumption",
-        "meaning": "n. 消费、消费量、痨病",
+        "meaning": "n.消费；消耗量",
         "x": 48.279,
         "y": 9.687,
         "w": 11.887,
@@ -12847,7 +14497,7 @@ window.GROUPS = [
       },
       {
         "word": "resumption",
-        "meaning": "n. 取回、恢复、再开始",
+        "meaning": "n.重新开始；恢复",
         "x": 31.595,
         "y": 21.937,
         "w": 10.636,
@@ -12863,7 +14513,7 @@ window.GROUPS = [
       },
       {
         "word": "resemblance",
-        "meaning": "n. 相似处、类似、肖像",
+        "meaning": "n.相似，相像",
         "x": 44.526,
         "y": 29.06,
         "w": 14.286,
@@ -12871,15 +14521,17 @@ window.GROUPS = [
       },
       {
         "word": "resume",
-        "meaning": "vt. 重新开始、取回、恢复；vi. 再开始；n. 摘要、个人简历",
+        "meaning": "v.重新开始；继续",
         "x": 17.518,
         "y": 33.903,
         "w": 7.195,
-        "h": 5.983
+        "h": 5.983,
+        "mnemonic": "re（字母音似“阿姨”）+sume（音似输me”)→阿姨输给了我，然后她“重新开始向我发起挑战。",
+        "mnemonicType": "联想"
       },
       {
         "word": "assembly",
-        "meaning": "n. 与会者、集会、装配、组件",
+        "meaning": "n.装配；立法机构；议会",
         "x": 61.94,
         "y": 33.618,
         "w": 8.863,
@@ -12887,15 +14539,17 @@ window.GROUPS = [
       },
       {
         "word": "resemble",
-        "meaning": "vt. 相似、类似",
+        "meaning": "v.看起来像，与......相似",
         "x": 31.595,
         "y": 41.595,
         "w": 8.446,
-        "h": 5.983
+        "h": 5.983,
+        "mnemonic": "re-（重复）+sem（音似same）+ble→ 与·…·.…相似",
+        "mnemonicType": "联想"
       },
       {
         "word": "assemble",
-        "meaning": "vt. 集合、收集、装配；vi. 集合",
+        "meaning": "v.聚集；组装",
         "x": 47.863,
         "y": 39.316,
         "w": 7.821,
@@ -12903,7 +14557,7 @@ window.GROUPS = [
       },
       {
         "word": "similarity",
-        "meaning": "n. 类似、类似处",
+        "meaning": "相像性，相似点",
         "x": 57.977,
         "y": 41.88,
         "w": 11.575,
@@ -12911,7 +14565,7 @@ window.GROUPS = [
       },
       {
         "word": "similar",
-        "meaning": "a. 相似的、类似的；n. 相似的东西",
+        "meaning": "adj.相像的，相仿的，类似的",
         "x": 48.07,
         "y": 47.863,
         "w": 5.944,
@@ -12919,7 +14573,7 @@ window.GROUPS = [
       },
       {
         "word": "assimilation",
-        "meaning": "n. 同化、同化作用、吸收",
+        "meaning": "n.吸收；接受",
         "x": 72.158,
         "y": 48.718,
         "w": 13.347,
@@ -12927,15 +14581,17 @@ window.GROUPS = [
       },
       {
         "word": "assimilate",
-        "meaning": "vt. 使同化、吸收、使相拟、把...比作；vi. 被吸收、被同化",
+        "meaning": "透彻理解；吸收；（使）同化",
         "x": 61.627,
         "y": 54.131,
         "w": 8.551,
-        "h": 6.838
+        "h": 6.838,
+        "mnemonic": "as-（一再地）+simil（联想similar）+ -ate（动词后缀）→一再地相似→吸收；（使）同化",
+        "mnemonicType": "联想"
       },
       {
         "word": "absorption",
-        "meaning": "n. 吸收、专心、全神贯注",
+        "meaning": "n.吸收；并人；同化；专注",
         "x": 84.671,
         "y": 55.556,
         "w": 9.072,
@@ -12943,15 +14599,17 @@ window.GROUPS = [
       },
       {
         "word": "hypothesis",
-        "meaning": "n. 假设",
+        "meaning": "n.假说，假设；猜想n",
         "x": 52.138,
         "y": 61.538,
         "w": 9.176,
-        "h": 7.977
+        "h": 7.977,
+        "mnemonic": "hypo（音似“害怕”）+the（那）+sis例（联想sister）→姐姐害怕那个“假说”",
+        "mnemonicType": "联想"
       },
       {
         "word": "absorb",
-        "meaning": "vt. 吸收、使全神贯注、同化、买进、理解、承受、忍受、承担",
+        "meaning": "吸收；理解；使全神贯注",
         "x": 75.079,
         "y": 59.829,
         "w": 5.839,
@@ -12967,11 +14625,13 @@ window.GROUPS = [
       },
       {
         "word": "absurd",
-        "meaning": "a. 荒谬的、不合理的、可笑的；n. 荒诞",
+        "meaning": "adj.可笑的，荒谬的",
         "x": 85.506,
         "y": 65.242,
         "w": 5.735,
-        "h": 6.838
+        "h": 6.838,
+        "mnemonic": "ab-（一再地）+surd（音似“笑”）→可笑的，荒谬的",
+        "mnemonicType": "联想"
       },
       {
         "word": "presumably",
@@ -12983,7 +14643,7 @@ window.GROUPS = [
       },
       {
         "word": "absurdity",
-        "meaning": "n. 荒谬、悖理、荒谬的言行",
+        "meaning": "n.荒唐",
         "x": 80.605,
         "y": 73.504,
         "w": 11.157,
@@ -12991,7 +14651,7 @@ window.GROUPS = [
       },
       {
         "word": "presume",
-        "meaning": "vt. 假定、推测、擅自、意味着；vi. 擅自行动、相信",
+        "meaning": "v.假设，假定；设想",
         "x": 19.604,
         "y": 79.772,
         "w": 8.551,
@@ -12999,7 +14659,7 @@ window.GROUPS = [
       },
       {
         "word": "assumption",
-        "meaning": "n. 假定、自负、担任、假装",
+        "meaning": "n.假设；承担；担任",
         "x": 45.36,
         "y": 83.191,
         "w": 9.698,
@@ -13007,13 +14667,17 @@ window.GROUPS = [
       },
       {
         "word": "assume",
-        "meaning": "vt. 假定、承担、呈现；vi. 装腔作势、僭越",
+        "meaning": "v.假定，认为；承担；就职",
         "x": 34.724,
         "y": 88.319,
         "w": 6.778,
-        "h": 4.843
+        "h": 4.843,
+        "mnemonic": "as-（一再地）+su（联想“输”）+me（我）→每个人都有优缺点，对手不可能一再地输给我，这只是一种“假定”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 2
   },
   {
     "id": 75,
@@ -13039,15 +14703,17 @@ window.GROUPS = [
       },
       {
         "word": "solemn",
-        "meaning": "a. 严肃的、郑重的、庄严的",
+        "meaning": "adj.冷峻的，表情严肃的；庄重的",
         "x": 56.499,
         "y": 23.267,
         "w": 7.128,
-        "h": 10.891
+        "h": 10.891,
+        "mnemonic": "so（如此）+lemn（音似“冷漠”）→他的表情如此冷漠→冷峻的，表情严肃的",
+        "mnemonicType": "联想"
       },
       {
         "word": "silent",
-        "meaning": "a. 沉默的、安静的、无声的、静止的",
+        "meaning": "adj.沉默的；安静的",
         "x": 79.35,
         "y": 32.178,
         "w": 5.87,
@@ -13055,7 +14721,7 @@ window.GROUPS = [
       },
       {
         "word": "mute",
-        "meaning": "n. 哑子、哑音字母、弱音器；a. 哑的、无声的、沉默的；vt. 减弱...的声音；vi. 排泄",
+        "meaning": "v.消音；减音adj.沉默的；无声的n.静音",
         "x": 86.373,
         "y": 28.218,
         "w": 8.281,
@@ -13063,15 +14729,17 @@ window.GROUPS = [
       },
       {
         "word": "silence",
-        "meaning": "n. 沉默、无声、静寂、湮没、无声息；vt. 使缄默；interj. 安静",
+        "meaning": "n.寂静；沉默v.使安静；压制",
         "x": 69.706,
         "y": 35.644,
         "w": 6.813,
-        "h": 12.376
+        "h": 12.376,
+        "mnemonic": "silent adj.沉默的；安静的→silence n.&v.",
+        "mnemonicType": "对照"
       },
       {
         "word": "consolation",
-        "meaning": "n. 安慰、令人安慰的事物",
+        "meaning": "n.安慰，慰藉",
         "x": 15.618,
         "y": 57.921,
         "w": 10.482,
@@ -13079,7 +14747,7 @@ window.GROUPS = [
       },
       {
         "word": "solitude",
-        "meaning": "n. 孤独、单独、孤寂",
+        "meaning": "n.独处；独居",
         "x": 70.335,
         "y": 58.416,
         "w": 7.652,
@@ -13087,11 +14755,13 @@ window.GROUPS = [
       },
       {
         "word": "console",
-        "meaning": "vt. 安慰、藉慰；n. 控制台",
+        "meaning": "v.安慰，慰藉",
         "x": 32.809,
         "y": 68.317,
         "w": 7.442,
-        "h": 11.881
+        "h": 11.881,
+        "mnemonic": "con-（都）+sole（联想“了”）→母亲留给我的好吃的都了，我满心愧疚地“安慰失望的母亲。",
+        "mnemonicType": "联想"
       },
       {
         "word": "solitary",
@@ -13103,7 +14773,7 @@ window.GROUPS = [
       },
       {
         "word": "appeasement",
-        "meaning": "n. 抚慰、缓解、平息、姑息",
+        "meaning": "n.安抚，抚慰",
         "x": 3.459,
         "y": 71.782,
         "w": 11.95,
@@ -13111,15 +14781,17 @@ window.GROUPS = [
       },
       {
         "word": "appease",
-        "meaning": "vt. 抚慰、缓解、平息、姑息",
+        "meaning": "v.安抚，抚慰",
         "x": 18.763,
         "y": 78.218,
         "w": 7.128,
-        "h": 9.406
+        "h": 9.406,
+        "mnemonic": "ap-（一再地）+peas（和平）+e→使平静→安抚，抚慰",
+        "mnemonicType": "构词"
       },
       {
         "word": "solo",
-        "meaning": "n. 独奏、独唱、单独表演；a. 单独的、独奏的、独唱的；vi. 放单飞",
+        "meaning": "n.独唱；独奏；单人表演adj.独自的；独唱的",
         "x": 70.545,
         "y": 77.723,
         "w": 4.403,
@@ -13127,13 +14799,17 @@ window.GROUPS = [
       },
       {
         "word": "sole",
-        "meaning": "n. 脚掌、鞋底、底部；a. 唯一的、仅有的、单独的、独身的；vt. 上鞋底、触底",
+        "meaning": "adj.唯一的；独占的，专有的",
         "x": 43.606,
         "y": 38.614,
         "w": 7.862,
-        "h": 24.752
+        "h": 24.752,
+        "mnemonic": "单词发音类似“”一他的东西了也不给别人吃，他要独占→独占的，专有的",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 3
   },
   {
     "id": 76,
@@ -13143,7 +14819,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "consistency",
-        "meaning": "n. 坚硬性、黏稠度、一致性",
+        "meaning": "n.一致性，连贯性",
         "x": 85.135,
         "y": 7.843,
         "w": 10.499,
@@ -13151,19 +14827,23 @@ window.GROUPS = [
       },
       {
         "word": "consist",
-        "meaning": "vi. 组成、存在于、一致",
+        "meaning": "由·.组成（或构成）",
         "x": 58.316,
         "y": 14.216,
         "w": 7.069,
-        "h": 13.235
+        "h": 13.235,
+        "mnemonic": "con-（一起）+sist（站）→站到一起→ 由……..…组成",
+        "mnemonicType": "构词"
       },
       {
         "word": "consistent",
-        "meaning": "a. 一致的、坚持的、并立的、坚固的",
+        "meaning": "adj.连续的；一贯的；一致的",
         "x": 71.83,
         "y": 16.176,
         "w": 9.252,
-        "h": 9.804
+        "h": 9.804,
+        "mnemonic": "con-（共同）+sist（站）+-ent（形容词后缀）→共同站在一起的→连续的；一致的",
+        "mnemonicType": "构词"
       },
       {
         "word": "assistance",
@@ -13183,23 +14863,27 @@ window.GROUPS = [
       },
       {
         "word": "assist",
-        "meaning": "n. 帮助、协助；vt. 帮助、促进；vi. 协助、参加",
+        "meaning": "n.助攻v.帮助，协助",
         "x": 34.615,
         "y": 30.882,
         "w": 5.821,
-        "h": 13.235
+        "h": 13.235,
+        "mnemonic": "as-（=ad-,朝向）+sist（站）→站在旁边，提供支持→帮助We'lldoallwecantoassistyou.我们会尽量assistant/",
+        "mnemonicType": "构词"
       },
       {
         "word": "resist",
-        "meaning": "v. 抵抗、耐得住、抵制、反抗；n. 防染材料",
+        "meaning": "抵制；阻挡；反抗，抵抗",
         "x": 58.524,
         "y": 44.608,
         "w": 5.509,
-        "h": 11.275
+        "h": 11.275,
+        "mnemonic": "re-（相反）+sist（站）→站在相反的位置一抵制；阻挡",
+        "mnemonicType": "构词"
       },
       {
         "word": "resistant",
-        "meaning": "n. 抵抗者、反抗者；a. 抵抗的、反抗的、耐...的",
+        "meaning": "adj.有抵抗力的",
         "x": 68.815,
         "y": 44.608,
         "w": 8.108,
@@ -13215,7 +14899,7 @@ window.GROUPS = [
       },
       {
         "word": "persistent",
-        "meaning": "a. 固执的、坚持的、持续的、作用持久的",
+        "meaning": "adj.坚持不懈的；执着的D",
         "x": 7.692,
         "y": 52.941,
         "w": 9.148,
@@ -13223,7 +14907,7 @@ window.GROUPS = [
       },
       {
         "word": "persistence",
-        "meaning": "n. 固执、坚持不懈、持续(性)、存留(状态)",
+        "meaning": "n.坚持；锲而不舍",
         "x": 19.958,
         "y": 52.451,
         "w": 10.291,
@@ -13231,15 +14915,17 @@ window.GROUPS = [
       },
       {
         "word": "persist",
-        "meaning": "vi. 坚持、固执、持续、坚称",
+        "meaning": ".坚持；维持；保持；持续存在",
         "x": 36.694,
         "y": 61.765,
         "w": 6.861,
-        "h": 14.216
+        "h": 14.216,
+        "mnemonic": "per（每一）+sist（站）→他每一天都站着，说明他能“坚持”。站着，说明他能“坚持”",
+        "mnemonicType": "联想"
       },
       {
         "word": "insistent",
-        "meaning": "a. 坚持的、迫切的",
+        "meaning": "adj.坚持的",
         "x": 1.871,
         "y": 73.039,
         "w": 7.796,
@@ -13247,7 +14933,7 @@ window.GROUPS = [
       },
       {
         "word": "insistence",
-        "meaning": "n. 坚持、坚决主张",
+        "meaning": "n.坚决要求；坚持",
         "x": 12.162,
         "y": 72.549,
         "w": 9.148,
@@ -13255,15 +14941,17 @@ window.GROUPS = [
       },
       {
         "word": "insist",
-        "meaning": "v. 坚持、坚决主张、强调",
+        "meaning": "v.坚持；强调",
         "x": 25.26,
         "y": 74.02,
         "w": 5.094,
-        "h": 10.784
+        "h": 10.784,
+        "mnemonic": "in（在·…...·里）+sist（联想sister）→几个姐妹中，妹妹一直“坚持”自己的梦想。",
+        "mnemonicType": "联想"
       },
       {
         "word": "subsistence",
-        "meaning": "n. 生存、生活",
+        "meaning": ".勉强维持生活",
         "x": 58.316,
         "y": 73.039,
         "w": 10.811,
@@ -13271,13 +14959,15 @@ window.GROUPS = [
       },
       {
         "word": "transistor",
-        "meaning": "n. 晶体管",
+        "meaning": "n.晶体管",
         "x": 72.869,
         "y": 73.039,
         "w": 9.667,
         "h": 10.294
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 3
   },
   {
     "id": 77,
@@ -13287,11 +14977,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "instantaneous",
-        "meaning": "a. 即时的、瞬间的、猝发的",
+        "meaning": "adj.立刻的，立即的",
         "x": 30.262,
         "y": 10.163,
         "w": 12.565,
-        "h": 8.943
+        "h": 8.943,
+        "mnemonic": "instant（瞬间）+-aneous（形容词后缀）→立刻的，立即的",
+        "mnemonicType": "构词"
       },
       {
         "word": "immediately",
@@ -13303,7 +14995,7 @@ window.GROUPS = [
       },
       {
         "word": "instant",
-        "meaning": "n. 立即、瞬间；a. 紧急的、立即的、即时的",
+        "meaning": "adj.立即的，立刻的；即食的n.瞬间",
         "x": 16.859,
         "y": 26.016,
         "w": 6.911,
@@ -13311,7 +15003,7 @@ window.GROUPS = [
       },
       {
         "word": "mediator",
-        "meaning": "n. 调停者、传递者、基督",
+        "meaning": "n.调停者",
         "x": 57.068,
         "y": 32.52,
         "w": 10.213,
@@ -13319,7 +15011,7 @@ window.GROUPS = [
       },
       {
         "word": "mediation",
-        "meaning": "n. 调停、调解、中介",
+        "meaning": "n.调停；调解",
         "x": 67.281,
         "y": 32.52,
         "w": 11.881,
@@ -13327,47 +15019,57 @@ window.GROUPS = [
       },
       {
         "word": "amid",
-        "meaning": "prep. 在其间、在其中",
+        "meaning": "prep.在.....过程中；在....中",
         "x": 83.77,
         "y": 39.431,
         "w": 5.084,
-        "h": 9.35
+        "h": 9.35,
+        "mnemonic": "a（一）+mid（中间）→一个人在中间 →在在……··…中 ··.... 中",
+        "mnemonicType": "联想"
       },
       {
         "word": "midst",
-        "meaning": "n. 中间；prep. 在...中间",
+        "meaning": "n.中部；中间",
         "x": 88.854,
         "y": 39.431,
         "w": 6.33,
-        "h": 9.35
+        "h": 9.35,
+        "mnemonic": "mid（中间）+st（联想sit)→在“中间",
+        "mnemonicType": "联想"
       },
       {
         "word": "immediate",
-        "meaning": "a. 立即的、直接的、接近的",
+        "meaning": "adj.立即的，立刻的；目前的；迫切的",
         "x": 30.366,
         "y": 43.902,
         "w": 9.634,
-        "h": 8.13
+        "h": 8.13,
+        "mnemonic": "im-（否定前缀）+medi（中间的）+ -ate（形容词后缀）→没有中间的（环节），直接的→立即的，立刻的",
+        "mnemonicType": "构词"
       },
       {
         "word": "middle-class",
-        "meaning": "a. 中层社会的、中产阶级的",
+        "meaning": "adj.中产阶级的n.中产阶级",
         "x": 83.874,
         "y": 49.187,
         "w": 11.518,
-        "h": 9.35
+        "h": 9.35,
+        "mnemonic": "middle（中间的）+class（阶层，阶级） →中产阶级（的）n",
+        "mnemonicType": "构词"
       },
       {
         "word": "mediate",
-        "meaning": "a. 居间的、间接的；vt. 斡旋、调停；vi. 处于中间、调解",
+        "meaning": "v.调停；调解；找到方法",
         "x": 42.723,
         "y": 56.504,
         "w": 11.309,
-        "h": 8.13
+        "h": 8.13,
+        "mnemonic": "媒介（media）就是在两个事物之间进行调解（mediate）的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "medieval",
-        "meaning": "a. 中古的、中世纪的",
+        "meaning": "adj.中世纪的；古老的",
         "x": 56.23,
         "y": 54.878,
         "w": 11.982,
@@ -13375,15 +15077,17 @@ window.GROUPS = [
       },
       {
         "word": "medium",
-        "meaning": "n. 媒体、方法、媒介；a. 半生熟的、中间的",
+        "meaning": "adj.中等的n.媒介；手段，方法",
         "x": 68.212,
         "y": 54.878,
         "w": 8.96,
-        "h": 12.195
+        "h": 12.195,
+        "mnemonic": "mediu（音似“媒体”）+m→媒体是信息的传播“媒介”",
+        "mnemonicType": "联想"
       },
       {
         "word": "midday",
-        "meaning": "n. 正午、中午；a. 正午的",
+        "meaning": "n.中午；正午",
         "x": 83.56,
         "y": 57.724,
         "w": 7.435,
@@ -13391,11 +15095,13 @@ window.GROUPS = [
       },
       {
         "word": "midwife",
-        "meaning": "n. 助产士、接生婆",
+        "meaning": "助产士；接生员；产婆",
         "x": 83.874,
         "y": 70.732,
         "w": 8.168,
-        "h": 10.569
+        "h": 10.569,
+        "mnemonic": "mid-（和.…..·在一起）+wife（女人） →和产妇在一起的人→助产士",
+        "mnemonicType": "构词"
       },
       {
         "word": "constant",
@@ -13407,21 +15113,27 @@ window.GROUPS = [
       },
       {
         "word": "intermediate",
-        "meaning": "n. 中间物、调停者、中级；a. 中间的、中级的；vi. 起媒介作用",
+        "meaning": "adj.中间的；中等的n.中级学生",
         "x": 61.047,
         "y": 81.301,
         "w": 10.681,
-        "h": 8.943
+        "h": 8.943,
+        "mnemonic": "inter-（在·…...·中间）+media（媒体）+ te（联想“特”）→位于中间的媒体特色不鲜明，属于“中等的”媒体。",
+        "mnemonicType": "联想"
       },
       {
         "word": "intermediary",
-        "meaning": "n. 仲裁者、调解者、媒介物、中间人；a. 中间的、媒介的",
+        "meaning": "中间人；调解人",
         "x": 81.465,
         "y": 84.146,
         "w": 10.995,
-        "h": 10.569
+        "h": 10.569,
+        "mnemonic": "inter-（在·…....中间）+medi（中间）+ -ary(名词后缀）→在中间（起作用）的人→中间人；调解人",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 3
   },
   {
     "id": 78,
@@ -13431,35 +15143,43 @@ window.GROUPS = [
     "words": [
       {
         "word": "lump",
-        "meaning": "n. 块、瘤、很多、肿块、笨人；vt. 使成块状、混在一起；vi. 结块",
+        "meaning": "块；肿块；隆起v.把.....归并在一起",
         "x": 63.24,
         "y": 5.785,
         "w": 5.192,
-        "h": 7.163
+        "h": 7.163,
+        "mnemonic": "lu（音似“拉”）+mp（联想“妹扑”）→ 他拉着妹妹扑过去，结果头上撞了个“肿块” I'vegot alumponmyshoulder.我的肩膀上有肿块。",
+        "mnemonicType": "联想"
       },
       {
         "word": "slump",
-        "meaning": "n. 暴跌、垂头弯腰的姿态；vi. 猛然掉落、陷入、衰落(经济等)",
+        "meaning": "骤降，猛跌；萧条v.倒下；骤降",
         "x": 51.817,
         "y": 9.366,
         "w": 6.023,
-        "h": 7.989
+        "h": 7.989,
+        "mnemonic": "slu（音似“死拉”）+m（联想“妹”）+p（联想“怕”）→他使劲拉住妹妹，怕她“倒下” TheUS housing slumphas gone global.美国房暴跌已经影响到全球。",
+        "mnemonicType": "联想"
       },
       {
         "word": "bump",
-        "meaning": "n. 撞击、肿块；vt. 碰撞；vi. 撞、颠簸而行",
+        "meaning": "碰撞（声）；肿块v.碰撞；颠簸而行",
         "x": 74.039,
         "y": 9.091,
         "w": 5.504,
-        "h": 6.612
+        "h": 6.612,
+        "mnemonic": "单词发音类似“哪”→他倒在桌子上，发出“邮”的“碰撞声”，头上出现了一个 “肿块”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "dump",
-        "meaning": "n. 垃圾场；vt. 倾倒、倾销；vi. 倒垃圾、倾销商品",
+        "meaning": "垃圾场v.丢弃，倾倒",
         "x": 63.448,
         "y": 12.672,
         "w": 5.504,
-        "h": 6.887
+        "h": 6.887,
+        "mnemonic": "车辆在垃圾场（dump）旁相撞 (bump）",
+        "mnemonicType": "对照"
       },
       {
         "word": "overtime",
@@ -13479,15 +15199,17 @@ window.GROUPS = [
       },
       {
         "word": "plunge",
-        "meaning": "n. 钻进、跳进、跳水、跳水池、猛跌、落下、投入、开始从事、盲目投资；vi. 投入、投身于、跳进、陷入、下降；vt. 使投入、使插入、使陷入、使遭受",
+        "meaning": "v.使突然前冲（或下落），震荡；骤降；投入n.突然跌落，暴跌；卷入",
         "x": 40.498,
         "y": 16.804,
         "w": 6.438,
-        "h": 5.785
+        "h": 5.785,
+        "mnemonic": "单词发音类似“扑浪激”→他把球扑通一声“投入”水中，激起浪花。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "slash",
-        "meaning": "v. 猛砍、乱砍；n. 猛砍、乱砍、删减",
+        "meaning": "砍，劈；大幅削减n.砍，劈；伤口",
         "x": 51.506,
         "y": 17.08,
         "w": 5.296,
@@ -13495,39 +15217,47 @@ window.GROUPS = [
       },
       {
         "word": "overthrow",
-        "meaning": "n. 推翻、瓦解、倾覆；vt. 打倒、推翻、倾覆",
+        "meaning": "v.推翻，打倒",
         "x": 27.622,
         "y": 34.711,
         "w": 9.969,
-        "h": 5.51
+        "h": 5.51,
+        "mnemonic": "over（在上面，翻转）+throw（扔）→ 推翻，打倒",
+        "mnemonicType": "构词"
       },
       {
         "word": "overflow",
-        "meaning": "n. 溢值、超值、泛滥；v. (使)泛滥、(使)溢出、(使)充溢",
+        "meaning": "v.漫出，溢出；挤满了人",
         "x": 41.121,
         "y": 34.16,
         "w": 8.619,
-        "h": 6.887
+        "h": 6.887,
+        "mnemonic": "over（过度）+flow（流）一漫出，溢出over（过度）+flow（流）→漫出，溢出",
+        "mnemonicType": "构词"
       },
       {
         "word": "oversee",
-        "meaning": "vt. 向下看、了望、监督、偷看到",
+        "meaning": "v.监督；监视",
         "x": 54.725,
         "y": 35.262,
         "w": 7.373,
-        "h": 4.683
+        "h": 4.683,
+        "mnemonic": "over（在上面）+see（看）→从上面看→ 监督；监视",
+        "mnemonicType": "构词"
       },
       {
         "word": "overhaul",
-        "meaning": "vt. 分解检查、翻修、精细检查、彻底革新；n. 分解检查、精细检查、大检修",
+        "meaning": "n.检修；改造有",
         "x": 66.667,
         "y": 33.884,
         "w": 9.138,
-        "h": 7.989
+        "h": 7.989,
+        "mnemonic": "over（在上面）+haul（拉）→从上面拉出来，从根本上改变→检修；改造",
+        "mnemonicType": "构词"
       },
       {
         "word": "comprehension",
-        "meaning": "n. 理解、包含",
+        "meaning": "n.理解（力）；理解测试",
         "x": 56.802,
         "y": 48.76,
         "w": 13.811,
@@ -13535,7 +15265,7 @@ window.GROUPS = [
       },
       {
         "word": "comprehend",
-        "meaning": "vt. 理解、包括",
+        "meaning": "v.理解，领悟",
         "x": 72.586,
         "y": 49.036,
         "w": 11.215,
@@ -13543,63 +15273,77 @@ window.GROUPS = [
       },
       {
         "word": "overall",
-        "meaning": "a. 全部的、全体的、从头至尾的、一切在内的；adv. 从头到尾、总的说来；n. 罩衫、工作服",
+        "meaning": "adj.全面的，综合的adv.全部，总计；总体上",
         "x": 27.103,
         "y": 51.791,
         "w": 7.165,
-        "h": 7.438
+        "h": 7.438,
+        "mnemonic": "over（覆盖）+all（全部）→全部覆盖一全面的，综合的",
+        "mnemonicType": "构词"
       },
       {
         "word": "comprehensive",
-        "meaning": "a. 广泛的、有理解力的、综合的",
+        "meaning": "adj.综合的，全面的；详尽的",
         "x": 39.148,
         "y": 52.617,
         "w": 13.603,
-        "h": 5.785
+        "h": 5.785,
+        "mnemonic": "阅读理解（comprehension）考查学生的英语综合（comprehensive）运用能力。",
+        "mnemonicType": "对照"
       },
       {
         "word": "overcome",
-        "meaning": "vt. 战胜、克服、胜过；vi. 得胜",
+        "meaning": "v.克服；解决；战胜",
         "x": 28.141,
         "y": 67.493,
         "w": 9.138,
-        "h": 4.959
+        "h": 4.959,
+        "mnemonic": "over（越过，超过）+come（来）→越过（困难）而来→克服；战胜",
+        "mnemonicType": "构词"
       },
       {
         "word": "overhear",
-        "meaning": "vt. 无意中听到、偷听",
+        "meaning": "v.偶然听到；无意中听到f",
         "x": 41.018,
         "y": 67.218,
         "w": 8.827,
-        "h": 6.061
+        "h": 6.061,
+        "mnemonic": "over（在上面，超过）+hear（听见）→ 超出预期范围听见→无意中听到",
+        "mnemonicType": "构词"
       },
       {
         "word": "overseas",
-        "meaning": "a. 海外的、国外的；adv. 在海外、在国外",
+        "meaning": "adj.外国的；海外的adv.在国外",
         "x": 54.206,
         "y": 67.218,
         "w": 8.411,
-        "h": 5.785
+        "h": 5.785,
+        "mnemonic": "外国的；海外的",
+        "mnemonicType": "构词"
       },
       {
         "word": "override",
-        "meaning": "vt. 推翻、无视、对...有最后发言权、制服、践踏、奔越过",
+        "meaning": "v.否决，推翻；比...·更重要；凌驾于",
         "x": 66.874,
         "y": 66.942,
         "w": 8.411,
-        "h": 6.612
+        "h": 6.612,
+        "mnemonic": "over（在上面，翻转）+ride（骑）→翻转过来骑在上面→凌驾于",
+        "mnemonicType": "构词"
       },
       {
         "word": "overdue",
-        "meaning": "a. 过期的、未兑的、迟到的、早就成熟的",
+        "meaning": "adj.延误的；（到期）未付的，未做的；过期的",
         "x": 28.66,
         "y": 82.369,
         "w": 7.996,
-        "h": 6.061
+        "h": 6.061,
+        "mnemonic": "over（超过）+due（到期的）→延误的；过期的例",
+        "mnemonicType": "构词"
       },
       {
         "word": "overnight",
-        "meaning": "n. 前一天晚上、一夜的逗留；a. 通宵的、晚上的、前夜的；adv. 在前一夜、整夜、昨晚一晚上",
+        "meaning": "adv.在夜间；一夜之间，突然",
         "x": 40.706,
         "y": 82.094,
         "w": 9.553,
@@ -13607,7 +15351,7 @@ window.GROUPS = [
       },
       {
         "word": "overturn",
-        "meaning": "n. 倾覆、破灭、革命；vt. 推翻、颠倒；vi. 翻倒",
+        "meaning": "v.倾倒，倾覆；推翻",
         "x": 53.998,
         "y": 82.645,
         "w": 8.723,
@@ -13615,11 +15359,13 @@ window.GROUPS = [
       },
       {
         "word": "turnover",
-        "meaning": "n. 翻倒、翻转、半圆酥饼、营业额、流通、周转；a. 可翻转的",
+        "meaning": "n.营业额，成交量；人事变更率；人员流动率",
         "x": 66.874,
         "y": 82.645,
         "w": 8.723,
-        "h": 5.785
+        "h": 5.785,
+        "mnemonic": "turn（转变）+over（超过）→他转变商业模式，超过了同行，“营业额”大涨。",
+        "mnemonicType": "联想"
       },
       {
         "word": "over",
@@ -13629,7 +15375,9 @@ window.GROUPS = [
         "w": 11.111,
         "h": 15.427
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 3
   },
   {
     "id": 79,
@@ -13647,15 +15395,17 @@ window.GROUPS = [
       },
       {
         "word": "appoint",
-        "meaning": "vt. 任命、指定、下令",
+        "meaning": "v.任命，委任，安排；确定",
         "x": 43.323,
         "y": 15.803,
         "w": 7.466,
-        "h": 7.254
+        "h": 7.254,
+        "mnemonic": "ap-（一再地）+point(指向）→老板一再指向他，“任命”他做某事，是在给他“安排” n工作。",
+        "mnemonicType": "联想"
       },
       {
         "word": "appointment",
-        "meaning": "n. 约会、委任的职位、委派",
+        "meaning": "n.约会；预约；约定",
         "x": 55.521,
         "y": 13.731,
         "w": 11.567,
@@ -13663,11 +15413,13 @@ window.GROUPS = [
       },
       {
         "word": "assign",
-        "meaning": "vt. 分配、指派、赋值",
+        "meaning": "v.委派，指派；分配",
         "x": 27.971,
         "y": 21.503,
         "w": 5.994,
-        "h": 5.699
+        "h": 5.699,
+        "mnemonic": "as-（一再地）+sign（签字）→老板再签字，“委派”人员去执行任务。",
+        "mnemonicType": "联想"
       },
       {
         "word": "designation",
@@ -13679,15 +15431,17 @@ window.GROUPS = [
       },
       {
         "word": "designate",
-        "meaning": "vt. 指定、指明、称呼；a. 已选出而未上任的",
+        "meaning": "v.指派；指定；标明",
         "x": 43.428,
         "y": 26.166,
         "w": 8.833,
-        "h": 6.218
+        "h": 6.218,
+        "mnemonic": "design（设计）+-ate（动词后缀）→他指派”别人做设计指派”别人做设计。",
+        "mnemonicType": "联想"
       },
       {
         "word": "nominee",
-        "meaning": "n. 被提名者、被任命者",
+        "meaning": "n.被任命者",
         "x": 58.57,
         "y": 34.974,
         "w": 8.307,
@@ -13695,7 +15449,7 @@ window.GROUPS = [
       },
       {
         "word": "nomination",
-        "meaning": "n. 提名、任命、提名权",
+        "meaning": "n.提名；任命；指派",
         "x": 66.877,
         "y": 34.974,
         "w": 11.882,
@@ -13711,23 +15465,27 @@ window.GROUPS = [
       },
       {
         "word": "culminate",
-        "meaning": "vi. 到绝顶、达于极点、达到高潮；vt. 使到绝顶、使达到高潮",
+        "meaning": "v.告终，结束n",
         "x": 58.57,
         "y": 42.487,
         "w": 9.464,
-        "h": 6.736
+        "h": 6.736,
+        "mnemonic": "cul（音似“卡了”）+minate（联想nominate）→他被卡在了提名环节，意味着竞选之路“结束”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "nominate",
-        "meaning": "vt. 提名、任命、命名",
+        "meaning": "v.提名；任命，指派",
         "x": 43.638,
         "y": 46.373,
         "w": 8.412,
-        "h": 4.404
+        "h": 4.404,
+        "mnemonic": "nomin（=name）+-ate（动词后缀）一使名字出现→提名n",
+        "mnemonicType": "构词"
       },
       {
         "word": "namely",
-        "meaning": "adv. 即、就是、换句话说",
+        "meaning": "v.即，也就是",
         "x": 58.78,
         "y": 51.295,
         "w": 7.045,
@@ -13751,31 +15509,37 @@ window.GROUPS = [
       },
       {
         "word": "patch",
-        "meaning": "n. 片、补缀、碎片、斑、傻瓜；vt. 补缀、掩饰、拼凑、平息",
+        "meaning": "斑；小块；补丁",
         "x": 52.366,
         "y": 59.585,
         "w": 9.569,
-        "h": 8.29
+        "h": 8.29,
+        "mnemonic": "单词发音类似“派吃”→他派人给他送了一“小块”蛋糕吃。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "signify",
-        "meaning": "vt. 象征、预示；vi. 要紧、重要",
+        "meaning": "v.代表；表示；象征；要紧",
         "x": 27.655,
         "y": 72.539,
         "w": 6.73,
-        "h": 7.254
+        "h": 7.254,
+        "mnemonic": "sign（标记）+-ify（动词后缀）→使标记化→代表；表示；象征",
+        "mnemonicType": "构词"
       },
       {
         "word": "significant",
-        "meaning": "a. 重要的、有效的、有含义的、暗示的、值得注意的",
+        "meaning": "adj.重大的，重要的；显著的",
         "x": 40.063,
         "y": 73.057,
         "w": 9.884,
-        "h": 6.736
+        "h": 6.736,
+        "mnemonic": "sig（n)（签字）+nifi（音似“你非”）+c+ -ant（形容词后缀）→这是件“重要的”的事，你非签字不可。",
+        "mnemonicType": "联想"
       },
       {
         "word": "significance",
-        "meaning": "n. 重要性、意义、意味",
+        "meaning": "n.意义，重要性",
         "x": 54.784,
         "y": 73.834,
         "w": 11.146,
@@ -13783,15 +15547,17 @@ window.GROUPS = [
       },
       {
         "word": "resign",
-        "meaning": "vt. 辞职、放弃、使顺从；vi. 辞职、屈从",
+        "meaning": "v.辞职，辞去",
         "x": 27.865,
         "y": 85.751,
         "w": 6.309,
-        "h": 6.477
+        "h": 6.477,
+        "mnemonic": "re-（=off，离去）+sign（签字）→签字后离去→辞职，辞去al",
+        "mnemonicType": "联想"
       },
       {
         "word": "resignation",
-        "meaning": "n. 辞职、辞呈、听从",
+        "meaning": "n.辞职；辞职信",
         "x": 39.958,
         "y": 87.047,
         "w": 10.095,
@@ -13805,7 +15571,9 @@ window.GROUPS = [
         "w": 10.515,
         "h": 9.845
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 4
   },
   {
     "id": 80,
@@ -13815,7 +15583,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "abusive",
-        "meaning": "a. 恶言谩骂的、被滥用的、腐败的、虐待的",
+        "meaning": "adj.辱骂的；虐待的",
         "x": 12.839,
         "y": 16.234,
         "w": 7.411,
@@ -13823,23 +15591,27 @@ window.GROUPS = [
       },
       {
         "word": "abuse",
-        "meaning": "n. 滥用、虐待、恶习、辱骂；vt. 滥用、辱骂、虐待",
+        "meaning": "n.滥用；虐待折",
         "x": 24.426,
         "y": 16.234,
         "w": 5.846,
-        "h": 13.636
+        "h": 13.636,
+        "mnemonic": "ab-（否定前缀）+use（使用）→不好好使用→滥用；虐待",
+        "mnemonicType": "构词"
       },
       {
         "word": "abnormal",
-        "meaning": "a. 反常的、不规则的、变态的、畸形的；n. 畸形的人",
+        "meaning": "adj.反常的；变态的；畸形的",
         "x": 63.674,
         "y": 11.039,
         "w": 9.499,
-        "h": 13.636
+        "h": 13.636,
+        "mnemonic": "ab-（否定前缀）+normal（正常的）一反常的",
+        "mnemonicType": "构词"
       },
       {
         "word": "abortion",
-        "meaning": "n. 流产、堕胎、失败、夭折、中止",
+        "meaning": "n.堕胎，人工流产",
         "x": 74.843,
         "y": 26.623,
         "w": 10.96,
@@ -13855,29 +15627,35 @@ window.GROUPS = [
       },
       {
         "word": "abolish",
-        "meaning": "vt. 废止、革除、消灭",
+        "meaning": "废除，废止",
         "x": 24.322,
         "y": 50.0,
         "w": 7.307,
-        "h": 14.935
+        "h": 14.935,
+        "mnemonic": "a（一）+bolish（音似“暴力史”）→这一暴力的历史制度要予以“废除”",
+        "mnemonicType": "联想"
       },
       {
         "word": "abort",
-        "meaning": "vi. 流产、中途失败；vt. 使流产、使失败、使中止",
+        "meaning": "v.(使）流产；（使）天折；中止",
         "x": 66.284,
         "y": 48.701,
         "w": 5.846,
-        "h": 13.636
+        "h": 13.636,
+        "mnemonic": "ab-（否定前缀）+（b)ort（=born，出生）→未出生→流产；天折",
+        "mnemonicType": "构词"
       },
       {
         "word": "inborn",
-        "meaning": "a. 天生的；先天的",
+        "meaning": "adj.天生的，先天的摄",
         "x": 77.557,
         "y": 61.688,
         "w": 6.994,
         "h": 19.481
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 4
   },
   {
     "id": 81,
@@ -13887,7 +15665,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "appreciation",
-        "meaning": "n. 感激、赏识、鉴别",
+        "meaning": "n.欣赏；理解；感激",
         "x": 25.945,
         "y": 3.104,
         "w": 11.555,
@@ -13895,15 +15673,17 @@ window.GROUPS = [
       },
       {
         "word": "appreciate",
-        "meaning": "vt. 赏识、鉴别、为...而感激、领会、欣赏；vi. 增值、涨价",
+        "meaning": "v.欣赏；理解；感激",
         "x": 8.718,
         "y": 9.756,
         "w": 10.504,
-        "h": 5.322
+        "h": 5.322,
+        "mnemonic": "ap-（一再地）+preci（联想precious） -ate（动词后缀）→一再地说一个人珍贵，就是表达“欣赏”之情。",
+        "mnemonicType": "联想"
       },
       {
         "word": "depreciate",
-        "meaning": "vi. 贬值；vt. 降价、贬低",
+        "meaning": "v.贬值；贬低；轻视",
         "x": 20.798,
         "y": 12.417,
         "w": 15.546,
@@ -13919,7 +15699,7 @@ window.GROUPS = [
       },
       {
         "word": "depreciation",
-        "meaning": "n. 价值减低、减价、跌落、贬低、折旧",
+        "meaning": "n.贬值；贬低；轻视",
         "x": 34.349,
         "y": 11.308,
         "w": 17.122,
@@ -13927,15 +15707,17 @@ window.GROUPS = [
       },
       {
         "word": "detach",
-        "meaning": "vt. 使分离、分遣",
+        "meaning": "v.拆卸；分开，脱离",
         "x": 57.983,
         "y": 21.508,
         "w": 6.408,
-        "h": 4.878
+        "h": 4.878,
+        "mnemonic": "de-（否定前缀）+tach（音似touch）一不触摸→分开",
+        "mnemonicType": "联想"
       },
       {
         "word": "detached",
-        "meaning": "a. 超然的、分离的、冷淡的",
+        "meaning": "adj.单独的；冷漠的",
         "x": 68.803,
         "y": 19.734,
         "w": 8.718,
@@ -13943,7 +15725,7 @@ window.GROUPS = [
       },
       {
         "word": "detachment",
-        "meaning": "n. 分离、分遣、分遣队",
+        "meaning": "n.分离；超然；冷漠",
         "x": 79.307,
         "y": 19.512,
         "w": 11.134,
@@ -13951,11 +15733,13 @@ window.GROUPS = [
       },
       {
         "word": "approach",
-        "meaning": "n. 接近、入门；vt. 接近、近似、找...商量；vi. 靠近",
+        "meaning": "n.方式，方法；接近v.接近；对付",
         "x": 30.252,
         "y": 25.721,
         "w": 9.769,
-        "h": 5.765
+        "h": 5.765,
+        "mnemonic": "单词发音类似“饿扑肉吃”→老虎饿了想扑倒猎物吃肉，首先得“接近”猎物。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "attach",
@@ -13967,15 +15751,17 @@ window.GROUPS = [
       },
       {
         "word": "intangible",
-        "meaning": "a. 难以明了的、无形的",
+        "meaning": "adj.无形的；难以形容（或理解、度量）的",
         "x": 71.219,
         "y": 28.825,
         "w": 8.613,
-        "h": 6.652
+        "h": 6.652,
+        "mnemonic": "in-（否定前缀）+tangible（有形的）→ 无形的",
+        "mnemonicType": "构词"
       },
       {
         "word": "tangible",
-        "meaning": "n. 可触知的东西、有形资产；a. 可触摸的、有实体的、非相像的、有形的、明确的",
+        "meaning": "adj.有形的；可触摸的",
         "x": 57.878,
         "y": 31.264,
         "w": 7.983,
@@ -13983,7 +15769,7 @@ window.GROUPS = [
       },
       {
         "word": "sticky",
-        "meaning": "a. 粘的、有粘性的、顽固的",
+        "meaning": "adj.黏（性）的",
         "x": 67.857,
         "y": 35.255,
         "w": 7.458,
@@ -13991,39 +15777,47 @@ window.GROUPS = [
       },
       {
         "word": "stick",
-        "meaning": "n. 棍、棒、刺、枯枝、茎、条状物；vt. 插进、刺入、钉住、伸出、粘贴、停止；vi. 粘住、停留、坚持、陷住、伸出",
+        "meaning": ".粘贴；粘住；卡住；将·..·刺入；容忍n.枝条",
         "x": 60.504,
         "y": 41.907,
         "w": 4.937,
-        "h": 5.1
+        "h": 5.1,
+        "mnemonic": "单词发音类似“死提个”→他一直提着个棍子，就像被棍子“粘住”了一样。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "strike",
-        "meaning": "n. 罢工、打击、殴打；vt. 打、撞击、冲击、侵袭、取消、结算、打掉、罢工、刺透、使生根、遇见；vi. 打、打击、抓、罢工、搏动、触礁、敲、响、穿透、打动",
+        "meaning": "击，撞；罢工；突然想到n.罢工；袭击；击打",
         "x": 70.903,
         "y": 43.016,
         "w": 5.252,
-        "h": 5.322
+        "h": 5.322,
+        "mnemonic": "st（联想street）+rike（联想rock）一摇滚乐队的鼓手在街上“击”鼓。strikehasshut thefactory.罢工使工厂停业。",
+        "mnemonicType": "联想"
       },
       {
         "word": "acupuncture",
-        "meaning": "n. 针刺、针刺疗法；vt. 施以针灸",
+        "meaning": "n.针刺疗法，针灸",
         "x": 29.832,
         "y": 45.898,
         "w": 12.29,
-        "h": 4.878
+        "h": 4.878,
+        "mnemonic": "ac-（一再）+u（字母音似“有”）+ puncture（小孔）→我一再发现他身上有小孔推测他刚做完“针灸”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cling",
-        "meaning": "vi. 粘紧、附着、紧贴、坚持",
+        "meaning": "抓紧，紧抱；粘住，附着；依恋",
         "x": 60.924,
         "y": 50.776,
         "w": 5.147,
-        "h": 5.765
+        "h": 5.765,
+        "mnemonic": "单词发音类似“可怜”→那个可怜的孩子“紧抱”着母亲，一刻都不肯放开。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "adherence",
-        "meaning": "n. 依附、固执、坚持",
+        "meaning": "n.坚持；遵守",
         "x": 76.681,
         "y": 49.002,
         "w": 12.395,
@@ -14031,27 +15825,33 @@ window.GROUPS = [
       },
       {
         "word": "adhere",
-        "meaning": "vi. 依附、粘着、坚持、追随、拥护；vt. 使粘附",
+        "meaning": "黏附；附着；坚持；遵守",
         "x": 68.803,
         "y": 51.663,
         "w": 6.828,
-        "h": 5.1
+        "h": 5.1,
+        "mnemonic": "ad-（一再地）+here（这里）→这里一再地有油渍黏附→黏附；坚持",
+        "mnemonicType": "联想"
       },
       {
         "word": "obedient",
-        "meaning": "a. 服从的、顺从的、孝顺的",
+        "meaning": "adj.顺从的，服从的",
         "x": 69.013,
         "y": 57.871,
         "w": 7.458,
-        "h": 5.987
+        "h": 5.987,
+        "mnemonic": "单词发音类似“我必等他”→我服从安排，必须等他→服从的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "comply",
-        "meaning": "vi. 顺从、依从",
+        "meaning": "遵守；服从，顺从",
         "x": 41.282,
         "y": 62.306,
         "w": 7.038,
-        "h": 5.322
+        "h": 5.322,
+        "mnemonic": "com-（都）+p（联想“趴”）+ly（音似lie，躺）→他们都趴在国王的王座下或躺在他的脚下，以示“服从”他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "compliance",
@@ -14063,15 +15863,17 @@ window.GROUPS = [
       },
       {
         "word": "abide",
-        "meaning": "vi. 停留、遵守、居留、继续下去；vt. 忍受、经受、屈从于",
+        "meaning": "遵守；容忍",
         "x": 29.832,
         "y": 62.528,
         "w": 5.567,
-        "h": 4.656
+        "h": 4.656,
+        "mnemonic": "ab-（一再地）+i（我）+de（联想“的\")一我一再强调我会遵纪守法的→遵守",
+        "mnemonicType": "联想"
       },
       {
         "word": "obedience",
-        "meaning": "n. 服从、顺从、忠实",
+        "meaning": "n.顺从，服从",
         "x": 78.676,
         "y": 60.532,
         "w": 12.08,
@@ -14087,27 +15889,33 @@ window.GROUPS = [
       },
       {
         "word": "accordingly",
-        "meaning": "adv. 相应地、因此、于是",
+        "meaning": "adv.相应地；因此，从而",
         "x": 56.303,
         "y": 70.953,
         "w": 10.819,
-        "h": 5.322
+        "h": 5.322,
+        "mnemonic": "accord（相符）+-ing（动名词后缀）+ -ly(副词后缀)→相应地本单元已学习18 11",
+        "mnemonicType": "构词"
       },
       {
         "word": "accord",
-        "meaning": "n. 一致、调和、协定；vt. 给与、使一致；vi. 相符合",
+        "meaning": "n.符合：协议；正式协议v.给予；（与·...）一致相符",
         "x": 29.517,
         "y": 76.94,
         "w": 7.248,
-        "h": 6.43
+        "h": 6.43,
+        "mnemonic": "accordingto根据，按照→accord n.&v",
+        "mnemonicType": "对照"
       },
       {
         "word": "discord",
-        "meaning": "n. 不调和、不和；vi. 不一致、(声音)刺耳",
+        "meaning": "n.不一致；不和，纷争",
         "x": 44.223,
         "y": 77.827,
         "w": 7.353,
-        "h": 6.208
+        "h": 6.208,
+        "mnemonic": "dis-（否定前缀）+cord（联想accord，S. 一致）→不一致",
+        "mnemonicType": "联想"
       },
       {
         "word": "recording",
@@ -14119,7 +15927,7 @@ window.GROUPS = [
       },
       {
         "word": "recorder",
-        "meaning": "n. 记录员、录音机；n. 记录器",
+        "meaning": "n.记录员；录音机",
         "x": 66.807,
         "y": 78.049,
         "w": 8.613,
@@ -14127,7 +15935,7 @@ window.GROUPS = [
       },
       {
         "word": "record",
-        "meaning": "n. 记录、履历、档案、审判记录、最高纪录、唱片；vt. 记录、记载、标明、将...录音；vi. 记录、录音、可被录音；a. 创纪录的",
+        "meaning": "n.记录；记载",
         "x": 44.433,
         "y": 86.696,
         "w": 6.408,
@@ -14135,7 +15943,7 @@ window.GROUPS = [
       },
       {
         "word": "documentary",
-        "meaning": "n. 记录片；a. 文件的",
+        "meaning": "n.纪录片adj.纪实的；文件的；文献的",
         "x": 68.592,
         "y": 86.031,
         "w": 14.601,
@@ -14143,13 +15951,17 @@ window.GROUPS = [
       },
       {
         "word": "document",
-        "meaning": "n. 文件、公文、文档；vt. 证明、为...引证",
+        "meaning": "n.文件，公文；文档",
         "x": 57.878,
         "y": 89.135,
         "w": 8.508,
-        "h": 6.208
+        "h": 6.208,
+        "mnemonic": "do（音似“捣”）+cu（联想“促”）+ -ment(名词后缀）→他在房间里捣鼓一上午了，被领导催促整理“文件”。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 6,
+    "lesson": 4
   },
   {
     "id": 82,
@@ -14159,15 +15971,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "accommodate",
-        "meaning": "vt. 使适应、调和、通融、容纳、向...提供；vi. 适应",
+        "meaning": "v.为（某人）提供住宿；容纳；适应",
         "x": 20.998,
         "y": 7.713,
         "w": 13.41,
-        "h": 6.336
+        "h": 6.336,
+        "mnemonic": "ac-（一再地）+commo（联想come）+ date（约会）→他一再地来跟我约会，帮我“适应”了周围环境。",
+        "mnemonicType": "联想"
       },
       {
         "word": "accommodation",
-        "meaning": "n. 膳宿、预订铺位、适应性调节、调和、贷款",
+        "meaning": "n.住处；办公处；住宿；和解",
         "x": 40.021,
         "y": 7.438,
         "w": 14.449,
@@ -14175,7 +15989,7 @@ window.GROUPS = [
       },
       {
         "word": "adaptation",
-        "meaning": "n. 适应、改编、改编本",
+        "meaning": "n.适应；改编本",
         "x": 34.407,
         "y": 20.386,
         "w": 9.563,
@@ -14183,7 +15997,7 @@ window.GROUPS = [
       },
       {
         "word": "adaptive",
-        "meaning": "a. 适应的、能适应的",
+        "meaning": "adj.适应的；有适应能力的",
         "x": 47.817,
         "y": 20.11,
         "w": 7.588,
@@ -14191,15 +16005,17 @@ window.GROUPS = [
       },
       {
         "word": "adapt",
-        "meaning": "vt. 使适应、改编；vi. 适应",
+        "meaning": "v.使适应，使适合；改造；改编",
         "x": 21.102,
         "y": 26.722,
         "w": 5.925,
-        "h": 6.061
+        "h": 6.061,
+        "mnemonic": "ad（联想“阿弟”）+a（一）+pt（联想普通”)→阿弟适应了做一个普通人→使适应",
+        "mnemonicType": "联想"
       },
       {
         "word": "adoption",
-        "meaning": "n. 采用、采纳、收养",
+        "meaning": "n.收养；采用；推选",
         "x": 44.595,
         "y": 29.752,
         "w": 7.588,
@@ -14207,15 +16023,17 @@ window.GROUPS = [
       },
       {
         "word": "adopt",
-        "meaning": "vt. 采用、正式通过、收养、接受",
+        "meaning": "v.收养；采用；采取，采纳",
         "x": 35.343,
         "y": 33.058,
         "w": 4.886,
-        "h": 4.959
+        "h": 4.959,
+        "mnemonic": "ad（联想“阿弟”）+o（形似洞）+pt（联想“葡萄”）→阿弟发现一个小孩在山洞外吃葡萄，便“采纳”同村人的意见“收养”了他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "accustomed",
-        "meaning": "a. 惯常的、习惯了的",
+        "meaning": "adj.惯常的；习惯的",
         "x": 37.006,
         "y": 42.149,
         "w": 11.227,
@@ -14223,7 +16041,7 @@ window.GROUPS = [
       },
       {
         "word": "customary",
-        "meaning": "a. 习惯的、惯常的",
+        "meaning": "adj.习俗的；习惯的",
         "x": 51.247,
         "y": 50.413,
         "w": 9.148,
@@ -14231,35 +16049,43 @@ window.GROUPS = [
       },
       {
         "word": "accustom",
-        "meaning": "vt. 使习惯于",
+        "meaning": "使习惯：使适应使习惯；使适应",
         "x": 20.894,
         "y": 53.719,
         "w": 9.252,
-        "h": 6.336
+        "h": 6.336,
+        "mnemonic": "ac-（一再地）+custom（风俗）→一再地在一个风俗里面→使习惯；使适应",
+        "mnemonicType": "联想"
       },
       {
         "word": "custom",
-        "meaning": "n. 习惯、风俗、海关、自定义；a. 定制的",
+        "meaning": ".习惯；习俗，风俗；光顾",
         "x": 41.164,
         "y": 54.545,
         "w": 6.757,
-        "h": 5.234
+        "h": 5.234,
+        "mnemonic": "单词发音类似“卡死他们”→他们被旧社会的“习俗”给卡（限制）住了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "customs",
-        "meaning": "n. 海关、关卡、关税",
+        "meaning": "n.海关；关税",
         "x": 41.06,
         "y": 64.187,
         "w": 7.796,
-        "h": 5.785
+        "h": 5.785,
+        "mnemonic": "设置海关（customs）是多数国家的习惯（custom）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "client",
-        "meaning": "n. 客户、顾客、委托人",
+        "meaning": "n.顾客，客户",
         "x": 54.782,
         "y": 64.463,
         "w": 5.405,
-        "h": 6.336
+        "h": 6.336,
+        "mnemonic": "单词发音类似“可来他”→“顾客”可来了，他终于开张了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "patronise",
@@ -14271,7 +16097,7 @@ window.GROUPS = [
       },
       {
         "word": "patronage",
-        "meaning": "n. 赞助、恩赐态度、光顾、任免权、保护人的身分",
+        "meaning": "n.赞助；惠顾",
         "x": 77.339,
         "y": 63.912,
         "w": 9.356,
@@ -14279,7 +16105,7 @@ window.GROUPS = [
       },
       {
         "word": "sponsorship",
-        "meaning": "n. 发起、倡议、主办、保证人的地位、教父的地位、教母的地位",
+        "meaning": "n.资助；倡议",
         "x": 78.378,
         "y": 69.972,
         "w": 11.227,
@@ -14287,15 +16113,17 @@ window.GROUPS = [
       },
       {
         "word": "customer",
-        "meaning": "n. 消费者",
+        "meaning": "n.顾客，客户，消费者",
         "x": 41.06,
         "y": 73.829,
         "w": 8.628,
-        "h": 6.336
+        "h": 6.336,
+        "mnemonic": "custom（光顾）+-er（表示人的后缀） →光顾的人→消费者",
+        "mnemonicType": "构词"
       },
       {
         "word": "patron",
-        "meaning": "n. 赞助人、顾客、保护人",
+        "meaning": "n.赞助人，赞助商；顾客",
         "x": 54.782,
         "y": 77.135,
         "w": 6.133,
@@ -14303,29 +16131,35 @@ window.GROUPS = [
       },
       {
         "word": "sponsor",
-        "meaning": "n. 保证人、赞助者、发起者、倡议者、教父；vt. 发起、赞助、倡议",
+        "meaning": "n.赞助者，赞助商；倡议者v.赞助，资助；提交（法案等）",
         "x": 67.36,
         "y": 79.89,
         "w": 7.38,
-        "h": 5.234
+        "h": 5.234,
+        "mnemonic": "spon（音似“死帮”）+sor（音似sir）→ 0作为先生的“赞助者”，他努力帮助先生。直",
+        "mnemonicType": "联想"
       },
       {
         "word": "spontaneous",
-        "meaning": "a. 自然的、自发的、未经琢磨的",
+        "meaning": "adj.自发的；自然的",
         "x": 75.676,
         "y": 77.686,
         "w": 14.761,
-        "h": 7.713
+        "h": 7.713,
+        "mnemonic": "sponta（音似“死帮他）”+neous→他at努力帮助那位先生的行为是“自发的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "spontaneity",
-        "meaning": "n. 自然发生、自生、自发",
+        "meaning": "n.自发性；自然",
         "x": 83.992,
         "y": 84.022,
         "w": 10.395,
         "h": 6.887
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 1
   },
   {
     "id": 83,
@@ -14335,15 +16169,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "exhaust",
-        "meaning": "n. 排气、排气装置、废气；vt. 抽完、用尽、耗尽、使精疲力尽；vi. 排气",
+        "meaning": "v.使筋疲力尽；用完，耗尽",
         "x": 21.25,
         "y": 6.517,
         "w": 7.708,
-        "h": 4.719
+        "h": 4.719,
+        "mnemonic": "单词发音类似“一个早死的”>如果一个人死得早，那有可能是因为他的体力早早地“耗尽”了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "exhaustion",
-        "meaning": "n. 抽空、耗尽、疲惫、筋疲力尽",
+        "meaning": "n.耗尽；筋疲力尽",
         "x": 32.5,
         "y": 5.843,
         "w": 10.312,
@@ -14351,7 +16187,7 @@ window.GROUPS = [
       },
       {
         "word": "exhaustive",
-        "meaning": "a. 消耗的、枯竭的、彻底的、详尽的",
+        "meaning": "adj.详尽的；彻底的；全面的",
         "x": 45.208,
         "y": 6.517,
         "w": 10.104,
@@ -14359,11 +16195,13 @@ window.GROUPS = [
       },
       {
         "word": "weary",
-        "meaning": "a. 疲倦的、萎靡的、厌倦的、厌烦的；vt. 使疲倦、使厌烦；vi. 疲乏、生厌、不耐烦",
+        "meaning": "adj.疲劳的，疲倦的，疲惫的",
         "x": 21.042,
         "y": 18.652,
         "w": 6.042,
-        "h": 4.719
+        "h": 4.719,
+        "mnemonic": "他穿上（wear）衣服，拖着疲惫的（weary）身躯出门了。",
+        "mnemonicType": "对照"
       },
       {
         "word": "weariness",
@@ -14371,11 +16209,13 @@ window.GROUPS = [
         "x": 32.083,
         "y": 19.101,
         "w": 9.271,
-        "h": 4.719
+        "h": 4.719,
+        "mnemonic": "单词发音类似“累不”→他在“劳动时满头大汗，妈妈问他累不累。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "laborious",
-        "meaning": "a. 艰苦的、费劲的、勤劳的",
+        "meaning": "adj.耗时费力的；辛苦的",
         "x": 34.062,
         "y": 27.416,
         "w": 8.958,
@@ -14391,7 +16231,7 @@ window.GROUPS = [
       },
       {
         "word": "leisurely",
-        "meaning": "a. 悠闲的、从容的；adv. 从容地、悠闲地",
+        "meaning": "adj.慢悠悠的adv.从容地",
         "x": 44.896,
         "y": 33.034,
         "w": 8.021,
@@ -14399,15 +16239,17 @@ window.GROUPS = [
       },
       {
         "word": "leisure",
-        "meaning": "n. 空闲、闲暇、悠闲；a. 空闲的、有闲的",
+        "meaning": "n.空闲，闲暇",
         "x": 34.062,
         "y": 35.506,
         "w": 6.771,
-        "h": 5.843
+        "h": 5.843,
+        "mnemonic": "lei（联想“累”）+sure（的确）→他的确累了，想找个“空闲”时间放松一下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "obesity",
-        "meaning": "n. 肥胖",
+        "meaning": "n.肥胖",
         "x": 45.833,
         "y": 41.348,
         "w": 7.083,
@@ -14415,15 +16257,17 @@ window.GROUPS = [
       },
       {
         "word": "obese",
-        "meaning": "a. 肥胖的",
+        "meaning": "adj.臃肿的，虚胖的，病态肥胖的",
         "x": 36.354,
         "y": 43.82,
         "w": 5.833,
-        "h": 5.618
+        "h": 5.618,
+        "mnemonic": "单词发音类似“哦，必思”→身材“臃肿”的人必须得思考一下健康问题。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "feasibility",
-        "meaning": "n. 可行性、可能性",
+        "meaning": ".可行性，可能性",
         "x": 45.104,
         "y": 48.09,
         "w": 12.083,
@@ -14431,23 +16275,27 @@ window.GROUPS = [
       },
       {
         "word": "fatigue",
-        "meaning": "n. 疲乏、疲劳；vt. 使疲劳、使心智衰弱；vi. 疲劳；a. 疲劳的",
+        "meaning": "n.疲乏，疲劳，劳累",
         "x": 21.146,
         "y": 54.157,
         "w": 7.083,
-        "h": 6.067
+        "h": 6.067,
+        "mnemonic": "fat（胖的）+i（我）+gue（音似“哥”） →我哥哥很胖，容易“疲劳”",
+        "mnemonicType": "联想"
       },
       {
         "word": "feasible",
-        "meaning": "a. 能实行的、可行的、适宜的",
+        "meaning": "adj.可行的，行得通的",
         "x": 36.667,
         "y": 51.461,
         "w": 7.604,
-        "h": 6.292
+        "h": 6.292,
+        "mnemonic": "fea（音似“肥”）+si（联想“四”）+-（i) ble（形容词后缀）→减肥四斤的计划是“可行的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "correspondence",
-        "meaning": "n. 相符、通信、信件",
+        "meaning": "n.相关；通信",
         "x": 79.583,
         "y": 52.584,
         "w": 14.375,
@@ -14455,7 +16303,7 @@ window.GROUPS = [
       },
       {
         "word": "respond",
-        "meaning": "vt. 以...回答；vi. 回答、响应、回报、有反应、承担责任",
+        "meaning": "v.回答，回应；作出反应",
         "x": 50.417,
         "y": 57.079,
         "w": 7.708,
@@ -14463,23 +16311,27 @@ window.GROUPS = [
       },
       {
         "word": "correspond",
-        "meaning": "vi. 符合、通信、相当",
+        "meaning": "v.相一致，符合，类似于..；通信",
         "x": 63.646,
         "y": 55.281,
         "w": 9.583,
-        "h": 5.843
+        "h": 5.843,
+        "mnemonic": "cor-（一起，都）+respond（回应）→。起回应，异口同声→相一致，符合",
+        "mnemonicType": "构词"
       },
       {
         "word": "ponder",
-        "meaning": "v. 沉思、考虑",
+        "meaning": ".沉思，考虑，琢磨",
         "x": 36.667,
         "y": 59.775,
         "w": 6.875,
-        "h": 6.292
+        "h": 6.292,
+        "mnemonic": "pond（音似“胖的”）+-er（表示人的后缀）→有的胖人经常“沉思”该怎么减肥。",
+        "mnemonicType": "联想"
       },
       {
         "word": "correspondent",
-        "meaning": "n. 通讯记者、通信者",
+        "meaning": "n.记者；通讯员；通信者",
         "x": 79.688,
         "y": 58.652,
         "w": 12.917,
@@ -14495,7 +16347,7 @@ window.GROUPS = [
       },
       {
         "word": "corresponding",
-        "meaning": "a. 相当的、一致的、通信的",
+        "meaning": "adj.符合的；相应的相关的",
         "x": 79.688,
         "y": 63.82,
         "w": 13.125,
@@ -14503,7 +16355,7 @@ window.GROUPS = [
       },
       {
         "word": "responsive",
-        "meaning": "a. 回答的、应答的、易感应的",
+        "meaning": "adj.反应快的，灵敏的，积极（回应）的",
         "x": 64.062,
         "y": 66.966,
         "w": 9.896,
@@ -14511,39 +16363,47 @@ window.GROUPS = [
       },
       {
         "word": "response",
-        "meaning": "n. 反应、回答、响应",
+        "meaning": ".回答，答复；反应，响应",
         "x": 36.875,
         "y": 69.663,
         "w": 8.021,
-        "h": 4.719
+        "h": 4.719,
+        "mnemonic": "re（字母音似“阿姨”）+spon（音似“是棒”）+se→阿姨“反应”很快，是很棒的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "feedback",
-        "meaning": "n. 反馈、反应",
+        "meaning": "n.反馈意见（或信息）",
         "x": 52.083,
         "y": 72.809,
         "w": 7.604,
-        "h": 5.393
+        "h": 5.393,
+        "mnemonic": "feed（喂）+back（回来）→我喂你一口，你再喂我一口，这就是对我的行为给予的反馈→反馈意见",
+        "mnemonicType": "联想"
       },
       {
         "word": "echo",
-        "meaning": "n. 回声、回音、回波；vi. 发回声、随声附和；vt. 摹仿、重复、反射",
+        "meaning": "v.&n.回声；反响；共鸣",
         "x": 62.188,
         "y": 73.483,
         "w": 4.688,
-        "h": 4.944
+        "h": 4.944,
+        "mnemonic": "单词发音类似“隘口”→站在狭隘的洞口大喊会有“回声”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "restore",
-        "meaning": "vt. 回复、恢复、归还、修补、修复；vt. 还原；vi. 还原",
+        "meaning": "v.恢复；修复；重新采用；归还",
         "x": 21.146,
         "y": 77.079,
         "w": 7.083,
-        "h": 4.719
+        "h": 4.719,
+        "mnemonic": "re-（再，重新）+store（储存）→文物有了损伤，要先“修复”好才能重新储存。",
+        "mnemonicType": "联想"
       },
       {
         "word": "restoration",
-        "meaning": "n. 恢复、归还、复位",
+        "meaning": "n.恢复；修复；归还",
         "x": 33.021,
         "y": 77.079,
         "w": 9.896,
@@ -14551,11 +16411,13 @@ window.GROUPS = [
       },
       {
         "word": "haven",
-        "meaning": "n. 港、避难所、安息所；vt. 安置...于港中、庇护、入港",
+        "meaning": "n.安全的地方；避难所",
         "x": 46.562,
         "y": 82.247,
         "w": 5.0,
-        "h": 6.292
+        "h": 6.292,
+        "mnemonic": "这个安全的地方（haven）就像天堂 (heaven)",
+        "mnemonicType": "对照"
       },
       {
         "word": "harbour",
@@ -14567,29 +16429,37 @@ window.GROUPS = [
       },
       {
         "word": "lounge",
-        "meaning": "n. 闲逛、休闲室、长沙发；vi. 闲混、(懒洋洋地)躺；vt. 闲混",
+        "meaning": "n.（机场等的）等候室；公共休息室；起居室v.懒洋洋地站(或坐、躺)着",
         "x": 21.146,
         "y": 89.663,
         "w": 6.562,
-        "h": 5.843
+        "h": 5.843,
+        "mnemonic": "loun（音似“劳”）+ge（联想“哥”）→ 哥哥很劳累，正在“公共休息室”休息。",
+        "mnemonicType": "联想"
       },
       {
         "word": "shelter",
-        "meaning": "n. 庇护所、避难所、庇护、隐蔽处、掩蔽；vt. 庇护、保护、隐匿；vi. 躲避",
+        "meaning": "n.遮蔽，庇护；庇护所；避难所v.为.....提供庇护所；收容；躲避",
         "x": 33.646,
         "y": 89.663,
         "w": 6.875,
-        "h": 5.843
+        "h": 5.843,
+        "mnemonic": "单词发音类似“歇了他”→他实在太累了，在“避难所”歇息了一下。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "slum",
-        "meaning": "n. 贫民窟；vi. 访问贫民区",
+        "meaning": "n.贫民窟，贫民区；非常脏乱的地方",
         "x": 46.146,
         "y": 92.809,
         "w": 4.062,
-        "h": 6.292
+        "h": 6.292,
+        "mnemonic": "slu（音似“死拉”）+m（联想“妹”）→ 他拼命地拉着妹妹离开“贫民窟”。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 1
   },
   {
     "id": 84,
@@ -14599,7 +16469,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "tendency",
-        "meaning": "n. 趋向、倾向",
+        "meaning": "n.倾向，趋势论",
         "x": 20.147,
         "y": 8.262,
         "w": 9.234,
@@ -14607,15 +16477,17 @@ window.GROUPS = [
       },
       {
         "word": "attend",
-        "meaning": "vt. 参加、照料、伴随；vi. 专心于、照顾、服侍、出席",
+        "meaning": ".出席，参加；照顾",
         "x": 33.158,
         "y": 9.687,
         "w": 6.611,
-        "h": 5.983
+        "h": 5.983,
+        "mnemonic": "at-（一再地）+tend（趋于一延伸）→ 课堂上他一再地延伸手臂（举手），积极“参加课堂活动。",
+        "mnemonicType": "联想"
       },
       {
         "word": "attendance",
-        "meaning": "n. 出席、出席的人数、照料",
+        "meaning": "n.出席，参加；上学n",
         "x": 43.966,
         "y": 9.972,
         "w": 9.864,
@@ -14623,7 +16495,7 @@ window.GROUPS = [
       },
       {
         "word": "attendant",
-        "meaning": "n. 随从、侍者、出席者；a. 侍候的、伴随的、出席的、在场的",
+        "meaning": "n.服务员；随从；护理者",
         "x": 57.608,
         "y": 9.972,
         "w": 9.024,
@@ -14631,15 +16503,17 @@ window.GROUPS = [
       },
       {
         "word": "contend",
-        "meaning": "vi. 奋斗、斗争、竞争；vt. 为...斗争",
+        "meaning": "v.主张，认为；竞争，争夺",
         "x": 19.832,
         "y": 21.368,
         "w": 8.29,
-        "h": 7.407
+        "h": 7.407,
+        "mnemonic": "con-（所有）+tend（延伸）→课堂上所有的同学都伸手表述自己“主张”的观点，同学之间的关系就是“竞争”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "contentious",
-        "meaning": "a. 好争吵的、爱争论的、有异议的",
+        "meaning": "adj.引起争论的；爱争的",
         "x": 45.645,
         "y": 19.373,
         "w": 10.808,
@@ -14647,7 +16521,7 @@ window.GROUPS = [
       },
       {
         "word": "contention",
-        "meaning": "n. 争论、争辩、所持的论点",
+        "meaning": "争吵，争执；看法，观点",
         "x": 32.004,
         "y": 22.507,
         "w": 9.759,
@@ -14663,11 +16537,13 @@ window.GROUPS = [
       },
       {
         "word": "intend",
-        "meaning": "vt. 计划、打算、意思是",
+        "meaning": "打算，计划，想要；意指",
         "x": 19.832,
         "y": 33.903,
         "w": 6.925,
-        "h": 7.977
+        "h": 7.977,
+        "mnemonic": ")in（里面）+tend（延伸）→（想法）在里面（内心）延伸→打算",
+        "mnemonicType": "构词"
       },
       {
         "word": "intent",
@@ -14679,15 +16555,17 @@ window.GROUPS = [
       },
       {
         "word": "intention",
-        "meaning": "n. 意图、目的、含义",
+        "meaning": "打算；意图，目的",
         "x": 42.812,
         "y": 32.479,
         "w": 8.395,
-        "h": 5.698
+        "h": 5.698,
+        "mnemonic": "intend v.打算→intention n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "extended",
-        "meaning": "a. 延续的、伸出的、竭尽全力的、广大的、扩大范围的",
+        "meaning": "adj.延长了的；扩展了的",
         "x": 35.152,
         "y": 45.584,
         "w": 8.709,
@@ -14695,7 +16573,7 @@ window.GROUPS = [
       },
       {
         "word": "extension",
-        "meaning": "n. 延长、扩充、范围、扩展名；a. 伸缩的",
+        "meaning": "n.扩大；延伸",
         "x": 46.905,
         "y": 46.724,
         "w": 9.024,
@@ -14703,15 +16581,17 @@ window.GROUPS = [
       },
       {
         "word": "extensive",
-        "meaning": "a. 广的、广泛的、多方面的",
+        "meaning": "adj.广阔的；大量的；广泛的",
         "x": 59.077,
         "y": 47.009,
         "w": 8.814,
-        "h": 5.413
+        "h": 5.413,
+        "mnemonic": "extend v.延伸；扩展→extensive adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "scale",
-        "meaning": "n. 刻度、衡量、比例、比例尺、数值范围、等级、规模、天平、秤、鳞、积垢；vt. 依比例决定、攀登、测量、绘制、刮鳞、使生垢、过秤；vi. 剥落、生水垢、重量为、攀登、衡量",
+        "meaning": "n.规模，程度；等级及v.攀登，到达.....·顶点",
         "x": 50.472,
         "y": 54.131,
         "w": 5.247,
@@ -14719,7 +16599,7 @@ window.GROUPS = [
       },
       {
         "word": "dimensional",
-        "meaning": "a. ...维的",
+        "meaning": "adj.尺寸的；维度的",
         "x": 64.638,
         "y": 53.276,
         "w": 11.647,
@@ -14727,7 +16607,7 @@ window.GROUPS = [
       },
       {
         "word": "extent",
-        "meaning": "n. 范围、程度、区域",
+        "meaning": "n.程度；大小；范围",
         "x": 34.208,
         "y": 63.533,
         "w": 5.876,
@@ -14735,19 +16615,23 @@ window.GROUPS = [
       },
       {
         "word": "dimension",
-        "meaning": "n. 尺寸、次元、面积、维数；vt. 标出尺寸",
+        "meaning": "n.维（构成空间的因素）；尺寸；规模；范围；方面",
         "x": 50.577,
         "y": 62.393,
         "w": 9.864,
-        "h": 7.123
+        "h": 7.123,
+        "mnemonic": "di-（两个，双）+mension（音似“门神”）→贴在门上的两个门神的“尺寸”要一样大。",
+        "mnemonicType": "联想"
       },
       {
         "word": "mention",
-        "meaning": "n. 提到、言及、陈述；vt. 提到、提及",
+        "meaning": "v.提到；写到；说到n.提及，说起",
         "x": 65.792,
         "y": 62.108,
         "w": 7.975,
-        "h": 5.983
+        "h": 5.983,
+        "mnemonic": "单词发音类似“门神”→过年时，人们常会“提到”贴门神。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "measurement",
@@ -14759,15 +16643,17 @@ window.GROUPS = [
       },
       {
         "word": "extend",
-        "meaning": "v. 扩充、延伸、伸展、扩大",
+        "meaning": "v.延伸；延长；扩展",
         "x": 20.042,
         "y": 65.527,
         "w": 6.716,
-        "h": 6.553
+        "h": 6.553,
+        "mnemonic": "ex-（向外）+tend（延伸）→延伸",
+        "mnemonicType": "构词"
       },
       {
         "word": "measure",
-        "meaning": "n. 尺寸、量度器、量度标准、测量、量具、程度、范围、限度、分寸、措施、方法；vt. 测量、测度、估量、权衡、调节、拿(自己或自己的力量等)作较量；vi. 度量",
+        "meaning": "n.措施，方法；程度；判断；衡量v.测量；估量，判定",
         "x": 66.631,
         "y": 69.516,
         "w": 7.135,
@@ -14775,7 +16661,7 @@ window.GROUPS = [
       },
       {
         "word": "measurable",
-        "meaning": "a. 可测量的、不久的、重要的",
+        "meaning": "adj.可测量的；显著的",
         "x": 79.328,
         "y": 69.231,
         "w": 10.493,
@@ -14783,23 +16669,27 @@ window.GROUPS = [
       },
       {
         "word": "pattern",
-        "meaning": "n. 模范、典型、式样、样品、图案、格调、模式；vt. 模仿、仿造、以图案装饰；vi. 形成图案",
+        "meaning": "n.模式，方式；榜样；图案，花样；模型",
         "x": 47.114,
         "y": 71.51,
         "w": 10.388,
-        "h": 6.268
+        "h": 6.268,
+        "mnemonic": "单词发音类似“怕疼”→怕疼就不要再往身上文“图案”了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "stretch",
-        "meaning": "n. 伸展、张开、连绵、一段路、一段时间；a. 可伸缩的、弹性的；vt. 伸展、张开、曲解、使过度伸展；vi. 伸展、延伸",
+        "meaning": "v.伸展，舒展；拉紧；拉长n.一片；（连续的）一月时间；伸展",
         "x": 33.893,
         "y": 74.929,
         "w": 6.611,
-        "h": 6.838
+        "h": 6.838,
+        "mnemonic": "单词发音类似“死拽扯”→他伸出手臂拼命地拽我、扯我→伸展",
+        "mnemonicType": "谐音"
       },
       {
         "word": "spacious",
-        "meaning": "a. 广大的、宽广的",
+        "meaning": "adj.宽的",
         "x": 45.016,
         "y": 81.197,
         "w": 8.185,
@@ -14807,7 +16697,7 @@ window.GROUPS = [
       },
       {
         "word": "spatial",
-        "meaning": "a. 空间的、受空间条件限制的、占地位的",
+        "meaning": "adj.空间的",
         "x": 55.824,
         "y": 80.627,
         "w": 6.611,
@@ -14815,7 +16705,7 @@ window.GROUPS = [
       },
       {
         "word": "space",
-        "meaning": "n. 位置、空间、距离、太空、空白、间隔、(期刊等的)篇幅；vt. 隔开、分隔；vi. 留间隔",
+        "meaning": "n.外层空间；太空；空间",
         "x": 35.257,
         "y": 85.185,
         "w": 5.352,
@@ -14823,13 +16713,17 @@ window.GROUPS = [
       },
       {
         "word": "tend",
-        "meaning": "vi. 走向、有某种的倾向、易于、照顾、注意；vt. 照料、护理",
+        "meaning": "v.往往会；趋于，倾向；照管，护理",
         "x": 0.944,
         "y": 29.345,
         "w": 12.067,
-        "h": 17.379
+        "h": 17.379,
+        "mnemonic": "ten（十）+d（音似“的”）→人是不可能十全十美的，只能“趋于”完美。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 1
   },
   {
     "id": 85,
@@ -14839,7 +16733,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "optic",
-        "meaning": "a. 眼睛的、视觉的、光学的；n. 镜片",
+        "meaning": "adj.眼的；视觉的",
         "x": 47.899,
         "y": 6.562,
         "w": 7.038,
@@ -14847,31 +16741,37 @@ window.GROUPS = [
       },
       {
         "word": "optical",
-        "meaning": "a. 眼睛的、视觉的、光学的",
+        "meaning": "adj.视力的；视觉的；光学的；有助于视力的",
         "x": 38.761,
         "y": 14.688,
         "w": 6.197,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "op-（表示方向）+ti（联想“踢”）+ -（i)cal（形容词后缀）→他朝着某个方向踢到了别人，因为他视力不好→视力的n相关形近principal lethod扩principle methodology ideal相关dogma相关近义doctrine hospitable相关",
+        "mnemonicType": "联想"
       },
       {
         "word": "optimum",
-        "meaning": "n. 最适条件、最佳效果；a. 最优的、最适宜的",
+        "meaning": "adj.最佳的；最适宜的",
         "x": 59.979,
         "y": 12.5,
         "w": 12.185,
-        "h": 7.5
+        "h": 7.5,
+        "mnemonic": "optim（最好的）+-um（后缀）→最佳的；最适宜的",
+        "mnemonicType": "构词"
       },
       {
         "word": "optimal",
-        "meaning": "a. 最佳的、最理想的",
+        "meaning": "adj.最佳的；最适宜的",
         "x": 47.374,
         "y": 15.625,
         "w": 10.819,
-        "h": 7.812
+        "h": 7.812,
+        "mnemonic": "op（联想opt）+timal（音似“剃毛”） →很多人选择在二月初二剃毛发（理发），因为这天是民俗中“最佳的”日期。",
+        "mnemonicType": "联想"
       },
       {
         "word": "option",
-        "meaning": "n. 选择权、挑选、选项",
+        "meaning": "n.选择；可选择的东西；选项",
         "x": 13.445,
         "y": 24.062,
         "w": 6.513,
@@ -14879,11 +16779,13 @@ window.GROUPS = [
       },
       {
         "word": "optional",
-        "meaning": "a. 可选择的、随意的",
+        "meaning": "adj.可选择的，非强制的",
         "x": 23.529,
         "y": 23.438,
         "w": 8.508,
-        "h": 8.75
+        "h": 8.75,
+        "mnemonic": "option（选择）+-al（形容词后缀）→ 可选择的",
+        "mnemonicType": "构词"
       },
       {
         "word": "disciplined",
@@ -14903,7 +16805,7 @@ window.GROUPS = [
       },
       {
         "word": "discipline",
-        "meaning": "n. 训练、纪律；vt. 训练、惩罚",
+        "meaning": "训练，管教；纪律；学科，科目v.训练；管教",
         "x": 53.887,
         "y": 32.188,
         "w": 8.929,
@@ -14911,7 +16813,7 @@ window.GROUPS = [
       },
       {
         "word": "punctuality",
-        "meaning": "n. 严守时间、正确",
+        "meaning": "n.准时",
         "x": 81.722,
         "y": 30.0,
         "w": 9.769,
@@ -14919,31 +16821,37 @@ window.GROUPS = [
       },
       {
         "word": "compulsory",
-        "meaning": "a. 被强制的、强迫的、义务的",
+        "meaning": "adj.强制的，强迫的",
         "x": 38.761,
         "y": 35.625,
         "w": 10.399,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "com-（所有）+pul（音似“趴”）+sory（联想sorry）→所有护卫被迫趴在那里，跟国王说对不起→强制的，强迫的",
+        "mnemonicType": "联想"
       },
       {
         "word": "punctual",
-        "meaning": "a. 准时的、守时的、点状的、中肯的",
+        "meaning": "adj.准时的，守时的",
         "x": 68.487,
         "y": 34.688,
         "w": 8.298,
-        "h": 9.062
+        "h": 9.062,
+        "mnemonic": "punct（音似“胖克他”）+-ual（形容词后缀）→他很胖，努力克服困难，每天准时锻炼 →准时的",
+        "mnemonicType": "联想"
       },
       {
         "word": "principal",
-        "meaning": "n. 校长、首长、本金、主犯、资本、委托人；a. 主要的、最重要的、首要的",
+        "meaning": "n.校长；首长adj.最重要的，主要的",
         "x": 82.143,
         "y": 41.875,
         "w": 7.563,
-        "h": 9.688
+        "h": 9.688,
+        "mnemonic": "princi(联想prince）+pal（联想“怕了”) →这个连王子都怕了的人是“首长”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "methodical",
-        "meaning": "a. 有方法的、有系统的",
+        "meaning": "adj.有条理的；有条不紊的",
         "x": 37.08,
         "y": 47.188,
         "w": 10.399,
@@ -14951,7 +16859,7 @@ window.GROUPS = [
       },
       {
         "word": "method",
-        "meaning": "n. 方法、办法、条理、秩序",
+        "meaning": "n.方法；措施；条理",
         "x": 50.42,
         "y": 47.812,
         "w": 9.454,
@@ -14959,31 +16867,37 @@ window.GROUPS = [
       },
       {
         "word": "principle",
-        "meaning": "n. 原则、原理、主义",
+        "meaning": "n.法则，原则；行为准则",
         "x": 68.382,
         "y": 46.25,
         "w": 8.824,
-        "h": 9.375
+        "h": 9.375,
+        "mnemonic": "prin（联想prince）+cip（抓）+le→王子都得抓住（遵守）“法则”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "methodology",
-        "meaning": "n. 方法学、方法论",
+        "meaning": "n.方法，原则",
         "x": 61.029,
         "y": 56.25,
         "w": 12.08,
-        "h": 8.75
+        "h": 8.75,
+        "mnemonic": "method（方法）+-ology（名词后缀） →方法",
+        "mnemonicType": "构词"
       },
       {
         "word": "ideal",
-        "meaning": "n. 理想、典范、观念、思想、最后目标；a. 理想的、完美的、空想的、观念的、唯心论的",
+        "meaning": "adj.完美的；理想的；最合适的",
         "x": 52.311,
         "y": 62.5,
         "w": 7.878,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "一个理想的（ideal）人是有思想 (idea）的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "idealistic",
-        "meaning": "a. 理想主义的、唯心论的、唯心主义的、唯心主义者的",
+        "meaning": "adj.理想主义的；空想的",
         "x": 29.622,
         "y": 66.25,
         "w": 8.718,
@@ -14991,7 +16905,7 @@ window.GROUPS = [
       },
       {
         "word": "idealism",
-        "meaning": "n. 唯心主义、观念论、唯心论、理想主义",
+        "meaning": "n.理想主义；唯心主义",
         "x": 39.496,
         "y": 66.875,
         "w": 8.824,
@@ -14999,15 +16913,17 @@ window.GROUPS = [
       },
       {
         "word": "dogma",
-        "meaning": "n. 教条",
+        "meaning": "n.教义；信条；教条",
         "x": 55.042,
         "y": 71.25,
         "w": 5.777,
-        "h": 9.062
+        "h": 9.062,
+        "mnemonic": "dog（小狗）+ma（联想“妈”）→小狗妈妈的话是小狗的“信条”",
+        "mnemonicType": "联想"
       },
       {
         "word": "hospitality",
-        "meaning": "n. 款待、亲切、殷勤",
+        "meaning": "n.好客，殷勤",
         "x": 37.71,
         "y": 75.312,
         "w": 12.185,
@@ -15015,23 +16931,27 @@ window.GROUPS = [
       },
       {
         "word": "apt",
-        "meaning": "a. 有...倾向的、易于的、恰当的、聪明的",
+        "meaning": "adj.恰当的；易于......，有....倾向的",
         "x": 11.45,
         "y": 79.062,
         "w": 3.887,
-        "h": 7.188
+        "h": 7.188,
+        "mnemonic": "单词发音类似“爱扑它”→爱扑它就是倾向于靠近某物→有····倾向的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "doctrine",
-        "meaning": "n. 教条、学说",
+        "meaning": "n.教义，主义；学说，信条",
         "x": 64.811,
         "y": 76.875,
         "w": 8.088,
-        "h": 8.438
+        "h": 8.438,
+        "mnemonic": "doc（联想doctor）+trine（音似“纯”） →医生要遵守的“信条”就是“救死扶伤”，动机纯粹。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cordiality",
-        "meaning": "n. 热诚、真挚",
+        "meaning": "n.令人愉快和友好的品质",
         "x": 27.836,
         "y": 82.5,
         "w": 11.45,
@@ -15039,29 +16959,37 @@ window.GROUPS = [
       },
       {
         "word": "hospitable",
-        "meaning": "a. 好客的、招待周到的",
+        "meaning": "adj.好客的，热情的",
         "x": 51.891,
         "y": 80.625,
         "w": 8.824,
-        "h": 8.438
+        "h": 8.438,
+        "mnemonic": "医院（hospital）的医生是很热情的（hospitable），总是耐心倾听患者的诉求。",
+        "mnemonicType": "对照"
       },
       {
         "word": "cordial",
-        "meaning": "n. 兴奋剂、补品；a. 热忱的、诚恳的、有兴奋作用的",
+        "meaning": "adj.热情友好的n.果汁",
         "x": 40.231,
         "y": 86.875,
         "w": 10.294,
-        "h": 6.562
+        "h": 6.562,
+        "mnemonic": "cor（音似“靠”）+dial（音似dear）→靠着昂贵的消费，他获得了“热情友好的”服务。",
+        "mnemonicType": "联想"
       },
       {
         "word": "opt",
-        "meaning": "vi. 选择",
+        "meaning": "v.选择，挑选",
         "x": 8.088,
         "y": 50.625,
         "w": 9.769,
-        "h": 15.312
+        "h": 15.312,
+        "mnemonic": "op-（表示方向）+t(联想“它”)→有多个物品摆在他面前，他朝其中一个走去，“选择”了它。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 1
   },
   {
     "id": 86,
@@ -15071,27 +16999,33 @@ window.GROUPS = [
     "words": [
       {
         "word": "acquire",
-        "meaning": "vt. 获得、学到",
+        "meaning": ".获得，得到",
         "x": 31.092,
         "y": 9.594,
         "w": 7.668,
-        "h": 9.594
+        "h": 9.594,
+        "mnemonic": "ac-（一再地）+quire（询问）→一再地询问，终会“得到”答案。",
+        "mnemonicType": "联想"
       },
       {
         "word": "acquisition",
-        "meaning": "n. 获得、获得物",
+        "meaning": "n.获得，习得；购得物；购置",
         "x": 44.013,
         "y": 9.594,
         "w": 10.084,
-        "h": 8.118
+        "h": 8.118,
+        "mnemonic": "acquire v.获得，得到→acquisition n",
+        "mnemonicType": "对照"
       },
       {
         "word": "inquire",
-        "meaning": "v. 询问、问明、查究",
+        "meaning": "v.询问，打听",
         "x": 31.408,
         "y": 28.413,
         "w": 7.143,
-        "h": 8.487
+        "h": 8.487,
+        "mnemonic": "in（里面）+quire（询问）→问到里面去了→询问，打听",
+        "mnemonicType": "构词"
       },
       {
         "word": "inquiry",
@@ -15103,7 +17037,7 @@ window.GROUPS = [
       },
       {
         "word": "inquisitive",
-        "meaning": "a. 好问的、想知道的、好追根究底的",
+        "meaning": "adj.过分好奇的；爱打听的",
         "x": 53.361,
         "y": 28.044,
         "w": 9.664,
@@ -15127,15 +17061,17 @@ window.GROUPS = [
       },
       {
         "word": "require",
-        "meaning": "vt. 需要、命令、要求",
+        "meaning": "v.需要；要求",
         "x": 30.987,
         "y": 53.875,
         "w": 7.668,
-        "h": 10.332
+        "h": 10.332,
+        "mnemonic": "re-（重复）+quire（询问）→重复地询问，因为“需要”准确的信息。requisite",
+        "mnemonicType": "构词"
       },
       {
         "word": "plead",
-        "meaning": "vi. 辩护、恳求；vt. 为...辩护、提出...借口、托称、恳求",
+        "meaning": "v.恳求；为......辩护",
         "x": 66.912,
         "y": 47.97,
         "w": 9.979,
@@ -15143,31 +17079,37 @@ window.GROUPS = [
       },
       {
         "word": "prerequisite",
-        "meaning": "a. 先决条件的、必要的；n. 先决条件、必备条件",
+        "meaning": "n.先决条件，前提，必备条件",
         "x": 46.534,
         "y": 55.351,
         "w": 11.029,
-        "h": 9.594
+        "h": 9.594,
+        "mnemonic": "pre-（提前）+requisite（必需的事物） →提前就需要的事物→先决条件，前提",
+        "mnemonicType": "构词"
       },
       {
         "word": "plea",
-        "meaning": "n. 恳求、辩解、抗辩、诉讼、请愿、托词",
+        "meaning": "n.恳求：辩解；借口",
         "x": 63.445,
         "y": 53.506,
         "w": 4.937,
-        "h": 10.701
+        "h": 10.701,
+        "mnemonic": "请（please）不要再恳求（plea）他了，他不会答应的。",
+        "mnemonicType": "对照"
       },
       {
         "word": "questionnaire",
-        "meaning": "n. 调查表、问卷",
+        "meaning": "n.调查表，调查问卷，问卷",
         "x": 68.697,
         "y": 63.838,
         "w": 12.395,
-        "h": 9.963
+        "h": 9.963,
+        "mnemonic": "question（问题）+nai（联想“奶”）+re（字母音似“阿姨”）→奶奶和阿姨经常填写带有很多问题的“调查问卷”",
+        "mnemonicType": "联想"
       },
       {
         "word": "quest",
-        "meaning": "n. 探索、寻求、调查；v. 寻找、找、追寻猎物",
+        "meaning": "n.探索；寻找；追求（幸福等）v.探索；探求",
         "x": 58.824,
         "y": 72.694,
         "w": 5.252,
@@ -15175,7 +17117,7 @@ window.GROUPS = [
       },
       {
         "word": "pursuit",
-        "meaning": "n. 追踪、追求、追赶、娱乐、职业",
+        "meaning": "n.追求；追赶",
         "x": 81.303,
         "y": 72.325,
         "w": 6.828,
@@ -15183,21 +17125,27 @@ window.GROUPS = [
       },
       {
         "word": "request",
-        "meaning": "n. 请求、需要、申请书；vt. 请求、要求、邀请",
+        "meaning": "v.&n.请求，要求",
         "x": 46.849,
         "y": 77.86,
         "w": 7.038,
-        "h": 9.594
+        "h": 9.594,
+        "mnemonic": "re-（重复）+quest（寻找，追求）→重复地寻找或追求→请求，要求",
+        "mnemonicType": "构词"
       },
       {
         "word": "pursue",
-        "meaning": "vt. 追赶、追踪、追随、追求、实行、继续、从事；vi. 追赶、继续",
+        "meaning": "v.追求；致力于；追捕",
         "x": 68.592,
         "y": 80.074,
         "w": 6.618,
-        "h": 9.594
+        "h": 9.594,
+        "mnemonic": "单词发音类似“破书”→为了“追求” 真理，他把书都翻破了。",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 2
   },
   {
     "id": 87,
@@ -15207,7 +17155,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "powerful",
-        "meaning": "a. 有力的、有权力的、强大的",
+        "meaning": "adj.有权势的；力量大的",
         "x": 42.056,
         "y": 6.373,
         "w": 8.515,
@@ -15215,23 +17163,27 @@ window.GROUPS = [
       },
       {
         "word": "power",
-        "meaning": "n. 力、体力、力量、势力、动力、权力、强国、乘方、强度、幂、功率；vt. 使...有力量、供以动力、激励",
+        "meaning": "n.权力，权势，职权；力量，动力；电力v.驱动，推动；（使）迅猛移动",
         "x": 30.633,
         "y": 12.5,
         "w": 6.231,
-        "h": 5.147
+        "h": 5.147,
+        "mnemonic": "单词发音类似“怕我”→他怕我是因为我有“权势”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "willpower",
-        "meaning": "n. 毅力、意志力",
+        "meaning": "n.意志力",
         "x": 42.887,
         "y": 16.912,
         "w": 9.553,
-        "h": 6.863
+        "h": 6.863,
+        "mnemonic": "will（意志）+power（力量）→意志力",
+        "mnemonicType": "构词"
       },
       {
         "word": "forceful",
-        "meaning": "a. 有力的、强烈的、有说服力的",
+        "meaning": "adj.强有力的；有说服力的；坚强的",
         "x": 41.018,
         "y": 27.696,
         "w": 7.58,
@@ -15239,7 +17191,7 @@ window.GROUPS = [
       },
       {
         "word": "enforcement",
-        "meaning": "n. 执行、强制",
+        "meaning": "n.执行",
         "x": 50.779,
         "y": 30.147,
         "w": 14.019,
@@ -15247,7 +17199,7 @@ window.GROUPS = [
       },
       {
         "word": "force",
-        "meaning": "n. 力量、武力、势力、影响力、军队、力、效力；vt. 强迫、强夺、推动、提高",
+        "meaning": "n.力量；武力；影响力；部队v.强迫；使发生",
         "x": 30.322,
         "y": 32.598,
         "w": 5.607,
@@ -15255,7 +17207,7 @@ window.GROUPS = [
       },
       {
         "word": "obligation",
-        "meaning": "n. 义务、责任、约束、契约、恩惠、债务",
+        "meaning": "n.义务，职责",
         "x": 67.082,
         "y": 35.294,
         "w": 9.346,
@@ -15263,23 +17215,27 @@ window.GROUPS = [
       },
       {
         "word": "enforce",
-        "meaning": "vt. 强迫、执行、坚持",
+        "meaning": "v.强制执行，强行实施（法律或规定）",
         "x": 41.433,
         "y": 37.99,
         "w": 7.477,
-        "h": 6.618
+        "h": 6.618,
+        "mnemonic": "en-（使......）+force（强迫）→使强迫发生→强制执行，强行实施",
+        "mnemonicType": "构词"
       },
       {
         "word": "oblige",
-        "meaning": "vt. 强制、施恩惠于、使感激；vi. 施恩惠、帮忙",
+        "meaning": "v.迫使，强制；帮忙a",
         "x": 54.413,
         "y": 40.196,
         "w": 5.296,
-        "h": 7.353
+        "h": 7.353,
+        "mnemonic": "单词发音类似“我不来挤”→我不来挤也逃不掉，因为这是我的责任和义务→迫使，强制",
+        "mnemonicType": "谐音"
       },
       {
         "word": "obliged",
-        "meaning": "a. 感激的；有责任的；必须的",
+        "meaning": "adj.感激的；有责任的",
         "x": 67.082,
         "y": 44.118,
         "w": 6.957,
@@ -15287,15 +17243,17 @@ window.GROUPS = [
       },
       {
         "word": "reinforce",
-        "meaning": "vt. 加强、增援、补充；vi. 求援、得到增援；n. 加固材料",
+        "meaning": ".加强，强化；加固",
         "x": 30.218,
         "y": 51.716,
         "w": 9.242,
-        "h": 6.618
+        "h": 6.618,
+        "mnemonic": "re-（重复）+in（里面）+force（力量） →重复往里增加力量→加强；加固",
+        "mnemonicType": "构词"
       },
       {
         "word": "reinforcement",
-        "meaning": "n. 加强、增援、补充、援军、加固物",
+        "meaning": "n.巩固，加强；援军",
         "x": 43.821,
         "y": 52.451,
         "w": 13.084,
@@ -15303,7 +17261,7 @@ window.GROUPS = [
       },
       {
         "word": "obligatory",
-        "meaning": "a. 义务的、必须的、强制性的",
+        "meaning": "adj.（按法律、规定等）必须的，强制的",
         "x": 66.978,
         "y": 51.716,
         "w": 9.45,
@@ -15311,7 +17269,7 @@ window.GROUPS = [
       },
       {
         "word": "enhancement",
-        "meaning": "n. 提高、美化、增进、增强、增加",
+        "meaning": "n.提高，增加，增强",
         "x": 44.133,
         "y": 60.784,
         "w": 12.461,
@@ -15319,7 +17277,7 @@ window.GROUPS = [
       },
       {
         "word": "advanced",
-        "meaning": "a. 在前的、高级的、先进的、年老的",
+        "meaning": "adj.先进的；高级的",
         "x": 56.594,
         "y": 60.784,
         "w": 9.138,
@@ -15327,31 +17285,37 @@ window.GROUPS = [
       },
       {
         "word": "enhance",
-        "meaning": "vt. 提高、加强、增加",
+        "meaning": "v.提高；增强；增进",
         "x": 27.726,
         "y": 64.951,
         "w": 8.411,
-        "h": 6.863
+        "h": 6.863,
+        "mnemonic": "en-（使）+hance（音似“汉斯”，人名） →汉斯是我的学生，我要帮他“提高”成绩。",
+        "mnemonicType": "联想"
       },
       {
         "word": "underdeveloped",
-        "meaning": "a. 开发不充分的、不发达的、发育不全的",
+        "meaning": "adj.不发达的，欠发达的；发育不全的",
         "x": 71.028,
         "y": 64.706,
         "w": 13.811,
-        "h": 6.863
+        "h": 6.863,
+        "mnemonic": "under（在......下面）+developed（发达的)→不发达的",
+        "mnemonicType": "构词"
       },
       {
         "word": "advance",
-        "meaning": "n. 前进、进展、行过的路程；vi. 前进、进展、提高、上涨；vt. 使前进、促进、提出、提高、使提前、预付；a. 前面的、预先的",
+        "meaning": "n.进展，进步；前进；上涨，提高v.前进，向前移动；进步，发展；促进；提前",
         "x": 43.925,
         "y": 69.608,
         "w": 8.1,
-        "h": 6.373
+        "h": 6.373,
+        "mnemonic": "ad-（一再地）+vance（联想“万斯” 人名）→挫折一再地使万斯“进步”",
+        "mnemonicType": "联想"
       },
       {
         "word": "advancement",
-        "meaning": "n. 前进、进步、提升",
+        "meaning": "n.促进；发展；前进",
         "x": 56.49,
         "y": 72.304,
         "w": 12.461,
@@ -15359,7 +17323,7 @@ window.GROUPS = [
       },
       {
         "word": "boastful",
-        "meaning": "a. 自夸的、自负的、喜夸耀的",
+        "meaning": "adj.自吹自擂的，自夸的",
         "x": 45.691,
         "y": 76.961,
         "w": 9.761,
@@ -15367,35 +17331,43 @@ window.GROUPS = [
       },
       {
         "word": "boost",
-        "meaning": "n. 推进、吹捧；vt. 推进、提高、宣扬、促进",
+        "meaning": "帮助；激励：提高v.使增长，使兴旺",
         "x": 27.103,
         "y": 83.824,
         "w": 5.607,
-        "h": 5.392
+        "h": 5.392,
+        "mnemonic": "boo（形似600）+st（联想street）→修600条街道助力农村经济增长→使增长",
+        "mnemonicType": "联想"
       },
       {
         "word": "boast",
-        "meaning": "n. 吹牛；vi. 吹牛、自夸；vt. 夸口说、自恃有",
+        "meaning": ".引以为豪的事物，感到骄傲的事物v.自夸，自欠自擂；有（值得自豪的东西）",
         "x": 37.902,
         "y": 83.824,
         "w": 5.711,
-        "h": 6.373
+        "h": 6.373,
+        "mnemonic": "他在海岸（coast）吃烧烤（roast），一边和朋友干杯（toast），一边自夸（boast）。 “",
+        "mnemonicType": "对照"
       },
       {
         "word": "exaggerate",
-        "meaning": "v. 夸大、夸张",
+        "meaning": ".夸张，夸大，言过其实",
         "x": 49.844,
         "y": 84.314,
         "w": 9.969,
-        "h": 5.147
+        "h": 5.147,
+        "mnemonic": "ex-（向外）+agg（e）（联想egg）+ rate（速度）→这只鸡向外下蛋的速度真“夸张”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "state",
-        "meaning": "n. 州、状态、情形、国家、政府、领土、国务、社会地位；a. 国家的、正式的、礼仪用的、州的；vt. 说明、陈述、规定",
+        "meaning": "n.状态；国家；政府；州v.陈述，说明；声明adj.国家的；州的",
         "x": 60.228,
         "y": 88.725,
         "w": 8.723,
-        "h": 5.637
+        "h": 5.637,
+        "mnemonic": "他对个人财产（estate）的归属作了简单陈述（state）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "statement",
@@ -15407,13 +17379,17 @@ window.GROUPS = [
       },
       {
         "word": "overstate",
-        "meaning": "vt. 夸大的叙述、夸张、过分强调",
+        "meaning": ".夸大，夸张，言过其实",
         "x": 49.637,
         "y": 90.686,
         "w": 8.515,
-        "h": 5.392
+        "h": 5.392,
+        "mnemonic": "over（过度）+state（陈述）→夸大",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 2
   },
   {
     "id": 88,
@@ -15423,7 +17399,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "commemoration",
-        "meaning": "n. 纪念、纪念物、庆典",
+        "meaning": "n.纪念；纪念仪式",
         "x": 55.439,
         "y": 11.111,
         "w": 14.644,
@@ -15431,11 +17407,13 @@ window.GROUPS = [
       },
       {
         "word": "commemorate",
-        "meaning": "vt. 纪念",
+        "meaning": "v.纪念；庆祝，为.....·举行纪念活动",
         "x": 35.983,
         "y": 17.172,
         "w": 13.703,
-        "h": 7.407
+        "h": 7.407,
+        "mnemonic": "com-（共同）+memor（=memory） +-ate（动词后缀）→共同记忆→纪念statement",
+        "mnemonicType": "构词"
       },
       {
         "word": "monumental",
@@ -15447,31 +17425,37 @@ window.GROUPS = [
       },
       {
         "word": "memorial",
-        "meaning": "n. 纪念物、请愿书；a. 记念的、记忆的",
+        "meaning": "n.纪念碑；纪念物；纪念品adj.纪念的；悼念的",
         "x": 56.381,
         "y": 25.253,
         "w": 9.1,
-        "h": 8.081
+        "h": 8.081,
+        "mnemonic": "memor（y）（记忆）+-ial（后缀）→纪念碑；纪念的",
+        "mnemonicType": "构词"
       },
       {
         "word": "monument",
-        "meaning": "n. 纪念碑、纪念物、石碑",
+        "meaning": "n.纪念碑；遗址，遗迹；名胜古迹",
         "x": 70.606,
         "y": 24.242,
         "w": 9.1,
-        "h": 6.061
+        "h": 6.061,
+        "mnemonic": "monu（音似“耗牛”）+-ment（名词后缀）→人们修建了一座耗牛的“纪念碑”来纪念他",
+        "mnemonicType": "联想"
       },
       {
         "word": "reminder",
-        "meaning": "n. 提醒的人、暗示",
+        "meaning": "n.勾起回忆的事物，起提醒作用的事物；提示单，通",
         "x": 52.72,
         "y": 37.71,
         "w": 8.473,
-        "h": 7.407
+        "h": 7.407,
+        "mnemonic": "remind（提醒）+-er（名词后缀）→起提醒作用的事物",
+        "mnemonicType": "构词"
       },
       {
         "word": "recall",
-        "meaning": "n. 回忆、召回、撤消；vt. 回想、回忆、召回、撤消、使恢复",
+        "meaning": "n.记忆力；召回v.回忆起，回想起；召回",
         "x": 29.916,
         "y": 48.148,
         "w": 5.962,
@@ -15479,31 +17463,37 @@ window.GROUPS = [
       },
       {
         "word": "remind",
-        "meaning": "vt. 提醒、使想起",
+        "meaning": ".提醒；使想起",
         "x": 38.808,
         "y": 48.822,
         "w": 7.322,
-        "h": 7.407
+        "h": 7.407,
+        "mnemonic": "re-（再）+mind（头脑）→使再回到头脑中→提醒；使想起",
+        "mnemonicType": "构词"
       },
       {
         "word": "mindset",
-        "meaning": "n. 心态；倾向；习惯；精神状态",
+        "meaning": "n.观念模式；思维倾向",
         "x": 52.615,
         "y": 49.158,
         "w": 7.741,
-        "h": 8.418
+        "h": 8.418,
+        "mnemonic": "mind（头脑，思维）+set（设置）→设置的思维一观念模式；思维倾向",
+        "mnemonicType": "构词"
       },
       {
         "word": "memorise",
-        "meaning": "vt. 记住、熟记、记录、存储",
+        "meaning": "v.记住，熟记",
         "x": 1.883,
         "y": 59.259,
         "w": 9.31,
-        "h": 7.071
+        "h": 7.071,
+        "mnemonic": "memor（y)（记忆）+-ise/-ize（动词后缀，使····→使有记忆→记住，熟记",
+        "mnemonicType": "构词"
       },
       {
         "word": "representation",
-        "meaning": "n. 表示法、表现、陈述、代表",
+        "meaning": "n.代理，代表；描会，表现",
         "x": 67.259,
         "y": 59.259,
         "w": 12.971,
@@ -15511,11 +17501,13 @@ window.GROUPS = [
       },
       {
         "word": "represent",
-        "meaning": "vt. 表现、表示、描绘、讲述、代表、象征、回忆、再赠送、再上演；vi. 提出异议",
+        "meaning": ".代表：相当于：描述",
         "x": 54.393,
         "y": 62.29,
         "w": 8.787,
-        "h": 8.418
+        "h": 8.418,
+        "mnemonic": "re（字母音似“阿姨”）+present（出席）→阿姨“代表”妈妈出席我的家长会。",
+        "mnemonicType": "联想"
       },
       {
         "word": "representative",
@@ -15527,7 +17519,7 @@ window.GROUPS = [
       },
       {
         "word": "memory",
-        "meaning": "n. 记忆、记忆力、回忆、纪念、存储；n. 内存",
+        "meaning": "n.回忆，记忆；记忆力；存储器",
         "x": 16.004,
         "y": 66.667,
         "w": 8.159,
@@ -15535,7 +17527,7 @@ window.GROUPS = [
       },
       {
         "word": "replacement",
-        "meaning": "n. 归还、更换、代替者",
+        "meaning": "n.更换，替换；替代为人或物",
         "x": 66.946,
         "y": 69.697,
         "w": 11.192,
@@ -15567,21 +17559,27 @@ window.GROUPS = [
       },
       {
         "word": "displace",
-        "meaning": "vt. 移置、替换、转移",
+        "meaning": "取代，替代；移动，挪开；撤职，免职",
         "x": 66.736,
         "y": 88.552,
         "w": 7.531,
-        "h": 6.397
+        "h": 6.397,
+        "mnemonic": "dis-（离开）+place（位置）→离开原来的位置→取代",
+        "mnemonicType": "构词"
       },
       {
         "word": "replace",
-        "meaning": "vt. 代替、替换、放回、归还",
+        "meaning": "代替，取代；以·.替换，更换",
         "x": 53.5,
         "y": 78.4,
         "w": 7.8,
-        "h": 9.6
+        "h": 9.6,
+        "mnemonic": "re（字母音似“阿姨”）+place（位置） →阿姨在他的位置上，因为阿姨“取代”了他。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 2
   },
   {
     "id": 89,
@@ -15591,23 +17589,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "servant",
-        "meaning": "n. 仆人、有用物、公务员、雇员",
+        "meaning": "n.仆人；（公司或机构的）雇员，职员",
         "x": 28.422,
         "y": 8.403,
         "w": 7.524,
-        "h": 10.084
+        "h": 10.084,
+        "mnemonic": "serv（e）（服务）+-ant（表示人的后缀）→服务的人→仆人；雇员",
+        "mnemonicType": "构词"
       },
       {
         "word": "observe",
-        "meaning": "vt. 觉察到、遵守、注意到、庆祝；vi. 注意、评论",
+        "meaning": "v.注意到；观察；遵守",
         "x": 40.543,
         "y": 8.824,
         "w": 7.732,
-        "h": 9.664
+        "h": 9.664,
+        "mnemonic": "ob-（表方向）+serve（服务）→为我服务，要朝着我的方向，“观察”我的需求，“遵守我的要求。",
+        "mnemonicType": "联想"
       },
       {
         "word": "observer",
-        "meaning": "n. 观察者、遵守者、观察员",
+        "meaning": "n.观察者；目击者",
         "x": 52.351,
         "y": 8.824,
         "w": 8.15,
@@ -15615,7 +17617,7 @@ window.GROUPS = [
       },
       {
         "word": "observation",
-        "meaning": "n. 观察、注意、观测、观察力",
+        "meaning": "n.观察；观测；监视；评论",
         "x": 64.368,
         "y": 8.824,
         "w": 10.658,
@@ -15623,7 +17625,7 @@ window.GROUPS = [
       },
       {
         "word": "observant",
-        "meaning": "a. 严格遵守...的、留心的、当心的、观察力敏锐的、注意观察的",
+        "meaning": "adj.善于观察的；观察力敏锐的",
         "x": 78.683,
         "y": 7.983,
         "w": 9.3,
@@ -15631,15 +17633,17 @@ window.GROUPS = [
       },
       {
         "word": "reserve",
-        "meaning": "n. 储备品、贮量、后备军、自然保护区、保留、拘谨、节制、储备金；vt. 保留、保存、预订、延期、推迟",
+        "meaning": "n.储备（量）；（动植物）保护区v.预订；保留",
         "x": 28.631,
         "y": 33.193,
         "w": 7.21,
-        "h": 7.563
+        "h": 7.563,
+        "mnemonic": "re-（重复，再）+serve（服务）→你想重复接受服务，就需要再次“预订”服务。",
+        "mnemonicType": "联想"
       },
       {
         "word": "reserved",
-        "meaning": "a. 保留的、预备的、预定的、腼腆的、不露感情的、含蓄的、缄默的、冷淡的",
+        "meaning": "adj.内向的；矜持的",
         "x": 40.543,
         "y": 31.092,
         "w": 8.255,
@@ -15647,7 +17651,7 @@ window.GROUPS = [
       },
       {
         "word": "reservation",
-        "meaning": "n. 保留、预定、保留品、保留地",
+        "meaning": "n.预订，预约；保留意见",
         "x": 52.351,
         "y": 33.193,
         "w": 10.136,
@@ -15655,7 +17659,7 @@ window.GROUPS = [
       },
       {
         "word": "reservoir",
-        "meaning": "n. 贮水池、贮藏处、贮备、水库；vt. 储藏",
+        "meaning": "n.水库，蓄水池；储备",
         "x": 66.249,
         "y": 31.513,
         "w": 8.359,
@@ -15663,15 +17667,17 @@ window.GROUPS = [
       },
       {
         "word": "conserve",
-        "meaning": "n. 蜜饯、果酱；vt. 保存、使(能量等)守恒",
+        "meaning": "v.节约；保护；保存，保留 n.果酱；蜜饯",
         "x": 28.422,
         "y": 55.462,
         "w": 8.568,
-        "h": 8.403
+        "h": 8.403,
+        "mnemonic": "con-（一起）+serve（服务）→我邀请朋友一起来家里做客，我会为大家服务，并提前“保存”一些食物。",
+        "mnemonicType": "联想"
       },
       {
         "word": "conservation",
-        "meaning": "n. 保护、保存",
+        "meaning": "n.保护；保存；节约",
         "x": 41.275,
         "y": 55.882,
         "w": 11.599,
@@ -15679,31 +17685,37 @@ window.GROUPS = [
       },
       {
         "word": "conservative",
-        "meaning": "a. 保守的、守旧的、有保存力的",
+        "meaning": "n.保守党党员；保守党支持者adj.保守的；守旧的；保守党的",
         "x": 55.486,
         "y": 55.042,
         "w": 11.494,
-        "h": 7.563
+        "h": 7.563,
+        "mnemonic": "conserv（e）（保存）+-ative（后缀）一保存原样的→保守的",
+        "mnemonicType": "构词"
       },
       {
         "word": "deserve",
-        "meaning": "vt. 该得到、值得；vi. 应得报答",
+        "meaning": "v.值得；应得，应受",
         "x": 28.631,
         "y": 76.471,
         "w": 7.419,
-        "h": 9.244
+        "h": 9.244,
+        "mnemonic": "de（音似“弟”）+serve（服务）→弟弟觉得为家人服务是应该的→值得；应得",
+        "mnemonicType": "联想"
       },
       {
         "word": "preserve",
-        "meaning": "vt. 保护、保持、保存、维持、腌、禁猎；vi. 加工食品、禁猎；n. 加工成的食品、禁猎地、保护区、防护物",
+        "meaning": "v.保护；保存n.专门领域；果酱；腌菜",
         "x": 40.857,
         "y": 76.471,
         "w": 8.568,
-        "h": 8.824
+        "h": 8.824,
+        "mnemonic": "pre-（提前）+serve（服务）→为了服务好所有人，我要提前“保存”一些食物。",
+        "mnemonicType": "联想"
       },
       {
         "word": "preservation",
-        "meaning": "n. 保存、保藏、保护",
+        "meaning": "n.保护；保存；保留；保持",
         "x": 54.023,
         "y": 74.79,
         "w": 11.39,
@@ -15711,7 +17723,7 @@ window.GROUPS = [
       },
       {
         "word": "preservative",
-        "meaning": "a. 有助于保存的、有保存力的；n. 预防药、防腐剂",
+        "meaning": "adj.保护的，保存的n.防腐剂；保护剂",
         "x": 68.861,
         "y": 73.95,
         "w": 11.181,
@@ -15725,7 +17737,9 @@ window.GROUPS = [
         "w": 14.107,
         "h": 24.79
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 2
   },
   {
     "id": 90,
@@ -15735,7 +17749,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "estimation",
-        "meaning": "n. 判断、估计、尊重",
+        "meaning": "n.估计；判断；评价",
         "x": 40.966,
         "y": 5.208,
         "w": 12.395,
@@ -15743,23 +17757,27 @@ window.GROUPS = [
       },
       {
         "word": "underestimate",
-        "meaning": "n. 低估；vt. 低估、看轻",
+        "meaning": "n.低估；轻视",
         "x": 55.987,
         "y": 5.729,
         "w": 12.71,
-        "h": 5.208
+        "h": 5.208,
+        "mnemonic": "under（在......下）+estimate（估计） →低估",
+        "mnemonicType": "构词"
       },
       {
         "word": "partner",
-        "meaning": "n. 合伙人、股东、伙伴、伴侣；vt. 与...合伙、组成一对；vi. 做伙伴、当助手",
+        "meaning": "n.配偶：搭档：合伙人：同伴v.（在跳舞、游戏等中）结成伙伴，做搭档",
         "x": 2.206,
         "y": 8.854,
         "w": 7.878,
-        "h": 5.99
+        "h": 5.99,
+        "mnemonic": "这两部分（part）人结成了搭档 (partner)",
+        "mnemonicType": "对照"
       },
       {
         "word": "partnership",
-        "meaning": "n. 合伙、合股、合作关系",
+        "meaning": "n.伙伴关系",
         "x": 15.231,
         "y": 9.375,
         "w": 9.979,
@@ -15767,31 +17785,37 @@ window.GROUPS = [
       },
       {
         "word": "estimate",
-        "meaning": "n. 估计、判断；vt. 估计、评价、判断；vi. 估计",
+        "meaning": "n.估计，估算；估价",
         "x": 30.987,
         "y": 13.281,
         "w": 7.878,
-        "h": 5.469
+        "h": 5.469,
+        "mnemonic": "est（联想best）+i（我）+mate（伙伴） →我“估算”一下最好的伙伴有多少。",
+        "mnemonicType": "联想"
       },
       {
         "word": "reckon",
-        "meaning": "vt. 计算、总计、估计、认为、猜想；vi. 数、计算、估计、依赖、料想",
+        "meaning": "估算，计算；想，认为",
         "x": 44.748,
         "y": 16.146,
         "w": 5.882,
-        "h": 5.99
+        "h": 5.99,
+        "mnemonic": "re（字母音似“阿姨”）+ck（联想“CK品牌”）+on→阿姨在“估算”CK的这件衣服值多少钱。",
+        "mnemonicType": "联想"
       },
       {
         "word": "reckless",
-        "meaning": "a. 不介意的、大意的、鲁莽的、不顾后果的",
+        "meaning": "adj.鲁莽的，不顾后果的，轻率的",
         "x": 56.933,
         "y": 18.49,
         "w": 6.933,
-        "h": 6.771
+        "h": 6.771,
+        "mnemonic": "没有（less表否定）估算（reckon）的行动通常是鲁莽的（reckless）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "intimacy",
-        "meaning": "n. 亲密、熟悉、亲昵行为(言语)",
+        "meaning": "n.亲密；密切",
         "x": 40.441,
         "y": 25.26,
         "w": 10.504,
@@ -15807,11 +17831,13 @@ window.GROUPS = [
       },
       {
         "word": "inmate",
-        "meaning": "n. 同住者、被收容者",
+        "meaning": "n.（监狱或精神病院等的）同住者；同狱犯人",
         "x": 44.328,
         "y": 33.854,
         "w": 5.777,
-        "h": 6.25
+        "h": 6.25,
+        "mnemonic": "in（在·….…·里面）+mate（伙伴）→在某个特定范围里面的伙伴→同住者；同狱犯人",
+        "mnemonicType": "构词"
       },
       {
         "word": "approximately",
@@ -15823,7 +17849,7 @@ window.GROUPS = [
       },
       {
         "word": "approximation",
-        "meaning": "n. 接近、近似值",
+        "meaning": "n.近似值；粗略估算；类似事物",
         "x": 62.5,
         "y": 42.708,
         "w": 13.235,
@@ -15839,15 +17865,17 @@ window.GROUPS = [
       },
       {
         "word": "approximate",
-        "meaning": "a. 大约的、接近的、近似的；vt. 接近、使接近、粗略估计；vi. 接近于",
+        "meaning": "adj.大约的，近似的",
         "x": 30.567,
         "y": 50.521,
         "w": 11.66,
-        "h": 5.99
+        "h": 5.99,
+        "mnemonic": "ap-（一再地）+pro（联想前缀pro-，往前）+xi（联想“西”）+mate（伙伴）→如果他一直往前西行，大约就能找到他的伙伴一大约的",
+        "mnemonicType": "联想"
       },
       {
         "word": "proximate",
-        "meaning": "a. 最近的、将临的、近似的",
+        "meaning": "adj.（时间、顺序等）最接近的，最邻近的",
         "x": 44.013,
         "y": 53.125,
         "w": 12.71,
@@ -15855,11 +17883,13 @@ window.GROUPS = [
       },
       {
         "word": "proximity",
-        "meaning": "n. 接近、亲近",
+        "meaning": "n.（时间或空间）接近，邻近，靠近",
         "x": 60.714,
         "y": 55.99,
         "w": 9.244,
-        "h": 6.25
+        "h": 6.25,
+        "mnemonic": "pro-（往前）+xi（联想“西”）+mi（联想“米”）+-ty（名词后缀）→他往前西行数百米就能“接近”目的地。",
+        "mnemonicType": "联想"
       },
       {
         "word": "ultimately",
@@ -15871,15 +17901,17 @@ window.GROUPS = [
       },
       {
         "word": "ultimate",
-        "meaning": "n. 终极、根本、顶点、基本原则；a. 终极的、根本的、极限的、最远的、最后的、最大的",
+        "meaning": "n.最好的事物，极品，精华adj.最后的，最终的根本的",
         "x": 30.777,
         "y": 65.625,
         "w": 7.563,
-        "h": 5.469
+        "h": 5.469,
+        "mnemonic": "ulti-（最后）+mate（伙伴）→留到“最后的”伙伴，一定是最好的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "imitation",
-        "meaning": "n. 模仿、效法、冒充、赝品",
+        "meaning": "n.模仿；仿制品",
         "x": 42.332,
         "y": 71.615,
         "w": 8.403,
@@ -15887,7 +17919,7 @@ window.GROUPS = [
       },
       {
         "word": "imitative",
-        "meaning": "a. 喜模仿的、伪造的、仿制的、摹拟的",
+        "meaning": "adj.模仿的；仿制的",
         "x": 53.676,
         "y": 71.354,
         "w": 8.403,
@@ -15895,15 +17927,17 @@ window.GROUPS = [
       },
       {
         "word": "imitate",
-        "meaning": "vt. 模仿、效法、冒充、仿造",
+        "meaning": "v.模仿，仿效",
         "x": 30.462,
         "y": 79.427,
         "w": 6.828,
-        "h": 5.99
+        "h": 5.99,
+        "mnemonic": "i（我）+m（联想“门”）+it（它）+ate（eat的过去式）→我在门口“模仿”它（小狗）吃东西。",
+        "mnemonicType": "联想"
       },
       {
         "word": "simulation",
-        "meaning": "n. 模拟、假冒物、模仿",
+        "meaning": "n.模拟；假装；冒充",
         "x": 55.042,
         "y": 77.083,
         "w": 10.189,
@@ -15911,11 +17945,13 @@ window.GROUPS = [
       },
       {
         "word": "simulate",
-        "meaning": "vt. 模拟、假装、模仿",
+        "meaning": "v.假装，装作；模仿；模拟",
         "x": 42.752,
         "y": 82.812,
         "w": 7.248,
-        "h": 5.469
+        "h": 5.469,
+        "mnemonic": "simu（联想“四目”）+late（迟到）→他 “假装”有四只眼晴，能抓住从各个方向跑来的迟到者。",
+        "mnemonicType": "联想"
       },
       {
         "word": "simultaneously",
@@ -15927,21 +17963,27 @@ window.GROUPS = [
       },
       {
         "word": "stimulate",
-        "meaning": "vt. 刺激、激励、鼓舞；vi. 起刺激作用",
+        "meaning": "v.促进；激发，激励；刺激",
         "x": 56.092,
         "y": 88.281,
         "w": 9.514,
-        "h": 5.469
+        "h": 5.469,
+        "mnemonic": "同桌一个劲地模仿（simulate）他，他就受刺激（stimulate）了。",
+        "mnemonicType": "对照"
       },
       {
         "word": "simultaneous",
-        "meaning": "a. 同时的、同时发生的",
+        "meaning": "adj.同时发生（或进行）的，同步的",
         "x": 65.606,
         "y": 88.281,
         "w": 12.65,
-        "h": 5.469
+        "h": 5.469,
+        "mnemonic": "simul（音似“四目”）+ta（联想“他”）+ ne（音似“你”）+-ous（形容词后缀）→他和你四目相对，同时行动→同时发生的",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 2
   },
   {
     "id": 91,
@@ -15951,63 +17993,77 @@ window.GROUPS = [
     "words": [
       {
         "word": "rope",
-        "meaning": "n. 绳、索、粗绳、绞索、决窍；vt. 捆、缚、绑、圈起、以绳将...系住；vi. 拧成绳状",
+        "meaning": "粗绳；绳索v.用绳子捆",
         "x": 56.816,
         "y": 18.644,
         "w": 4.162,
-        "h": 15.254
+        "h": 15.254,
+        "mnemonic": "单词发音类似“肉铺”→肉铺会把肉一片片地用“绳索”穿起来挂着。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "moan",
-        "meaning": "n. 呻吟、悲叹；vi. 呻吟、抱怨、悲叹；vt. 呻吟着说",
+        "meaning": "呻吟声；抱怨v.呻吟；抱怨",
         "x": 68.678,
         "y": 28.814,
         "w": 5.515,
-        "h": 16.102
+        "h": 16.102,
+        "mnemonic": "单词发音类似“哗（牛的叫声）”→呻吟声",
+        "mnemonicType": "谐音"
       },
       {
         "word": "flip",
-        "meaning": "vt. 掷、弹、轻击、空翻；vi. 用指轻弹、抽打、蹦跳；n. 抛、弹、筋斗；a. 无礼的",
+        "meaning": "v.使快速翻转：抛掷：浏览n.轻抛；筋斗，空翻；浏adj.轻率的；轻浮的",
         "x": 25.078,
         "y": 44.915,
         "w": 4.162,
-        "h": 22.034
+        "h": 22.034,
+        "mnemonic": "fl（联想fly）+i（我）+p（联想“趴”) →到家后，我飞快趴在桌子上“浏览”那本 °牛",
+        "mnemonicType": "联想"
       },
       {
         "word": "grope",
-        "meaning": "v. 摸索；n. 摸索",
+        "meaning": "v.摸索；搜索n.摸",
         "x": 44.017,
         "y": 39.831,
         "w": 5.411,
-        "h": 14.407
+        "h": 14.407,
+        "mnemonic": "g（联想“哥”）+rope（绳子）→哥哥晚上伸手够绳子，需要“摸索”一番。",
+        "mnemonicType": "联想"
       },
       {
         "word": "grip",
-        "meaning": "n. 紧握、柄、握力、握手方式、手提包、掌握、支配、控制；vt. 抓紧、抱住、吸住、掌握；vi. 握牢、有吸引力",
+        "meaning": "n.紧握；影响力；理解v.紧握；使感兴趣；对有强烈影响",
         "x": 35.692,
         "y": 48.305,
         "w": 4.058,
-        "h": 15.254
+        "h": 15.254,
+        "mnemonic": "g（联想“哥”）+rip（撕）→哥哥要撕扯包装袋，首先得“紧握”包装袋。",
+        "mnemonicType": "联想"
       },
       {
         "word": "groan",
-        "meaning": "n. 呻吟、叹息；vi. 呻吟、抱怨、受压迫；vt. 呻吟地说",
+        "meaning": "呻吟声；哼哼声v.呻吟；抱怨，发牢骚",
         "x": 56.608,
         "y": 39.831,
         "w": 5.723,
-        "h": 19.492
+        "h": 19.492,
+        "mnemonic": "单词发音类似“割肉嗯”→被割肉时会发出“嗯嗯”的“呻吟声”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "complain",
-        "meaning": "v. 抱怨、抗议、控诉",
+        "meaning": ".抱怨，埋怨；投诉",
         "x": 68.574,
         "y": 49.153,
         "w": 8.949,
-        "h": 22.034
+        "h": 22.034,
+        "mnemonic": "com-（所有）+plain（音似“扑累”）→ 所有人都扑过来，不停地“抱怨”累。",
+        "mnemonicType": "联想"
       },
       {
         "word": "complaint",
-        "meaning": "n. 诉苦、抱怨、控诉",
+        "meaning": "n.抱怨；投诉",
         "x": 80.645,
         "y": 48.305,
         "w": 9.469,
@@ -16015,13 +18071,17 @@ window.GROUPS = [
       },
       {
         "word": "flap",
-        "meaning": "n. 飘、摆动、拍打、拍打声、片状垂悬物；v. 拍打、鼓翼而飞、飘动",
+        "meaning": "n.拍打，振（翅）v.拍击，摆动；振（翅）",
         "x": 7.492,
         "y": 26.271,
         "w": 10.822,
-        "h": 54.237
+        "h": 54.237,
+        "mnemonic": "f（联想“飞”）+la（音似“来”）+p（联想“拍”一蝴蝶“拍打”着翅膀飞来了。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 3
   },
   {
     "id": 92,
@@ -16031,15 +18091,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "glimpse",
-        "meaning": "n. 一瞥、一闪；vi. 投以一瞥、闪烁不定；vt. 瞥见",
+        "meaning": "n.一警，飞快的一看；短暂的感受（或体验、体会）v.警见，看一眼；开始理解",
         "x": 8.046,
         "y": 18.537,
         "w": 7.941,
-        "h": 13.171
+        "h": 13.171,
+        "mnemonic": "gli（联想“哥立”）+m（联想“美”）+p（联想“警”）+se（联想“涩”）→哥哥站立在美女旁边，羞涩地“一警”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scanner",
-        "meaning": "n. 扫描仪、扫描盘、审视者",
+        "meaning": "n.扫描仪",
         "x": 75.34,
         "y": 14.146,
         "w": 7.21,
@@ -16047,39 +18109,47 @@ window.GROUPS = [
       },
       {
         "word": "peep",
-        "meaning": "n. 一瞥、偷看、不完全的景象、初现、吱吱声、嘀咕抱怨声、汽车喇叭声；vi. 窥视、出现、吱吱叫；vt. 使隐约显现",
+        "meaning": "n.偷偷一警备v.窥视，偷看",
         "x": 20.376,
         "y": 20.976,
         "w": 5.12,
-        "h": 10.732
+        "h": 10.732,
+        "mnemonic": "p（联想“趴\"）+ee（形似两只眼睛）+ p（联想“骗”)→他趴在门缝，瞪着两只眼睛“偷看”那个骗子。",
+        "mnemonicType": "联想"
       },
       {
         "word": "glance",
-        "meaning": "n. 一瞥、闪光、掠过、辉矿类；vi. 扫视、闪光、掠过、提到、略说；vt. 扫视、反射、使掠过",
+        "meaning": "n.一警；扫视v.警一眼；扫视；浏览",
         "x": 29.885,
         "y": 19.512,
         "w": 6.583,
-        "h": 11.22
+        "h": 11.22,
+        "mnemonic": "单词发音类似“哥懒死”→哥哥很懒，无论让他看什么，他都是“一”了事。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "glare",
-        "meaning": "n. 闪耀光、刺眼；vi. 发眩光、瞪视；vt. 瞪眼表示",
+        "meaning": "n.刺眼的强光；怒视v.怒目而视；发出刺眼的",
         "x": 55.486,
         "y": 23.415,
         "w": 5.329,
-        "h": 11.707
+        "h": 11.707,
+        "mnemonic": "g（联想“哥”）+la（联想“拉”）+re（字母音似“阿姨”）→哥哥在街上拉住一个阿姨，阿姨“怒视”了他一下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "scan",
-        "meaning": "n. 审视、浏览、扫描、细查；vt. 细看、浏览、扫描、详细调查、标出格律；vi. 押韵、扫描",
+        "meaning": "扫描检查：浏览v.细看，审视；浏览；扫描",
         "x": 64.368,
         "y": 23.902,
         "w": 4.911,
-        "h": 11.22
+        "h": 11.22,
+        "mnemonic": "单词发音类似“死看”→当你死死盯着一个人看的时候，你就是在“细看”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "scandalous",
-        "meaning": "a. 不体面的、可耻的、诽谤性的、爱传播丑闻的",
+        "meaning": "adj.可耻的；不可原京的",
         "x": 86.729,
         "y": 29.756,
         "w": 9.404,
@@ -16087,31 +18157,37 @@ window.GROUPS = [
       },
       {
         "word": "scandal",
-        "meaning": "n. 丑闻、中伤、耻辱、反感、流言蜚语",
+        "meaning": "丑行，丑闻，可耻的行为",
         "x": 75.131,
         "y": 32.195,
         "w": 7.419,
-        "h": 13.659
+        "h": 13.659,
+        "mnemonic": "单词发音类似“死看都”→所有人都死死地盯着他看，因为他有一桩“丑闻”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "flush",
-        "meaning": "n. 流溢、面红、旺盛、发烧、惊飞的鸟、同花牌；a. 丰足的、齐平的、满盈的、泛滥的；adv. 齐平地、直接地；vi. 脸发红、奔涌、旺盛、惊飞；vt. 淹没、冲洗、使脸红、使激动、使齐平、使惊飞",
+        "meaning": "n.脸红；潮红；冲（抽水马桶）v.发红；脸红；冲洗",
         "x": 13.375,
         "y": 48.78,
         "w": 4.18,
-        "h": 13.659
+        "h": 13.659,
+        "mnemonic": "单词发音类似“服了师”→他上课乱说话，被老师批评了一顿，服了老师，并且羞愧得“脸红”了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "blush",
-        "meaning": "vi. 脸红、羞愧；vt. 弄成红色；n. 脸红",
+        "meaning": "n.脸红v.（因难为情而）脸红；感到羞愧",
         "x": 22.153,
         "y": 52.683,
         "w": 5.643,
-        "h": 13.171
+        "h": 13.171,
+        "mnemonic": "他因为错拿了别人的刷子（brush）而脸红（blush）了。",
+        "mnemonicType": "对照"
       },
       {
         "word": "dazzling",
-        "meaning": "a. 眼花缭乱的、耀眼的",
+        "meaning": "adj.炫目的；令人眼花缭乱的",
         "x": 67.816,
         "y": 49.756,
         "w": 8.359,
@@ -16119,19 +18195,23 @@ window.GROUPS = [
       },
       {
         "word": "splash",
-        "meaning": "n. 飞溅、污点、一点儿、溅泼声、色斑；vi. 溅湿、溅开、飞溅；vt. 溅、泼、使溅起水、洒、使成斑驳状",
+        "meaning": "n.落水声；溅洒后留下的污渍v.把（水、泥等）泼在·..…上，溅在·…·上",
         "x": 1.567,
         "y": 54.634,
         "w": 5.329,
-        "h": 15.61
+        "h": 15.61,
+        "mnemonic": "电影",
+        "mnemonicType": "联想"
       },
       {
         "word": "gaze",
-        "meaning": "n. 注视、凝视；vi. 注视、凝视",
+        "meaning": "n.凝视，注视见v.盯着看，凝视",
         "x": 33.542,
         "y": 62.927,
         "w": 5.225,
-        "h": 14.146
+        "h": 14.146,
+        "mnemonic": "scandal scandalous相关",
+        "mnemonicType": "形近"
       },
       {
         "word": "dazzle",
@@ -16143,7 +18223,7 @@ window.GROUPS = [
       },
       {
         "word": "glittering",
-        "meaning": "a. 闪闪发光的、光辉灿烂的、华丽的、极好的、光彩夺目的、炫耀的",
+        "meaning": "adj.辉煌的；闪闪发光的",
         "x": 80.564,
         "y": 60.488,
         "w": 8.777,
@@ -16151,11 +18231,13 @@ window.GROUPS = [
       },
       {
         "word": "stare",
-        "meaning": "vi. 注视、凝视、瞪视、显眼；vt. 盯；n. 凝视",
+        "meaning": "n.&v.盯着看；凝视；注视",
         "x": 22.675,
         "y": 75.61,
         "w": 4.807,
-        "h": 10.732
+        "h": 10.732,
+        "mnemonic": "st（联想street）+a（一）+re（字母音似“阿姨”）→她在街上盯着一个阿姨看→盯着看",
+        "mnemonicType": "联想"
       },
       {
         "word": "glitter",
@@ -16167,13 +18249,17 @@ window.GROUPS = [
       },
       {
         "word": "litter",
-        "meaning": "n. 垃圾、杂乱、轿、担架；vt. 乱丢、铺草、弄乱；vi. 产仔、乱丢垃圾",
+        "meaning": ".使凌乱；乱扔n.垃圾；废弃物；杂物",
         "x": 80.46,
         "y": 74.634,
         "w": 5.12,
-        "h": 12.683
+        "h": 12.683,
+        "mnemonic": "小的（little）垃圾（litter）也要分类。",
+        "mnemonicType": "对照"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 3
   },
   {
     "id": 93,
@@ -16183,15 +18269,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "scrape",
-        "meaning": "n. 刮、擦、挖、擦痕、刮擦声、困境；vi. 刮掉、擦掉、刮出刺耳声；vt. 刮、擦、擦伤、挖成、积蓄",
+        "meaning": "n.刮，铲；刮擦声；擦伤，擦痕v.刮掉，削去：擦伤蹭破",
         "x": 51.104,
         "y": 4.748,
         "w": 5.468,
-        "h": 8.605
+        "h": 8.605,
+        "mnemonic": "sc（音似“四个”）+rape（联想reap “收割”）→这四个人用镰刀收割庄稼，很容易 “擦伤”",
+        "mnemonicType": "联想"
       },
       {
         "word": "scrap",
-        "meaning": "n. 碎片、残余物、些微、片断、铁屑、吵架；vt. 扔弃、敲碎、拆毁；vi. 互相殴打；a. 零碎拼凑成的、废弃的",
+        "meaning": "n.碎片；一点点；废品，废弃材料；争吵v.（因不实际而）放弃；抛弃；报废；打架",
         "x": 62.355,
         "y": 8.012,
         "w": 4.416,
@@ -16199,19 +18287,23 @@ window.GROUPS = [
       },
       {
         "word": "scrub",
-        "meaning": "n. 用力擦洗、矮树、矮人、渺小之物；vt. 用力擦洗、擦掉、摩擦；vi. 擦洗干净、进行手臂消毒；a. 次等的、矮小的、非正规球队的、临时凑合的",
+        "meaning": "v.擦洗；刷洗n.擦洗；刷洗；木丛；矮树丛",
         "x": 68.349,
         "y": 4.748,
         "w": 8.728,
-        "h": 7.122
+        "h": 7.122,
+        "mnemonic": "单词发音类似“丝瓜布”→用丝瓜做的布可以用来“擦洗”锅碗。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "scratch",
-        "meaning": "n. 抓痕、搔、抓、擦伤、刮擦声、乱写、零分、起跑线；vt. 搔、抓、挖出、擦、刮、乱涂、勾抹掉；vi. 搔、抓、发刮擦声、勉强糊口；a. 碰巧的、凑合的、打草稿用的",
+        "meaning": "n.（皮肤或物体表面上的）划痕；刮（或擦、抓）的束耳声；挠痒v.挠，搔(痒处)；抓破，抓伤(皮肤)",
         "x": 39.537,
         "y": 8.012,
         "w": 7.15,
-        "h": 7.418
+        "h": 7.418,
+        "mnemonic": "sc（音似“四个”）+rat（老鼠）+ch（音似“吃”）→四个（只）老鼠吃东西时边“挠边吃。",
+        "mnemonicType": "联想"
       },
       {
         "word": "rat",
@@ -16223,7 +18315,7 @@ window.GROUPS = [
       },
       {
         "word": "democrat",
-        "meaning": "n. 民主人士、民主主义者、民主党党员",
+        "meaning": "n.（美国）民主党党员，民主党人，民主党支持者",
         "x": 54.259,
         "y": 20.178,
         "w": 9.043,
@@ -16231,7 +18323,7 @@ window.GROUPS = [
       },
       {
         "word": "democracy",
-        "meaning": "n. 民主政治、民主主义",
+        "meaning": "n.民主；民主政体；民主制度",
         "x": 62.25,
         "y": 19.881,
         "w": 12.198,
@@ -16247,23 +18339,27 @@ window.GROUPS = [
       },
       {
         "word": "category",
-        "meaning": "n. 种类、类项",
+        "meaning": "n.种类，范畴",
         "x": 40.589,
         "y": 36.499,
         "w": 7.992,
-        "h": 5.638
+        "h": 5.638,
+        "mnemonic": "cat（猫）+e（联想“鹅”）+g（联想 “鸽”）+-ory（名词后缀）→猫、鹅、鸽子属于不同的动物“种类”",
+        "mnemonicType": "联想"
       },
       {
         "word": "cater",
-        "meaning": "v. 提供饮食及服务、投合、迎合",
+        "meaning": "v.提供饮食；满足，迎合",
         "x": 51.104,
         "y": 35.905,
         "w": 4.837,
-        "h": 5.045
+        "h": 5.045,
+        "mnemonic": "cat（猫）+-er（表示人的后缀）→有些人像猫一样喜欢“迎合”别人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "dedication",
-        "meaning": "n. 奉献、献身、献辞",
+        "meaning": "n.热忱，奉献",
         "x": 62.671,
         "y": 39.763,
         "w": 11.987,
@@ -16279,11 +18375,13 @@ window.GROUPS = [
       },
       {
         "word": "delicate",
-        "meaning": "a. 细致优雅的、微妙的、美味的",
+        "meaning": "adj.易碎的，脆弱的；精巧的，精致的",
         "x": 40.694,
         "y": 47.181,
         "w": 7.466,
-        "h": 5.935
+        "h": 5.935,
+        "mnemonic": "deli（联想“得力”，文具品牌）+cat（e）（猫）→得力文具上刻有一只“精致的”猫。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cat",
@@ -16295,11 +18393,13 @@ window.GROUPS = [
       },
       {
         "word": "index",
-        "meaning": "n. 索引、指针、指数、指标；vt. 编入索引中、指出；vi. 做索引",
+        "meaning": "n.索引：卡片目录；指数；标志；指标v.为.....·编",
         "x": 54.364,
         "y": 54.599,
         "w": 4.627,
-        "h": 6.825
+        "h": 6.825,
+        "mnemonic": "in（在·..…·里面）+dex（音似“德克士”→他在德克士里看到菜单上有“索引”和卡路里“指标”",
+        "mnemonicType": "联想"
       },
       {
         "word": "catalogue",
@@ -16311,15 +18411,17 @@ window.GROUPS = [
       },
       {
         "word": "appetite",
-        "meaning": "n. 食欲、欲望、爱好",
+        "meaning": "n.胃口；爱好",
         "x": 40.063,
         "y": 67.656,
         "w": 7.781,
-        "h": 8.605
+        "h": 8.605,
+        "mnemonic": "ap-（一再地）+pet(宠物）+-ite（后缀)→ 他一再地提到家里的宠物，说明很喜爱它→爱好",
+        "mnemonicType": "联想"
       },
       {
         "word": "petitioner",
-        "meaning": "n. 请愿人、诉愿人、(离婚案)原告",
+        "meaning": "n.请愿者；请求者",
         "x": 52.681,
         "y": 67.062,
         "w": 9.464,
@@ -16351,21 +18453,27 @@ window.GROUPS = [
       },
       {
         "word": "petition",
-        "meaning": "n. 请愿、诉状、陈情书、申请、祈求、祷文；v. 正式请求、恳求、请愿",
+        "meaning": ".请愿（书）；正式请求，祈求v.祈求，请求：请愿",
         "x": 40.063,
         "y": 77.745,
         "w": 7.676,
-        "h": 8.012
+        "h": 8.012,
+        "mnemonic": "pet（宠物）+it（它）+-ion（后缀）→宠物通常会“祈求”人们喜爱它。",
+        "mnemonicType": "联想"
       },
       {
         "word": "frustrate",
-        "meaning": "vt. 挫败、击败、破坏；a. 无益的、挫败的、挫折的",
+        "meaning": "使懊恼；使沮丧；使挫败；阻止",
         "x": 53.523,
         "y": 81.602,
         "w": 7.676,
-        "h": 5.935
+        "h": 5.935,
+        "mnemonic": "fru（联想“妇孺”）+st（联想street）+ rat(e)（老鼠）→一群妇孺在街上追老鼠，追不上时感觉很沮丧→使沮丧",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 3
   },
   {
     "id": 94,
@@ -16375,7 +18483,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "accomplishment",
-        "meaning": "n. 成就、完成",
+        "meaning": "n.成就，成绩",
         "x": 1.99,
         "y": 9.451,
         "w": 14.869,
@@ -16383,11 +18491,13 @@ window.GROUPS = [
       },
       {
         "word": "accomplish",
-        "meaning": "vt. 完成、达到、实现、使完美",
+        "meaning": ".完成；实现（尤指通过努力）",
         "x": 21.257,
         "y": 10.061,
         "w": 10.576,
-        "h": 6.098
+        "h": 6.098,
+        "mnemonic": "ac-（表强调）+complish（音似“看破历史”)→一再地看破历史的时候，人生就算圆满了→完成；实现V",
+        "mnemonicType": "联想"
       },
       {
         "word": "fulfil",
@@ -16423,7 +18533,7 @@ window.GROUPS = [
       },
       {
         "word": "achieve",
-        "meaning": "vt. 完成、达到；vi. 如愿以偿",
+        "meaning": ".(凭长期努力)达到(某目标、地位、标准);成功；完成",
         "x": 24.712,
         "y": 28.049,
         "w": 7.435,
@@ -16439,7 +18549,7 @@ window.GROUPS = [
       },
       {
         "word": "triumphant",
-        "meaning": "a. 得胜的、得意洋洋的",
+        "meaning": "adj.欢欣鼓舞的；耀武扬威的；大获全胜的",
         "x": 69.005,
         "y": 29.878,
         "w": 10.157,
@@ -16447,11 +18557,13 @@ window.GROUPS = [
       },
       {
         "word": "triumph",
-        "meaning": "n. 凯旋、胜利、欢欣；vi. 得胜、成功",
+        "meaning": "n.胜利；喜悦兑v.打败，战胜，成功",
         "x": 57.487,
         "y": 34.146,
         "w": 7.644,
-        "h": 7.317
+        "h": 7.317,
+        "mnemonic": "单词发音类似“川姆服”→他用实力 “战胜”川姆，川姆输得心服口服。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "championship",
@@ -16463,11 +18575,13 @@ window.GROUPS = [
       },
       {
         "word": "tournament",
-        "meaning": "n. 比赛、竞赛、锦标赛、联赛",
+        "meaning": "n.锦标赛；联赛",
         "x": 59.267,
         "y": 47.256,
         "w": 10.681,
-        "h": 6.098
+        "h": 6.098,
+        "mnemonic": "tour（旅游）+nament（联想“拿门她”） →她知道自己拿不到这次“锦标赛”的门票，于是她就去旅游了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "champion",
@@ -16479,15 +18593,17 @@ window.GROUPS = [
       },
       {
         "word": "technical",
-        "meaning": "a. 技术上的、专门的、工业的、严格根据法律的",
+        "meaning": "adj.技术的；技巧的；工艺的",
         "x": 67.435,
         "y": 61.585,
         "w": 8.586,
-        "h": 6.402
+        "h": 6.402,
+        "mnemonic": "technique n.技术；技巧；工艺→ technical adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "technician",
-        "meaning": "n. 技师",
+        "meaning": "n.技术员；技师",
         "x": 77.277,
         "y": 61.28,
         "w": 10.052,
@@ -16495,75 +18611,93 @@ window.GROUPS = [
       },
       {
         "word": "feat",
-        "meaning": "n. 壮举、功绩、技艺表演；a. 灵巧的、合适的、整洁的",
+        "meaning": "n.业绩，功绩；壮举",
         "x": 21.675,
         "y": 71.951,
         "w": 4.188,
-        "h": 7.012
+        "h": 7.012,
+        "mnemonic": "单词发音类似“菲特”→巴菲特是一个举世闻名的投资家，其“功绩”卓著。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "defeat",
-        "meaning": "n. 败北、失败；vt. 击败、使落空",
+        "meaning": "n.失败；战胜，击败v.打败，战胜",
         "x": 32.042,
         "y": 71.951,
         "w": 6.073,
-        "h": 6.402
+        "h": 6.402,
+        "mnemonic": "de（音似“弟”）+feat（功绩）→弟弟的功绩是“打败”了他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "punch",
-        "meaning": "n. 打洞器、钻孔机、冲压机、冲床、潘趣酒；vt. 以拳重击、开洞、冲压；vi. 用拳猛击",
+        "meaning": "n.重拳击打；打孔机v.用拳猛击；（用打孔器等）打孔；按（键），压（按钮）",
         "x": 42.722,
         "y": 67.378,
         "w": 5.236,
-        "h": 9.451
+        "h": 9.451,
+        "mnemonic": "单词发音类似“重拳击打”在很软的东西上发出的声音“乓”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "technique",
-        "meaning": "n. 技巧、技术、方法",
+        "meaning": "n.技术；技巧；技艺；工艺",
         "x": 50.052,
         "y": 70.427,
         "w": 12.565,
-        "h": 8.232
+        "h": 8.232,
+        "mnemonic": "单词发音类似“泰克尼克”→泰克认为泰坦尼克号出事故的原因之一可能是“技术”有问题",
+        "mnemonicType": "谐音"
       },
       {
         "word": "craft",
-        "meaning": "n. 技艺、手艺、诡计；vt. 精心制作",
+        "meaning": "n.手艺；工艺v.精心制作",
         "x": 64.607,
         "y": 71.646,
         "w": 8.063,
-        "h": 8.232
+        "h": 8.232,
+        "mnemonic": "工艺（craft）决定了航空器（aircraft）在空（air）中的飞行安全。",
+        "mnemonicType": "对照"
       },
       {
         "word": "handicraft",
-        "meaning": "n. 手工艺、手艺",
+        "meaning": "n.手工艺；手工艺品",
         "x": 77.801,
         "y": 75.305,
         "w": 9.634,
-        "h": 6.707
+        "h": 6.707,
+        "mnemonic": "手工艺（handicraft）指以手（hand）工劳动进行制作的工艺（craft）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "artifact",
-        "meaning": "n. 人工制品",
+        "meaning": "n.人工制品，手工艺品",
         "x": 86.911,
         "y": 75.305,
         "w": 8.586,
-        "h": 6.402
+        "h": 6.402,
+        "mnemonic": "art(i）（艺术；技艺）+fact（做）→凭借技艺做出来的东西→手工艺品",
+        "mnemonicType": "构词"
       },
       {
         "word": "jerk",
-        "meaning": "n. 性情古怪的人、急拉、肌肉抽搐、牛肉干；vi. 痉挛、急拉、急推；vt. 猛拉",
+        "meaning": "n.急拉；猛推；猝然一动",
         "x": 77.487,
         "y": 82.012,
         "w": 4.363,
-        "h": 8.537
+        "h": 8.537,
+        "mnemonic": "单词发音类似“杰克”→电影《泰坦尼克号》中的船进水时，男主人公杰克赶忙把露丝拉到自己身边→急拉",
+        "mnemonicType": "谐音"
       },
       {
         "word": "aviation",
-        "meaning": "n. 航空、航空学、飞行术",
+        "meaning": ".航空（学）；飞机制造业",
         "x": 81.85,
         "y": 82.012,
         "w": 8.726,
-        "h": 8.537
+        "h": 8.537,
+        "mnemonic": "a（一）+vi（形似罗马数字6）+-ation（名词后缀）→他研究“航空学”，一天进行6次测试。",
+        "mnemonicType": "联想"
       },
       {
         "word": "jet",
@@ -16573,7 +18707,9 @@ window.GROUPS = [
         "w": 6.387,
         "h": 7.622
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 3
   },
   {
     "id": 95,
@@ -16583,7 +18719,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "inhabitant",
-        "meaning": "n. 居民、居住者",
+        "meaning": "n.居民，居住者",
         "x": 1.67,
         "y": 7.584,
         "w": 9.499,
@@ -16591,7 +18727,7 @@ window.GROUPS = [
       },
       {
         "word": "resident",
-        "meaning": "n. 居民、常驻程序、居住者、留鸟；a. 居留的、定居的",
+        "meaning": "n.居民；住户adj.居住的居留的",
         "x": 43.528,
         "y": 7.584,
         "w": 7.724,
@@ -16599,7 +18735,7 @@ window.GROUPS = [
       },
       {
         "word": "residential",
-        "meaning": "a. 住宅的、与居住有关的",
+        "meaning": "adj.住宅的",
         "x": 55.115,
         "y": 8.427,
         "w": 9.812,
@@ -16607,31 +18743,37 @@ window.GROUPS = [
       },
       {
         "word": "residence",
-        "meaning": "n. 住宅、居留、驻扎、居住期间",
+        "meaning": "n.住所；居住；定居；（在他国的）居住权",
         "x": 68.476,
         "y": 8.146,
         "w": 9.186,
-        "h": 7.865
+        "h": 7.865,
+        "mnemonic": "trail trailer trace track近义rail derail扩derailment构词reside（居住）+-（e）nce（名词后缀）住所；居住",
+        "mnemonicType": "形近"
       },
       {
         "word": "inhabit",
-        "meaning": "vt. 居住于、占据、栖息",
+        "meaning": "v.居住在.....；栖居于",
         "x": 17.537,
         "y": 14.607,
         "w": 7.829,
-        "h": 7.865
+        "h": 7.865,
+        "mnemonic": "in（在里面）+habit（习惯）→在家里面住得习惯了→居住在·",
+        "mnemonicType": "联想"
       },
       {
         "word": "reside",
-        "meaning": "vi. 住、居留、属于",
+        "meaning": "v.居住，定居",
         "x": 31.315,
         "y": 15.169,
         "w": 6.159,
-        "h": 6.18
+        "h": 6.18,
+        "mnemonic": "re（字母音似“阿姨”）+side（面）→阿姨“居住”在马路对面。",
+        "mnemonicType": "联想"
       },
       {
         "word": "habitat",
-        "meaning": "n. 栖息地、居留地、自生地、聚集处",
+        "meaning": "n.（动植物的）生活环境；（动物的）栖息地",
         "x": 4.697,
         "y": 20.225,
         "w": 6.576,
@@ -16639,7 +18781,7 @@ window.GROUPS = [
       },
       {
         "word": "president",
-        "meaning": "n. 总统、总裁、董事长、(学院)院长、(大学)校长、主管人、主持人",
+        "meaning": "n.总统；国家主席；会长总裁",
         "x": 54.697,
         "y": 19.101,
         "w": 9.186,
@@ -16647,7 +18789,7 @@ window.GROUPS = [
       },
       {
         "word": "presidential",
-        "meaning": "a. 总统制的、总统的、首长的、统辖的",
+        "meaning": "adj.总统的；国家主席的",
         "x": 65.866,
         "y": 19.663,
         "w": 10.96,
@@ -16655,7 +18797,7 @@ window.GROUPS = [
       },
       {
         "word": "presidency",
-        "meaning": "n. 总统职权、总裁职位",
+        "meaning": "n.总统（或主席）的职位任期",
         "x": 78.497,
         "y": 19.663,
         "w": 10.334,
@@ -16663,23 +18805,27 @@ window.GROUPS = [
       },
       {
         "word": "preside",
-        "meaning": "vi. 统辖、当主人、主持",
+        "meaning": ".主持（会议、仪式等）；担任（会议）主席",
         "x": 43.737,
         "y": 21.629,
         "w": 7.203,
-        "h": 8.146
+        "h": 8.146,
+        "mnemonic": "president n.总统；国家主席；会长→ preside v.",
+        "mnemonicType": "对照"
       },
       {
         "word": "dwell",
-        "meaning": "vi. 居住、居住(于)、存在(于)",
+        "meaning": "v.定居；居住；（～on）老是想着（详述，崂叨）",
         "x": 31.315,
         "y": 33.146,
         "w": 5.637,
-        "h": 6.461
+        "h": 6.461,
+        "mnemonic": "d（联想“定”）+well（很好地）→很好地安定了下来→定居；居住",
+        "mnemonicType": "联想"
       },
       {
         "word": "dweller",
-        "meaning": "n. 居民",
+        "meaning": "n.居民，居住者",
         "x": 41.649,
         "y": 32.584,
         "w": 7.411,
@@ -16687,7 +18833,7 @@ window.GROUPS = [
       },
       {
         "word": "dwelling",
-        "meaning": "n. 住处",
+        "meaning": "n.住宅，住所",
         "x": 52.818,
         "y": 32.584,
         "w": 8.559,
@@ -16695,35 +18841,43 @@ window.GROUPS = [
       },
       {
         "word": "tackle",
-        "meaning": "n. 工具、复滑车、滑车、装备、扭倒；vt. 固定、处理、抓住；vi. 扭倒",
+        "meaning": "v.应付，解决（难题或局面）；与·..交涉n.（足球等中的）抢断球",
         "x": 46.973,
         "y": 46.629,
         "w": 6.159,
-        "h": 7.022
+        "h": 7.022,
+        "mnemonic": "单词发音类似“太抠”→“应付”那个太抠门的人很难。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "cope",
-        "meaning": "vi. 竞争、应付；n. 长袍",
+        "meaning": ".应付，处理",
         "x": 57.829,
         "y": 45.506,
         "w": 4.906,
-        "h": 5.899
+        "h": 5.899,
+        "mnemonic": "单词发音类似“抠破”→伤口被抠破了，得“处理”一下。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "dissolve",
-        "meaning": "v. 溶解、解散",
+        "meaning": "（使）溶解；解除；（使）消失",
         "x": 77.557,
         "y": 53.933,
         "w": 8.351,
-        "h": 7.584
+        "h": 7.584,
+        "mnemonic": "dis-（=away）+solve（解决）→解决掉→（使）溶解；解除",
+        "mnemonicType": "构词"
       },
       {
         "word": "soluble",
-        "meaning": "a. 溶解的、可溶解的、可以解决的",
+        "meaning": "adj.可溶的，易溶解的；可解决的",
         "x": 87.37,
         "y": 55.056,
         "w": 7.098,
-        "h": 5.899
+        "h": 5.899,
+        "mnemonic": "solu（=solve，解决）+-ble（形容词后缀）→可解决的",
+        "mnemonicType": "构词"
       },
       {
         "word": "solve",
@@ -16735,7 +18889,7 @@ window.GROUPS = [
       },
       {
         "word": "solution",
-        "meaning": "n. 解决、解答、溶液",
+        "meaning": "n.解决办法；处理手段；答案；液",
         "x": 56.054,
         "y": 57.865,
         "w": 7.724,
@@ -16759,31 +18913,37 @@ window.GROUPS = [
       },
       {
         "word": "settle",
-        "meaning": "n. 有背长椅；vt. 决定、整理、安放、使定居、使平静、支付、安排、解决、结算；vi. 停留、下陷、沉淀、澄清、安下心来、结清、定居、安家",
+        "meaning": "v.安顿，定居；解决",
         "x": 18.058,
         "y": 70.787,
         "w": 5.846,
-        "h": 8.146
+        "h": 8.146,
+        "mnemonic": "set(t)（放置）+le（联想“了”）→把自已放下来了，不再漂泊，就是“定居”；把问题放下来了，就是把问题给“解决”。It'stimeyousettledyourdifferenceswithyour father.现在你该解决同你父亲之间的分歧了。settlement/",
+        "mnemonicType": "联想"
       },
       {
         "word": "address",
-        "meaning": "n. 住址、演说、举止、灵巧、求爱；vt. 发表(演说或讲话)、对付、写地址",
+        "meaning": "n.住址；演讲v.演说：解决，处理",
         "x": 30.376,
         "y": 71.629,
         "w": 8.038,
-        "h": 7.022
+        "h": 7.022,
+        "mnemonic": "ad-（一再地）+dress（裙子）→她一再地在网上买裙子，需要填写邮寄“地址”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "resolve",
-        "meaning": "vi. 决定、分解、决心；vt. 使分解、解析、解决、消除、决心；n. 决定之事、决心、坚决",
+        "meaning": ".决心v.解决（问题或困难）；下决心，决定",
         "x": 47.077,
         "y": 71.067,
         "w": 6.994,
-        "h": 6.742
+        "h": 6.742,
+        "mnemonic": "re-（表加强）+solve（解决）→必须解决→解决；下决心",
+        "mnemonicType": "构词"
       },
       {
         "word": "resolution",
-        "meaning": "n. 解析、决心、坚定、决定、决议、消除、解答、分解；n. 图形分辨率",
+        "meaning": "n.决心；解决",
         "x": 57.411,
         "y": 69.663,
         "w": 9.708,
@@ -16807,53 +18967,65 @@ window.GROUPS = [
       },
       {
         "word": "trail",
-        "meaning": "n. 踪迹、痕迹、一串、尾部、小径、持枪姿势；vt. 拖、尾随、追踪、落后于、开出路；vi. 拖曳、垂下、落后、飘出、蔓生",
+        "meaning": "n.踪迹，痕迹；（乡间的）小路v.跟踪，追踪；拖，拉",
         "x": 77.245,
         "y": 78.933,
         "w": 3.34,
-        "h": 8.146
+        "h": 8.146,
+        "mnemonic": "t（联想“他”）+rail（铁轨）→他沿着铁轨走，留下了“踪迹”。铁轨走，留下了“踪迹” 15",
+        "mnemonicType": "联想"
       },
       {
         "word": "track",
-        "meaning": "n. 轨迹、足迹、径迹、小道、轨道、磁轨、途径；vt. 循路而行、追踪、通过、用纤拉；vi. 追踪、留下足迹、沿轨道运行",
+        "meaning": "n.足迹；小道；轨道；跑道v.追踪，跟踪（进展情况）",
         "x": 56.263,
         "y": 85.393,
         "w": 5.01,
-        "h": 6.461
+        "h": 6.461,
+        "mnemonic": "单词发音类似“端开”→他把玩具小火车从“轨道”上端开了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "rail",
-        "meaning": "n. 横杆、围栏、栏杆、铁轨、扶手、秧鸡；vt. 以横木围栏、给...铺铁轨；vi. 责骂、抱怨",
+        "meaning": "n.栏杆；铁轨，轨道，铁路",
         "x": 67.745,
         "y": 82.865,
         "w": 3.653,
-        "h": 6.742
+        "h": 6.742,
+        "mnemonic": "railwaystation火车站→rail n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "trace",
-        "meaning": "n. 痕迹、踪迹、微量、迹线、缰绳；vt. 追踪、回溯、描绘；vi. 追溯、沿路走",
+        "meaning": ".踪迹，痕迹；遗迹v.追溯；（通过调查）找到，发现",
         "x": 47.599,
         "y": 85.674,
         "w": 4.906,
-        "h": 6.18
+        "h": 6.18,
+        "mnemonic": "t（联想“他”）+race（比赛）→我和他比赛查找钱包的“踪迹”，最终“找到”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "derail",
-        "meaning": "vt. 使出轨；n. 脱轨器",
+        "meaning": "v.（使）脱轨，出轨；阻挠，破坏",
         "x": 76.618,
         "y": 87.921,
         "w": 6.054,
-        "h": 7.865
+        "h": 7.865,
+        "mnemonic": "de-（分开）+rail（轨道）→不在铁轨上了→脱轨",
+        "mnemonicType": "构词"
       },
       {
         "word": "derailment",
-        "meaning": "[法] 出轨",
+        "meaning": "n.脱轨",
         "x": 86.639,
         "y": 86.517,
         "w": 10.021,
         "h": 7.022
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 4
   },
   {
     "id": 96,
@@ -16863,7 +19035,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "ideological",
-        "meaning": "a. 意识形态的、空想的",
+        "meaning": "adj.思想体系的；意识形态的",
         "x": 60.354,
         "y": 7.752,
         "w": 10.302,
@@ -16871,7 +19043,7 @@ window.GROUPS = [
       },
       {
         "word": "logical",
-        "meaning": "a. 合乎逻辑的、合理的",
+        "meaning": "adj.合乎情理的；符合逻辑的",
         "x": 18.626,
         "y": 17.442,
         "w": 6.139,
@@ -16879,23 +19051,27 @@ window.GROUPS = [
       },
       {
         "word": "logic",
-        "meaning": "n. 逻辑、逻辑学、推理的方法、推理、逻辑性",
+        "meaning": "n.思维方式；解释方法；逻辑",
         "x": 30.697,
         "y": 17.054,
         "w": 5.307,
-        "h": 11.628
+        "h": 11.628,
+        "mnemonic": "单词发音类似“逻辑” 单词发音类似“逻辑”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "ideology",
-        "meaning": "n. 思想体系、意识形态、观念学、空论",
+        "meaning": "n.思想（体系）；思想意识",
         "x": 45.369,
         "y": 20.93,
         "w": 8.637,
-        "h": 12.403
+        "h": 12.403,
+        "mnemonic": "ideo（=idea，思想）+logy（音似“逻辑”)→思想逻辑→思想（体系）；思想意识",
+        "mnemonicType": "联想"
       },
       {
         "word": "spiritual",
-        "meaning": "a. 精神上的、神圣的、崇高的、高尚的、鬼的、招魂术的；n. 有关教会的事",
+        "meaning": "adj.精神的，心灵的",
         "x": 73.361,
         "y": 20.93,
         "w": 7.7,
@@ -16903,7 +19079,7 @@ window.GROUPS = [
       },
       {
         "word": "inspirational",
-        "meaning": "a. 凭灵感的、鼓舞人心的、神感的",
+        "meaning": "adj.启发灵感的；鼓舞人心的S",
         "x": 82.206,
         "y": 22.481,
         "w": 11.759,
@@ -16919,11 +19095,13 @@ window.GROUPS = [
       },
       {
         "word": "inspire",
-        "meaning": "vt. 使感动、激发、启示、吸入、鼓舞、产生、使生灵感；vi. 吸入、赋予灵感",
+        "meaning": "v.激励，鼓励；激起，唤起",
         "x": 73.257,
         "y": 33.333,
         "w": 6.348,
-        "h": 9.69
+        "h": 9.69,
+        "mnemonic": "in（里面）+spir（呼吸）+e→注入生气，赋予精神力量→激励，鼓励",
+        "mnemonicType": "构词"
       },
       {
         "word": "analogue",
@@ -16935,23 +19113,27 @@ window.GROUPS = [
       },
       {
         "word": "spirit",
-        "meaning": "n. 精神、心灵、灵魂、态度、志气、人格、情绪、心情、烈酒；vt. 诱拐、鼓励、鼓舞",
+        "meaning": "n.精神，心灵：情绪，兴致",
         "x": 61.498,
         "y": 39.922,
         "w": 5.099,
-        "h": 8.527
+        "h": 8.527,
+        "mnemonic": "他喝完雪碧（",
+        "mnemonicType": "联想"
       },
       {
         "word": "inspiration",
-        "meaning": "n. 灵感、鼓舞人心的人或物、妙计、吸气",
+        "meaning": "n.灵感",
         "x": 83.767,
         "y": 36.434,
         "w": 10.302,
-        "h": 10.078
+        "h": 10.078,
+        "mnemonic": "in（里面）+spir（呼吸）+-ation（名词后缀）→我使劲吸一口气，“灵感”就来了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "analysis",
-        "meaning": "n. 分析",
+        "meaning": "n.分析；分析结果",
         "x": 4.475,
         "y": 47.674,
         "w": 7.7,
@@ -16959,15 +19141,17 @@ window.GROUPS = [
       },
       {
         "word": "aspire",
-        "meaning": "vi. 渴望、立志于",
+        "meaning": "追求，渴望；有志于",
         "x": 73.569,
         "y": 45.349,
         "w": 6.243,
-        "h": 10.465
+        "h": 10.465,
+        "mnemonic": "a-（表加强）+spir（呼吸）+e→因某事而呼吸急促→渴望",
+        "mnemonicType": "构词"
       },
       {
         "word": "analogous",
-        "meaning": "a. 类似的、相似的",
+        "meaning": "adj.相似的；类似的",
         "x": 17.066,
         "y": 52.713,
         "w": 9.365,
@@ -16975,7 +19159,7 @@ window.GROUPS = [
       },
       {
         "word": "aspiration",
-        "meaning": "n. 热望、志向、渴望",
+        "meaning": "n.渴望；抱负，志向",
         "x": 84.495,
         "y": 50.0,
         "w": 9.469,
@@ -16983,15 +19167,17 @@ window.GROUPS = [
       },
       {
         "word": "analogy",
-        "meaning": "n. 相似、类似",
+        "meaning": "n.类比；比拟",
         "x": 33.299,
         "y": 56.977,
         "w": 7.908,
-        "h": 11.628
+        "h": 11.628,
+        "mnemonic": "a（形似乌龟）+n（形似门）+a（形似乌龟）+logy（音似“逻辑”)→门的两边各有一只小乌龟，从逻辑上讲，它俩的特征应该差不多一类比",
+        "mnemonicType": "联想"
       },
       {
         "word": "analytical",
-        "meaning": "a. 分析的、善于分析的、解析的",
+        "meaning": "adj.分析的；解析的",
         "x": 2.393,
         "y": 60.853,
         "w": 8.949,
@@ -16999,11 +19185,13 @@ window.GROUPS = [
       },
       {
         "word": "conspire",
-        "meaning": "vi. 阴谋、协力、共谋；vt. 图谋",
+        "meaning": "共谋；密谋",
         "x": 73.673,
         "y": 59.302,
         "w": 7.908,
-        "h": 9.302
+        "h": 9.302,
+        "mnemonic": "con-（共同）+spir（呼吸）+e→同呼吸，共存亡→共谋",
+        "mnemonicType": "构词"
       },
       {
         "word": "analyse",
@@ -17015,7 +19203,7 @@ window.GROUPS = [
       },
       {
         "word": "expiration",
-        "meaning": "n. 终止、满期、呼出、呼气",
+        "meaning": "n.（文件、协议等的）满",
         "x": 85.744,
         "y": 63.953,
         "w": 8.637,
@@ -17023,11 +19211,13 @@ window.GROUPS = [
       },
       {
         "word": "expire",
-        "meaning": "vi. 期满、呼气、断气；vt. 呼出",
+        "meaning": "到期，过期，失效；（任期）届满；死亡",
         "x": 73.881,
         "y": 71.318,
         "w": 5.827,
-        "h": 8.915
+        "h": 8.915,
+        "mnemonic": "ex-（向外）+（s)pir（呼吸）+e→向外呼出最后一口气→死亡",
+        "mnemonicType": "构词"
       },
       {
         "word": "analyst",
@@ -17039,11 +19229,13 @@ window.GROUPS = [
       },
       {
         "word": "gasp",
-        "meaning": "n. 喘气；vi. 喘气、喘息、渴望；vt. 气喘吁吁地说",
+        "meaning": "喘息，倒抽气v.喘息；气吁吁地说",
         "x": 89.282,
         "y": 77.132,
         "w": 4.683,
-        "h": 8.915
+        "h": 8.915,
+        "mnemonic": "gas（汽油）+p（联想“趴”）→他趴在汽油旁，闻到了刺鼻的汽油味，发出“喘息”声",
+        "mnemonicType": "联想"
       },
       {
         "word": "cease",
@@ -17053,7 +19245,9 @@ window.GROUPS = [
         "w": 5.203,
         "h": 6.977
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 4
   },
   {
     "id": 97,
@@ -17063,7 +19257,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "suspense",
-        "meaning": "n. 悬疑、焦虑、悬念、悬而不决",
+        "meaning": "n.担心；焦虑；兴奋；悬念",
         "x": 45.407,
         "y": 8.943,
         "w": 8.351,
@@ -17071,7 +19265,7 @@ window.GROUPS = [
       },
       {
         "word": "suspension",
-        "meaning": "n. 悬挂、暂停、中止",
+        "meaning": "n.暂令停职（或停学、停筹等）；暂缓；推迟",
         "x": 56.472,
         "y": 9.214,
         "w": 10.021,
@@ -17079,39 +19273,47 @@ window.GROUPS = [
       },
       {
         "word": "suspend",
-        "meaning": "vt. 悬、吊、使悬浮、暂停、中止、推迟；vi. 暂停、中止、悬浮、停止偿付债务",
+        "meaning": "v.悬，挂；暂停，中止",
         "x": 29.332,
         "y": 13.821,
         "w": 8.246,
-        "h": 7.317
+        "h": 7.317,
+        "mnemonic": "sus-（往下）+pen（钢笔）+d（音似 “的”）→过去有钢笔的人往往会把钢笔朝下挂”在口袋上。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pendulum",
-        "meaning": "n. 钟摆、摇锤、摇摆不定的事态(或局面)",
+        "meaning": "n.钟摆；（主张、信念等的）摇摆不定",
         "x": 45.198,
         "y": 18.428,
         "w": 9.812,
-        "h": 8.13
+        "h": 8.13,
+        "mnemonic": "pend（悬挂）+ulum→“钟摆”挂在墙上，左右摇摆。",
+        "mnemonicType": "联想"
       },
       {
         "word": "appendix",
-        "meaning": "n. 附录、附加物、阑尾",
+        "meaning": "n.阑尾；（书末的）附录",
         "x": 57.203,
         "y": 19.241,
         "w": 8.768,
-        "h": 7.046
+        "h": 7.046,
+        "mnemonic": "ap-（一再地）+pend（悬挂）+ix→书后面挂的东西是“附录”",
+        "mnemonicType": "联想"
       },
       {
         "word": "melody",
-        "meaning": "n. 曲子、美妙音乐、曲调",
+        "meaning": "n.旋律，曲调；悦耳的音乐",
         "x": 48.225,
         "y": 31.436,
         "w": 6.994,
-        "h": 6.504
+        "h": 6.504,
+        "mnemonic": "单词发音类似“买了笛”→他买了一支笛子，吹奏出美妙的“旋律”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "melodious",
-        "meaning": "a. 旋律美妙的、旋律优美的、有乐曲的",
+        "meaning": "adj.悦耳的；优美动听的",
         "x": 61.378,
         "y": 30.081,
         "w": 9.708,
@@ -17119,27 +19321,33 @@ window.GROUPS = [
       },
       {
         "word": "symptom",
-        "meaning": "n. 症状、征候、征兆",
+        "meaning": "n.征兆；症状n",
         "x": 49.791,
         "y": 41.192,
         "w": 8.664,
-        "h": 5.42
+        "h": 5.42,
+        "mnemonic": "sym（音似same）+p+tom（音似“童木”→他和阿童木长得一样，有同样的特征→ 症状",
+        "mnemonicType": "联想"
       },
       {
         "word": "symposium",
-        "meaning": "n. 讨论会、座谈会、专题报告会、专题论文集",
+        "meaning": "n.专题讨论会；研讨会",
         "x": 59.708,
         "y": 41.192,
         "w": 10.752,
-        "h": 5.42
+        "h": 5.42,
+        "mnemonic": "sym（音似same）+pos（联想pose，提0D出）+-ium（名词后缀）→一群相同身份的人聚在一起提出各种观点的场合→研讨会",
+        "mnemonicType": "联想"
       },
       {
         "word": "symphony",
-        "meaning": "n. 交响乐、交响曲",
+        "meaning": "n.交响乐，交响曲",
         "x": 29.645,
         "y": 45.257,
         "w": 9.603,
-        "h": 7.046
+        "h": 7.046,
+        "mnemonic": "sym（音似same）+phon（声音）+y→ 不同声音的乐器同时演奏同一首乐曲→交响乐",
+        "mnemonicType": "联想"
       },
       {
         "word": "sympathise",
@@ -17151,35 +19359,43 @@ window.GROUPS = [
       },
       {
         "word": "sympathetic",
-        "meaning": "a. 有同情心的、合意的、赞成的；n. 交感神经、容易感受的人",
+        "meaning": "adj.同情的，有同情心的；赞同的a",
         "x": 75.107,
         "y": 50.136,
         "w": 13.307,
-        "h": 6.233
+        "h": 6.233,
+        "mnemonic": "sympathy n.同情；赞同→sympathetic adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "postpone",
-        "meaning": "vt. 延迟、使延期、缓办、搁延；vi. 延缓、延缓发作",
+        "meaning": "v.延迟，延期",
         "x": 11.9,
         "y": 55.014,
         "w": 9.186,
-        "h": 6.775
+        "h": 6.775,
+        "mnemonic": "post（邮寄）+pone（联想phone，手机）>邮寄手机的过程中遇到问题了，所以要 “延期”派送。",
+        "mnemonicType": "联想"
       },
       {
         "word": "sympathy",
-        "meaning": "n. 同情、赞同、怜悯、慰问、吊唁",
+        "meaning": "n.同情；赞同，支持a",
         "x": 48.539,
         "y": 54.201,
         "w": 8.977,
-        "h": 6.504
+        "h": 6.504,
+        "mnemonic": "sym（音似same）+path（道路）+y→ 同道中人最能相互“同情”",
+        "mnemonicType": "联想"
       },
       {
         "word": "mercy",
-        "meaning": "n. 仁慈、宽恕、慈悲、怜悯、幸运",
+        "meaning": "仁慈，宽容；幸运，恩惠",
         "x": 55.324,
         "y": 63.415,
         "w": 5.95,
-        "h": 5.691
+        "h": 5.691,
+        "mnemonic": "me（我）+rcy（联想cry）→“仁慈”的我特别容易被感动哭。",
+        "mnemonicType": "联想"
       },
       {
         "word": "postponement",
@@ -17191,7 +19407,7 @@ window.GROUPS = [
       },
       {
         "word": "merciful",
-        "meaning": "a. 仁慈的、慈悲的",
+        "meaning": "adj.仁慈的，宽大的",
         "x": 67.432,
         "y": 63.686,
         "w": 7.098,
@@ -17207,7 +19423,7 @@ window.GROUPS = [
       },
       {
         "word": "naivety",
-        "meaning": "n. 无邪的行为；天真烂漫（等于naivete）",
+        "meaning": "n.天真，幼稚",
         "x": 66.075,
         "y": 77.507,
         "w": 7.307,
@@ -17215,19 +19431,23 @@ window.GROUPS = [
       },
       {
         "word": "naive",
-        "meaning": "a. 天真的、纯真的、幼稚的",
+        "meaning": "adj.幼稚的，轻信的；天真的，率直的",
         "x": 54.384,
         "y": 82.927,
         "w": 5.428,
-        "h": 5.691
+        "h": 5.691,
+        "mnemonic": "nai（联想“奶”）+ve（联想“喂”）→还在被喂奶的孩子的特点是“幼稚的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "innocent",
-        "meaning": "a. 无罪的、不懂事的、无知的；n. 天真的人、笨蛋",
+        "meaning": "adj.清白的，无罪的；天真的；无知的",
         "x": 67.015,
         "y": 88.347,
         "w": 8.351,
-        "h": 5.149
+        "h": 5.149,
+        "mnemonic": "in（里面）+no（没有）+cent（分币）→ “天真的”小孩口袋里没有一分钱。amconvincedthatsheisinnocentofanycrime. 坚信她是清白无罪的。innocence",
+        "mnemonicType": "联想"
       },
       {
         "word": "innocence",
@@ -17237,7 +19457,9 @@ window.GROUPS = [
         "w": 9.708,
         "h": 6.775
       }
-    ]
+    ],
+    "unit": 7,
+    "lesson": 4
   },
   {
     "id": 98,
@@ -17247,7 +19469,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "undo",
-        "meaning": "vt. 解开、取消、破坏、毁灭、扰乱；vi. 松开",
+        "meaning": "v.打开；消除，取消，废止；打败",
         "x": 3.337,
         "y": 15.094,
         "w": 5.005,
@@ -17255,15 +19477,17 @@ window.GROUPS = [
       },
       {
         "word": "unfold",
-        "meaning": "vt. 展开、打开、披露、开展、挑明；vi. 伸展、开花、呈现",
+        "meaning": "v.（使）展开，打开；展示；发生，发展",
         "x": 14.286,
         "y": 18.396,
         "w": 6.465,
-        "h": 10.849
+        "h": 10.849,
+        "mnemonic": "un-（否定前缀）+fold（折叠；包，裹）一（使）展开，打开",
+        "mnemonicType": "构词"
       },
       {
         "word": "sophistication",
-        "meaning": "n. 诡辩、老于世故、复杂(性)",
+        "meaning": "n.老练，世故；复杂妙；高水平",
         "x": 58.498,
         "y": 15.566,
         "w": 12.93,
@@ -17271,23 +19495,27 @@ window.GROUPS = [
       },
       {
         "word": "sophisticated",
-        "meaning": "a. 复杂的、久经世故的",
+        "meaning": "见多识广的：考练的：复杂的，精密的，先进的",
         "x": 77.372,
         "y": 14.151,
         "w": 12.304,
-        "h": 10.849
+        "h": 10.849,
+        "mnemonic": "so（非常）+phisticated（音似“费时啃它”→这是个“复杂的”问题，攻克它非常费时",
+        "mnemonicType": "联想"
       },
       {
         "word": "fold",
-        "meaning": "n. 折层、折、羊栏、折痕、信徒；vt. 折叠、包、合拢、交迭；vi. 折叠起来、彻底失败",
+        "meaning": "v.折叠，对折；包，裹n.褶，褶痕；折叠部分",
         "x": 28.259,
         "y": 28.774,
         "w": 4.484,
-        "h": 11.321
+        "h": 11.321,
+        "mnemonic": "f（联想“父”）+old（年老的）→父亲老了，脸上有了“褶”",
+        "mnemonicType": "联想"
       },
       {
         "word": "lay-off",
-        "meaning": "n. 解雇、(临时)解雇期、关闭、停歇",
+        "meaning": "n.解雇,裁员",
         "x": 58.394,
         "y": 31.604,
         "w": 6.778,
@@ -17295,47 +19523,57 @@ window.GROUPS = [
       },
       {
         "word": "overlap",
-        "meaning": "n. 重叠、重复、部分的同时发生；vt. 重叠、重复、与...同时发生；vi. 迭盖、部分的同时发生",
+        "meaning": "v.部分重叠，交叠",
         "x": 13.243,
         "y": 39.623,
         "w": 7.195,
-        "h": 11.321
+        "h": 11.321,
+        "mnemonic": "over（在·….……上面）+lap（音似“来扑”)→一群小孩玩叠罗汉游戏，接连扑来趴在上面→部分重叠d",
+        "mnemonicType": "联想"
       },
       {
         "word": "layman",
-        "meaning": "n. 俗人、门外汉、凡人",
+        "meaning": "n.非专业人员，门外汉，外行人",
         "x": 58.394,
         "y": 46.226,
         "w": 7.404,
-        "h": 13.679
+        "h": 13.679,
+        "mnemonic": "lay（lie“躺”的过去式）+man（人）→ 躺平的人不可能成为行业的精英，也就是个 “外行人”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "lay",
-        "meaning": "vt. 放置、产、铺设、布置、提出、平息；vi. 下蛋、打赌；n. 位置、层、隐藏处；a. 世俗的、外行的；lie的过去式。lie：n. 谎言、假象、位置；vi. 躺着、说谎、位于、展现、存在、停泊；vt. 谎骗",
+        "meaning": "v.安放，放置：下（蛋），产（卵）；提出，提交adj.外行的，非专业的；世俗的",
         "x": 47.758,
         "y": 51.887,
         "w": 3.128,
-        "h": 10.377
+        "h": 10.377,
+        "mnemonic": "单词发音类似“累”→如果你累了，可以把头靠在我的肩膀上→安放，放置",
+        "mnemonicType": "谐音"
       },
       {
         "word": "veteran",
-        "meaning": "n. 老手、退伍军人、老兵、老树；a. 老兵的、老练的、经验丰富的",
+        "meaning": "n.老兵，退伍军人；经验丰富的人，老手",
         "x": 86.653,
         "y": 49.528,
         "w": 7.195,
-        "h": 10.377
+        "h": 10.377,
+        "mnemonic": "v（形似罗马数字5）+ete（形似人脸）+ ran（run的过去式）→战争期间，五个“老兵”跑去了前线。",
+        "mnemonicType": "联想"
       },
       {
         "word": "amateur",
-        "meaning": "n. 业余爱好者、外行、爱好者",
+        "meaning": "n.业余爱好者，外行adj.业余的",
         "x": 72.263,
         "y": 55.189,
         "w": 6.882,
-        "h": 8.962
+        "h": 8.962,
+        "mnemonic": "ama（音似“爱莫”）+t（联想“他”）+ eur→他爱莫能助，因为他是“外行”，水平不够。",
+        "mnemonicType": "联想"
       },
       {
         "word": "zigzag",
-        "meaning": "n. 曲折线条、Z字形道路；a. 之字形的、曲折的、锯齿形的；adv. 之字形地、曲折地、成锯齿形地；vt. 使成之字形、使曲折进行；vi. 成之字形、弯曲地走路",
+        "meaning": "n.锯齿形线条（或形状）；之字形v.曲折前进",
         "x": 11.887,
         "y": 65.566,
         "w": 6.674,
@@ -17343,15 +19581,17 @@ window.GROUPS = [
       },
       {
         "word": "wrinkle",
-        "meaning": "n. 皱纹、妙计、方法、技巧；vi. 起皱；vt. 使起皱纹",
+        "meaning": "n.皱纹；褶皱，皱痕v.（使脸上）起皱纹，皱起（使）起褶皱",
         "x": 20.647,
         "y": 66.509,
         "w": 8.029,
-        "h": 10.849
+        "h": 10.849,
+        "mnemonic": "wr（联想write）+ink（墨水）+le（联想“了”）→他用墨水写写画画，给画中人画了很多“皱纹” lay合成layman反义veteran近义amateur layout根相关deputy相关vice delay relay",
+        "mnemonicType": "联想"
       },
       {
         "word": "layer",
-        "meaning": "n. 层、产卵鸡、放置者；vt. 分层堆积、压植",
+        "meaning": "n.层，表层；层次，阶层v.把....分层堆放；铺一层·；把（头发）分层剪短",
         "x": 35.558,
         "y": 65.566,
         "w": 5.735,
@@ -17359,11 +19599,13 @@ window.GROUPS = [
       },
       {
         "word": "layout",
-        "meaning": "n. 布局、陈列、规划图、页面布局、版面编排",
+        "meaning": "布局；设计；版面编排，版面设计",
         "x": 58.707,
         "y": 62.264,
         "w": 6.152,
-        "h": 11.321
+        "h": 11.321,
+        "mnemonic": "lay（放置）+out（出去）→布局",
+        "mnemonicType": "构词"
       },
       {
         "word": "deputy",
@@ -17375,7 +19617,7 @@ window.GROUPS = [
       },
       {
         "word": "vice",
-        "meaning": "n. 恶习、恶行、罪恶、堕落、缺陷、恶癖、老虎钳；vt. 钳住；prep. 代替",
+        "meaning": "adj.代理的；副的n.罪行，邪恶行径；恶习，恶行",
         "x": 80.396,
         "y": 70.755,
         "w": 4.38,
@@ -17383,21 +19625,27 @@ window.GROUPS = [
       },
       {
         "word": "delay",
-        "meaning": "n. 耽搁、迟滞；v. 耽搁、延迟",
+        "meaning": ".延期；耽搁，延误，延迟（或耽搁、拖延）的时间 .延迟，延期，推迟",
         "x": 48.801,
         "y": 76.415,
         "w": 5.422,
-        "h": 12.736
+        "h": 12.736,
+        "mnemonic": "de-（向下）+lay（放置）→往下面放→ 延期，推迟",
+        "mnemonicType": "构词"
       },
       {
         "word": "relay",
-        "meaning": "n. 驿马、替班、中继、接力；vt. 分程传递、转播、使接替；vi. 接力传送、转播",
+        "meaning": "n.轮班，轮换；接力赛；转播设备",
         "x": 56.1,
         "y": 77.358,
         "w": 4.901,
-        "h": 11.792
+        "h": 11.792,
+        "mnemonic": "re（字母音似“阿姨”）+lay（lie“躺”的过去式）→阿姨作为“轮班”人员，累得躺下了",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 1
   },
   {
     "id": 99,
@@ -17415,27 +19663,33 @@ window.GROUPS = [
       },
       {
         "word": "outbreak",
-        "meaning": "n. 爆发、暴动",
+        "meaning": "（暴力、疾病等坏事的）爆发，突然发生",
         "x": 46.444,
         "y": 21.012,
         "w": 8.996,
-        "h": 8.171
+        "h": 8.171,
+        "mnemonic": "out（出去，往外）+break（断裂）→断裂喷出→爆发",
+        "mnemonicType": "构词"
       },
       {
         "word": "outdoor",
-        "meaning": "a. 户外的、屋外的、露天的",
+        "meaning": "adj.户外的，室外的",
         "x": 57.741,
         "y": 20.233,
         "w": 8.368,
-        "h": 10.506
+        "h": 10.506,
+        "mnemonic": "out（在·....·外面）+door（门）→在门外面→户外的，室外的",
+        "mnemonicType": "构词"
       },
       {
         "word": "indoor",
-        "meaning": "a. 户内的、室内的",
+        "meaning": "adj.室内的；在户内进行的，在室内用的",
         "x": 73.222,
         "y": 29.961,
         "w": 6.485,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "in（里面）+door（门）一在门里面一室内的",
+        "mnemonicType": "构词"
       },
       {
         "word": "indoors",
@@ -17447,43 +19701,53 @@ window.GROUPS = [
       },
       {
         "word": "outlet",
-        "meaning": "n. 出口、发泄方法、市场",
+        "meaning": "n.专营店，经销店；折扣店；出路，表现机会；出口",
         "x": 12.971,
         "y": 36.576,
         "w": 6.276,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "out（出去）+let(让）一让....…·出去→ 出口",
+        "mnemonicType": "构词"
       },
       {
         "word": "outlook",
-        "meaning": "n. 观点、景色、前途、了望",
+        "meaning": "n.景色；前景；观点；世界观；人生观",
         "x": 21.444,
         "y": 37.743,
         "w": 7.636,
-        "h": 8.171
+        "h": 8.171,
+        "mnemonic": "out（往外）+look（看）→往外看到的是“景色”",
+        "mnemonicType": "构词"
       },
       {
         "word": "outline",
-        "meaning": "n. 大纲、轮廓、概要；vt. 描画轮廓、描述要点；n. 大纲、分级、轮廓",
+        "meaning": "n.提纲，纲要；梗概；轮廓v.概述；提出.....的要；画..的轮廓",
         "x": 31.276,
         "y": 36.965,
         "w": 7.218,
-        "h": 10.506
+        "h": 10.506,
+        "mnemonic": "out（外面）+line（线）→外部线条→ 轮廓",
+        "mnemonicType": "构词"
       },
       {
         "word": "turnout",
-        "meaning": "n. 聚集的人群、出席者、产量",
+        "meaning": "n.出席人数，到场人数；投票人数",
         "x": 60.356,
         "y": 50.195,
         "w": 7.845,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "单词发音类似“特闹腾”→因为“出席人数”很多，活动现场变得特别闹腾。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "outcome",
-        "meaning": "n. 结果、出口",
+        "meaning": ".结果，成果",
         "x": 72.908,
         "y": 50.584,
         "w": 8.682,
-        "h": 10.117
+        "h": 10.117,
+        "mnemonic": "out（往外）+come（来）→往外出来→ 结果，成果",
+        "mnemonicType": "构词"
       },
       {
         "word": "outward",
@@ -17495,31 +19759,37 @@ window.GROUPS = [
       },
       {
         "word": "inward",
-        "meaning": "a. 内心的、向内的、本来的",
+        "meaning": "adj.内心的，精神的；向内的adv.向内；向中心",
         "x": 19.247,
         "y": 56.031,
         "w": 6.695,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "in（里面）+-ward（向·…...·的）→内心的；向内（的）",
+        "mnemonicType": "构词"
       },
       {
         "word": "exterior",
-        "meaning": "n. 外部、表面、外貌；a. 外部的、外在的、表面的",
+        "meaning": "n.（尤指建筑物的）外部，外观adj.外面的，外",
         "x": 6.381,
         "y": 66.926,
         "w": 7.427,
-        "h": 8.171
+        "h": 8.171,
+        "mnemonic": "这栋建筑的外部（exterior）设计得很低调，内部（interior）装修得很豪华。",
+        "mnemonicType": "对照"
       },
       {
         "word": "interior",
-        "meaning": "n. 内部、内政；a. 内部的、心灵的、内地的、内政的",
+        "meaning": "n.内部adj.内部的，里面的",
         "x": 18.933,
         "y": 68.482,
         "w": 7.218,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "inter（内部）+-ior（后缀）→内部的，里面的",
+        "mnemonicType": "构词"
       },
       {
         "word": "input",
-        "meaning": "n. 输入、输入电路；vt. 输入",
+        "meaning": "n.投入资源（指时间、知识、思想等）；投入，输入v.输入（信息）",
         "x": 72.699,
         "y": 68.872,
         "w": 5.335,
@@ -17527,7 +19797,7 @@ window.GROUPS = [
       },
       {
         "word": "inner",
-        "meaning": "a. 内部的、内心的；n. 内部",
+        "meaning": "adj.里面的，向内的，内部的，接近中心的；内心的未表达出来的",
         "x": 34.623,
         "y": 74.319,
         "w": 5.126,
@@ -17543,15 +19813,17 @@ window.GROUPS = [
       },
       {
         "word": "output",
-        "meaning": "n. 输出、产品、产量",
+        "meaning": "n.（人、机器、机构的）产量，输出量v.输出",
         "x": 57.845,
         "y": 75.486,
         "w": 6.904,
-        "h": 9.339
+        "h": 9.339,
+        "mnemonic": "out（往外）+put（放）→输出",
+        "mnemonicType": "构词"
       },
       {
         "word": "external",
-        "meaning": "n. 外部、外面；a. 外部的、客观的、表面的",
+        "meaning": "adj.外部的，外界的，外来的；对外的",
         "x": 6.695,
         "y": 81.323,
         "w": 7.322,
@@ -17559,15 +19831,17 @@ window.GROUPS = [
       },
       {
         "word": "internal",
-        "meaning": "a. 内在的、国内的",
+        "meaning": "adj.内部的；内政的；国内的",
         "x": 18.933,
         "y": 82.49,
         "w": 7.427,
-        "h": 9.728
+        "h": 9.728,
+        "mnemonic": "inter-（内部）+n+-al（形容词后缀）一内部的",
+        "mnemonicType": "构词"
       },
       {
         "word": "yield",
-        "meaning": "n. 生产量、投资收益；vt. 出产、给予、让出、放弃、使屈服；vi. 出产、屈服、投降、倒塌",
+        "meaning": "n.产量；利润v.出产：产生；屈服",
         "x": 72.908,
         "y": 82.879,
         "w": 5.23,
@@ -17581,7 +19855,9 @@ window.GROUPS = [
         "w": 12.657,
         "h": 24.903
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 1
   },
   {
     "id": 100,
@@ -17591,7 +19867,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "vacancy",
-        "meaning": "n. 空、空白、空缺、空虚、空闲",
+        "meaning": "n.空缺，空额；空房间；空虚",
         "x": 3.531,
         "y": 14.917,
         "w": 7.58,
@@ -17599,23 +19875,27 @@ window.GROUPS = [
       },
       {
         "word": "vacant",
-        "meaning": "a. 空的、空白的、空虚的、空闲的、茫然的、空缺的",
+        "meaning": "adj.空着的，未被占用的；（职位）空缺的",
         "x": 19.834,
         "y": 28.729,
         "w": 6.75,
-        "h": 11.05
+        "h": 11.05,
+        "mnemonic": "单词发音类似“未垦的”→一片土地尚未被开垦→空着的，未被占用的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "evacuate",
-        "meaning": "v. 疏散、撤出、排泄",
+        "meaning": "v.（把人从危险的地方）疏散，转移，撤离；排泄",
         "x": 52.544,
         "y": 30.387,
         "w": 8.515,
-        "h": 10.497
+        "h": 10.497,
+        "mnemonic": "yi(联想“二”）+eld(联想old)→有一个爷爷年纪很大，但仍然关心粮食“产量”",
+        "mnemonicType": "联想"
       },
       {
         "word": "evacuation",
-        "meaning": "n. 撤退、疏散",
+        "meaning": "n.疏散，撤离；排泄",
         "x": 67.497,
         "y": 29.834,
         "w": 9.969,
@@ -17623,23 +19903,27 @@ window.GROUPS = [
       },
       {
         "word": "blank",
-        "meaning": "n. 空格、空白；a. 空白的、空虚的、完全的、无色的；vi. 消失、成为空白；vt. 使无效、取消、封锁",
+        "meaning": "adj.空白的，空的；茫然的，没有表情的n.空白处，空格v.突然记不起，（脑子里）突然一片空白；不理睬",
         "x": 5.296,
         "y": 38.122,
         "w": 5.607,
-        "h": 12.707
+        "h": 12.707,
+        "mnemonic": "单词发音类似“不来客”→那家面馆晚上不来客人，总是“空的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "vocation",
-        "meaning": "n. 职业、天命、天职、才能、行业",
+        "meaning": "n.工作，职业；使命感；天职",
         "x": 69.055,
         "y": 53.039,
         "w": 8.204,
-        "h": 12.707
+        "h": 12.707,
+        "mnemonic": "在假期（vacation)不要提工作（vocation）",
+        "mnemonicType": "对照"
       },
       {
         "word": "vocational",
-        "meaning": "a. 职业的",
+        "meaning": "adj.职业的",
         "x": 82.658,
         "y": 48.619,
         "w": 9.865,
@@ -17647,37 +19931,47 @@ window.GROUPS = [
       },
       {
         "word": "vacuum",
-        "meaning": "n. 真空、空间、真空吸尘器；a. 真空的、产生真空的、利用真空的；vt. 用吸尘器打扫",
+        "meaning": "n.真空；（用真空吸尘器所做的）清洁；空白；空虚",
         "x": 18.276,
         "y": 66.298,
         "w": 8.1,
-        "h": 12.707
+        "h": 12.707,
+        "mnemonic": "vac（空，无）+u+-um（名词后缀）→ 真空；空白",
+        "mnemonicType": "构词"
       },
       {
         "word": "vacation",
-        "meaning": "n. 假期、休假",
+        "meaning": "n.假期，休假报v.度假，休假",
         "x": 52.025,
         "y": 62.431,
         "w": 8.619,
-        "h": 14.365
+        "h": 14.365,
+        "mnemonic": "单词发音类似“我开心”→“假期”的时候我很开心。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "excursion",
-        "meaning": "n. 远足、游览圆、短程旅行",
+        "meaning": "n.（尤指集体度假时的）远足，短途旅行",
         "x": 69.574,
         "y": 78.453,
         "w": 8.93,
-        "h": 11.05
+        "h": 11.05,
+        "mnemonic": "ex-（出去）+cursion（音似“开心”）→ 出去“远足”会使人开心。",
+        "mnemonicType": "联想"
       },
       {
         "word": "expedition",
-        "meaning": "n. 远征、探险队、迅速",
+        "meaning": "n.远征，探险；考察队，探险队；短途出行",
         "x": 85.358,
         "y": 73.481,
         "w": 9.034,
-        "h": 12.707
+        "h": 12.707,
+        "mnemonic": "trek yoga形近voyage相关反义stroll linger近义wander tread",
+        "mnemonicType": "形近"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 1
   },
   {
     "id": 101,
@@ -17687,7 +19981,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "predatory",
-        "meaning": "a. 掠夺成性的、捕食生物的、掠夺的",
+        "meaning": "adj.捕食性的；欺负弱小的",
         "x": 87.147,
         "y": 36.325,
         "w": 9.195,
@@ -17695,7 +19989,7 @@ window.GROUPS = [
       },
       {
         "word": "predator",
-        "meaning": "n. 食肉动物、掠夺者",
+        "meaning": "n.捕食性动物；掠夺者；弱肉强食者",
         "x": 75.519,
         "y": 44.444,
         "w": 8.285,
@@ -17703,7 +19997,7 @@ window.GROUPS = [
       },
       {
         "word": "wreckage",
-        "meaning": "n. 残骸、失事、破坏",
+        "meaning": "n.残骸；残余",
         "x": 11.285,
         "y": 41.88,
         "w": 8.986,
@@ -17711,7 +20005,7 @@ window.GROUPS = [
       },
       {
         "word": "commuter",
-        "meaning": "n. 乘公共车辆上下班者、月季票乘客",
+        "meaning": "n.长途上下班往返的人，通勤者",
         "x": 5.016,
         "y": 23.077,
         "w": 9.404,
@@ -17719,55 +20013,67 @@ window.GROUPS = [
       },
       {
         "word": "stumble",
-        "meaning": "n. 绊倒、蹒跚而行、失足；vt. 使绊倒、使困惑；vi. 绊倒、失足、失策、犯错、蹒跚、踌躇",
+        "meaning": "v.跌跌撞撞地走，珊而行；绊脚；（不顺畅地）说，读，演奏",
         "x": 56.426,
         "y": 73.077,
         "w": 8.359,
-        "h": 11.538
+        "h": 11.538,
+        "mnemonic": "stu（音似“厮打”）+m（联想“妹”）+ ble→妹妹与他厮打时崴到了脚，现在只能“ 珊而行”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "shuttle",
-        "meaning": "n. 穿梭、梭子、往返移动之物；v. (使)穿梭移动、往返运送",
+        "meaning": "v.穿梭，往返运送n.来往于两地之间的航班（或班车、火车）",
         "x": 30.303,
         "y": 22.65,
         "w": 7.001,
-        "h": 9.402
+        "h": 9.402,
+        "mnemonic": "shut（关闭）+t+le（联想“了”）→车门关闭了，他在车站来回“穿梭”，等下一班车",
+        "mnemonicType": "联想"
       },
       {
         "word": "commute",
-        "meaning": "vt. 交换、折偿、减轻；vi. 代偿、经常乘车来往",
+        "meaning": "n.上下班的路程，通勤v.上下班往返，通勤：减刑",
         "x": 19.018,
         "y": 23.504,
         "w": 9.195,
-        "h": 8.547
+        "h": 8.547,
+        "mnemonic": "交流（communicate）有来有往，通勤（commute）也是有去有回。",
+        "mnemonicType": "对照"
       },
       {
         "word": "cripple",
-        "meaning": "n. 跛者、残废；vt. 使跛、使成残废、削弱；a. 跛的、残废的",
+        "meaning": "v.使残废；使成瘤子；严重毁坏n.残疾人；瘤子",
         "x": 88.715,
         "y": 6.838,
         "w": 6.792,
-        "h": 10.684
+        "h": 10.684,
+        "mnemonic": "一场意外让他差点成了瘸子（cripple），康复初期只能爬行（creep）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "stroll",
-        "meaning": "n. 闲逛、漫步；v. 闲逛、漫步",
+        "meaning": "n.&v.散步，闲逛，溜达",
         "x": 11.076,
         "y": 75.214,
         "w": 5.329,
-        "h": 9.402
+        "h": 9.402,
+        "mnemonic": "st（联想street）+roll（滚动）→在街上“散步”时，一个皮球滚动到我的脚边。",
+        "mnemonicType": "联想"
       },
       {
         "word": "wander",
-        "meaning": "vi. 游荡、漫步、徘徊、迷路、离题、蜿蜒；vt. 在...漫游",
+        "meaning": "v.徘徊，闲逛，漫步；走神；（河流、道路等）婉蜓曲折",
         "x": 29.363,
         "y": 73.077,
         "w": 8.046,
-        "h": 11.966
+        "h": 11.966,
+        "mnemonic": "单词发音类似“玩的”→不知道去哪里玩的人，可以去街上“闲逛”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "linger",
-        "meaning": "vi. 逗留、消磨、徘徊；vt. 消磨",
+        "meaning": "v.继续存留；逗留，徘徊；拖延，磨蹭",
         "x": 18.286,
         "y": 74.359,
         "w": 5.956,
@@ -17775,117 +20081,147 @@ window.GROUPS = [
       },
       {
         "word": "voyage",
-        "meaning": "n. 航行、航海、航程、旅行、航空；vi. 航海、航行；vt. 航行越过、飞过",
+        "meaning": ".航行：(尤指）航海，航天v.航行；远行；（尤指）远航",
         "x": 10.763,
         "y": 55.556,
         "w": 7.315,
-        "h": 7.692
+        "h": 7.692,
+        "mnemonic": "vo（音似“我”）+yage（联想yoga）→ 我练瑜伽时会冥想，就像思想在“航行”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "stump",
-        "meaning": "n. 残株、树桩、烟蒂、讲演台；vt. 砍断、挑战、难住；vi. 蹒跚而走",
+        "meaning": "树桩；残根，残段",
         "x": 72.205,
         "y": 74.359,
         "w": 6.165,
-        "h": 10.684
+        "h": 10.684,
+        "mnemonic": "stu（音似“厮打\"）+m（联想“妹”）+p（联想“扑”→妹妹与他厮打时不慎扑到了“树桩”上。",
+        "mnemonicType": "联想"
       },
       {
         "word": "tread",
-        "meaning": "n. 踏、步态、梯级、交尾、鞋底；vi. 踏、行走、交尾；vt. 踩、踏、践踏、跳(舞)",
+        "meaning": "n.步态，脚步声v.踩，踏；行走",
         "x": 39.08,
         "y": 73.932,
         "w": 5.538,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "单词发音类似“端的”→用脚端的→ 步态，脚步声",
+        "mnemonicType": "谐音"
       },
       {
         "word": "chase",
-        "meaning": "n. 追求、狩猎、追逐；vt. 追捕、追逐、雕刻、在...上镶嵌宝石；vi. 追赶、奔跑",
+        "meaning": "v.&n.努力获取；追赶；追求",
         "x": 52.978,
         "y": 50.0,
         "w": 5.852,
-        "h": 10.684
+        "h": 10.684,
+        "mnemonic": "cha（联想“叉”）+se（音似“死”）→他在“追赶”一个臭虫，试图用叉子扎死它。",
+        "mnemonicType": "联想"
       },
       {
         "word": "wreck",
-        "meaning": "n. 失事、残骸、破坏；vt. 使失事、拆毁、破坏；vi. (船)失事、营救失事船只",
+        "meaning": "沉船，失事船；遭严重损毁的车辆（飞机、火车等）破坏，糟蹋；使毁坏；（船只）失事",
         "x": 25.287,
         "y": 50.855,
         "w": 6.165,
-        "h": 12.393
+        "h": 12.393,
+        "mnemonic": "w（联想“我”）+reck（联想neck）→ 我遭遇了“沉船”事故，现场“破坏”严重，我的脖子也受伤了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "climb",
-        "meaning": "v. 攀登、上升、爬；n. 攀登、爬升",
+        "meaning": "v.攀登；上升n.攀登；增值",
         "x": 78.056,
         "y": 29.487,
         "w": 5.747,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "c（音似“可”）+limb（肢）→“攀登”可要靠四肢发力。",
+        "mnemonicType": "联想"
       },
       {
         "word": "crawl",
-        "meaning": "n. 爬行、匍匐而行、养鱼池；v. 爬行",
+        "meaning": "n.缓慢移动，徐行：自由泳，爬泳v.爬，爬行；（车辆）缓慢行进",
         "x": 65.099,
         "y": 20.94,
         "w": 5.956,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "单词发音类似“可弱”→他身体可弱了，走路只能“缓慢移动”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "sneak",
-        "meaning": "vi. 鬼鬼祟祟做事；vt. 偷偷地做；n. 鬼鬼祟祟的人、偷偷摸摸的行为、帆布胶底运动鞋；a. 暗中进行的",
+        "meaning": ".偷偷地走，溜；偷偷地做",
         "x": 57.262,
         "y": 20.94,
         "w": 6.061,
-        "h": 10.256
+        "h": 10.256,
+        "mnemonic": "蛇（snake）偷偷溜（sneak）进了房间。",
+        "mnemonicType": "对照"
       },
       {
         "word": "creep",
-        "meaning": "n. 爬、徐行、蠕动；vi. 爬、蔓延、潜行",
+        "meaning": "v.手脚地移动；匍匐行进，爬行；蔓延",
         "x": 77.952,
         "y": 12.821,
         "w": 5.538,
-        "h": 11.538
+        "h": 11.538,
+        "mnemonic": "cr（联想“超人”）+ee（形似两只眼睛）+p(联想“趴”)→超人瞪着两只眼睛，趴在地上“爬行”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "stun",
-        "meaning": "vt. 使昏迷、使震惊、打昏；n. 昏迷、猛击",
+        "meaning": "使昏迷：使震惊",
         "x": 85.266,
         "y": 70.94,
         "w": 4.284,
-        "h": 8.12
+        "h": 8.12,
+        "mnemonic": "单词发音类似“死打”→把人往死里打会把人打昏→使昏迷",
+        "mnemonicType": "谐音"
       },
       {
         "word": "dart",
-        "meaning": "n. 飞镖、投射；vt. 投射；vi. 疾走、突进",
+        "meaning": ".猛冲，突进，飞奔：警一眼n.镖，飞镖：猛冲，突进，飞奔",
         "x": 1.254,
         "y": 68.376,
         "w": 4.528,
-        "h": 13.675
+        "h": 13.675,
+        "mnemonic": "单词发音类似“打他”→一群人“猛冲”过去打他。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "prey",
-        "meaning": "n. 被掠食者、牺牲者；vi. 捕食",
+        "meaning": "n.猎物；受害者v.捕食；欺凌，坑骗",
         "x": 66.144,
         "y": 51.709,
         "w": 4.493,
-        "h": 9.829
+        "h": 9.829,
+        "mnemonic": "单词发音类似“扑弱”→动物界中的强者在“捕食”时会扑咬弱者，弱者通常被称为 “猎物”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "yoga",
-        "meaning": "n. 瑜珈",
+        "meaning": "n.瑜伽",
         "x": 1.881,
         "y": 53.419,
         "w": 4.992,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "做完瑜伽（yoga）可以来杯酸奶 (yogurt)",
+        "mnemonicType": "对照"
       },
       {
         "word": "trek",
-        "meaning": "vi. 牛拉货车、艰苦跋涉；n. 牛车旅行、艰苦跋涉",
+        "meaning": "n.（尤指徒步的）艰苦长途旅行；（显得很漫长的）一段路程呈v.徒步旅行，远足；艰苦跋涉",
         "x": 37.618,
         "y": 50.855,
         "w": 4.493,
-        "h": 10.256
+        "h": 10.256,
+        "mnemonic": "ex-（往外）+pedi（音似“盆地”）+-tion（名词后缀）→我外出去塔里木盆地“探险”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 1
   },
   {
     "id": 102,
@@ -17895,7 +20231,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "implementation",
-        "meaning": "n. 安装启用、实行、履行",
+        "meaning": "n.实施，履行",
         "x": 70.49,
         "y": 43.75,
         "w": 13.973,
@@ -17903,7 +20239,7 @@ window.GROUPS = [
       },
       {
         "word": "complementary",
-        "meaning": "a. 补充的、补足的",
+        "meaning": "adj.互补的，补充的，相互补足的",
         "x": 37.435,
         "y": 62.132,
         "w": 13.556,
@@ -17911,7 +20247,7 @@ window.GROUPS = [
       },
       {
         "word": "supplementary",
-        "meaning": "a. 补足的、补充的、追加的",
+        "meaning": "adj.增补的，β 加的",
         "x": 54.223,
         "y": 30.515,
         "w": 13.243,
@@ -17919,7 +20255,7 @@ window.GROUPS = [
       },
       {
         "word": "compensatory",
-        "meaning": "a. 赔偿的、补偿的、代偿的",
+        "meaning": "adj.补偿性的",
         "x": 65.485,
         "y": 72.059,
         "w": 14.077,
@@ -17927,7 +20263,7 @@ window.GROUPS = [
       },
       {
         "word": "compensation",
-        "meaning": "n. 补偿、赔偿金、工资",
+        "meaning": "n.补偿物；赔偿金",
         "x": 53.493,
         "y": 73.162,
         "w": 12.617,
@@ -17935,39 +20271,47 @@ window.GROUPS = [
       },
       {
         "word": "compensate",
-        "meaning": "v. 偿还、补偿、付报酬",
+        "meaning": "v.偿还，补偿",
         "x": 38.373,
         "y": 75.735,
         "w": 10.636,
-        "h": 7.721
+        "h": 7.721,
+        "mnemonic": "com-（所有）+pens（钢笔）+-ate（动词后缀）→他把我的所有钢笔都弄坏了，我要求“补偿”",
+        "mnemonicType": "联想"
       },
       {
         "word": "complement",
-        "meaning": "n. 补足物、补语、补数；vt. 补充、补足",
+        "meaning": "n.补充物；补充",
         "x": 19.187,
         "y": 68.015,
         "w": 11.783,
-        "h": 8.088
+        "h": 8.088,
+        "mnemonic": "com-（共同）+ple（填满）+-ment（后缀）→共同填满→补充",
+        "mnemonicType": "构词"
       },
       {
         "word": "supplement",
-        "meaning": "n. 补充物、增刊、补充、补遗、补编、附录、补角；vt. 补充、增补",
+        "meaning": "n.增补物，补充物；附录；增刊",
         "x": 35.036,
         "y": 38.603,
         "w": 11.366,
-        "h": 9.559
+        "h": 9.559,
+        "mnemonic": "supple（联想supply）+-ment（后缀） →这是我们提供给他的“补充物”",
+        "mnemonicType": "联想"
       },
       {
         "word": "implement",
-        "meaning": "n. 工具、器具、手段；vt. 实现、使生效、执行",
+        "meaning": "v.执行，贯彻，实施",
         "x": 55.057,
         "y": 46.324,
         "w": 9.802,
-        "h": 9.559
+        "h": 9.559,
+        "mnemonic": "im-（进入）+ple（填满）+-ment（后缀）→使某事进入填满（完善）状态的手段→执行，贯彻，实施",
+        "mnemonicType": "构词"
       },
       {
         "word": "supplier",
-        "meaning": "n. 供应者、供给国、供应商",
+        "meaning": "n.供应者；供货商",
         "x": 45.881,
         "y": 15.809,
         "w": 7.508,
@@ -17975,13 +20319,15 @@ window.GROUPS = [
       },
       {
         "word": "supply",
-        "meaning": "n. 补给、供给、供应品；vt. 补给、供给、提供、补充；vi. 替代",
+        "meaning": "n.供应，供给合v.供应",
         "x": 33.472,
         "y": 15.441,
         "w": 6.674,
         "h": 9.926
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 2
   },
   {
     "id": 103,
@@ -17991,7 +20337,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "contradictory",
-        "meaning": "a. 反驳的、反对的、抗辩的；n. 矛盾因素、对立物",
+        "meaning": "adj.矛盾的",
         "x": 81.283,
         "y": 13.681,
         "w": 12.198,
@@ -17999,15 +20345,17 @@ window.GROUPS = [
       },
       {
         "word": "contradiction",
-        "meaning": "n. 反驳、矛盾",
+        "meaning": "n.矛盾，不一致；反驳",
         "x": 65.931,
         "y": 14.007,
         "w": 12.303,
-        "h": 7.492
+        "h": 7.492,
+        "mnemonic": "contradict（与·....矛盾；反驳）+-ion（名词后缀）→矛盾；反驳",
+        "mnemonicType": "构词"
       },
       {
         "word": "predictable",
-        "meaning": "a. 可预言的",
+        "meaning": "adj.可预见的",
         "x": 6.73,
         "y": 65.798,
         "w": 10.726,
@@ -18015,7 +20363,7 @@ window.GROUPS = [
       },
       {
         "word": "prediction",
-        "meaning": "n. 预言、预报",
+        "meaning": "n.预言，预测",
         "x": 19.453,
         "y": 65.472,
         "w": 9.779,
@@ -18023,15 +20371,17 @@ window.GROUPS = [
       },
       {
         "word": "contradict",
-        "meaning": "vt. 反驳、与...抵触、与...矛盾；vi. 反驳",
+        "meaning": ".反驳，驳斥；与.....矛盾",
         "x": 48.055,
         "y": 30.619,
         "w": 10.515,
-        "h": 7.818
+        "h": 7.818,
+        "mnemonic": "contra-（反对）+dict（说）→反驳",
+        "mnemonicType": "构词"
       },
       {
         "word": "indulgence",
-        "meaning": "n. 沉溺、放纵、嗜好",
+        "meaning": "n.沉溺，放纵",
         "x": 2.734,
         "y": 18.567,
         "w": 10.41,
@@ -18039,7 +20389,7 @@ window.GROUPS = [
       },
       {
         "word": "dictation",
-        "meaning": "n. 听写、口述、命令",
+        "meaning": "n.口述；听写",
         "x": 14.406,
         "y": 83.062,
         "w": 8.412,
@@ -18063,7 +20413,7 @@ window.GROUPS = [
       },
       {
         "word": "indulgent",
-        "meaning": "a. 纵容的、任性的、宽容的",
+        "meaning": "adj.纵容的，放纵的",
         "x": 3.68,
         "y": 30.945,
         "w": 9.043,
@@ -18071,7 +20421,7 @@ window.GROUPS = [
       },
       {
         "word": "addiction",
-        "meaning": "n. 入迷、瘾",
+        "meaning": "n.瘾；人迷；嗜好",
         "x": 20.925,
         "y": 8.795,
         "w": 8.833,
@@ -18079,7 +20429,7 @@ window.GROUPS = [
       },
       {
         "word": "addictive",
-        "meaning": "a. 上瘾的",
+        "meaning": "adj.使人上瘾的",
         "x": 8.833,
         "y": 9.121,
         "w": 8.728,
@@ -18087,11 +20437,13 @@ window.GROUPS = [
       },
       {
         "word": "dictator",
-        "meaning": "n. 命令者、独裁者",
+        "meaning": "n.独裁者；霸道的人",
         "x": 3.891,
         "y": 83.388,
         "w": 7.361,
-        "h": 7.492
+        "h": 7.492,
+        "mnemonic": "dictat（e）（强制规定；支配）+-or（表示人的后缀）→独裁者；霸道的人",
+        "mnemonicType": "构词"
       },
       {
         "word": "jealousy",
@@ -18103,7 +20455,7 @@ window.GROUPS = [
       },
       {
         "word": "defiance",
-        "meaning": "n. 蔑视、挑战",
+        "meaning": "n.违抗，拒绝服从",
         "x": 87.277,
         "y": 32.573,
         "w": 8.307,
@@ -18111,15 +20463,17 @@ window.GROUPS = [
       },
       {
         "word": "contrast",
-        "meaning": "n. 差别、对比、对照物；vt. 使对比；vi. 成对照",
+        "meaning": "n.明显的差异；对比",
         "x": 75.499,
         "y": 25.733,
         "w": 7.886,
-        "h": 7.818
+        "h": 7.818,
+        "mnemonic": "构词contra-（对立）+st（=stand）→站在对立的方向→对比",
+        "mnemonicType": "对照"
       },
       {
         "word": "contrary",
-        "meaning": "a. 相反的、矛盾的、对立的；n. 相反、对立面；adv. 相反地",
+        "meaning": "n.相反，对立面adj.相反的，相对的",
         "x": 65.825,
         "y": 27.036,
         "w": 7.992,
@@ -18127,27 +20481,33 @@ window.GROUPS = [
       },
       {
         "word": "dictate",
-        "meaning": "vi. 听写、口述、口授；vt. 口述、使听写、命令；n. 命令、指挥、指令",
+        "meaning": "n.命令，规定",
         "x": 29.232,
         "y": 82.736,
         "w": 7.045,
-        "h": 7.818
+        "h": 7.818,
+        "mnemonic": "dict（说）+-ate（后缀）→命令；口述",
+        "mnemonicType": "构词"
       },
       {
         "word": "jealous",
-        "meaning": "a. 嫉妒的、羡慕的、留心的、戒备的",
+        "meaning": "adj.妒羡的；忌妒的；珍惜的",
         "x": 82.65,
         "y": 76.221,
         "w": 7.15,
-        "h": 7.818
+        "h": 7.818,
+        "mnemonic": "单词发音类似“姐乐死”→姐姐说太快乐时不能公开，以免让他人忌妒→忌妒的He's onlytalkingtohertomakeyou jealous.他跟她讲话只是让你忌妒。jealousy/d3elasi/n.忌妒；羡慕gnition扩cognition gnitive扩awareness相关aware形近beware",
+        "mnemonicType": "谐音"
       },
       {
         "word": "predict",
-        "meaning": "v. 预知、预言、预报",
+        "meaning": ".预言，预测",
         "x": 34.49,
         "y": 65.147,
         "w": 7.781,
-        "h": 9.446
+        "h": 9.446,
+        "mnemonic": "pre-（在·.…之前）+dict(说）→提前说一预言，预测",
+        "mnemonicType": "构词"
       },
       {
         "word": "envious",
@@ -18159,7 +20519,7 @@ window.GROUPS = [
       },
       {
         "word": "defiant",
-        "meaning": "a. 挑衅的、目中无人的",
+        "meaning": "adj.公然违抗的，反抗的；挑的",
         "x": 87.907,
         "y": 44.3,
         "w": 6.73,
@@ -18167,19 +20527,23 @@ window.GROUPS = [
       },
       {
         "word": "indulge",
-        "meaning": "vt. 纵情于、使高兴、放任、迁就；vi. 沉溺",
+        "meaning": "v.（使）沉溺于，放纵；参与",
         "x": 18.927,
         "y": 27.362,
         "w": 7.571,
-        "h": 9.772
+        "h": 9.772,
+        "mnemonic": "in（里面）+dul（联想“读了”）+ge（联想“哥”→哥哥每天在家里“沉溺于”读书。",
+        "mnemonicType": "联想"
       },
       {
         "word": "obsess",
-        "meaning": "vt. 迷住、使困扰",
+        "meaning": "v.使痴迷；使.....心神不宁；对.....过分担心",
         "x": 20.084,
         "y": 50.814,
         "w": 6.519,
-        "h": 7.818
+        "h": 7.818,
+        "mnemonic": "ob-（表方向）+se（联想“色”）+ss（联想“美女”→人们都朝着一个方向看那位出色的女性，她让人着迷→使痴迷Don'tobsessaboutyourweight.不要过分担心你的体重。obsession/ab'se∫n/n.痴迷；困扰obsessive/",
+        "mnemonicType": "联想"
       },
       {
         "word": "denial",
@@ -18191,27 +20555,33 @@ window.GROUPS = [
       },
       {
         "word": "addict",
-        "meaning": "vt. 使沉溺、使上瘾；n. 入迷的人、上瘾者",
+        "meaning": "n.吸毒成瘾的人；对.....着迷的人",
         "x": 39.012,
         "y": 23.127,
         "w": 6.835,
-        "h": 8.469
+        "h": 8.469,
+        "mnemonic": "ad-（一再地）+dict（说）→一再地说一件事，说明对它着迷了→对····着迷的人",
+        "mnemonicType": "联想"
       },
       {
         "word": "envy",
-        "meaning": "n. 羡慕、嫉妒；vt. 羡慕、嫉妒",
+        "meaning": "v.&n.忌妒；羡慕",
         "x": 77.708,
         "y": 57.003,
         "w": 4.942,
-        "h": 6.84
+        "h": 6.84,
+        "mnemonic": "单词发音类似“恩威”→他“羡慕”领导管理有方，恩威并施。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "deny",
-        "meaning": "v. 否认、拒绝",
+        "meaning": "v.否认；拒绝",
         "x": 65.615,
         "y": 45.603,
         "w": 5.152,
-        "h": 9.772
+        "h": 9.772,
+        "mnemonic": "单词发音类似“抵赖”→抵赖可以引申为“否认” 7",
+        "mnemonicType": "谐音"
       },
       {
         "word": "defy",
@@ -18221,7 +20591,9 @@ window.GROUPS = [
         "w": 4.627,
         "h": 8.469
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 2
   },
   {
     "id": 104,
@@ -18231,7 +20603,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "identification",
-        "meaning": "n. 识别、身份证明、认同",
+        "meaning": "n.鉴定，识别；身份证明（文件）",
         "x": 51.506,
         "y": 60.262,
         "w": 12.461,
@@ -18239,7 +20611,7 @@ window.GROUPS = [
       },
       {
         "word": "recognition",
-        "meaning": "n. 赞誉、认得、识别、承认、认可、认识",
+        "meaning": "n.认识；承认，认可",
         "x": 42.991,
         "y": 18.777,
         "w": 10.488,
@@ -18247,7 +20619,7 @@ window.GROUPS = [
       },
       {
         "word": "resentment",
-        "meaning": "n. 怨恨、愤恨",
+        "meaning": "n.愤恨，怨恨，不满",
         "x": 2.077,
         "y": 57.205,
         "w": 9.865,
@@ -18255,11 +20627,13 @@ window.GROUPS = [
       },
       {
         "word": "identical",
-        "meaning": "a. 同一的、恒等的、完全相同的",
+        "meaning": "adj.完全相同的",
         "x": 62.617,
         "y": 75.983,
         "w": 7.996,
-        "h": 9.17
+        "h": 9.17,
+        "mnemonic": "ident（联想identity）+-ical（形容词后缀）一完全相同的",
+        "mnemonicType": "联想"
       },
       {
         "word": "recognise",
@@ -18279,15 +20653,17 @@ window.GROUPS = [
       },
       {
         "word": "cognitive",
-        "meaning": "a. 认知的、认识的",
+        "meaning": "adj.认知的；感知的",
         "x": 44.341,
         "y": 37.555,
         "w": 8.723,
-        "h": 9.17
+        "h": 9.17,
+        "mnemonic": "单词发音类似“靠哥你提我”→全靠哥哥你提醒我，我才没有犯“认知的”错误。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "cognition",
-        "meaning": "n. 认识、认识力、认识的结果",
+        "meaning": "n.认识，认知",
         "x": 55.659,
         "y": 21.834,
         "w": 11.215,
@@ -18295,7 +20671,7 @@ window.GROUPS = [
       },
       {
         "word": "identity",
-        "meaning": "n. 身份、相同、一致、特性、恒等式",
+        "meaning": "n.身份；特性；一致，相同",
         "x": 52.96,
         "y": 74.672,
         "w": 7.477,
@@ -18303,7 +20679,7 @@ window.GROUPS = [
       },
       {
         "word": "identify",
-        "meaning": "vt. 识别、认为...等同于、确定、使参与；vi. 一致、认同",
+        "meaning": ".认出，识别；确定；表明身份",
         "x": 38.318,
         "y": 70.306,
         "w": 7.373,
@@ -18311,39 +20687,47 @@ window.GROUPS = [
       },
       {
         "word": "consent",
-        "meaning": "n. 同意、许可；vi. 同意、赞同",
+        "meaning": "v.&n.同意，准许",
         "x": 2.492,
         "y": 74.236,
         "w": 7.165,
-        "h": 7.86
+        "h": 7.86,
+        "mnemonic": "con-（都）+sent（send的过去式）→我con-（都）+sent(send的过去式）→我问他能不能把玩具都送给我，他“同意”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "resent",
-        "meaning": "vt. 愤恨、憎恶、怨恨",
+        "meaning": "v.对....感到愤恨（不满）",
         "x": 18.38,
         "y": 65.502,
         "w": 6.334,
-        "h": 9.607
+        "h": 9.607,
+        "mnemonic": "re-（重复）+sent（send的过去式）→ 他重复把一些玩具送出去，说明不喜欢这些玩具一对·…····感到愤恨（不满）",
+        "mnemonicType": "联想"
       },
       {
         "word": "beware",
-        "meaning": "v. 小心、谨防",
+        "meaning": ".当心，注意，谨防",
         "x": 72.274,
         "y": 46.288,
         "w": 7.061,
-        "h": 11.354
+        "h": 11.354,
+        "mnemonic": "be（是）+ware（联想aware）→一个人出门在外，是应该意识到危险的→当心，注意，谨防",
+        "mnemonicType": "联想"
       },
       {
         "word": "aware",
-        "meaning": "a. 知道的、有觉悟的",
+        "meaning": "adj.意识到的，察觉到的",
         "x": 60.021,
         "y": 47.162,
         "w": 5.815,
-        "h": 8.297
+        "h": 8.297,
+        "mnemonic": "a（一）+war（战争）+e（字母音似 “姨”）→一场战争让阿姨意识到了和平是多么重要→意识到的awareness",
+        "mnemonicType": "联想"
       },
       {
         "word": "consciousness",
-        "meaning": "n. 意识、知觉、自觉",
+        "meaning": "n.神志清醒；意识",
         "x": 82.815,
         "y": 56.332,
         "w": 13.031,
@@ -18351,13 +20735,17 @@ window.GROUPS = [
       },
       {
         "word": "conscious",
-        "meaning": "a. 有意识的、知觉的、觉察的",
+        "meaning": "adj.意识到的，注意到的；清醒的",
         "x": 70.186,
         "y": 56.332,
         "w": 9.021,
-        "h": 19.214
+        "h": 19.214,
+        "mnemonic": "单词发音类似“靠心思”→靠（用）心思考就能意识到事物变化→意识到的",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 2
   },
   {
     "id": 105,
@@ -18367,7 +20755,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "literature",
-        "meaning": "n. 文学、文艺、著作",
+        "meaning": "n.文学，文学作品；文献",
         "x": 66.667,
         "y": 63.6,
         "w": 8.515,
@@ -18375,7 +20763,7 @@ window.GROUPS = [
       },
       {
         "word": "journalist",
-        "meaning": "n. 新闻记者、从事新闻杂志业的人",
+        "meaning": "n.新闻记者，新闻工作者",
         "x": 17.134,
         "y": 17.6,
         "w": 9.242,
@@ -18383,11 +20771,13 @@ window.GROUPS = [
       },
       {
         "word": "journalism",
-        "meaning": "n. 新闻业、报章杂志",
+        "meaning": "n.新闻业；新闻工作",
         "x": 4.777,
         "y": 18.0,
         "w": 9.761,
-        "h": 8.0
+        "h": 8.0,
+        "mnemonic": "journal（期刊）+-ism（主义，思想）→ 新闻业；新闻工作",
+        "mnemonicType": "构词"
       },
       {
         "word": "literally",
@@ -18399,7 +20789,7 @@ window.GROUPS = [
       },
       {
         "word": "editorial",
-        "meaning": "n. 社论、评论；a. 编辑的、主笔的、社论的",
+        "meaning": "adj.编辑的n.(报刊的)社论",
         "x": 13.188,
         "y": 69.2,
         "w": 7.996,
@@ -18407,7 +20797,7 @@ window.GROUPS = [
       },
       {
         "word": "fictional",
-        "meaning": "a. 虚构的、编造的、小说式的",
+        "meaning": "adj.虚构的；小说（中）的",
         "x": 75.805,
         "y": 45.6,
         "w": 7.892,
@@ -18415,11 +20805,13 @@ window.GROUPS = [
       },
       {
         "word": "literary",
-        "meaning": "a. 文学的、文艺的、精通文学的",
+        "meaning": "adj.文学的；适于文学作品的",
         "x": 52.44,
         "y": 71.6,
         "w": 7.684,
-        "h": 11.6
+        "h": 11.6,
+        "mnemonic": "liter（文字，字母）+-ary（形容词后缀）→文学的",
+        "mnemonicType": "构词"
       },
       {
         "word": "literacy",
@@ -18431,7 +20823,7 @@ window.GROUPS = [
       },
       {
         "word": "literate",
-        "meaning": "n. 学者；a. 有读写能力的、精通文学的、受过教育的",
+        "meaning": "adj.有读写能力的；有文化的",
         "x": 77.051,
         "y": 64.0,
         "w": 7.165,
@@ -18439,7 +20831,7 @@ window.GROUPS = [
       },
       {
         "word": "coverage",
-        "meaning": "n. 覆盖的范围、保险总额、新闻报导",
+        "meaning": "n.新闻报道；覆盖范围",
         "x": 30.322,
         "y": 44.0,
         "w": 8.827,
@@ -18447,15 +20839,17 @@ window.GROUPS = [
       },
       {
         "word": "literal",
-        "meaning": "a. 逐字的、字面上的、文字的、字母的；n. 印刷错误",
+        "meaning": "adj.字面意义的；完全按原文的；缺乏想象力的",
         "x": 66.667,
         "y": 82.0,
         "w": 5.711,
-        "h": 9.6
+        "h": 9.6,
+        "mnemonic": "单词发音类似“李特弱”→李同学的英语基础特别弱，只能按字面意思翻译→字面意义的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "edition",
-        "meaning": "n. 版本、版、翻版",
+        "meaning": "n.版本",
         "x": 3.946,
         "y": 68.0,
         "w": 6.854,
@@ -18463,31 +20857,37 @@ window.GROUPS = [
       },
       {
         "word": "fiction",
-        "meaning": "n. 小说、虚构故事",
+        "meaning": "n.小说；虚构的事",
         "x": 62.098,
         "y": 44.8,
         "w": 6.646,
-        "h": 10.8
+        "h": 10.8,
+        "mnemonic": "单词发音类似“飞可神”→科幻“小说”里的人物可以飞来飞去，可神奇了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "version",
-        "meaning": "n. 一种描述、版本、译文",
+        "meaning": "n.样式；版本；说法",
         "x": 18.484,
         "y": 42.8,
         "w": 7.477,
-        "h": 9.6
+        "h": 9.6,
+        "mnemonic": "单词发音类似“窝心”→这个“版本” 的电视剧看得我很窝心。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "episode",
-        "meaning": "n. 插曲、插话、有趣的事件、一段情节",
+        "meaning": "n.插曲，一段情节；一集",
         "x": 75.389,
         "y": 29.6,
         "w": 7.477,
-        "h": 11.6
+        "h": 11.6,
+        "mnemonic": "epi（音似“爱陪”）+sode→家人爱陪着他看“一集”连续剧。",
+        "mnemonicType": "联想"
       },
       {
         "word": "journal",
-        "meaning": "n. 日记、杂志、日报",
+        "meaning": "n.期刊，日报；日记",
         "x": 32.295,
         "y": 18.4,
         "w": 7.477,
@@ -18495,7 +20895,7 @@ window.GROUPS = [
       },
       {
         "word": "editor",
-        "meaning": "n. 编者、编辑、主笔、编辑器、编辑装置",
+        "meaning": "n.主编；编辑",
         "x": 23.364,
         "y": 68.8,
         "w": 6.127,
@@ -18503,15 +20903,17 @@ window.GROUPS = [
       },
       {
         "word": "novel",
-        "meaning": "n. 小说、长篇故事；a. 新奇的、异常的",
+        "meaning": "adj.新颖的；与众不同的n.（长篇）小说",
         "x": 61.994,
         "y": 21.2,
         "w": 5.815,
-        "h": 9.6
+        "h": 9.6,
+        "mnemonic": "小说（novel）更新需要创新（innovation）",
+        "mnemonicType": "对照"
       },
       {
         "word": "edit",
-        "meaning": "vt. 编辑、编校、修订、剪辑",
+        "meaning": "n.编辑v.编辑，校订",
         "x": 34.995,
         "y": 70.4,
         "w": 4.258,
@@ -18519,7 +20921,7 @@ window.GROUPS = [
       },
       {
         "word": "novelist",
-        "meaning": "n. 小说家",
+        "meaning": "n.小说家",
         "x": 84.025,
         "y": 12.8,
         "w": 7.564,
@@ -18527,13 +20929,15 @@ window.GROUPS = [
       },
       {
         "word": "novelty",
-        "meaning": "n. 新奇、新鲜、新奇的事物",
+        "meaning": "n.新奇，新颖",
         "x": 73.624,
         "y": 12.8,
         "w": 6.619,
         "h": 11.6
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 2
   },
   {
     "id": 106,
@@ -18543,15 +20947,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "notwithstanding",
-        "meaning": "adv. 虽然、尽管；prep. 尽管；conj. 虽然",
+        "meaning": "prep.尽管adv.&conj.尽管如此",
         "x": 64.143,
         "y": 69.807,
         "w": 19.243,
-        "h": 7.246
+        "h": 7.246,
+        "mnemonic": "not（没有）+withstand（经受住）+ -ing（后缀）→“尽管”你没有取胜，但你经受住了考验。",
+        "mnemonicType": "联想"
       },
       {
         "word": "suppressive",
-        "meaning": "a. 镇压的、抑制的",
+        "meaning": "adj.抑制的；镇压的",
         "x": 29.758,
         "y": 81.401,
         "w": 11.146,
@@ -18559,7 +20965,7 @@ window.GROUPS = [
       },
       {
         "word": "suppression",
-        "meaning": "n. 抑压、镇压、抑制",
+        "meaning": "n.镇压，压制，抑制",
         "x": 29.758,
         "y": 71.981,
         "w": 11.251,
@@ -18567,7 +20973,7 @@ window.GROUPS = [
       },
       {
         "word": "distressful",
-        "meaning": "a. 使苦恼的、苦难重重的、痛苦的",
+        "meaning": "adj.苦恼的；不幸的",
         "x": 52.576,
         "y": 50.242,
         "w": 9.779,
@@ -18575,7 +20981,7 @@ window.GROUPS = [
       },
       {
         "word": "withdrawal",
-        "meaning": "n. 提款、撤退、退回、撤消、退隐、戒毒过程",
+        "meaning": "n.提款；撤走；收回",
         "x": 84.648,
         "y": 75.121,
         "w": 11.146,
@@ -18583,7 +20989,7 @@ window.GROUPS = [
       },
       {
         "word": "depression",
-        "meaning": "n. 不景气、消沉、沮丧、洼地",
+        "meaning": "n.沮丧；抑郁症；萧条期",
         "x": 29.127,
         "y": 54.106,
         "w": 10.305,
@@ -18607,7 +21013,7 @@ window.GROUPS = [
       },
       {
         "word": "impression",
-        "meaning": "n. 印象、意念、盖印、印记、印数、底色、效果",
+        "meaning": "n.印象",
         "x": 51.314,
         "y": 29.71,
         "w": 10.2,
@@ -18615,7 +21021,7 @@ window.GROUPS = [
       },
       {
         "word": "impressive",
-        "meaning": "a. 给人深刻印象的、威严的",
+        "meaning": "adj.给人深刻印象的",
         "x": 38.275,
         "y": 29.71,
         "w": 10.095,
@@ -18623,7 +21029,7 @@ window.GROUPS = [
       },
       {
         "word": "oppressive",
-        "meaning": "a. 压制性的、压迫的、沉重的",
+        "meaning": "adj.压迫的；压制的",
         "x": 51.735,
         "y": 17.874,
         "w": 10.095,
@@ -18631,7 +21037,7 @@ window.GROUPS = [
       },
       {
         "word": "oppression",
-        "meaning": "n. 压抑、沉闷、压迫手段",
+        "meaning": "n.压迫；压抑；镇压",
         "x": 38.065,
         "y": 17.874,
         "w": 10.305,
@@ -18639,11 +21045,13 @@ window.GROUPS = [
       },
       {
         "word": "withstand",
-        "meaning": "vt. 抵住、顶住、经得起",
+        "meaning": "v.承受，经受住；抵挡",
         "x": 53.207,
         "y": 77.295,
         "w": 9.464,
-        "h": 6.522
+        "h": 6.522,
+        "mnemonic": "with（反对）+stand（站）→经受住；抵挡",
+        "mnemonicType": "构词"
       },
       {
         "word": "miserable",
@@ -18655,19 +21063,23 @@ window.GROUPS = [
       },
       {
         "word": "withhold",
-        "meaning": "vt. 使停止、扣留、保留、拒给；vi. 克制、忍住",
+        "meaning": "v.拒绝给；隐瞒；抑制",
         "x": 71.924,
         "y": 87.198,
         "w": 8.728,
-        "h": 6.28
+        "h": 6.28,
+        "mnemonic": "with（向后）+hold（拿着）→拒绝给；抑制",
+        "mnemonicType": "构词"
       },
       {
         "word": "withdraw",
-        "meaning": "vt. 撤回、取回、撤消、使撤退、拉开、移开；vi. 撤退、离开",
+        "meaning": "v.（使）退出；取消；撤回；提取（存款）",
         "x": 72.135,
         "y": 79.227,
         "w": 8.938,
-        "h": 5.797
+        "h": 5.797,
+        "mnemonic": "with（向后）+draw（拉）→向后拉→ 撤回",
+        "mnemonicType": "构词"
       },
       {
         "word": "suppress",
@@ -18675,19 +21087,23 @@ window.GROUPS = [
         "x": 14.721,
         "y": 77.295,
         "w": 8.938,
-        "h": 6.522
+        "h": 6.522,
+        "mnemonic": "sup-（=sub-，往下）+press（压）→镇压",
+        "mnemonicType": "构词"
       },
       {
         "word": "distress",
-        "meaning": "n. 苦恼、贫困、痛苦；vt. 使苦恼；a. 亏本出售的",
+        "meaning": "n.悲痛，痛苦；忧虑；困苦v.使痛苦；使忧虑",
         "x": 35.121,
         "y": 63.527,
         "w": 7.15,
-        "h": 6.039
+        "h": 6.039,
+        "mnemonic": "di-（两个）+stress（压力）→一种压力是压力，两种压力就会变成“痛苦”",
+        "mnemonicType": "联想"
       },
       {
         "word": "pressing",
-        "meaning": "a. 紧迫的、迫切的、热切的；n. 压、压榨、冲压件、唱片",
+        "meaning": "adj.紧急的，急迫的",
         "x": 39.117,
         "y": 6.522,
         "w": 8.202,
@@ -18695,7 +21111,7 @@ window.GROUPS = [
       },
       {
         "word": "pressure",
-        "meaning": "n. 压、榨、按、强制、压力、压迫、压强；vt. 迫使、使增压、密封",
+        "meaning": "n.压力；紧张；催促",
         "x": 23.87,
         "y": 7.246,
         "w": 8.623,
@@ -18703,61 +21119,75 @@ window.GROUPS = [
       },
       {
         "word": "depress",
-        "meaning": "vt. 使沮丧、压低、降低、使萧条",
+        "meaning": "v.使沮丧；使萧条；按下；降低",
         "x": 15.457,
         "y": 59.662,
         "w": 7.676,
-        "h": 5.797
+        "h": 5.797,
+        "mnemonic": "de-（往下）+press(压）→使沮丧；降低",
+        "mnemonicType": "构词"
       },
       {
         "word": "repress",
-        "meaning": "vt. 镇压、抑制、压制；vi. 压制",
+        "meaning": ".克制，抑制，压制，镇压",
         "x": 24.08,
         "y": 42.271,
         "w": 7.256,
-        "h": 5.556
+        "h": 5.556,
+        "mnemonic": "re-（重新，再）+press（压）→重新压，再压一压制",
+        "mnemonicType": "构词"
       },
       {
         "word": "impress",
-        "meaning": "n. 印象、特征、印记；vt. 使有印象、印、铭刻、传送、影响、强征；vi. 给人印象",
+        "meaning": ".使钦佩，使敬仰；给·.··留下深刻印象",
         "x": 24.185,
         "y": 30.193,
         "w": 7.781,
-        "h": 6.039
+        "h": 6.039,
+        "mnemonic": "im-（入，里面）+press（压）→压进脑海去→给··留下深刻印象",
+        "mnemonicType": "构词"
       },
       {
         "word": "oppress",
-        "meaning": "vt. 压迫、压抑、使烦恼",
+        "meaning": "v.压迫，压制；使烦恼，压抑",
         "x": 23.975,
         "y": 18.599,
         "w": 7.992,
-        "h": 6.763
+        "h": 6.763,
+        "mnemonic": "op-（表方向）+press（压）→朝着某个方向压某人或某物→压迫，压制",
+        "mnemonicType": "构词"
       },
       {
         "word": "misery",
-        "meaning": "n. 痛苦、悲惨、不幸、穷困",
+        "meaning": "n.痛苦，悲惨；穷困",
         "x": 52.366,
         "y": 65.942,
         "w": 6.414,
-        "h": 5.314
+        "h": 5.314,
+        "mnemonic": "mis（联想miss）+ery（联想very）→ 非常想念一个人却见不到，一定很“痛苦”",
+        "mnemonicType": "联想"
       },
       {
         "word": "agony",
-        "meaning": "n. 极大的痛苦、挣扎",
+        "meaning": "n.极大的痛苦；苦难",
         "x": 52.261,
         "y": 57.488,
         "w": 6.099,
-        "h": 5.797
+        "h": 5.797,
+        "mnemonic": "单词发音类似“爱割你”→把爱好割舍掉，对你来说是“极大的痛苦”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "press",
-        "meaning": "n. 压、揿、按、人群、印刷机、压力、出版社、记者、报刊、新闻舆论、紧迫；vt. 压、压榨、紧抱、逼迫、推进、强迫征募、催逼；vi. 压、重压、催促、拥挤、奋力前进、受压",
+        "meaning": "n.出版社；印刷（机）；新闻界v.压，挤，推；督促",
         "x": 7.781,
         "y": 22.222,
         "w": 5.994,
         "h": 6.763
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 2
   },
   {
     "id": 107,
@@ -18775,15 +21205,17 @@ window.GROUPS = [
       },
       {
         "word": "boundary",
-        "meaning": "n. 边界、分界线",
+        "meaning": ".边界，分界线，界限",
         "x": 32.775,
         "y": 11.715,
         "w": 9.319,
-        "h": 9.205
+        "h": 9.205,
+        "mnemonic": "bound（音似“邦德”）+-ary（名词后缀）→电影《007》里的詹姆斯·邦德是很有“边界”感的人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "average",
-        "meaning": "n. 平均、平均数、一般水平、海损；a. 平均的、中等的、平常的；vt. 算出...平均数、平均做、均分、使平衡；vi. 平均为、呈中间色",
+        "meaning": "n.平均水平：平均数adj.平均（数）的；平常的v.平均为",
         "x": 69.529,
         "y": 42.259,
         "w": 7.225,
@@ -18791,85 +21223,107 @@ window.GROUPS = [
       },
       {
         "word": "margin",
-        "meaning": "n. 页边的空白、边缘、界限、余裕、差数、差额、保证金；vt. 加边于、加旁注于",
+        "meaning": "n.页边空白；利润；差额；余地",
         "x": 32.356,
         "y": 35.565,
         "w": 7.539,
-        "h": 10.879
+        "h": 10.879,
+        "mnemonic": "单词发音类似“码近”→临近页码的地方就是“页边空白”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "verge",
-        "meaning": "n. 边缘、边界、起始点；vi. 处在边缘、接近、下沉、趋向",
+        "meaning": "n.路缘：濒于v.接近，濒于",
         "x": 57.592,
         "y": 40.167,
         "w": 5.236,
-        "h": 7.95
+        "h": 7.95,
+        "mnemonic": "单词发音类似“我急”→“接近”迟到时，我很着急。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "bound",
-        "meaning": "n. 跃、回跳、范围、边界；a. 受约束的、装有封面的、有义务的、关联的、被束缚的、准备去...的、便秘的；vi. 跳跃、弹起；vt. 使跳、限制、形成...的疆界；bind过去式和过去分词",
+        "meaning": "n.界限，限度；跳跃adj.肯定的；有责任的跃着跑；以某物为界",
         "x": 48.168,
         "y": 11.297,
         "w": 6.073,
-        "h": 9.623
+        "h": 9.623,
+        "mnemonic": "单词发音类似“蹦”→你可以在我忙的时候到处蹦哒，但是不能超过我容忍的限度”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "chop",
-        "meaning": "n. 肋条肉、排骨、砍、戳记、商标；vt. 剁碎、砍、切击、割断；vi. 砍、突然转向",
+        "meaning": ".切碎；砍，劈；削减；取消n.猪（或羊等）排；砍，劈",
         "x": 53.403,
         "y": 76.151,
         "w": 5.131,
-        "h": 12.134
+        "h": 12.134,
+        "mnemonic": "单词发音类似“敲破”→买的大骨头要使劲“砍”，用力敲破。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "trim",
-        "meaning": "n. 整齐、情形、修剪；a. 整齐的；vt. 使整齐、整理、修剪；vi. 调整、见风使舵",
+        "meaning": "adj.整齐的；苗条的v.修剪，修饰n.修剪；饰物",
         "x": 39.581,
         "y": 69.038,
         "w": 4.712,
-        "h": 10.042
+        "h": 10.042,
+        "mnemonic": "t（联想take）+rim（边沿）→拿掉纸张边沿，就是把参差不齐的部分“修剪”整齐。",
+        "mnemonicType": "联想"
       },
       {
         "word": "grim",
-        "meaning": "a. 冷酷的、坚强的、残忍的、可怕的、讨厌的",
+        "meaning": "adj.严肃的；令人沮丧的",
         "x": 31.728,
         "y": 68.201,
         "w": 5.34,
-        "h": 12.134
+        "h": 12.134,
+        "mnemonic": "g（联想“哥”）+rim（边沿）→在边沿（疆）的哥哥守卫国家，是很“严肃的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "clip",
-        "meaning": "n. 修剪、夹子、回形针、剪下来的东西；vt. 修剪、痛打、夹牢、剪报；vi. 剪报",
+        "meaning": "n.夹子；回形针；片段；修剪v.夹住；修剪；碰撞",
         "x": 60.419,
         "y": 59.414,
         "w": 4.293,
-        "h": 12.134
+        "h": 12.134,
+        "mnemonic": "average mow clip chop联想c(形似夹子）+lip(嘴唇)→他的嘴唇c（形似夹子）+lip（嘴唇）→他的嘴唇被“夹子”给“夹住”了。",
+        "mnemonicType": "形近"
       },
       {
         "word": "edge",
-        "meaning": "n. 边缘、尖锐、刀刃、优势；vt. 使锐利、挤进、镶边；vi. 缓缓移动",
+        "meaning": "n.边缘；刀刃；（微弱的）优势",
         "x": 47.749,
         "y": 43.933,
         "w": 4.712,
-        "h": 9.623
+        "h": 9.623,
+        "mnemonic": "单词发音类似“挨挤”→大海“边缘” 有很多人，都挨着挤在一起。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "mow",
-        "meaning": "n. 草堆、皱眉、怪脸；vt. 割草；vi. 割草、做怪脸",
+        "meaning": "v.割，修剪",
         "x": 53.089,
         "y": 61.506,
         "w": 4.817,
-        "h": 9.623
+        "h": 9.623,
+        "mnemonic": "单词发音类似“猫”→猫的毛需要定期“修剪”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "rim",
-        "meaning": "n. 边、轮缘、框；vt. 镶边、为...装边；vi. 形成边缘",
+        "meaning": "n.（圆形物的）边沿：眼镜框v.环绕.....的边缘",
         "x": 22.723,
         "y": 40.167,
         "w": 4.398,
-        "h": 12.134
+        "h": 12.134,
+        "mnemonic": "戒指（ring)放在盘子边沿（rim）。",
+        "mnemonicType": "对照"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 3
   },
   {
     "id": 108,
@@ -18903,11 +21357,13 @@ window.GROUPS = [
       },
       {
         "word": "ambiguous",
-        "meaning": "a. 不明确的、模棱两可的",
+        "meaning": "adj.模棱两可的，不明确的",
         "x": 37.226,
         "y": 31.556,
         "w": 10.532,
-        "h": 12.444
+        "h": 12.444,
+        "mnemonic": "am（是）+bi-（两个）+gu（联想“姑”）+ -ous（形容词后缀）→这是两个姑姑的东西，但究竟归谁仍是“模棱两可的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "ambiguity",
@@ -18919,43 +21375,53 @@ window.GROUPS = [
       },
       {
         "word": "prejudice",
-        "meaning": "n. 偏见、成见、侵害；vt. 使存偏见、使有成见、侵害",
+        "meaning": "n.偏见，成见，歧视见v.使有偏见；损害",
         "x": 24.192,
         "y": 12.444,
         "w": 9.698,
-        "h": 12.889
+        "h": 12.889,
+        "mnemonic": "pre-（预先）+judi（联想",
+        "mnemonicType": "联想"
       },
       {
         "word": "adequate",
-        "meaning": "a. 适当的、足够的",
+        "meaning": "adj.足够的，充分的；合乎需要的",
         "x": 64.025,
         "y": 73.333,
         "w": 8.551,
-        "h": 12.889
+        "h": 12.889,
+        "mnemonic": "ad-（一再地）+equate（等同）→如果一个人的英语水平一再地等同于老师的水平，那么他很可能拥有“足够的”英语知识储备。",
+        "mnemonicType": "联想"
       },
       {
         "word": "equation",
-        "meaning": "n. 相等、等式、平衡",
+        "meaning": ".方程式，等式；相等",
         "x": 63.921,
         "y": 60.889,
         "w": 8.342,
-        "h": 12.444
+        "h": 12.444,
+        "mnemonic": "equa（=equal）+-tion（名词后缀）一相等一等式",
+        "mnemonicType": "构词"
       },
       {
         "word": "equate",
-        "meaning": "vt. 使相等、视为平等；vi. 等同",
+        "meaning": "v.等同",
         "x": 50.469,
         "y": 65.778,
         "w": 6.257,
-        "h": 9.778
+        "h": 9.778,
+        "mnemonic": "equ（=equal）+-ate（动词后缀）→使相等，使平等→等同",
+        "mnemonicType": "构词"
       },
       {
         "word": "equity",
-        "meaning": "n. 公平、公正",
+        "meaning": "n.公平，公正；股票；资产净值",
         "x": 37.122,
         "y": 65.778,
         "w": 5.944,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "equ(= equal)+-ity(名词后缀)→公平",
+        "mnemonicType": "构词"
       },
       {
         "word": "bias",
@@ -18965,7 +21431,9 @@ window.GROUPS = [
         "w": 4.275,
         "h": 10.667
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 3
   },
   {
     "id": 109,
@@ -18975,15 +21443,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "confidential",
-        "meaning": "a. 机密的、获他人信赖的、易于信任他人的",
+        "meaning": "adj.机密的，保密的；神秘的，隐秘的",
         "x": 79.916,
         "y": 33.712,
         "w": 11.146,
-        "h": 10.227
+        "h": 10.227,
+        "mnemonic": "confident（自信的）+-ial（形容词后缀）→枪打出头鸟，即使自信，也要隐秘一些→ 隐秘的",
+        "mnemonicType": "联想"
       },
       {
         "word": "confidence",
-        "meaning": "n. 信心",
+        "meaning": "n.信心，自信",
         "x": 79.811,
         "y": 18.561,
         "w": 10.41,
@@ -18991,15 +21461,17 @@ window.GROUPS = [
       },
       {
         "word": "criterion",
-        "meaning": "n. 标准、准则、规范",
+        "meaning": "n.（批评判断的）标准，准则",
         "x": 70.452,
         "y": 77.652,
         "w": 7.886,
-        "h": 7.955
+        "h": 7.955,
+        "mnemonic": "crit（联想criticise）+er（联想“表示人的后缀”）+-ion（名词后缀）→批评别人时需要参照特定的“标准”",
+        "mnemonicType": "联想"
       },
       {
         "word": "criticism",
-        "meaning": "n. 批评、评论、非难",
+        "meaning": "n.批评，批判；评论",
         "x": 77.813,
         "y": 59.47,
         "w": 8.412,
@@ -19023,7 +21495,7 @@ window.GROUPS = [
       },
       {
         "word": "confident",
-        "meaning": "a. 有信心的、有把握的",
+        "meaning": "adj.自信的；有把握的",
         "x": 62.355,
         "y": 26.894,
         "w": 9.674,
@@ -19031,7 +21503,7 @@ window.GROUPS = [
       },
       {
         "word": "eloquence",
-        "meaning": "n. 口才、雄辩术、雄辩",
+        "meaning": "n.雄辩；口才",
         "x": 2.839,
         "y": 20.833,
         "w": 9.674,
@@ -19039,7 +21511,7 @@ window.GROUPS = [
       },
       {
         "word": "arrogance",
-        "meaning": "n. 傲慢态度、自大",
+        "meaning": "n.傲慢，自大",
         "x": 16.614,
         "y": 11.742,
         "w": 9.253,
@@ -19047,15 +21519,17 @@ window.GROUPS = [
       },
       {
         "word": "dreadful",
-        "meaning": "a. 可怕的",
+        "meaning": "adj.可怕的，令人畏惧的",
         "x": 28.391,
         "y": 76.136,
         "w": 8.833,
-        "h": 9.47
+        "h": 9.47,
+        "mnemonic": "dread（音似“拽的”）+-ful（形容词后缀）→一个人学习时，总有人拽他的后腿，这是很“可怕的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "critical",
-        "meaning": "a. 批评的、决定性的、危险的、临界的",
+        "meaning": "adj.关键的；批评的",
         "x": 88.433,
         "y": 58.712,
         "w": 6.73,
@@ -19063,7 +21537,7 @@ window.GROUPS = [
       },
       {
         "word": "cynicism",
-        "meaning": "n. 犬儒主义",
+        "meaning": "n.愤世嫉俗；犬儒主义",
         "x": 57.413,
         "y": 48.485,
         "w": 8.728,
@@ -19071,7 +21545,7 @@ window.GROUPS = [
       },
       {
         "word": "eloquent",
-        "meaning": "a. 雄辩的、有口才的、有说服力的",
+        "meaning": "adj.雄辩的，能言善辩的",
         "x": 17.771,
         "y": 25.0,
         "w": 8.202,
@@ -19079,23 +21553,27 @@ window.GROUPS = [
       },
       {
         "word": "arrogant",
-        "meaning": "a. 自大的、傲慢的",
+        "meaning": "adj.傲慢的，自大的",
         "x": 33.754,
         "y": 17.045,
         "w": 8.938,
-        "h": 9.848
+        "h": 9.848,
+        "mnemonic": "arro（音似“哎呦”）+gan（联想“干”) +t(联想“他”）→哎呦，他为什么要干（做）这么傲慢的”事？",
+        "mnemonicType": "联想"
       },
       {
         "word": "cynical",
-        "meaning": "a. 愤世嫉俗的、讽刺的、冷嘲的",
+        "meaning": "adj.愤世嫉俗的；悲观的；怀疑的",
         "x": 42.271,
         "y": 58.333,
         "w": 7.571,
-        "h": 11.364
+        "h": 11.364,
+        "mnemonic": "有些人看待问题是悲观的（cynical），认为生活就是简单的循环（cycle），悲剧不断上演。",
+        "mnemonicType": "对照"
       },
       {
         "word": "anxious",
-        "meaning": "a. 忧虑的、发愁的、渴望的",
+        "meaning": "adj.焦虑的；渴望的",
         "x": 18.507,
         "y": 59.091,
         "w": 8.097,
@@ -19103,7 +21581,7 @@ window.GROUPS = [
       },
       {
         "word": "anxiety",
-        "meaning": "n. 焦虑、忧虑、令人焦虑的事",
+        "meaning": "n.忧虑，担忧；渴望",
         "x": 6.309,
         "y": 59.848,
         "w": 7.15,
@@ -19111,15 +21589,17 @@ window.GROUPS = [
       },
       {
         "word": "hostile",
-        "meaning": "a. 敌人的、怀敌意的、敌对的；n. 敌对分子",
+        "meaning": "adj.敌意的，敌视的",
         "x": 30.284,
         "y": 40.909,
         "w": 6.625,
-        "h": 8.712
+        "h": 8.712,
+        "mnemonic": "hos（t)（主人）+ti（联想“踢”）+le（联想了”→主人踢了我，说明他对我是有“敌意的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "critic",
-        "meaning": "n. 批评家、鉴定家",
+        "meaning": "n.批评家，评论家",
         "x": 57.413,
         "y": 70.076,
         "w": 5.047,
@@ -19127,21 +21607,25 @@ window.GROUPS = [
       },
       {
         "word": "shrewd",
-        "meaning": "a. 精明的、锐利的、剧烈的、机灵的、厉害的",
+        "meaning": "adj.善于判断的；敏锐的，精明的",
         "x": 57.308,
         "y": 8.333,
         "w": 7.256,
-        "h": 10.606
+        "h": 10.606,
+        "mnemonic": "单词发音类似“洗褥的”→这个洗褥子的人是很“精明的”，他知道怎么洗省时省力。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "dread",
-        "meaning": "n. 恐惧、可怕的人(或事)；a. 可怕的、可怖的；v. 恐惧、害怕",
+        "meaning": "v.非常害怕：极为担心n.恐惧adj.可怕的",
         "x": 17.14,
         "y": 76.515,
         "w": 5.678,
         "h": 9.848
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 3
   },
   {
     "id": 110,
@@ -19151,7 +21635,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "encouragement",
-        "meaning": "n. 鼓励、激励、奖励",
+        "meaning": "n.鼓舞，鼓励",
         "x": 41.58,
         "y": 17.48,
         "w": 13.929,
@@ -19159,7 +21643,7 @@ window.GROUPS = [
       },
       {
         "word": "intimidation",
-        "meaning": "n. 恐吓、威胁",
+        "meaning": "n.威胁；恐吓",
         "x": 69.854,
         "y": 43.902,
         "w": 11.331,
@@ -19167,7 +21651,7 @@ window.GROUPS = [
       },
       {
         "word": "discouraged",
-        "meaning": "a. 气馁的",
+        "meaning": "adj.气绥的，灰心的",
         "x": 58.212,
         "y": 28.455,
         "w": 11.435,
@@ -19175,7 +21659,7 @@ window.GROUPS = [
       },
       {
         "word": "encouraging",
-        "meaning": "a. 鼓励的、促进的",
+        "meaning": "adj.鼓励的，激励的",
         "x": 58.108,
         "y": 17.48,
         "w": 11.019,
@@ -19183,15 +21667,17 @@ window.GROUPS = [
       },
       {
         "word": "courageous",
-        "meaning": "a. 勇敢的、大胆的、有胆量的",
+        "meaning": "adj.勇敢的，有胆量的",
         "x": 25.052,
         "y": 67.48,
         "w": 11.123,
-        "h": 8.943
+        "h": 8.943,
+        "mnemonic": "courage（勇气）+-ous（形容词后缀）→ 勇敢的，有胆量的",
+        "mnemonicType": "构词"
       },
       {
         "word": "intimidate",
-        "meaning": "vt. 威胁、恐吓",
+        "meaning": ".恐吓；威胁；使害怕，使失去信心",
         "x": 55.717,
         "y": 51.626,
         "w": 9.563,
@@ -19199,23 +21685,27 @@ window.GROUPS = [
       },
       {
         "word": "discourage",
-        "meaning": "vt. 使气馁、阻碍",
+        "meaning": ".使气，使灰心；阻止",
         "x": 43.347,
         "y": 33.74,
         "w": 10.187,
-        "h": 11.382
+        "h": 11.382,
+        "mnemonic": "dis-（否定前缀）+courage（勇气）→ 使没有勇气→使气",
+        "mnemonicType": "构词"
       },
       {
         "word": "encourage",
-        "meaning": "vt. 鼓励、支持、激励",
+        "meaning": "v.支持；鼓励，激励",
         "x": 25.364,
         "y": 28.455,
         "w": 9.875,
-        "h": 7.724
+        "h": 7.724,
+        "mnemonic": "en-（使）+courage（勇气）→使有勇气→鼓励",
+        "mnemonicType": "构词"
       },
       {
         "word": "threaten",
-        "meaning": "vt. 恐吓、威胁、预示...的凶兆；vi. 威胁、恫吓、可能来临",
+        "meaning": "v.恐吓；预示凶兆；危及",
         "x": 70.998,
         "y": 58.943,
         "w": 8.108,
@@ -19223,15 +21713,17 @@ window.GROUPS = [
       },
       {
         "word": "coward",
-        "meaning": "n. 懦弱的人、胆小的人",
+        "meaning": "懦夫，胆怯者",
         "x": 55.821,
         "y": 69.919,
         "w": 7.277,
-        "h": 9.756
+        "h": 9.756,
+        "mnemonic": "单词发音类似“靠我的”→他是个“懦夫”，遇到事情只能靠我。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "threat",
-        "meaning": "n. 恐吓、恶兆、威胁",
+        "meaning": "n.威胁，恐吓；凶兆",
         "x": 79.418,
         "y": 56.098,
         "w": 7.796,
@@ -19239,15 +21731,17 @@ window.GROUPS = [
       },
       {
         "word": "timid",
-        "meaning": "a. 胆小的、羞怯的",
+        "meaning": "adj.胆小的，羞怯的",
         "x": 43.659,
         "y": 65.041,
         "w": 5.405,
-        "h": 9.756
+        "h": 9.756,
+        "mnemonic": "ti（联想“提”）+mi（联想me）+d（联想“的”)→他是个“胆小的”人，不敢提到我。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cowardice",
-        "meaning": "n. 懦弱",
+        "meaning": "n.胆小，儒弱",
         "x": 77.902,
         "y": 71.951,
         "w": 10.456,
@@ -19255,7 +21749,7 @@ window.GROUPS = [
       },
       {
         "word": "cowardly",
-        "meaning": "a. 怯懦的、懦弱的；胆小的",
+        "meaning": "adj.胆小的",
         "x": 68.607,
         "y": 71.951,
         "w": 9.295,
@@ -19269,7 +21763,9 @@ window.GROUPS = [
         "w": 7.64,
         "h": 5.285
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 3
   },
   {
     "id": 111,
@@ -19279,7 +21775,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "extravagance",
-        "meaning": "n. 奢侈、浪费、放肆的言行",
+        "meaning": "n.奢侈；挥霍，铺张浪费",
         "x": 43.718,
         "y": 38.798,
         "w": 12.046,
@@ -19287,7 +21783,7 @@ window.GROUPS = [
       },
       {
         "word": "credibility",
-        "meaning": "n. 可信用、确实性、可靠",
+        "meaning": "n.可信性，可靠性",
         "x": 42.368,
         "y": 63.661,
         "w": 12.046,
@@ -19295,11 +21791,13 @@ window.GROUPS = [
       },
       {
         "word": "extravagant",
-        "meaning": "a. 奢侈的、挥霍无度的、浪费的",
+        "meaning": "adj.奢侈的；挥霍的；过度的",
         "x": 60.644,
         "y": 34.699,
         "w": 10.696,
-        "h": 6.557
+        "h": 6.557,
+        "mnemonic": "ex-（往外）+trav（联想travel）+agan（联想again）+t(联想“他”）→他外出旅游，去了一次又一次，是很“奢侈的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "skepticism",
@@ -19311,7 +21809,7 @@ window.GROUPS = [
       },
       {
         "word": "incredible",
-        "meaning": "a. 难以置信的",
+        "meaning": "adj.难以置信的；极好的；极",
         "x": 56.282,
         "y": 63.388,
         "w": 9.242,
@@ -19351,7 +21849,7 @@ window.GROUPS = [
       },
       {
         "word": "decisive",
-        "meaning": "a. 决定性的、坚定的、果断的",
+        "meaning": "adj.决定性的，关键的；果3的",
         "x": 57.805,
         "y": 83.88,
         "w": 10.211,
@@ -19359,23 +21857,27 @@ window.GROUPS = [
       },
       {
         "word": "credible",
-        "meaning": "a. 可信的、可靠的",
+        "meaning": "adj.可信的，可靠的",
         "x": 31.464,
         "y": 74.317,
         "w": 7.788,
-        "h": 6.831
+        "h": 6.831,
+        "mnemonic": "cred（联想credit，相信）+-ible（形容词后缀）→可信的，可靠的",
+        "mnemonicType": "联想"
       },
       {
         "word": "reliable",
-        "meaning": "a. 可靠的、可信赖的",
+        "meaning": "adj.可靠的，可信赖的",
         "x": 17.757,
         "y": 62.568,
         "w": 7.788,
-        "h": 6.831
+        "h": 6.831,
+        "mnemonic": "reli（=rely，依靠）+-able（形容词后缀）→可靠的",
+        "mnemonicType": "构词"
       },
       {
         "word": "reliance",
-        "meaning": "n. 信任、信赖、受信赖的人(或事)",
+        "meaning": "n.依靠，依赖",
         "x": 33.229,
         "y": 45.628,
         "w": 7.788,
@@ -19383,7 +21885,7 @@ window.GROUPS = [
       },
       {
         "word": "gracious",
-        "meaning": "a. 亲切的、慈善的",
+        "meaning": "adj.和葛的，慈祥的，有礼貌的",
         "x": 52.648,
         "y": 15.574,
         "w": 8.204,
@@ -19391,7 +21893,7 @@ window.GROUPS = [
       },
       {
         "word": "graceful",
-        "meaning": "a. 优美的",
+        "meaning": "adj.优美的；得体的",
         "x": 42.471,
         "y": 15.301,
         "w": 7.788,
@@ -19399,7 +21901,7 @@ window.GROUPS = [
       },
       {
         "word": "elegance",
-        "meaning": "n. 高雅、典雅、优雅",
+        "meaning": "n.优雅，雅致",
         "x": 30.426,
         "y": 7.377,
         "w": 8.204,
@@ -19407,11 +21909,13 @@ window.GROUPS = [
       },
       {
         "word": "dubious",
-        "meaning": "a. 可疑的、不确定的",
+        "meaning": "adj.怀疑的；无把握的，拿不准的；可疑的",
         "x": 47.352,
         "y": 86.612,
         "w": 7.373,
-        "h": 6.011
+        "h": 6.011,
+        "mnemonic": "dubi（联想“独臂”）+-ous（形容词后缀） →失去一条手臂的他对未来充满怀疑→怀疑的",
+        "mnemonicType": "联想"
       },
       {
         "word": "skeptic",
@@ -19423,15 +21927,17 @@ window.GROUPS = [
       },
       {
         "word": "elegant",
-        "meaning": "a. 优雅的、端庄的、高雅的",
+        "meaning": "adj.优美的，高雅的；巧妙的",
         "x": 15.369,
         "y": 13.388,
         "w": 7.269,
-        "h": 6.831
+        "h": 6.831,
+        "mnemonic": "e-（出）+leg（腿）+ant（蚂蚁）→蚂蚁露出大腿，动作非常优雅→优美的，高雅的",
+        "mnemonicType": "联想"
       },
       {
         "word": "decide",
-        "meaning": "v. 决定、判决",
+        "meaning": "决定；选定",
         "x": 69.312,
         "y": 81.148,
         "w": 8.362,
@@ -19439,29 +21945,37 @@ window.GROUPS = [
       },
       {
         "word": "liable",
-        "meaning": "a. 有义务的、应负责的、有...倾向的",
+        "meaning": "adj.可能（易于）....·的；负有偿付责任的",
         "x": 33.853,
         "y": 57.104,
         "w": 5.711,
-        "h": 7.104
+        "h": 7.104,
+        "mnemonic": "li（音似lie，躺）+able（音似“饿饱”）→ 我半夜饿了时，继续躺一会儿可能就不饿了一可能····的",
+        "mnemonicType": "联想"
       },
       {
         "word": "luxury",
-        "meaning": "n. 奢侈、豪华；a. 奢侈的、豪华的",
+        "meaning": "n.奢华，奢侈；奢侈品",
         "x": 28.972,
         "y": 31.694,
         "w": 7.061,
-        "h": 8.197
+        "h": 8.197,
+        "mnemonic": "汽车品牌雷克萨斯（",
+        "mnemonicType": "对照"
       },
       {
         "word": "grace",
-        "meaning": "n. 优雅、风度、慈悲、恩惠、体面、赦免、恩典、谢恩祷告；vt. 使优美",
+        "meaning": "n.优雅，体面；宽限期；恩宠宠v.为.....·增色，美化",
         "x": 31.776,
         "y": 19.126,
         "w": 5.607,
-        "h": 7.104
+        "h": 7.104,
+        "mnemonic": "g（联想“哥”）+race（比赛）→哥哥比赛时的动作真“优雅”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 3
   },
   {
     "id": 112,
@@ -19471,11 +21985,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "ridiculous",
-        "meaning": "a. 荒谬的、可笑的",
+        "meaning": "adj.可笑的；荒谬的",
         "x": 63.136,
         "y": 47.783,
         "w": 9.865,
-        "h": 10.837
+        "h": 10.837,
+        "mnemonic": "单词发音类似“瑞迪可乐死”→瑞迪一说话，可乐死我了→可笑的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "slippery",
@@ -19487,19 +22003,23 @@ window.GROUPS = [
       },
       {
         "word": "outgoing",
-        "meaning": "n. 外出、开支、流出；a. 喜欢外出的、即将离职的、乐于助人的",
+        "meaning": "adj.爱交际的，外向的；将卸任的；向外的",
         "x": 84.943,
         "y": 47.291,
         "w": 9.45,
-        "h": 13.793
+        "h": 13.793,
+        "mnemonic": "out-（向外）+going（去，走）→向外走；走出去→外向的；将卸任的",
+        "mnemonicType": "构词"
       },
       {
         "word": "restless",
-        "meaning": "a. 不安静的、慌张的、休息不充分的",
+        "meaning": "adj.坐立不安的，待不住的；不耐烦的",
         "x": 75.286,
         "y": 49.261,
         "w": 7.477,
-        "h": 9.36
+        "h": 9.36,
+        "mnemonic": "rest（休息；静止）+-less（无；没有）一没有休息；不静止→坐立不安的，待不住的；不耐烦的",
+        "mnemonicType": "构词"
       },
       {
         "word": "slipper",
@@ -19527,31 +22047,37 @@ window.GROUPS = [
       },
       {
         "word": "daring",
-        "meaning": "a. 大胆的",
+        "meaning": "adj.勇敢的，敢于冒险的n.大胆，勇敢；胆量受",
         "x": 61.994,
         "y": 67.98,
         "w": 6.542,
-        "h": 15.764
+        "h": 15.764,
+        "mnemonic": "dar（e）（敢于）+-ing（后缀）→勇敢的；勇敢",
+        "mnemonicType": "构词"
       },
       {
         "word": "coarse",
-        "meaning": "a. 粗糙的、下等的、粗俗的",
+        "meaning": "粗糙的；大颗粒的；粗鲁无礼的",
         "x": 16.511,
         "y": 55.172,
         "w": 6.231,
-        "h": 10.837
+        "h": 10.837,
+        "mnemonic": "单词发音类似“烤死”→烈日快把人烤死了，皮肤也因此变得粗糙→粗糙的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "ordeal",
-        "meaning": "n. 严酷考验、痛苦经历、煎熬",
+        "meaning": "n.磨难，折磨；煎熬",
         "x": 41.225,
         "y": 21.182,
         "w": 6.854,
-        "h": 14.286
+        "h": 14.286,
+        "mnemonic": "or（音似all）+deal（处理，应付）→我们都要学会应对“磨难”",
+        "mnemonicType": "联想"
       },
       {
         "word": "vanity",
-        "meaning": "n. 虚荣心、虚无、自负、空虚、时髦的小摆饰",
+        "meaning": "n.自负；虚荣",
         "x": 65.109,
         "y": 11.33,
         "w": 5.815,
@@ -19559,7 +22085,7 @@ window.GROUPS = [
       },
       {
         "word": "rough",
-        "meaning": "n. 粗糙的东西、毛坯、未加工品、梗概、草图、暴徒、艰难；a. 粗糙的、粗暴的、蓬乱的、草率的、大致的、简陋的、暴风雨的、艰难的；vt. 使粗糙、使不平、使蓬乱、粗制、草拟、粗暴对待、对...动粗；vi. 变粗糙；adv. 粗糙地、粗暴地",
+        "meaning": "adj.粗糙的，粗略的；粗野的；艰难的",
         "x": 31.983,
         "y": 30.542,
         "w": 6.231,
@@ -19567,23 +22093,27 @@ window.GROUPS = [
       },
       {
         "word": "tough",
-        "meaning": "n. 恶棍；a. 强硬的、艰苦的、坚固的、坚韧的、粗暴的、咬不动的",
+        "meaning": "adj.坚强的；艰苦的，艰难的；严厉的；强硬的",
         "x": 17.238,
         "y": 34.483,
         "w": 5.4,
-        "h": 11.33
+        "h": 11.33,
+        "mnemonic": "单词发音类似“他服”→“坚强的”他勇于直面困难，令人佩服。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "wary",
-        "meaning": "a. 谨慎的、小心的、机警的、周到的、唯恐的",
+        "meaning": "adj.小心的，谨慎的难",
         "x": 49.74,
         "y": 69.951,
         "w": 5.192,
-        "h": 10.837
+        "h": 10.837,
+        "mnemonic": "war（战争）+y（联想“姨”）→战争中的阿姨一直是很“小心的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "slip",
-        "meaning": "n. 滑、滑行、事故、溜、差错、滑台、下降、插条、后裔、板条、瘦长的年轻人；vi. 滑动、滑倒、失足、溜走、滑落、犯错、变坏；vt. 使滑动、滑过、摆脱、闪开、塞入、从...取接枝；a. 滑动的、滑移的、活络的、有活结的",
+        "meaning": "滑(倒);溜走；下降n.滑倒；差错，疏漏；纸条",
         "x": 5.815,
         "y": 57.635,
         "w": 3.634,
@@ -19591,13 +22121,17 @@ window.GROUPS = [
       },
       {
         "word": "vain",
-        "meaning": "a. 无价值的、徒然的、空虚的、自负的、愚蠢的",
+        "meaning": "adj.徒劳的；自负的性",
         "x": 55.452,
         "y": 14.286,
         "w": 4.361,
-        "h": 9.852
+        "h": 9.852,
+        "mnemonic": "单词发音类似“问”→问他也是白问，都是“徒劳的” ad",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 3
   },
   {
     "id": 113,
@@ -19607,7 +22141,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "radioactivity",
-        "meaning": "n. 放射性",
+        "meaning": "n.放射性",
         "x": 15.409,
         "y": 39.726,
         "w": 11.635,
@@ -19615,7 +22149,7 @@ window.GROUPS = [
       },
       {
         "word": "radioactive",
-        "meaning": "a. 放射性的、有放射能的",
+        "meaning": "adj.放射性的，有辐射的",
         "x": 35.115,
         "y": 55.479,
         "w": 11.006,
@@ -19623,7 +22157,7 @@ window.GROUPS = [
       },
       {
         "word": "radiation",
-        "meaning": "n. 辐射",
+        "meaning": "n.辐射；放射线",
         "x": 27.568,
         "y": 15.068,
         "w": 8.595,
@@ -19631,7 +22165,7 @@ window.GROUPS = [
       },
       {
         "word": "radiator",
-        "meaning": "n. 暖气装置、散热器、辐射体",
+        "meaning": "n.散热器；暖气片",
         "x": 17.4,
         "y": 13.014,
         "w": 7.757,
@@ -19647,23 +22181,27 @@ window.GROUPS = [
       },
       {
         "word": "sparkle",
-        "meaning": "n. 闪耀、火花、活力、发泡；vi. 闪耀、冒火花；vt. 使闪耀",
+        "meaning": "闪烁的光：亮点v.闪烁；生气勃勃",
         "x": 83.229,
         "y": 16.438,
         "w": 6.918,
-        "h": 19.178
+        "h": 19.178,
+        "mnemonic": "单词发音类似“四百颗”→四百颗星星在“闪烁”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "radiate",
-        "meaning": "vt. 放射、散发、辐射、传播、广播；vi. 发光、辐射、流露；a. 有射线的、辐射状的",
+        "meaning": "v.（使热、光、能量）辐射，放射；散发",
         "x": 41.3,
         "y": 15.068,
         "w": 7.233,
-        "h": 15.753
+        "h": 15.753,
+        "mnemonic": "雷达（radar）工作的时候会放射（radiate）电磁波。",
+        "mnemonicType": "对照"
       },
       {
         "word": "radiant",
-        "meaning": "a. 发光的、明亮的、辐射的、容光焕发的",
+        "meaning": "adj.喜气洋洋的，容光焕发的；灿烂的；辐射的",
         "x": 8.281,
         "y": 15.068,
         "w": 6.709,
@@ -19671,11 +22209,13 @@ window.GROUPS = [
       },
       {
         "word": "polish",
-        "meaning": "a. 波兰的；n. 波兰人、上光剂、光泽、优雅；vt. 擦亮、擦去、使完美；vi. 擦亮、变得光亮",
+        "meaning": "亮光剂；擦亮，磨光v.擦亮，抛光；修改，润色",
         "x": 78.512,
         "y": 52.74,
         "w": 6.604,
-        "h": 18.493
+        "h": 18.493,
+        "mnemonic": "pol（音似“抛”）+-ish（后缀）→抛光就是“擦亮”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "gleam",
@@ -19687,13 +22227,17 @@ window.GROUPS = [
       },
       {
         "word": "spark",
-        "meaning": "n. 火花、火星、闪光、无线电报务员、瞬间放电、活力、朝气、花花公子、情郎；vi. 闪光、发火花、求婚；vt. 发动、鼓舞、使有朝气、求婚",
+        "meaning": "n.火花，火星；一丁点v.引发，触发",
         "x": 69.287,
         "y": 16.438,
         "w": 6.184,
-        "h": 19.863
+        "h": 19.863,
+        "mnemonic": "strap plight stripe形近trap相关spark形近sparkle光”相关gleam polish联想s（音似“嘶”）+park（公园）→有人在公园里放烟花，“火花”发出嘶嘶声",
+        "mnemonicType": "形近"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 4
   },
   {
     "id": 114,
@@ -19711,7 +22255,7 @@ window.GROUPS = [
       },
       {
         "word": "enlightening",
-        "meaning": "a. 有启发作用的、使人领悟的",
+        "meaning": "adj.有启迪的，使人感悟白",
         "x": 2.308,
         "y": 10.983,
         "w": 11.228,
@@ -19719,15 +22263,17 @@ window.GROUPS = [
       },
       {
         "word": "illuminate",
-        "meaning": "vt. 照明、用灯装饰、阐明、说明、使灿烂；vi. 照亮、用灯装饰",
+        "meaning": "v.照明，照亮；阐明，解释",
         "x": 56.873,
         "y": 58.382,
         "w": 9.969,
-        "h": 12.717
+        "h": 12.717,
+        "mnemonic": "单词发音类似“一路明你的”→如果你的前方一路都是明亮的，说明有人在默默地给你“照亮”前路。TheEarthisilluminatedbythesu n.太F阳照亮illumination/ilu:m1neiJn/n.启示；阐明；照明",
+        "mnemonicType": "谐音"
       },
       {
         "word": "delightful",
-        "meaning": "a. 令人愉快的、可爱的",
+        "meaning": "adj.使人快乐的，令人愉性的；宜人的",
         "x": 9.864,
         "y": 35.838,
         "w": 9.234,
@@ -19735,7 +22281,7 @@ window.GROUPS = [
       },
       {
         "word": "fantastic",
-        "meaning": "a. 奇妙的、稀奇的、空想的",
+        "meaning": "adj.极好的，了不起的；不切实际的",
         "x": 85.939,
         "y": 15.607,
         "w": 7.87,
@@ -19743,23 +22289,27 @@ window.GROUPS = [
       },
       {
         "word": "enlighten",
-        "meaning": "vt. 教育、启发、启蒙、开导、教导",
+        "meaning": "v.启发，开导；阐明",
         "x": 36.201,
         "y": 12.717,
         "w": 9.024,
-        "h": 12.717
+        "h": 12.717,
+        "mnemonic": "en-（使）+light（光）+-en（动词后缀）→使有光→启发，开导",
+        "mnemonicType": "构词"
       },
       {
         "word": "illusion",
-        "meaning": "n. 幻影、错觉、幻想",
+        "meaning": "n.幻想，错觉",
         "x": 73.872,
         "y": 73.41,
         "w": 7.555,
-        "h": 15.607
+        "h": 15.607,
+        "mnemonic": "单词发音类似“一路引”→想要人生一直有人引路，只能是“幻想”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "illusory",
-        "meaning": "a. 产生幻觉的、幻影的、错觉的",
+        "meaning": "adj.虚假的，幻觉的",
         "x": 86.464,
         "y": 56.069,
         "w": 7.45,
@@ -19775,11 +22325,13 @@ window.GROUPS = [
       },
       {
         "word": "fantasy",
-        "meaning": "n. 幻想、想象的产物",
+        "meaning": "幻想，想象",
         "x": 87.093,
         "y": 78.613,
         "w": 6.925,
-        "h": 14.451
+        "h": 14.451,
+        "mnemonic": "单词发音类似“范特西”→范特西是一个爱“幻想”的人。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "dilemma",
@@ -19791,59 +22343,73 @@ window.GROUPS = [
       },
       {
         "word": "delight",
-        "meaning": "n. 高兴、愉快；vt. 使高兴、乐于；vi. 感到高兴(或愉快、快乐)",
+        "meaning": "n.高兴v.使高兴；使愉快",
         "x": 26.863,
         "y": 34.682,
         "w": 7.345,
-        "h": 16.763
+        "h": 16.763,
+        "mnemonic": "de（音似“弟”）+light（光）→弟弟在黑暗中突然看到一束光，非常“高兴”",
+        "mnemonicType": "联想"
       },
       {
         "word": "stripe",
-        "meaning": "n. 斑纹、条纹",
+        "meaning": "n.条纹；线条",
         "x": 4.722,
         "y": 79.769,
         "w": 5.771,
-        "h": 15.607
+        "h": 15.607,
+        "mnemonic": "st（联想street）+rip（撕扯）+e（字母音似“衣”）→她在大街上撕扯一件“条纹”衣服。",
+        "mnemonicType": "联想"
       },
       {
         "word": "plight",
-        "meaning": "n. 困境、窘境；vt. 宣誓、保证",
+        "meaning": "n.苦难，困境",
         "x": 39.035,
         "y": 70.52,
         "w": 6.506,
-        "h": 17.341
+        "h": 17.341,
+        "mnemonic": "p（联想“扑”）+light(光）→他的希望之光被扑灭，又陷入了“困境”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "ignite",
-        "meaning": "vt. 点燃、使灼热、使兴奋",
+        "meaning": "v.点燃，（使）燃烧，着火",
         "x": 56.978,
         "y": 15.029,
         "w": 5.981,
-        "h": 15.607
+        "h": 15.607,
+        "mnemonic": "ig（音似“一个”）+nite（联想night)→ al在一个没有电的夜晚，我“点燃”了一根蜡烛。",
+        "mnemonicType": "联想"
       },
       {
         "word": "strap",
-        "meaning": "n. 带、皮带；vt. (用皮带)捆扎",
+        "meaning": "n.带子v.用带子系（或捆、扎、扣）好的",
         "x": 16.684,
         "y": 76.301,
         "w": 5.247,
-        "h": 16.763
+        "h": 16.763,
+        "mnemonic": "s（联想“美女”）+trap（陷阱）→一个美女不慎落入陷阱，被人用“带子”救上来了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "strip",
-        "meaning": "n. 长条、条状、带、脱衣舞；vt. 脱衣、被剥去、剥夺、拆卸；vi. 脱衣服",
+        "meaning": "v.脱光衣服；除去，剥去n.（纸、金属、织物等）es条，带",
         "x": 5.876,
         "y": 61.272,
         "w": 4.512,
-        "h": 14.451
+        "h": 14.451,
+        "mnemonic": "st（联想street）+rip（撕扯）→在大街快上撕扯衣服→除去，剥去",
+        "mnemonicType": "联想"
       },
       {
         "word": "fancy",
-        "meaning": "n. 想象力、幻想、喜好；a. 想象的、精美的、新奇的、奇特的、高价的、特级的；vt. 想象、设想、相信、喜爱；vi. 想象、幻想",
+        "meaning": "认为，想象；想要；自负adj.异常复杂的；精致勺；绚丽的n.想象（力）；爱好",
         "x": 88.038,
         "y": 31.792,
         "w": 5.561,
-        "h": 16.763
+        "h": 16.763,
+        "mnemonic": "单词发音类似“烦死”→一个人在很烦的时候可以“想象”一些美好的场景。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "trap",
@@ -19851,7 +22417,9 @@ window.GROUPS = [
         "x": 27.177,
         "y": 83.237,
         "w": 4.197,
-        "h": 15.607
+        "h": 15.607,
+        "mnemonic": "单词发音类似“端扑”→他被人端了一脚，扑到“陷阱”里了。对照他们去山区旅行（trip)，结果因为大雪陷入困境（trap)之中了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "light",
@@ -19863,13 +22431,15 @@ window.GROUPS = [
       },
       {
         "word": "enlightenment",
-        "meaning": "n. 启迪、教化",
+        "meaning": "n.启迪，启发；开",
         "x": 15.74,
         "y": 10.405,
         "w": 14.166,
         "h": 16.185
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 4
   },
   {
     "id": 115,
@@ -19879,7 +22449,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "consideration",
-        "meaning": "n. 考虑、原因",
+        "meaning": "n.仔细考虑",
         "x": 1.261,
         "y": 46.622,
         "w": 12.605,
@@ -19887,11 +22457,13 @@ window.GROUPS = [
       },
       {
         "word": "considerable",
-        "meaning": "a. 相当的、可观的、重要的",
+        "meaning": "adj.相当大（或多、重要等）的",
         "x": 1.996,
         "y": 72.973,
         "w": 11.555,
-        "h": 14.865
+        "h": 14.865,
+        "mnemonic": "consider（考虑）+able（能够）→当回报足够多时，条件也是能够考虑的→相当大（或多、重要等）的",
+        "mnemonicType": "联想"
       },
       {
         "word": "negotiation",
@@ -19903,15 +22475,17 @@ window.GROUPS = [
       },
       {
         "word": "considerate",
-        "meaning": "a. 体贴的、体谅的、考虑周到的",
+        "meaning": "adj.体贴的，体谅的；考虑周到的",
         "x": 31.723,
         "y": 25.0,
         "w": 11.239,
-        "h": 12.838
+        "h": 12.838,
+        "mnemonic": "consider（考虑）+ate（eat的过去式）→ 连吃都考虑到了→考虑周到的",
+        "mnemonicType": "联想"
       },
       {
         "word": "considering",
-        "meaning": "prep. 就...而论；conj. 考虑到",
+        "meaning": "prep.&conj.考虑到；就··.·而言；鉴于",
         "x": 2.731,
         "y": 20.27,
         "w": 11.029,
@@ -19927,7 +22501,7 @@ window.GROUPS = [
       },
       {
         "word": "hesitation",
-        "meaning": "n. 犹豫、踌躇、含糊、口吃、暂停",
+        "meaning": "n.犹豫，迟疑不决",
         "x": 73.845,
         "y": 15.541,
         "w": 9.139,
@@ -19935,7 +22509,7 @@ window.GROUPS = [
       },
       {
         "word": "virginity",
-        "meaning": "n. 处女身份、处女贞洁、童贞",
+        "meaning": "n.处女状态；童贞；原始状态",
         "x": 85.924,
         "y": 57.432,
         "w": 10.819,
@@ -19943,7 +22517,7 @@ window.GROUPS = [
       },
       {
         "word": "negotiate",
-        "meaning": "vi. 商议、谈判、交涉；vt. 谈妥、转让、处理",
+        "meaning": ".谈判，协商；达成(协议) .谈判，协商；达成（协议）",
         "x": 33.824,
         "y": 62.162,
         "w": 9.244,
@@ -19951,15 +22525,17 @@ window.GROUPS = [
       },
       {
         "word": "tentative",
-        "meaning": "n. 试验；a. 试验性的、暂时的",
+        "meaning": "adj.试探性的；犹豫不决的，不确定的；暂定的",
         "x": 86.504,
         "y": 35.135,
         "w": 9.609,
-        "h": 16.892
+        "h": 16.892,
+        "mnemonic": "tent（帐篷）+（t)a（联想“他”）+ti（联想“踢”）+ve（音似“我”）→我和同学露营时住在帐篷里，晚上他踢我，试探我睡着了没有一试探性的",
+        "mnemonicType": "联想"
       },
       {
         "word": "hesitant",
-        "meaning": "a. 迟疑的、踌躇的、犹豫不定的",
+        "meaning": "adj.犹豫的，曙的",
         "x": 73.95,
         "y": 41.216,
         "w": 7.563,
@@ -19967,15 +22543,17 @@ window.GROUPS = [
       },
       {
         "word": "hesitate",
-        "meaning": "vi. 犹豫、迟疑、踌躇、支吾、停顿",
+        "meaning": "v.犹豫；顾虑，疑虑",
         "x": 60.504,
         "y": 28.378,
         "w": 7.983,
-        "h": 14.865
+        "h": 14.865,
+        "mnemonic": "he（他）+sit（坐）+ate（eat的过去式）他坐在餐桌旁，“犹豫”要不要吃点东西。",
+        "mnemonicType": "联想"
       },
       {
         "word": "consider",
-        "meaning": "v. 考虑、思考、认为",
+        "meaning": "v.仔细考虑：认为",
         "x": 18.908,
         "y": 21.622,
         "w": 8.508,
@@ -19983,29 +22561,37 @@ window.GROUPS = [
       },
       {
         "word": "virgin",
-        "meaning": "n. 处女；a. 处女的、贞洁的、纯洁的、初始的、纯的",
+        "meaning": "n.处女；童男；新手adj.未开发的，原始状态的；贞洁的",
         "x": 78.704,
         "y": 68.243,
         "w": 5.96,
-        "h": 15.541
+        "h": 15.541,
+        "mnemonic": "单词发音类似“我进”→我进入了一个“未开发的”原始森林。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "crude",
-        "meaning": "a. 天然的、未成熟的、粗糙的、粗鲁的；n. 天然的物质",
+        "meaning": "adj.粗略的；粗鲁的，粗俗的；天然的",
         "x": 70.483,
         "y": 69.595,
         "w": 5.357,
-        "h": 13.514
+        "h": 13.514,
+        "mnemonic": "单词发音类似“可辱德”→他“粗鲁的”行为可真是有辱品德。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "raw",
-        "meaning": "n. 擦伤处、半成品；a. 生的、未加工的、生疏的、不成熟的、阴冷的、刺痛的、擦掉皮的；vt. 擦伤",
+        "meaning": "adj.生的，未烹制的；原始的；不熟练的",
         "x": 60.714,
         "y": 73.649,
         "w": 3.992,
-        "h": 11.486
+        "h": 11.486,
+        "mnemonic": "单词发音类似“肉”→肉在最开始都是“生的”。",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 4
   },
   {
     "id": 116,
@@ -20015,7 +22601,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "contemplative",
-        "meaning": "a. 沉思的、爱默想的、冥想的",
+        "meaning": "adj.深思熟虑的；冥想的",
         "x": 81.458,
         "y": 23.158,
         "w": 13.438,
@@ -20023,7 +22609,7 @@ window.GROUPS = [
       },
       {
         "word": "contemplation",
-        "meaning": "n. 注视、沉思、盘算",
+        "meaning": "n.深思，沉思，冥想；默默注视",
         "x": 81.875,
         "y": 12.632,
         "w": 12.812,
@@ -20031,7 +22617,7 @@ window.GROUPS = [
       },
       {
         "word": "deliberation",
-        "meaning": "n. 熟虑、熟思、审议",
+        "meaning": "n.审议，考虑；审慎",
         "x": 67.604,
         "y": 41.053,
         "w": 11.146,
@@ -20055,15 +22641,17 @@ window.GROUPS = [
       },
       {
         "word": "contemplate",
-        "meaning": "vt. 注视、沉思、盘算；vi. 冥思苦想",
+        "meaning": "v.考虑；沉思，深思熟虑",
         "x": 68.854,
         "y": 22.456,
         "w": 11.562,
-        "h": 8.421
+        "h": 8.421,
+        "mnemonic": "con-（所有）+templ（联想temple）+ ate→听闻这一切，寺庙里的所有人都陷入了P “沉思”。限",
+        "mnemonicType": "联想"
       },
       {
         "word": "liberation",
-        "meaning": "n. 释放、解放",
+        "meaning": "n.解放",
         "x": 85.208,
         "y": 59.298,
         "w": 8.958,
@@ -20071,15 +22659,17 @@ window.GROUPS = [
       },
       {
         "word": "deliberate",
-        "meaning": "a. 深思熟虑的、故意的、从容的；v. 仔细考虑",
+        "meaning": "adj.故意的，蓄意的；从容不迫的",
         "x": 50.729,
         "y": 40.351,
         "w": 10.0,
-        "h": 8.421
+        "h": 8.421,
+        "mnemonic": "de（音似“弟”）+liberate（解放，使自由）→弟弟能不能零食自由需要妈妈“仔细考虑”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "digestive",
-        "meaning": "a. 消化的、助消化的；n. 助消化药",
+        "meaning": "adj.消化的，和消化有关的",
         "x": 74.896,
         "y": 81.404,
         "w": 8.438,
@@ -20087,7 +22677,7 @@ window.GROUPS = [
       },
       {
         "word": "digestion",
-        "meaning": "n. 消化力、领悟",
+        "meaning": "n.消化，消化能力",
         "x": 64.062,
         "y": 81.053,
         "w": 8.542,
@@ -20095,7 +22685,7 @@ window.GROUPS = [
       },
       {
         "word": "desperate",
-        "meaning": "a. 不顾一切的、危急的、令人绝望的、极渴望的",
+        "meaning": "adj.拼命的；绝望的；非常需要的；危急的",
         "x": 18.125,
         "y": 79.298,
         "w": 9.271,
@@ -20103,7 +22693,7 @@ window.GROUPS = [
       },
       {
         "word": "extremity",
-        "meaning": "n. 极端、极点、困境、绝境",
+        "meaning": "n.极端，末端；尽头",
         "x": 9.271,
         "y": 32.632,
         "w": 8.75,
@@ -20111,7 +22701,7 @@ window.GROUPS = [
       },
       {
         "word": "desirable",
-        "meaning": "a. 令人想望的、可取的",
+        "meaning": "adj.理想的；值得拥有的；值得做的",
         "x": 24.167,
         "y": 18.596,
         "w": 8.542,
@@ -20119,23 +22709,27 @@ window.GROUPS = [
       },
       {
         "word": "diminish",
-        "meaning": "v. (使)减少、(使)变小",
+        "meaning": "减少，（使）减弱，降低；贬低",
         "x": 28.345,
         "y": 78.947,
         "w": 10.092,
-        "h": 7.018
+        "h": 7.018,
+        "mnemonic": "di（联想“弟”）+mi（音似“妹”）+ni（联想“你”）+sh（音似“失”）→有了弟弟妹妹的陪伴，你的烦恼“减少”，痛苦消失。",
+        "mnemonicType": "联想"
       },
       {
         "word": "liberate",
-        "meaning": "vt. 解放、释放、使自由",
+        "meaning": "v.解放；使自由，使摆脱约束（或限制）",
         "x": 69.375,
         "y": 60.702,
         "w": 7.396,
-        "h": 9.123
+        "h": 9.123,
+        "mnemonic": "liber（音似“隶搏”）+-ate（动词后缀） →奴隶努力拼搏来争取自由→解放；使自由",
+        "mnemonicType": "联想"
       },
       {
         "word": "destined",
-        "meaning": "a. 预定的、注定的、命定的",
+        "meaning": "adj.预定；注定的",
         "x": 64.271,
         "y": 6.667,
         "w": 8.021,
@@ -20143,7 +22737,7 @@ window.GROUPS = [
       },
       {
         "word": "desirous",
-        "meaning": "a. 想要的、想望的、渴望的",
+        "meaning": "adj.渴望的，希望的",
         "x": 24.792,
         "y": 4.211,
         "w": 8.021,
@@ -20151,15 +22745,17 @@ window.GROUPS = [
       },
       {
         "word": "despair",
-        "meaning": "n. 绝望、失望；vi. 绝望",
+        "meaning": "n.绝望v.绝望，感到无望",
         "x": 25.625,
         "y": 58.947,
         "w": 7.708,
-        "h": 10.526
+        "h": 10.526,
+        "mnemonic": "de（音似“弟”）+s（联想“失”）+pair（一双）→弟弟丢失了一双限量款鞋子，他快 “绝望”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "liberty",
-        "meaning": "n. 自由、特权、许可、冒失",
+        "meaning": "n.自由",
         "x": 85.729,
         "y": 46.667,
         "w": 6.562,
@@ -20167,7 +22763,7 @@ window.GROUPS = [
       },
       {
         "word": "radical",
-        "meaning": "n. 激进分子、词根、基础、根式、根；a. 激进的、根本的、基本的、根的",
+        "meaning": "n.激进分子adj.激进的；根本的，彻底的",
         "x": 11.458,
         "y": 45.965,
         "w": 6.771,
@@ -20175,7 +22771,7 @@ window.GROUPS = [
       },
       {
         "word": "liberal",
-        "meaning": "n. 自由主义者；a. 慷慨的、不拘泥的、宽大的、自由主义的",
+        "meaning": "adj.开明的；自由的，开放的",
         "x": 85.938,
         "y": 36.491,
         "w": 6.25,
@@ -20183,61 +22779,77 @@ window.GROUPS = [
       },
       {
         "word": "extreme",
-        "meaning": "n. 极端、末端；a. 极端的、尽头的、极度的、偏激的",
+        "meaning": "adj.极度的，极端的；严重的n.极端，极度例",
         "x": 25.208,
         "y": 39.298,
         "w": 8.021,
-        "h": 7.368
+        "h": 7.368,
+        "mnemonic": "ex-（往外）+tre（音似“锤”）+me（我）→他挥舞着大锤把我往外轰，这种行为是D很“严重的”，太过“极端”",
+        "mnemonicType": "联想"
       },
       {
         "word": "destiny",
-        "meaning": "n. 命运、定数",
+        "meaning": "命运，天命，天数",
         "x": 48.646,
         "y": 5.614,
         "w": 7.396,
-        "h": 11.228
+        "h": 11.228,
+        "mnemonic": "de（联想“的”）+s（形似弯曲的路）+ tiny(小的)→走的每条弯路，做的每个微小选择，共同构成了一个人的“命运”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "digest",
-        "meaning": "n. 文摘；vi. 消化；vt. 消化、理解",
+        "meaning": "n.文摘，摘要皮 v.消化；领悟，理解",
         "x": 52.708,
         "y": 80.702,
         "w": 6.146,
-        "h": 10.175
+        "h": 10.175,
+        "mnemonic": "di-（两个）+ge（联想“哥”）+st（联想street)→两个哥哥吃了太多，要去街上散步， “消化”一下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "dismay",
-        "meaning": "n. 沮丧；vt. 使惊愕、使气馁",
+        "meaning": "灰心，丧气；惊v.使失望；使惊",
         "x": 40.625,
         "y": 77.895,
         "w": 7.292,
-        "h": 9.825
+        "h": 9.825,
+        "mnemonic": "di（联想“弟”）+s（联想“似”）+may（音似“妹”）→弟弟听说他和妹妹很相似，十分 “惊愣”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "statue",
-        "meaning": "vt. 以雕像装饰；n. 雕像",
+        "meaning": "n.雕塑，雕像",
         "x": 84.479,
         "y": 68.07,
         "w": 5.938,
-        "h": 8.421
+        "h": 8.421,
+        "mnemonic": "sta（联想stand）+tue（音似“矗”）→ 站立、矗立的建筑物→雕像本单元已学习19 12",
+        "mnemonicType": "联想"
       },
       {
         "word": "impair",
-        "meaning": "vt. 损害、减少、削弱",
+        "meaning": "v.损害；削弱",
         "x": 12.708,
         "y": 60.0,
         "w": 6.354,
-        "h": 9.123
+        "h": 9.123,
+        "mnemonic": "i（我）+m（联想“妹”）+pair（一双）→ 我妹妹长期看手机，一双眼晴都受到了“损害” It'swellknown that obesity impairs sleep.众所周知，肥胖会损害睡眠",
+        "mnemonicType": "联想"
       },
       {
         "word": "desire",
-        "meaning": "n. 欲望、要求；vt. 想要、请求；vi. 渴望",
+        "meaning": "n.愿望；欲望；渴望v.渴望，期望",
         "x": 38.646,
         "y": 10.877,
         "w": 6.458,
-        "h": 10.526
+        "h": 10.526,
+        "mnemonic": "de（音似“弟”）+sir（先生）+e（联想鹅”)→弟弟“渴望”先生讲鹅的故事鹅”)→弟弟“渴望”先生讲鹅的故事。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 8,
+    "lesson": 4
   },
   {
     "id": 117,
@@ -20255,7 +22867,7 @@ window.GROUPS = [
       },
       {
         "word": "reproduction",
-        "meaning": "n. 再现、复制、生殖、繁殖、复制品",
+        "meaning": "n.生殖，繁殖；复制",
         "x": 78.0,
         "y": 43.653,
         "w": 11.895,
@@ -20263,7 +22875,7 @@ window.GROUPS = [
       },
       {
         "word": "duplication",
-        "meaning": "n. 副本、复制",
+        "meaning": "n.复制；重复",
         "x": 83.263,
         "y": 65.325,
         "w": 10.211,
@@ -20279,7 +22891,7 @@ window.GROUPS = [
       },
       {
         "word": "arrangement",
-        "meaning": "n. 排列、整齐、安排",
+        "meaning": "n.安排；整理；约定",
         "x": 71.357,
         "y": 21.672,
         "w": 12.222,
@@ -20295,7 +22907,7 @@ window.GROUPS = [
       },
       {
         "word": "reproduce",
-        "meaning": "v. 繁殖、再生、复制、生殖",
+        "meaning": "复制；再生产；再现；繁殖",
         "x": 83.579,
         "y": 77.09,
         "w": 9.579,
@@ -20303,23 +22915,27 @@ window.GROUPS = [
       },
       {
         "word": "duplicate",
-        "meaning": "n. 副本、复本、复制品；a. 复制的、二重的；vt. 复制、使加倍",
+        "meaning": "v.复制，复印",
         "x": 67.412,
         "y": 69.969,
         "w": 10.904,
-        "h": 9.907
+        "h": 9.907,
+        "mnemonic": "复印（duplicate）可实现一份变双 (double）份。",
+        "mnemonicType": "对照"
       },
       {
         "word": "challenge",
-        "meaning": "n. 挑战、盘问；vt. 向...挑战、要求、怀疑；vi. 挑战、对(证据等)表示异议",
+        "meaning": "挑战；对····.怀疑（或质疑）n.挑战；质疑",
         "x": 20.211,
         "y": 64.396,
         "w": 9.684,
-        "h": 10.217
+        "h": 10.217,
+        "mnemonic": "cha（联想“叉”）+lle（联想“了”）+ n（联想“牛”）+ge（联想“哥”)→弟弟吃饭时用叉子叉了哥哥的牛排，这是在“挑战”他的耐心。",
+        "mnemonicType": "联想"
       },
       {
         "word": "pregnancy",
-        "meaning": "n. 怀孕；丰富、多产；意义深长",
+        "meaning": "n.妊娠，怀孕",
         "x": 64.737,
         "y": 50.774,
         "w": 9.368,
@@ -20327,7 +22943,7 @@ window.GROUPS = [
       },
       {
         "word": "pregnant",
-        "meaning": "a. 怀孕的、充满的、思想丰富的、成果丰硕的",
+        "meaning": "adj.怀孕的；意味深长的",
         "x": 47.895,
         "y": 55.108,
         "w": 9.263,
@@ -20335,11 +22951,13 @@ window.GROUPS = [
       },
       {
         "word": "glorious",
-        "meaning": "a. 光荣的",
+        "meaning": "adj.光荣的，辉煌的：壮丽的",
         "x": 6.526,
         "y": 38.7,
         "w": 8.105,
-        "h": 7.43
+        "h": 7.43,
+        "mnemonic": "tame相关melt lame arrange arrangement ge形近engage engagement reproduction pregnancy reproductive gnant相关divorce duplication dual相关duplicate le近义reproduce couple形近coupon对照glory n.荣誉；赞美；辉煌→glorious adj.",
+        "mnemonicType": "形近"
       },
       {
         "word": "honorary",
@@ -20351,35 +22969,43 @@ window.GROUPS = [
       },
       {
         "word": "trigger",
-        "meaning": "n. 触发器、扳机；vt. 触发、发射、引起；vi. 松开扳柄",
+        "meaning": "v.引发，引起，触发n.扳机；起因，诱因",
         "x": 22.316,
         "y": 79.876,
         "w": 7.474,
-        "h": 9.598
+        "h": 9.598,
+        "mnemonic": "单词发音类似“捶哥”→他捶了哥哥，引发”了矛盾。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "divorce",
-        "meaning": "n. 离婚；vt. 与...离婚",
+        "meaning": "n.&v.离婚；分离",
         "x": 64.737,
         "y": 61.3,
         "w": 7.474,
-        "h": 8.978
+        "h": 8.978,
+        "mnemonic": "单词发音类似“敌我死”→他们视n对方如仇敌，每天斗个你死我活，最后“离婚”了。联想di-（分开）+vorce（音似voice）→夫妻双方经常表达两种声音，这可能会导致“离婚”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "arrange",
-        "meaning": "v. 安排、排列、达成协议",
+        "meaning": ".安排；整理，排列",
         "x": 61.053,
         "y": 25.697,
         "w": 6.947,
-        "h": 5.573
+        "h": 5.573,
+        "mnemonic": "ar-（一再地）+range(范围）→我们的能力都是有限的，只能在一定的范围内“安排事情。",
+        "mnemonicType": "联想"
       },
       {
         "word": "garment",
-        "meaning": "n. 衣服、衣装、外表",
+        "meaning": "n.（一件）衣服",
         "x": 21.158,
         "y": 27.864,
         "w": 8.526,
-        "h": 7.121
+        "h": 7.121,
+        "mnemonic": "gar（音似“尬”）+m（联想“妹”）+ent →妹妹的“衣服”破了，很尴尬。",
+        "mnemonicType": "联想"
       },
       {
         "word": "couple",
@@ -20391,7 +23017,7 @@ window.GROUPS = [
       },
       {
         "word": "coupon",
-        "meaning": "n. 息票、赠券",
+        "meaning": "优惠券",
         "x": 66.842,
         "y": 82.663,
         "w": 11.368,
@@ -20415,19 +23041,23 @@ window.GROUPS = [
       },
       {
         "word": "vulgar",
-        "meaning": "a. 粗俗的、庸俗的、普通的、通俗的、方言的",
+        "meaning": "adj.粗俗的，粗野的；庸俗的",
         "x": 22.947,
         "y": 10.526,
         "w": 6.737,
-        "h": 8.978
+        "h": 8.978,
+        "mnemonic": "单词发音类似“哇哥”→哥哥穿了一件没有品位的衣服，我大吃一惊，觉得他是“庸俗的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "glory",
-        "meaning": "n. 光荣、荣耀、荣誉、壮丽、繁荣；vi. 自豪",
+        "meaning": "n.荣誉；赞美；辉煌",
         "x": 20.211,
         "y": 44.272,
         "w": 5.474,
-        "h": 8.359
+        "h": 8.359,
+        "mnemonic": "单词发音类似“哥捞日”→哥哥要是能把太阳打捞上来，那可是无上的“荣誉”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "range",
@@ -20435,11 +23065,13 @@ window.GROUPS = [
         "x": 48.0,
         "y": 31.579,
         "w": 5.895,
-        "h": 6.502
+        "h": 6.502,
+        "mnemonic": "ran(run的过去式）+ge(联想“哥”)→ 哥哥一般在一定的“范围”内跑步。",
+        "mnemonicType": "联想"
       },
       {
         "word": "dual",
-        "meaning": "a. 双重的、双的；n. 双数",
+        "meaning": "adj.双重的，两部分的",
         "x": 59.895,
         "y": 73.994,
         "w": 4.421,
@@ -20447,11 +23079,13 @@ window.GROUPS = [
       },
       {
         "word": "lame",
-        "meaning": "a. 跛足的、僵痛的、不完全的、金属薄板、不知内情的人；vi. 变跛；vt. 使成残废、使无用",
+        "meaning": "adj.跛的；没有说服力的",
         "x": 58.316,
         "y": 11.765,
         "w": 5.368,
-        "h": 8.05
+        "h": 8.05,
+        "mnemonic": "la（联想“拉”）+me（我）→你需要拉我一下，因为我有点跋足→跋的",
+        "mnemonicType": "联想"
       },
       {
         "word": "melt",
@@ -20463,23 +23097,27 @@ window.GROUPS = [
       },
       {
         "word": "tame",
-        "meaning": "a. 驯服的、柔顺的、被开垦的、顺从的、乏味的、平淡的；vt. 驯养、驯服、制服、失去锋芒；vi. 变得驯服",
+        "meaning": "adj.（动物）驯服的；温顺的v.驯服；制服",
         "x": 70.421,
         "y": 10.217,
         "w": 4.737,
-        "h": 5.573
+        "h": 5.573,
+        "mnemonic": "ta（联想“她”）+me（我）→她“制服了顽劣的我，并帮助我变得更好。",
+        "mnemonicType": "联想"
       },
       {
         "word": "lag",
-        "meaning": "n. 落后、囚犯、迟延、桶板、防护套；a. 最后的；vi. 落后、蹒跚、缓缓而行、滞后；vt. 落后于、押往监狱、加上外套",
+        "meaning": "v.发展缓慢；滞后，落后于",
         "x": 48.0,
         "y": 11.146,
         "w": 4.105,
-        "h": 9.598
+        "h": 9.598,
+        "mnemonic": "单词发音类似“拉哥”→哥哥落后了，需要我拉着他跑→落后于",
+        "mnemonicType": "谐音"
       },
       {
         "word": "engagement",
-        "meaning": "n. 诺言、约会、婚约、交战",
+        "meaning": "n.订婚；约定",
         "x": 70.909,
         "y": 33.746,
         "w": 12.249,
@@ -20487,13 +23125,15 @@ window.GROUPS = [
       },
       {
         "word": "engage",
-        "meaning": "vi. 答应、从事、交战；vt. 使忙碌、雇佣、预定、使从事于、使参加",
+        "meaning": "v.参加；吸引（某人的兴趣）；雇用，聘用",
         "x": 61.053,
         "y": 38.08,
         "w": 6.526,
         "h": 5.573
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 1
   },
   {
     "id": 118,
@@ -20503,7 +23143,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "indignation",
-        "meaning": "n. 愤怒、愤慨、义愤",
+        "meaning": "n.愤概，愤怒",
         "x": 83.011,
         "y": 71.028,
         "w": 11.973,
@@ -20511,7 +23151,7 @@ window.GROUPS = [
       },
       {
         "word": "prestigious",
-        "meaning": "a. 享有声望的",
+        "meaning": "adj.有威望的；声誉高的",
         "x": 14.838,
         "y": 8.1,
         "w": 10.449,
@@ -20519,43 +23159,53 @@ window.GROUPS = [
       },
       {
         "word": "indigenous",
-        "meaning": "a. 本土的、国产的、固有的",
+        "meaning": "adj.土生土长的，本地的n",
         "x": 85.06,
         "y": 83.801,
         "w": 10.133,
-        "h": 7.477
+        "h": 7.477,
+        "mnemonic": "in（里面）+dig（挖）+enous→能在这座山里挖东西的人，大概率是“本地的”居民。",
+        "mnemonicType": "联想"
       },
       {
         "word": "noteworthy",
-        "meaning": "a. 值得注目的、显著的",
+        "meaning": "adj.值得注意的；显著的，重要的",
         "x": 17.764,
         "y": 71.34,
         "w": 10.136,
-        "h": 6.542
+        "h": 6.542,
+        "mnemonic": "note（注意）+worthy（值得的）→值得注意的",
+        "mnemonicType": "构词"
       },
       {
         "word": "reputation",
-        "meaning": "n. 名誉、名声、声望",
+        "meaning": "名声，名誉",
         "x": 28.945,
         "y": 24.611,
         "w": 10.554,
-        "h": 8.411
+        "h": 8.411,
+        "mnemonic": "re-（重复）+put（放）+-ation（名词后缀）→反复把他的名字放到最前面，说明他的 “名声”最大。",
+        "mnemonicType": "联想"
       },
       {
         "word": "anonymous",
-        "meaning": "a. 姓氏不详的、无名的、无特色的",
+        "meaning": "adj.匿名的，不知姓名的；无特色的",
         "x": 17.45,
         "y": 85.358,
         "w": 10.554,
-        "h": 6.231
+        "h": 6.231,
+        "mnemonic": "a（一个）+no（没有）+nym（音似name）+-ous（形容词后缀）→一个没有名字的一匿名的",
+        "mnemonicType": "联想"
       },
       {
         "word": "indignant",
-        "meaning": "a. 愤怒的、愤慨的",
+        "meaning": "adj.愤怒的，愤愤不平的",
         "x": 70.428,
         "y": 79.751,
         "w": 8.882,
-        "h": 8.1
+        "h": 8.1,
+        "mnemonic": "in-（否定前缀）+dign（联想dignity）+ 座 -ant(形容词后缀）→别人让我们没有尊严的时候，我们往往是“愤怒的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "anonymity",
@@ -20567,7 +23217,7 @@ window.GROUPS = [
       },
       {
         "word": "notoriety",
-        "meaning": "n. 恶名、臭名、声名狼藉",
+        "meaning": "n.恶名，坏名声",
         "x": 83.595,
         "y": 12.773,
         "w": 8.359,
@@ -20575,7 +23225,7 @@ window.GROUPS = [
       },
       {
         "word": "notorious",
-        "meaning": "a. 声名狼藉的、臭名昭著的、众人皆知的",
+        "meaning": "adj.声名狼藉的，臭名昭著的",
         "x": 67.294,
         "y": 12.773,
         "w": 9.613,
@@ -20583,7 +23233,7 @@ window.GROUPS = [
       },
       {
         "word": "notation",
-        "meaning": "n. 记号、符号表示法、注释",
+        "meaning": "n.符号，记号",
         "x": 19.958,
         "y": 56.075,
         "w": 7.837,
@@ -20599,31 +23249,37 @@ window.GROUPS = [
       },
       {
         "word": "prestige",
-        "meaning": "n. 声望、威望、威信",
+        "meaning": "n.威望，声望",
         "x": 31.348,
         "y": 9.034,
         "w": 7.628,
-        "h": 7.165
+        "h": 7.165,
+        "mnemonic": "pre-（.…前的，预先）+s（联想“死\"）+ ti(联想“提”）+ge（联想“哥”）→在我们见面前，他死（一直）提自己的哥哥，是因为他哥哥有“声望”",
+        "mnemonicType": "联想"
       },
       {
         "word": "dignity",
-        "meaning": "n. 尊严、高贵",
+        "meaning": "n.尊严；庄重，体面；自尊心",
         "x": 54.023,
         "y": 69.782,
         "w": 7.001,
-        "h": 9.034
+        "h": 9.034,
+        "mnemonic": "dig(挖）+nity（联想“泥土”）→想赢le得“尊严”，最好从底层干起，就像盖房子要先导从挖泥土开始一样，一步步走向成功。",
+        "mnemonicType": "联想"
       },
       {
         "word": "notable",
-        "meaning": "n. 著名人士、值得注意之事物；a. 值得注意的、显著的",
+        "meaning": "adj.值得注意的；显著的，显要的",
         "x": 36.364,
         "y": 70.405,
         "w": 7.732,
-        "h": 8.411
+        "h": 8.411,
+        "mnemonic": "not(e)（注意）+-able（形容词后缀）一值得注意的；显著的，显要的",
+        "mnemonicType": "构词"
       },
       {
         "word": "dignify",
-        "meaning": "vt. 增威严、使高贵、故作显贵",
+        "meaning": "v.使有尊严；使崇高",
         "x": 70.115,
         "y": 62.305,
         "w": 6.792,
@@ -20631,11 +23287,13 @@ window.GROUPS = [
       },
       {
         "word": "esteem",
-        "meaning": "n. 尊敬、尊重；vt. 尊敬、尊重、认为",
+        "meaning": "n.&v.尊重；敬重裁",
         "x": 67.712,
         "y": 40.498,
         "w": 6.792,
-        "h": 6.542
+        "h": 6.542,
+        "mnemonic": "单词发音类似“一丝提门”→他很有力气，用一根丝就能把门提起来，很受人“尊重”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "renown",
@@ -20645,7 +23303,9 @@ window.GROUPS = [
         "w": 7.419,
         "h": 5.607
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 1
   },
   {
     "id": 119,
@@ -20655,7 +23315,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "lubrication",
-        "meaning": "n. 润滑、注油、润滑作用",
+        "meaning": "n.润滑",
         "x": 81.342,
         "y": 70.423,
         "w": 10.168,
@@ -20663,7 +23323,7 @@ window.GROUPS = [
       },
       {
         "word": "fabrication",
-        "meaning": "n. 制造、建造、虚构的谎言",
+        "meaning": "n.捏造的信息",
         "x": 65.304,
         "y": 51.831,
         "w": 10.273,
@@ -20671,7 +23331,7 @@ window.GROUPS = [
       },
       {
         "word": "concealment",
-        "meaning": "n. 隐匿、隐蔽、躲藏",
+        "meaning": "n.隐藏，隐瞒；掩盖",
         "x": 70.545,
         "y": 20.282,
         "w": 11.53,
@@ -20687,19 +23347,23 @@ window.GROUPS = [
       },
       {
         "word": "revelation",
-        "meaning": "n. 揭露、泄露、发觉、默示、启示",
+        "meaning": "n.被揭露的真相；披露，揭露",
         "x": 10.901,
         "y": 10.704,
         "w": 9.644,
-        "h": 7.042
+        "h": 7.042,
+        "mnemonic": "reve（a）l（揭示；透露）+-ation（名词后缀）→披露，揭露",
+        "mnemonicType": "构词"
       },
       {
         "word": "lubricate",
-        "meaning": "vt. 使润滑、涂油；vi. 润滑",
+        "meaning": "v.给....上润滑油；使润滑",
         "x": 66.038,
         "y": 76.901,
         "w": 8.595,
-        "h": 7.606
+        "h": 7.606,
+        "mnemonic": "lube n.润滑油一lubricate v.",
+        "mnemonicType": "对照"
       },
       {
         "word": "enclosure",
@@ -20711,15 +23375,17 @@ window.GROUPS = [
       },
       {
         "word": "fabricate",
-        "meaning": "vt. 制造、建造、装配、伪造",
+        "meaning": ".编造，捏造；制造",
         "x": 47.065,
         "y": 60.563,
         "w": 9.224,
-        "h": 7.324
+        "h": 7.324,
+        "mnemonic": "fabri（联想“发布日”）+cate（音似le刺他”)→在他的新专辑发布日，会有一群人去现场刺（打）他，这是有人“捏造”的谣言。",
+        "mnemonicType": "联想"
       },
       {
         "word": "disclose",
-        "meaning": "vt. 揭露、透露",
+        "meaning": "揭露，透露，泄露",
         "x": 31.761,
         "y": 68.732,
         "w": 8.071,
@@ -20727,11 +23393,13 @@ window.GROUPS = [
       },
       {
         "word": "disguise",
-        "meaning": "n. 假面目、假装；vt. 假装、隐瞒",
+        "meaning": "v.伪装，掩饰n.伪装物",
         "x": 57.023,
         "y": 35.775,
         "w": 7.862,
-        "h": 7.042
+        "h": 7.042,
+        "mnemonic": "dis-（音似“弟似”）+gui（联想“鬼”）+ se→万圣节晚上，弟弟把自已装扮成鬼的样子一伪装",
+        "mnemonicType": "联想"
       },
       {
         "word": "enclose",
@@ -20743,27 +23411,33 @@ window.GROUPS = [
       },
       {
         "word": "texture",
-        "meaning": "n. (织物的)密度、(材料等的)结构、纹理",
+        "meaning": "n.质地；手感；口感",
         "x": 78.931,
         "y": 61.972,
         "w": 6.918,
-        "h": 6.479
+        "h": 6.479,
+        "mnemonic": "text(课本）+（t)ure（联想true）→课本的“质地”真的很好。",
+        "mnemonicType": "联想"
       },
       {
         "word": "release",
-        "meaning": "n. 释放、发泄、豁免、发行、释放证书；vt. 释放、解除、放松、豁免、免除、发布、放弃、让与；n. 发布",
+        "meaning": "v.&n.释放；发布，发行",
         "x": 21.279,
         "y": 26.197,
         "w": 7.128,
-        "h": 6.761
+        "h": 6.761,
+        "mnemonic": "re-（再）+lease（音似“立誓”）→他再次立誓要减肥，并“发布”了这一消息。",
+        "mnemonicType": "联想"
       },
       {
         "word": "conceal",
-        "meaning": "vt. 隐藏、掩盖、隐瞒",
+        "meaning": "v.隐藏，隐瞒；掩盖",
         "x": 56.499,
         "y": 19.155,
         "w": 7.652,
-        "h": 7.042
+        "h": 7.042,
+        "mnemonic": "con-（都）+ceal（联想seal，封上）一都封上了→隐藏，隐瞒；掩盖",
+        "mnemonicType": "联想"
       },
       {
         "word": "greasy",
@@ -20783,7 +23457,7 @@ window.GROUPS = [
       },
       {
         "word": "fabric",
-        "meaning": "n. 织物、布、结构、构造、建筑物",
+        "meaning": "n.织物，布料：（社会、机构、建筑物等的）结构",
         "x": 66.038,
         "y": 64.225,
         "w": 5.87,
@@ -20791,45 +23465,57 @@ window.GROUPS = [
       },
       {
         "word": "unveil",
-        "meaning": "vt. 揭开、揭幕、除去...的面纱；vi. 显露、除去面纱",
+        "meaning": "为·.·揭幕；将··.·公之于众，展示",
         "x": 9.224,
         "y": 38.31,
         "w": 6.394,
-        "h": 7.606
+        "h": 7.606,
+        "mnemonic": "un-（否定前缀）+veil（戴面纱）→不戴面纱→将···公之于众TheEuropeanUnionunveiledaplantocut nergyuse.欧盟公布了一项减少能源使用的十划。",
+        "mnemonicType": "构词"
       },
       {
         "word": "reveal",
-        "meaning": "vt. 露出、显示、透露、揭露、泄露、(神)启示；n. 窗侧、门侧",
+        "meaning": "v.揭示；透露，展现，显露",
         "x": 27.044,
         "y": 11.831,
         "w": 6.289,
-        "h": 6.197
+        "h": 6.197,
+        "mnemonic": "re（字母音似“阿姨”）+veal（音似“围殴”→阿姨报警说一群人在围殴一个老人，并帮警察揭开了那群人的真面目→揭示",
+        "mnemonicType": "联想"
       },
       {
         "word": "mask",
-        "meaning": "n. 面具、假面具、掩饰、石膏面模；vt. 戴面具、掩饰、使模糊；vi. 化装、戴面具、掩饰、参加化装舞会",
+        "meaning": "面具：伪装，掩饰5v.掩饰，遮盖",
         "x": 10.692,
         "y": 49.014,
         "w": 5.451,
-        "h": 7.887
+        "h": 7.887,
+        "mnemonic": "m（联想“妹”）+ask（问）→妹妹很害羞，问问题总是遮遮掩掩→掩饰，遮盖",
+        "mnemonicType": "联想"
       },
       {
         "word": "veil",
-        "meaning": "n. 面纱、面罩、借口、幕、帐、遮蔽物；vt. 戴面纱、隐藏、遮蔽、掩饰；vi. 蒙上面纱",
+        "meaning": "n.面纱：薄薄的遮盖层v.戴面纱；遮掩V",
         "x": 24.423,
         "y": 44.225,
         "w": 3.983,
-        "h": 7.042
+        "h": 7.042,
+        "mnemonic": "扩lubrication lubricate扩greasy近义grease联想v（形似罗马数字5）+e（联想“鹅”）+il（联想ill)→五只鹅生病了，需要佩戴“面纱” 以防止传染。",
+        "mnemonicType": "形近"
       },
       {
         "word": "grease",
-        "meaning": "n. 脂肪、兽脂、油脂、贿赂；vt. 涂脂于、贿赂",
+        "meaning": "n.油脂v.给....加润滑油；在......上涂油",
         "x": 80.503,
         "y": 81.408,
         "w": 6.499,
-        "h": 5.915
+        "h": 5.915,
+        "mnemonic": "gr（联想“官人\"）+ease（放松）→官人要去做推拿放松一下，做之前在身上涂“油脂”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 1
   },
   {
     "id": 120,
@@ -20847,11 +23533,13 @@ window.GROUPS = [
       },
       {
         "word": "contemporary",
-        "meaning": "n. 同时代的人；a. 同时代的、属于同一时期的",
+        "meaning": "n.同代人；同龄人adj.同时代的，当代的",
         "x": 8.333,
         "y": 44.397,
         "w": 13.397,
-        "h": 8.621
+        "h": 8.621,
+        "mnemonic": "con-（所有的）+temporary（暂时的） →所有人只能暂时跟上“当代的”节奏。",
+        "mnemonicType": "联想"
       },
       {
         "word": "occasionally",
@@ -20879,7 +23567,7 @@ window.GROUPS = [
       },
       {
         "word": "occasional",
-        "meaning": "a. 偶然的、临时的",
+        "meaning": "adj.偶尔的；临时的",
         "x": 63.819,
         "y": 14.224,
         "w": 9.81,
@@ -20887,15 +23575,17 @@ window.GROUPS = [
       },
       {
         "word": "temporary",
-        "meaning": "a. 暂时的、临时的；n. 临时工、临时雇员",
+        "meaning": "adj.暂时的，临时的；短暂的",
         "x": 18.565,
         "y": 15.517,
         "w": 10.549,
-        "h": 11.207
+        "h": 11.207,
+        "mnemonic": "tempor（时间）+-ary（后缀）→暂时的，临时的",
+        "mnemonicType": "构词"
       },
       {
         "word": "incident",
-        "meaning": "n. 事件、事变、小事；a. 附带的、易于发生的、外来的、入射的",
+        "meaning": ".事件；（两国间的）冲突",
         "x": 75.949,
         "y": 74.138,
         "w": 7.489,
@@ -20903,7 +23593,7 @@ window.GROUPS = [
       },
       {
         "word": "coincide",
-        "meaning": "vi. 一致、符合",
+        "meaning": ".同时发生；相符，一致",
         "x": 46.414,
         "y": 69.397,
         "w": 8.544,
@@ -20911,7 +23601,7 @@ window.GROUPS = [
       },
       {
         "word": "temporal",
-        "meaning": "a. 时间的、暂时的、现世的、世俗的、颞的、太阳穴的；n. 世间万物、教会财产",
+        "meaning": "adj.时间的；短暂的；世俗的",
         "x": 12.553,
         "y": 69.397,
         "w": 9.388,
@@ -20919,7 +23609,7 @@ window.GROUPS = [
       },
       {
         "word": "occasion",
-        "meaning": "n. 场合、时机、机会、诱因、理由；vt. 惹起、引起",
+        "meaning": "n.特殊场合；时机",
         "x": 47.89,
         "y": 24.138,
         "w": 8.333,
@@ -20927,7 +23617,7 @@ window.GROUPS = [
       },
       {
         "word": "incidental",
-        "meaning": "a. 附带的、偶然的、容易发生的；n. 附带事件",
+        "meaning": "adj.附带发生的，次要的；非有意的n.附带事件",
         "x": 85.443,
         "y": 58.19,
         "w": 9.599,
@@ -20935,13 +23625,15 @@ window.GROUPS = [
       },
       {
         "word": "incidence",
-        "meaning": "n. 发生、发生率、影响、负担者、入射、倾角",
+        "meaning": ".发生率",
         "x": 75.844,
         "y": 58.19,
         "w": 8.639,
         "h": 12.069
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 1
   },
   {
     "id": 121,
@@ -20951,7 +23643,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "distinguishable",
-        "meaning": "a. 区别得出的、辩认得出的、可辨别的",
+        "meaning": "adj.可区分的，可辨认的",
         "x": 43.229,
         "y": 32.272,
         "w": 13.854,
@@ -20967,7 +23659,7 @@ window.GROUPS = [
       },
       {
         "word": "bewilderment",
-        "meaning": "n. 困惑、昏乱",
+        "meaning": "n.迷惘；困惑",
         "x": 38.646,
         "y": 64.119,
         "w": 15.104,
@@ -20975,7 +23667,7 @@ window.GROUPS = [
       },
       {
         "word": "complication",
-        "meaning": "n. 复杂化、复杂情况",
+        "meaning": "n.使复杂化的问题（情况）；并发症",
         "x": 38.75,
         "y": 19.745,
         "w": 11.667,
@@ -20983,7 +23675,7 @@ window.GROUPS = [
       },
       {
         "word": "distinction",
-        "meaning": "n. 区别",
+        "meaning": "n.差别，区别；特点，特质，不同凡响",
         "x": 46.458,
         "y": 40.34,
         "w": 9.896,
@@ -20991,7 +23683,7 @@ window.GROUPS = [
       },
       {
         "word": "distinctive",
-        "meaning": "a. 有特色的、出众的",
+        "meaning": "adj.独特的，有特色的",
         "x": 30.833,
         "y": 41.826,
         "w": 9.896,
@@ -20999,15 +23691,17 @@ window.GROUPS = [
       },
       {
         "word": "distinguish",
-        "meaning": "v. 区别、辨别",
+        "meaning": "v.区分；使出众",
         "x": 63.125,
         "y": 37.58,
         "w": 12.184,
-        "h": 6.794
+        "h": 6.794,
+        "mnemonic": "单词发音类似“弟似听故事”→弟弟似乎在努力地听老师讲故事，试图“区分”故事里的好人和坏人。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "complicated",
-        "meaning": "a. 复杂的",
+        "meaning": "adj.复杂的；难懂的",
         "x": 55.417,
         "y": 13.163,
         "w": 11.25,
@@ -21015,7 +23709,7 @@ window.GROUPS = [
       },
       {
         "word": "perplexity",
-        "meaning": "n. 困惑、混乱状态、使人困惑的事物",
+        "meaning": "n.困惑；迷惘",
         "x": 25.833,
         "y": 57.113,
         "w": 9.375,
@@ -21023,7 +23717,7 @@ window.GROUPS = [
       },
       {
         "word": "extinguish",
-        "meaning": "vt. 熄灭、使消亡、压制、使减色",
+        "meaning": ".熄灭，扑灭；使破灭",
         "x": 46.042,
         "y": 50.318,
         "w": 9.896,
@@ -21031,7 +23725,7 @@ window.GROUPS = [
       },
       {
         "word": "extinction",
-        "meaning": "n. 消失、消灭、废止",
+        "meaning": "n.灭绝，消亡",
         "x": 18.125,
         "y": 49.045,
         "w": 9.271,
@@ -21039,23 +23733,27 @@ window.GROUPS = [
       },
       {
         "word": "complicate",
-        "meaning": "vt. 弄复杂、使错综、使恶化；vi. 变复杂",
+        "meaning": "v.使复杂化",
         "x": 55.104,
         "y": 21.019,
         "w": 10.208,
-        "h": 5.096
+        "h": 5.096,
+        "mnemonic": "complic（联想complex）+-ate（动词后缀）→使复杂化",
+        "mnemonicType": "联想"
       },
       {
         "word": "complexion",
-        "meaning": "n. 肤色、情况、局面",
+        "meaning": "n.面色，气色",
         "x": 21.042,
         "y": 18.896,
         "w": 11.042,
-        "h": 5.096
+        "h": 5.096,
+        "mnemonic": "complex（复杂的）+-ion（名词后缀） →一个人的面部表情和皮肤状况会因各种因素的影响而显得复杂→面色，气色",
+        "mnemonicType": "联想"
       },
       {
         "word": "complexity",
-        "meaning": "n. 复杂、复杂性、复杂的事物",
+        "meaning": "n.复杂性；复杂之处",
         "x": 35.938,
         "y": 6.157,
         "w": 9.583,
@@ -21063,7 +23761,7 @@ window.GROUPS = [
       },
       {
         "word": "confusion",
-        "meaning": "n. 混乱、混淆、无秩序",
+        "meaning": "n.困惑；混淆",
         "x": 38.75,
         "y": 75.159,
         "w": 11.667,
@@ -21071,7 +23769,7 @@ window.GROUPS = [
       },
       {
         "word": "diffusion",
-        "meaning": "n. 散播、传播、蔓延",
+        "meaning": "n.传播，散布",
         "x": 62.396,
         "y": 72.187,
         "w": 11.458,
@@ -21079,7 +23777,7 @@ window.GROUPS = [
       },
       {
         "word": "intrinsic",
-        "meaning": "a. 本质的、原有的、真正的",
+        "meaning": "adj.固有的，内在的，本质的",
         "x": 85.632,
         "y": 21.656,
         "w": 8.222,
@@ -21087,11 +23785,13 @@ window.GROUPS = [
       },
       {
         "word": "intricate",
-        "meaning": "a. 复杂的、错综的、缠结的、难懂的",
+        "meaning": "adj.错综复杂的；难理解的",
         "x": 73.333,
         "y": 15.499,
         "w": 7.812,
-        "h": 5.096
+        "h": 5.096,
+        "mnemonic": "in（里面）+tri（音似“纯”）+cate（音似“刺他”）→内心纯洁的那个人竟然要去刺他，这是让人“难理解的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "intricacy",
@@ -21103,11 +23803,13 @@ window.GROUPS = [
       },
       {
         "word": "disperse",
-        "meaning": "vt. 分散、传播、散开；vi. 分散；a. 分散的",
+        "meaning": "v.（使）分散；传播，散布",
         "x": 65.446,
         "y": 79.193,
         "w": 8.408,
-        "h": 4.883
+        "h": 4.883,
+        "mnemonic": "dis-（否定前缀）+perse(音似“婆撕”)→ 不要到处“传播”她和她的婆婆撕破脸的虚假消息。",
+        "mnemonicType": "联想"
       },
       {
         "word": "bewilder",
@@ -21119,15 +23821,17 @@ window.GROUPS = [
       },
       {
         "word": "instinct",
-        "meaning": "n. 本能、直觉；a. 充满着的",
+        "meaning": "n.本能，天性；直觉",
         "x": 78.958,
         "y": 40.127,
         "w": 6.967,
-        "h": 5.945
+        "h": 5.945,
+        "mnemonic": "单词发音类似“鹰死盯着它”→老鹰死盯着猎物是一种“本能”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "distinct",
-        "meaning": "a. 清楚的、显著的、不同的",
+        "meaning": "adj.清晰的，明白的；截然不同的",
         "x": 33.438,
         "y": 35.456,
         "w": 7.292,
@@ -21135,31 +23839,37 @@ window.GROUPS = [
       },
       {
         "word": "confuse",
-        "meaning": "vt. 使混乱、使狼狈、使困惑",
+        "meaning": "使糊涂，使迷惑；（将·.）混淆",
         "x": 29.271,
         "y": 83.227,
         "w": 7.396,
-        "h": 5.096
+        "h": 5.096,
+        "mnemonic": "con-（一起）+fuse（流）→流到一起→ 混合，混淆→使迷惑",
+        "mnemonicType": "构词"
       },
       {
         "word": "diffuse",
-        "meaning": "v. 散播、传播；a. 散开的、弥漫的",
+        "meaning": "v.普及；散布；渗透",
         "x": 53.229,
         "y": 79.406,
         "w": 6.458,
-        "h": 4.459
+        "h": 4.459,
+        "mnemonic": "dif-（分开）+fuse（流）→散布",
+        "mnemonicType": "构词"
       },
       {
         "word": "perplex",
-        "meaning": "vt. 使困惑、使复杂化、使为难",
+        "meaning": "v.使困惑，使费解",
         "x": 11.042,
         "y": 65.393,
         "w": 7.5,
-        "h": 5.732
+        "h": 5.732,
+        "mnemonic": "per（每）+plex（联想complex）→每个问题都很复杂，这使我很困惑→使困惑",
+        "mnemonicType": "联想"
       },
       {
         "word": "extinct",
-        "meaning": "a. 熄灭的、灭绝的、耗尽的",
+        "meaning": "adj.不再存在的，绝种的；绝迹的",
         "x": 33.646,
         "y": 49.894,
         "w": 6.771,
@@ -21167,7 +23877,7 @@ window.GROUPS = [
       },
       {
         "word": "complex",
-        "meaning": "n. 综合体、情结、络合物；a. 复杂的、组合的",
+        "meaning": "adj.复杂的；难以理解的n.（类型相似的）建筑群",
         "x": 20.938,
         "y": 5.945,
         "w": 8.125,
@@ -21183,7 +23893,7 @@ window.GROUPS = [
       },
       {
         "word": "fusion",
-        "meaning": "n. 熔合物、结合、熔合",
+        "meaning": "n.融合；核聚变,热核反应",
         "x": 58.854,
         "y": 63.482,
         "w": 8.75,
@@ -21207,13 +23917,17 @@ window.GROUPS = [
       },
       {
         "word": "refute",
-        "meaning": "vt. 反驳、驳斥；驳倒",
+        "meaning": "v.驳斥；反驳，否认",
         "x": 65.903,
         "y": 84.501,
         "w": 6.771,
-        "h": 7.431
+        "h": 7.431,
+        "mnemonic": "re-（往回）+fute（=beat，击）→回击→反驳，否认",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 2
   },
   {
     "id": 122,
@@ -21231,7 +23945,7 @@ window.GROUPS = [
       },
       {
         "word": "authoritative",
-        "meaning": "a. 权威性的、官方的、命令式的",
+        "meaning": "adj.命令式的；权威性的",
         "x": 54.102,
         "y": 8.537,
         "w": 11.63,
@@ -21239,7 +23953,7 @@ window.GROUPS = [
       },
       {
         "word": "authenticity",
-        "meaning": "n. 可靠性、真实性",
+        "meaning": "n.真实性；确实性",
         "x": 66.355,
         "y": 39.837,
         "w": 14.226,
@@ -21255,11 +23969,13 @@ window.GROUPS = [
       },
       {
         "word": "authentic",
-        "meaning": "a. 可靠的、可信的、真正的",
+        "meaning": "adj.真正的；真实的；逼真的",
         "x": 56.49,
         "y": 43.496,
         "w": 8.827,
-        "h": 10.976
+        "h": 10.976,
+        "mnemonic": "authen（联想author）+-tic（形容词后缀）→作者的思想通常是“真实的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "authorise",
@@ -21279,13 +23995,17 @@ window.GROUPS = [
       },
       {
         "word": "entitle",
-        "meaning": "vt. 给...权利、取名为、给予名称、叫做",
+        "meaning": "v.使......有权利或资格",
         "x": 39.772,
         "y": 78.862,
         "w": 6.231,
-        "h": 8.537
+        "h": 8.537,
+        "mnemonic": "en-（使）+title（标题；头衔）→使有权利或资格",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 2
   },
   {
     "id": 123,
@@ -21295,7 +24015,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "practicality",
-        "meaning": "n. 实际性、实用性、实际事物",
+        "meaning": "n.可行性",
         "x": 79.512,
         "y": 39.13,
         "w": 10.51,
@@ -21303,27 +24023,33 @@ window.GROUPS = [
       },
       {
         "word": "malpractice",
-        "meaning": "n. 不当治疗、不端行为、渎职",
+        "meaning": "n.渎职，玩忽职守",
         "x": 82.59,
         "y": 14.976,
         "w": 10.722,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "mal-（不良）+practice（实践；行为） →不良的行为→读职，玩忽职守",
+        "mnemonicType": "构词"
       },
       {
         "word": "practicable",
-        "meaning": "a. 可实行的、可做的、可用的",
+        "meaning": "adj.可行的，行得通的",
         "x": 63.588,
         "y": 13.527,
         "w": 11.359,
-        "h": 14.01
+        "h": 14.01,
+        "mnemonic": "practic（e）（实践）+-able（形容词后缀）→可行的，行得通的",
+        "mnemonicType": "构词"
       },
       {
         "word": "practical",
-        "meaning": "a. 实际的、现实的、实用性的",
+        "meaning": "adj.实际的；实用的n.实践课",
         "x": 63.694,
         "y": 40.097,
         "w": 9.023,
-        "h": 13.043
+        "h": 13.043,
+        "mnemonic": "多做练习（practice）就会积累更多实用的（practical）经验。",
+        "mnemonicType": "对照"
       },
       {
         "word": "virtually",
@@ -21335,53 +24061,67 @@ window.GROUPS = [
       },
       {
         "word": "generous",
-        "meaning": "a. 慷慨的、有雅量的、大量的、丰富的",
+        "meaning": "adj.慷慨的，大方的；宽宏大量的",
         "x": 80.042,
         "y": 67.15,
         "w": 8.811,
-        "h": 13.043
+        "h": 13.043,
+        "mnemonic": "genius nuisance相关聪明的” elite intelligence扩intelligent",
+        "mnemonicType": "形近"
       },
       {
         "word": "complete",
-        "meaning": "a. 完全的、十足的、完成的；vt. 完成、完工、使圆满",
+        "meaning": "adj.完全的，彻底的；完整的v.完成；填写（表格）",
         "x": 5.839,
         "y": 63.768,
         "w": 8.493,
-        "h": 14.493
+        "h": 14.493,
+        "mnemonic": "com-（完全）+plete（填满）→完全填满了→完全的，彻底的",
+        "mnemonicType": "构词"
       },
       {
         "word": "absolute",
-        "meaning": "a. 绝对的、专制的、完全的、独立的；n. 绝对事物",
+        "meaning": "adj.完全的；绝对的",
         "x": 24.841,
         "y": 53.623,
         "w": 8.811,
-        "h": 12.56
+        "h": 12.56,
+        "mnemonic": "ab-（一再地）+so（如此）+lute（联想late)→一再地如此晚→完全晚了→完全的",
+        "mnemonicType": "联想"
       },
       {
         "word": "genuine",
-        "meaning": "a. 真正的、真实的、诚恳的",
+        "meaning": "adj.真的；真诚的",
         "x": 63.27,
         "y": 65.7,
         "w": 8.493,
-        "h": 15.459
+        "h": 15.459,
+        "mnemonic": "单词发音类似“真牛”→姐姐“真的” 很牛，是个强者很牛，是个强者。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "virtual",
-        "meaning": "a. 实际上起作用的、虚的、实质的、有效的、事实上生效的",
+        "meaning": "adj.事实上的；虚拟的",
         "x": 26.539,
         "y": 16.908,
         "w": 7.113,
-        "h": 13.043
+        "h": 13.043,
+        "mnemonic": "单词发音类似“凝”→他看起来很龈，但实际上很正经→事实上的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "sheer",
-        "meaning": "a. 绝对的、全然的、纯粹的、透明的、峻峭的；vi. 偏转、偏航；vt. 使急转向、使偏航；adv. 完全、全然、峻峭；n. 偏航",
+        "meaning": "adj.完全的，纯粹的；陡峭的adv.垂直地：陡峭地",
         "x": 9.236,
         "y": 44.928,
         "w": 5.308,
-        "h": 11.111
+        "h": 11.111,
+        "mnemonic": "she（她）+-er（表示人的后缀）→她是个“纯粹的”人。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 2
   },
   {
     "id": 124,
@@ -21391,15 +24131,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "straightforward",
-        "meaning": "a. 笔直的、率直的、明确的、简单的、直接的",
+        "meaning": "adj.简单的；坦率的，诚实的",
         "x": 79.128,
         "y": 78.125,
         "w": 15.576,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "straight（直的）+forward（向前）一坦率的",
+        "mnemonicType": "构词"
       },
       {
         "word": "intelligence",
-        "meaning": "n. 智力、情报、信息",
+        "meaning": "n.智力；情报",
         "x": 4.154,
         "y": 76.339,
         "w": 10.592,
@@ -21407,15 +24149,17 @@ window.GROUPS = [
       },
       {
         "word": "intelligible",
-        "meaning": "a. 可理解的、易理解的、纯概念性的",
+        "meaning": "adj.易懂的，容易理解的",
         "x": 55.971,
         "y": 35.268,
         "w": 10.384,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "in-（否定前缀）+tell（说）+igible一不用说就能让人明白→易懂的",
+        "mnemonicType": "联想"
       },
       {
         "word": "intellectual",
-        "meaning": "n. 有知识者、知识分子、凭理智做事者；a. 智力的、用脑力的、聪明的",
+        "meaning": "n.知识分子；脑力劳动者adj.智力的；有才智的",
         "x": 70.509,
         "y": 12.054,
         "w": 10.177,
@@ -21423,23 +24167,27 @@ window.GROUPS = [
       },
       {
         "word": "intelligent",
-        "meaning": "a. 聪明的、智能的、了解的",
+        "meaning": "adj.聪明的；智能的",
         "x": 20.665,
         "y": 75.0,
         "w": 10.073,
-        "h": 12.054
+        "h": 12.054,
+        "mnemonic": "intel（联想",
+        "mnemonicType": "联想"
       },
       {
         "word": "ingenious",
-        "meaning": "a. 灵敏的、精巧的、聪明的",
+        "meaning": "adj.巧妙的；心灵手巧的；善于创造发明的",
         "x": 14.019,
         "y": 14.732,
         "w": 9.138,
-        "h": 10.268
+        "h": 10.268,
+        "mnemonic": "in（里面）+genious（联想genius）→ 天才的内心→心灵手巧的",
+        "mnemonicType": "联想"
       },
       {
         "word": "intellect",
-        "meaning": "n. 智力、出众的才华、知识分子",
+        "meaning": "n.智力高的人；（尤指高等的）智力",
         "x": 55.763,
         "y": 10.714,
         "w": 8.204,
@@ -21447,31 +24195,37 @@ window.GROUPS = [
       },
       {
         "word": "ingenuity",
-        "meaning": "n. 心灵手巧、精巧、精巧设计",
+        "meaning": "n.独创力；聪明才智",
         "x": 2.388,
         "y": 13.393,
         "w": 11.007,
-        "h": 10.268
+        "h": 10.268,
+        "mnemonic": "单词发音类似“真弄肉丝”→“慷慨的”姐姐真给我弄了一大盘肉丝sharpen sharp",
+        "mnemonicType": "谐音"
       },
       {
         "word": "nuisance",
-        "meaning": "n. 讨厌的东西、讨厌的人、损害",
+        "meaning": "n.令人讨厌的人或事物",
         "x": 15.161,
         "y": 35.268,
         "w": 8.204,
-        "h": 9.375
+        "h": 9.375,
+        "mnemonic": "单词发音类似“牛绅士”→他老是感觉自已很牛，装成个绅士，令人讨厌→令人讨厌的人或事物",
+        "mnemonicType": "谐音"
       },
       {
         "word": "blunder",
-        "meaning": "n. 大错、大失策；vi. 失策、跌跌撞撞地走、犯错；vt. 做错",
+        "meaning": "n.愚蠢的错误v.犯愚蠢的错误",
         "x": 80.374,
         "y": 62.054,
         "w": 7.684,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "直言不讳的（blunt）人可能会犯愚蠢的错误（blunder）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "sharpen",
-        "meaning": "vt. 使尖锐、使敏捷、加重、削尖；vi. 尖锐化、变锋利",
+        "meaning": "v.（使）变锋利",
         "x": 67.601,
         "y": 56.696,
         "w": 7.788,
@@ -21479,37 +24233,47 @@ window.GROUPS = [
       },
       {
         "word": "genius",
-        "meaning": "n. 天才、天赋、精神、神魔",
+        "meaning": "n.天才；天资",
         "x": 29.18,
         "y": 22.321,
         "w": 6.854,
-        "h": 13.839
+        "h": 13.839,
+        "mnemonic": "ge（联想“哥”）+nius（音似“牛死”）→ 哥哥牛死了，是个“天才”",
+        "mnemonicType": "联想"
       },
       {
         "word": "blunt",
-        "meaning": "a. 钝的、坦率的、麻痹的",
+        "meaning": "adj.不锋利的，钝的；直言不讳的",
         "x": 68.328,
         "y": 73.661,
         "w": 5.711,
-        "h": 12.054
+        "h": 12.054,
+        "mnemonic": "单词发音类似“不烂它”→拿刀切了半天肉也切不烂它，因为刀子是“不锋利的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "sharp",
-        "meaning": "n. 半升音调、利刃、骗子；a. 锋利的、明显的、敏锐的、急剧的、尖刻的、严厉的、刺耳的、精明的；adv. 锐利地、急速地",
+        "meaning": "adj.锋利的；清晰的；敏锐的",
         "x": 55.867,
         "y": 66.071,
         "w": 5.919,
-        "h": 12.5
+        "h": 12.5,
+        "mnemonic": "鲨鱼（shark）的牙齿是锋利的（sharp)",
+        "mnemonicType": "对照"
       },
       {
         "word": "elite",
-        "meaning": "n. 精华、精锐、中坚分子",
+        "meaning": "n.社会精英adj.精英的",
         "x": 25.961,
         "y": 52.679,
         "w": 4.777,
-        "h": 11.607
+        "h": 11.607,
+        "mnemonic": "e（字母音似“姨”）+li（联想“离”）+ te（音似“他”）→阿姨离开他后成了“社会精英”。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 2
   },
   {
     "id": 125,
@@ -21519,7 +24283,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "commencement",
-        "meaning": "n. 开始、毕业典礼",
+        "meaning": "n.开始；开端",
         "x": 72.275,
         "y": 54.36,
         "w": 14.603,
@@ -21527,7 +24291,7 @@ window.GROUPS = [
       },
       {
         "word": "immersion",
-        "meaning": "n. 沉浸、专心、陷入",
+        "meaning": "n.沉浸；专心；陷人",
         "x": 70.37,
         "y": 42.442,
         "w": 10.053,
@@ -21551,27 +24315,33 @@ window.GROUPS = [
       },
       {
         "word": "almighty",
-        "meaning": "a. 万能的、全能的",
+        "meaning": "adj.全能的；极大的；全能者",
         "x": 54.921,
         "y": 74.128,
         "w": 8.148,
-        "h": 7.267
+        "h": 7.267,
+        "mnemonic": "al-（=all）+mighty（巨大的）→全能的；极大的",
+        "mnemonicType": "构词"
       },
       {
         "word": "enormous",
-        "meaning": "a. 巨大的、庞大的",
+        "meaning": "adj.巨大的，庞大的",
         "x": 38.73,
         "y": 61.919,
         "w": 9.735,
-        "h": 4.942
+        "h": 4.942,
+        "mnemonic": "e-（往外）+norm（规范）+-ous（形容词后缀）→超出规范的→巨大的",
+        "mnemonicType": "构词"
       },
       {
         "word": "commence",
-        "meaning": "v. (使)开始、得学位",
+        "meaning": "v.开始；着手",
         "x": 57.354,
         "y": 56.977,
         "w": 10.159,
-        "h": 6.395
+        "h": 6.395,
+        "mnemonic": "com-（都）+mence（音似“闷死”）→他的鸡鸭都因闷热室息而死，他得重新“开始”养",
+        "mnemonicType": "联想"
       },
       {
         "word": "gigantic",
@@ -21583,45 +24353,57 @@ window.GROUPS = [
       },
       {
         "word": "immerse",
-        "meaning": "vt. 沉浸、使陷入",
+        "meaning": "v.（使）深陷于，沉浸在",
         "x": 57.354,
         "y": 45.64,
         "w": 8.042,
-        "h": 5.814
+        "h": 5.814,
+        "mnemonic": "i（我）+mmerse（音似“没死”）→我被淹没了→（使）深陷于，沉浸在",
+        "mnemonicType": "联想"
       },
       {
         "word": "immense",
-        "meaning": "a. 极广大的、无边的、非常好的",
+        "meaning": "adj.极大的，巨大的",
         "x": 38.519,
         "y": 39.826,
         "w": 8.995,
-        "h": 7.267
+        "h": 7.267,
+        "mnemonic": "i（我）+mmense（音似“闷死”）→天热得像一个“巨大的”火炉，简直要把我闷死了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "mighty",
-        "meaning": "n. 有势力的人；a. 有势力的、强大的、有力的；adv. 很、极",
+        "meaning": "adj.强而有力的；巨大的崇非",
         "x": 38.413,
         "y": 79.07,
         "w": 7.196,
-        "h": 8.14
+        "h": 8.14,
+        "mnemonic": "一切皆有可能（might），并且有些事可能性非常（mighty）大。",
+        "mnemonicType": "对照"
       },
       {
         "word": "lofty",
-        "meaning": "a. 高的、傲慢的、崇高的、高级的、玄虚的",
+        "meaning": "adj.巍峨的；崇高的，高尚的",
         "x": 54.392,
         "y": 83.721,
         "w": 5.185,
-        "h": 8.14
+        "h": 8.14,
+        "mnemonic": "单词发音类似“老夫忒”→他自称老夫，觉得自己忒高尚了→崇高的，高尚的",
+        "mnemonicType": "谐音"
       },
       {
         "word": "giant",
-        "meaning": "n. 巨人、大力士、巨大怪物；a. 庞大的、巨大的",
+        "meaning": "adj.巨大的；伟大的n.巨人；大公司",
         "x": 38.519,
         "y": 6.395,
         "w": 5.608,
-        "h": 8.43
+        "h": 8.43,
+        "mnemonic": "GIANT是自行车品牌捷安特的英文名称→捷安特想做自行车行业的“巨人”",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 2
   },
   {
     "id": 126,
@@ -21639,7 +24421,7 @@ window.GROUPS = [
       },
       {
         "word": "fragmentation",
-        "meaning": "n. 分裂、破碎",
+        "meaning": "n.分裂，破裂",
         "x": 44.421,
         "y": 8.989,
         "w": 12.842,
@@ -21663,7 +24445,7 @@ window.GROUPS = [
       },
       {
         "word": "fragmentary",
-        "meaning": "a. 碎片的、碎屑的、片断的、断片的、碎块的、不完全的、不连续的、不完整的",
+        "meaning": "adj.残缺不全的，不完整的",
         "x": 30.421,
         "y": 7.865,
         "w": 11.158,
@@ -21719,19 +24501,23 @@ window.GROUPS = [
       },
       {
         "word": "fracture",
-        "meaning": "n. 破碎、骨折；v. (使)破碎、(使)破裂",
+        "meaning": "折断，破裂n.骨折，断裂",
         "x": 22.947,
         "y": 39.326,
         "w": 8.632,
-        "h": 7.584
+        "h": 7.584,
+        "mnemonic": "fr（联想“芙蓉”）+acture（联想structure）→芙蓉的骨骼结构比较脆弱，有“骨折”的风险。",
+        "mnemonicType": "联想"
       },
       {
         "word": "fraction",
-        "meaning": "n. 小部分、破片、分数",
+        "meaning": "小部分，少量",
         "x": 12.842,
         "y": 39.045,
         "w": 8.421,
-        "h": 7.584
+        "h": 7.584,
+        "mnemonic": "fr（联想“芙蓉”）+action（行为）→芙蓉的行为只有“小部分”人可以接受。",
+        "mnemonicType": "联想"
       },
       {
         "word": "solidify",
@@ -21751,11 +24537,13 @@ window.GROUPS = [
       },
       {
         "word": "fragment",
-        "meaning": "n. 碎片、破片、片段",
+        "meaning": "n.碎片；片段",
         "x": 13.158,
         "y": 7.584,
         "w": 9.474,
-        "h": 7.584
+        "h": 7.584,
+        "mnemonic": "fr（联想“芙蓉”）+ag（联想“阿哥\"）+ m（联想“门”）+ent→芙蓉把阿哥赶出了门，阿哥的心变成了“碎片”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "flutter",
@@ -21783,7 +24571,7 @@ window.GROUPS = [
       },
       {
         "word": "frantic",
-        "meaning": "a. 狂乱的、疯狂的",
+        "meaning": "adj.紧张忙乱的，手忙脚乱的；发狂似的n",
         "x": 21.789,
         "y": 22.753,
         "w": 6.947,
@@ -21791,11 +24579,13 @@ window.GROUPS = [
       },
       {
         "word": "fragile",
-        "meaning": "a. 易碎的、脆的",
+        "meaning": "adj.脆弱的，易碎的；虚弱的",
         "x": 13.053,
         "y": 23.034,
         "w": 6.526,
-        "h": 6.18
+        "h": 6.18,
+        "mnemonic": "frag（打碎，破碎）+-ile（形容词后缀)→易碎的",
+        "mnemonicType": "构词"
       },
       {
         "word": "fluent",
@@ -21823,7 +24613,7 @@ window.GROUPS = [
       },
       {
         "word": "frame",
-        "meaning": "n. 框、结构、体格；vt. 构成、设计、制定、使适合、陷害",
+        "meaning": "框架；骨架v.（给）装框架；制定",
         "x": 12.842,
         "y": 58.708,
         "w": 6.737,
@@ -21845,7 +24635,9 @@ window.GROUPS = [
         "w": 5.158,
         "h": 8.708
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 3
   },
   {
     "id": 154,
@@ -21893,7 +24685,10 @@ window.GROUPS = [
         "w": 9.375,
         "h": 87.75510204081633
       }
-    ]
+    ],
+    "partial": true,
+    "unit": 9,
+    "lesson": 4
   },
   {
     "id": 127,
@@ -21911,7 +24706,7 @@ window.GROUPS = [
       },
       {
         "word": "sentimental",
-        "meaning": "a. 感伤的、感情用事的",
+        "meaning": "adj.情感的；伤感的；多愁善感的",
         "x": 8.814,
         "y": 73.307,
         "w": 10.808,
@@ -21919,7 +24714,7 @@ window.GROUPS = [
       },
       {
         "word": "sensational",
-        "meaning": "a. 使人感动的、非常好的",
+        "meaning": "adj.轰动的；耸人听闻的",
         "x": 9.549,
         "y": 47.41,
         "w": 10.598,
@@ -21927,11 +24722,13 @@ window.GROUPS = [
       },
       {
         "word": "sensitivity",
-        "meaning": "n. 敏感、灵敏度",
+        "meaning": "n.体贴；敏感性；灵敏月",
         "x": 4.197,
         "y": 22.311,
         "w": 9.549,
-        "h": 7.968
+        "h": 7.968,
+        "mnemonic": "para-（旁边）+di（联想“低”）+g（联想“个”）+m（联想“妹”）→在旁边一直低头学蝇习的那个人，是妹妹学习的“典范”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "sentiment",
@@ -21951,7 +24748,7 @@ window.GROUPS = [
       },
       {
         "word": "sensation",
-        "meaning": "n. 感觉、轰动",
+        "meaning": "n.知觉，感觉；轰动",
         "x": 26.128,
         "y": 48.207,
         "w": 9.444,
@@ -21975,11 +24772,13 @@ window.GROUPS = [
       },
       {
         "word": "sensitive",
-        "meaning": "a. 敏感的、易感的、灵敏的、感光的",
+        "meaning": "adj.善解人意的；敏感的",
         "x": 18.153,
         "y": 26.295,
         "w": 8.395,
-        "h": 9.163
+        "h": 9.163,
+        "mnemonic": "若一个人什么都能感觉（sense）到，男这个人就是敏感的（sensitive）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "condense",
@@ -21991,7 +24790,7 @@ window.GROUPS = [
       },
       {
         "word": "nonsense",
-        "meaning": "n. 无意义的事、荒谬言行、荒唐",
+        "meaning": "n.胡扯，胡言乱语；毫无意义的话",
         "x": 58.657,
         "y": 12.351,
         "w": 8.709,
@@ -21999,7 +24798,7 @@ window.GROUPS = [
       },
       {
         "word": "sensible",
-        "meaning": "a. 有感觉的、敏感的、明智的",
+        "meaning": "adj.明智的，合理的；可感觉到的，明显的",
         "x": 18.573,
         "y": 8.765,
         "w": 7.975,
@@ -22031,13 +24830,17 @@ window.GROUPS = [
       },
       {
         "word": "sense",
-        "meaning": "n. 感应、感觉、感官、意识、观念、情理、知觉、理智；vt. 感觉、觉察、检测",
+        "meaning": "n.（对重大事情的）感觉，意识；见识；理智v.感到，意识到，觉察出",
         "x": 33.368,
         "y": 19.124,
         "w": 5.247,
-        "h": 7.171
+        "h": 7.171,
+        "mnemonic": "单词发音类似“神似”→神似是一和 “感觉” 做",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 9,
+    "lesson": 4
   },
   {
     "id": 155,
@@ -22071,13 +24874,16 @@ window.GROUPS = [
       },
       {
         "word": "dominance",
-        "meaning": "n. 优势、显性、统治、控制、支配",
+        "meaning": "n.优势；支配，控制",
         "x": 56.739811912225704,
         "y": 65.32258064516128,
         "w": 12.225705329153605,
         "h": 27.419354838709676
       }
-    ]
+    ],
+    "partial": true,
+    "unit": 10,
+    "lesson": 2
   },
   {
     "id": 128,
@@ -22087,7 +24893,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "evaporation",
-        "meaning": "n. 蒸发、脱水、消失",
+        "meaning": "n.蒸发；（逐渐）消失",
         "x": 49.221,
         "y": 69.108,
         "w": 10.696,
@@ -22103,7 +24909,7 @@ window.GROUPS = [
       },
       {
         "word": "moderation",
-        "meaning": "n. 缓和、适度、温和",
+        "meaning": "n.适度，适中",
         "x": 48.183,
         "y": 6.688,
         "w": 10.696,
@@ -22111,15 +24917,17 @@ window.GROUPS = [
       },
       {
         "word": "evaporate",
-        "meaning": "vi. 蒸发、失去水分、消失；vt. 使蒸发、使脱水、使消失",
+        "meaning": "（使）蒸发，挥发；（逐渐）消失了",
         "x": 32.606,
         "y": 75.796,
         "w": 9.969,
-        "h": 8.599
+        "h": 8.599,
+        "mnemonic": "e-（向外）+vapor（蒸汽）+-ate（动词后缀）→（使）蒸发，挥发our",
+        "mnemonicType": "构词"
       },
       {
         "word": "endurance",
-        "meaning": "n. 忍耐、忍耐力、耐性",
+        "meaning": "n.忍耐力，耐久力",
         "x": 61.163,
         "y": 46.178,
         "w": 9.657,
@@ -22151,15 +24959,17 @@ window.GROUPS = [
       },
       {
         "word": "duration",
-        "meaning": "n. 持续时间、持续",
+        "meaning": "n.持续，持续时间",
         "x": 62.098,
         "y": 57.006,
         "w": 7.996,
-        "h": 6.369
+        "h": 6.369,
+        "mnemonic": "dur（持续，持久）+-ation（名词后缀）持续，持续时间prevent preventive al",
+        "mnemonicType": "构词"
       },
       {
         "word": "tolerate",
-        "meaning": "vt. 宽容、容许、有耐力",
+        "meaning": ".容忍，容许；忍受，忍耐",
         "x": 32.814,
         "y": 46.178,
         "w": 7.684,
@@ -22175,19 +24985,23 @@ window.GROUPS = [
       },
       {
         "word": "moderate",
-        "meaning": "a. 适度的、稳健的、中等的、节制的；vt. 节制、减轻、使缓和；vi. 变缓和、主持会议",
+        "meaning": "v.（使）缓和；（使）减轻；节制，克制",
         "x": 32.399,
         "y": 7.325,
         "w": 9.45,
-        "h": 8.28
+        "h": 8.28,
+        "mnemonic": "mode（联想model）+rate（速度）→ 模特走路的速度是“适度的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "vanish",
-        "meaning": "vi. 消失、不见、成为零",
+        "meaning": "v.突然消失；不存在",
         "x": 49.325,
         "y": 83.121,
         "w": 6.334,
-        "h": 6.688
+        "h": 6.688,
+        "mnemonic": "单词发音类似“哇，你失”→哇，你“突然消失”不见了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tenure",
@@ -22205,7 +25019,9 @@ window.GROUPS = [
         "w": 6.542,
         "h": 6.688
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 1
   },
   {
     "id": 129,
@@ -22223,23 +25039,27 @@ window.GROUPS = [
       },
       {
         "word": "convenience",
-        "meaning": "n. 方便、便利的事物、方便的时候",
+        "meaning": ".方便，便利：便利设施",
         "x": 41.754,
         "y": 55.787,
         "w": 11.9,
-        "h": 5.093
+        "h": 5.093,
+        "mnemonic": "con-（所有，都）+venien（音似“为您”）+ce→所有服务都是为了您的“方便”",
+        "mnemonicType": "联想"
       },
       {
         "word": "pedestrian",
-        "meaning": "n. 行人、步行者；a. 人行的、徒步的、呆板的、通俗的、平淡无奇的",
+        "meaning": "n.行人，步行者adj.行人的；平庸乏味的",
         "x": 83.586,
         "y": 84.259,
         "w": 10.359,
-        "h": 6.25
+        "h": 6.25,
+        "mnemonic": "pede（联想pedal）+str（联想street）+ -ian（表示人的后缀）→他骑自行车穿过大街， “行人”纷纷避让。",
+        "mnemonicType": "联想"
       },
       {
         "word": "preventive",
-        "meaning": "a. 预防的、防止的；n. 防止物、预防方法、预防药",
+        "meaning": "adj.预防性的，防备的",
         "x": 3.132,
         "y": 76.852,
         "w": 9.916,
@@ -22247,7 +25067,7 @@ window.GROUPS = [
       },
       {
         "word": "automation",
-        "meaning": "n. 自动化、自动操作",
+        "meaning": "n.自动化",
         "x": 56.889,
         "y": 70.833,
         "w": 10.334,
@@ -22255,7 +25075,7 @@ window.GROUPS = [
       },
       {
         "word": "prevention",
-        "meaning": "n. 阻止、妨碍、预防",
+        "meaning": "n.预防；防止",
         "x": 3.236,
         "y": 67.361,
         "w": 9.916,
@@ -22263,7 +25083,7 @@ window.GROUPS = [
       },
       {
         "word": "convincing",
-        "meaning": "a. 使人信服的、有力的、令人心悦诚服的",
+        "meaning": "adj.令人信服的，有说服力的",
         "x": 75.052,
         "y": 57.87,
         "w": 10.752,
@@ -22279,7 +25099,7 @@ window.GROUPS = [
       },
       {
         "word": "conclusion",
-        "meaning": "n. 结论、结尾、推论",
+        "meaning": "n.结论；结束",
         "x": 80.793,
         "y": 24.074,
         "w": 10.23,
@@ -22287,7 +25107,7 @@ window.GROUPS = [
       },
       {
         "word": "conclusive",
-        "meaning": "a. 决定性的、确定性的、最后的",
+        "meaning": "adj.结论性的",
         "x": 80.689,
         "y": 15.046,
         "w": 10.125,
@@ -22295,7 +25115,7 @@ window.GROUPS = [
       },
       {
         "word": "automatic",
-        "meaning": "n. 自动手枪、自动机械；a. 自动的、机械的、必然的、无意识的",
+        "meaning": "n.自动换挡汽车adj.自动的，自动化的；无意识的",
         "x": 69.624,
         "y": 71.065,
         "w": 9.186,
@@ -22303,15 +25123,17 @@ window.GROUPS = [
       },
       {
         "word": "discharge",
-        "meaning": "vt. 卸下、放出、解雇、拔染、履行、放电；vi. 卸货、流出；n. 卸货、流出、放电",
+        "meaning": "v.排出，流出；释放；解雇；准许（某人） v.排出，流出；释放；解雇；准许（某人）离开",
         "x": 67.954,
         "y": 39.352,
         "w": 9.186,
-        "h": 6.481
+        "h": 6.481,
+        "mnemonic": "dis-（否定前缀）+charge（使承担责任）→不用承担责任→释放；准许离开",
+        "mnemonicType": "构词"
       },
       {
         "word": "hindrance",
-        "meaning": "n. 妨害、障碍、阻碍物",
+        "meaning": "n.妨碍；造成妨碍的人（或物）",
         "x": 5.741,
         "y": 32.407,
         "w": 9.395,
@@ -22335,95 +25157,117 @@ window.GROUPS = [
       },
       {
         "word": "automate",
-        "meaning": "vt.vi. (使)自动化",
+        "meaning": "v.使自动化",
         "x": 41.858,
         "y": 77.315,
         "w": 9.186,
-        "h": 4.398
+        "h": 4.398,
+        "mnemonic": "auto-（自动的）+m（联想move）+ -ate（动词后缀）→使自动化",
+        "mnemonicType": "联想"
       },
       {
         "word": "convince",
-        "meaning": "vt. 说服、使相信",
+        "meaning": "v.使确信；使信服；说服",
         "x": 62.213,
         "y": 61.343,
         "w": 8.455,
-        "h": 4.398
+        "h": 4.398,
+        "mnemonic": "con-（一起，都）+vince（音似“吻死”）→ 我们都使劲地亲吻你，想使你确信，我们真的爱你→使确信",
+        "mnemonicType": "联想"
       },
       {
         "word": "obstacle",
-        "meaning": "n. 障碍、妨害物、阻碍",
+        "meaning": "n.障碍，阻碍",
         "x": 19.102,
         "y": 51.62,
         "w": 8.038,
-        "h": 5.324
+        "h": 5.324,
+        "mnemonic": "单词发音类似“哦，不是特抠”→我不是特别抠，我只是面临经济“障碍”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "conclude",
-        "meaning": "vt. 结束、作结论、推断；vi. 结束、推断",
+        "meaning": ".得出结论；总结；结束",
         "x": 67.119,
         "y": 20.833,
         "w": 8.873,
-        "h": 6.25
+        "h": 6.25,
+        "mnemonic": "con-（所有）+clud（=close）+e→所有的都关闭了→结束",
+        "mnemonicType": "构词"
       },
       {
         "word": "vehicle",
-        "meaning": "n. 交通工具、车辆、传播媒介",
+        "meaning": "n.交通工具，车辆；手段，工具",
         "x": 59.395,
         "y": 84.028,
         "w": 6.994,
-        "h": 5.324
+        "h": 5.324,
+        "mnemonic": "单词发音类似“违要扣”→“车辆”等 “交通工具”违规行驶要扣分。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "prevent",
-        "meaning": "v. 预防、防止、阻止、妨碍",
+        "meaning": "v.阻止，阻碍",
         "x": 21.294,
         "y": 72.685,
         "w": 7.829,
-        "h": 5.324
+        "h": 5.324,
+        "mnemonic": "pre-（前面）+vent（联想went）→他走到我们前面，试图“阻止”我们。",
+        "mnemonicType": "联想"
       },
       {
         "word": "exclude",
-        "meaning": "vt. 除外、排除、排斥",
+        "meaning": ".不包括，不放在考虑之列；把·...·排斥在外",
         "x": 51.67,
         "y": 23.38,
         "w": 7.516,
-        "h": 4.861
+        "h": 4.861,
+        "mnemonic": "ex-（外）+clud（=close）+e→把关在外面→不包括；把··排斥在外exclusive/",
+        "mnemonicType": "构词"
       },
       {
         "word": "saddle",
-        "meaning": "n. 鞍、马鞍、车座、鞍状物；vt. 装以马鞍、使负担；vi. 跨上马鞍",
+        "meaning": "n.马鞍；（自行车或摩托车的）车座至v.给（马）备鞍",
         "x": 73.069,
         "y": 78.241,
         "w": 6.472,
-        "h": 6.25
+        "h": 6.25,
+        "mnemonic": "单词发音类似“赛道”→在赛道上骑马要配备“马鞍”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "hinder",
-        "meaning": "a. 后面的；v. 阻碍、打扰",
+        "meaning": "v.妨碍，阻碍",
         "x": 20.355,
         "y": 32.639,
         "w": 7.098,
-        "h": 6.25
+        "h": 6.25,
+        "mnemonic": "单词发音类似“恨得”→她恨这个人恨得牙痒痒，想要“阻碍”他继续行事。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "hamper",
-        "meaning": "n. 食篮、阻碍物、食盒；vt. 阻碍、使困累、妨碍、牵制",
+        "meaning": "v.妨碍；阻止",
         "x": 19.624,
         "y": 13.194,
         "w": 7.62,
-        "h": 6.019
+        "h": 6.019,
+        "mnemonic": "ham（联想“汉姆”，人名）+p（联想 “扑”）+er（联想“表示人的后缀”）→汉姆扑在一个人身上，“阻止”对方进球。",
+        "mnemonicType": "联想"
       },
       {
         "word": "handy",
-        "meaning": "a. 便利的、敏捷的、容易取得的",
+        "meaning": "adj.手边的，就近的；方便的，便利的",
         "x": 76.514,
         "y": 48.843,
         "w": 5.741,
-        "h": 4.861
+        "h": 4.861,
+        "mnemonic": "hand（手）+-y（形容词后缀）→手边的；方便的",
+        "mnemonicType": "构词"
       },
       {
         "word": "elimination",
-        "meaning": "n. 除去、消除、消灭",
+        "meaning": "n.排除；淘汰；消灭",
         "x": 81.524,
         "y": 32.407,
         "w": 11.065,
@@ -22431,11 +25275,13 @@ window.GROUPS = [
       },
       {
         "word": "eliminate",
-        "meaning": "vt. 除去、排除、剔除、消除",
+        "meaning": ".排除，消除；（比赛中）淘汰",
         "x": 68.058,
         "y": 30.556,
         "w": 8.873,
-        "h": 5.324
+        "h": 5.324,
+        "mnemonic": "）e-（出）+limin（限制）+-ate（动词后缀）→从限制中出去→排除，消除",
+        "mnemonicType": "构词"
       },
       {
         "word": "pedal",
@@ -22445,7 +25291,9 @@ window.GROUPS = [
         "w": 5.532,
         "h": 6.019
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 1
   },
   {
     "id": 130,
@@ -22463,7 +25311,7 @@ window.GROUPS = [
       },
       {
         "word": "inhibition",
-        "meaning": "n. 禁止、抑制、压抑",
+        "meaning": "n.阻止；禁止",
         "x": 57.956,
         "y": 33.654,
         "w": 11.697,
@@ -22471,7 +25319,7 @@ window.GROUPS = [
       },
       {
         "word": "exhibition",
-        "meaning": "n. 表现、展览会、展览品",
+        "meaning": "n.展览（品）；显示",
         "x": 47.418,
         "y": 23.077,
         "w": 9.484,
@@ -22479,55 +25327,67 @@ window.GROUPS = [
       },
       {
         "word": "prohibit",
-        "meaning": "vt. 禁止、阻止",
+        "meaning": ".禁止；阻止",
         "x": 48.367,
         "y": 65.385,
         "w": 7.903,
-        "h": 15.385
+        "h": 15.385,
+        "mnemonic": "pro-（前面）+hibi（联想",
+        "mnemonicType": "联想"
       },
       {
         "word": "display",
-        "meaning": "n. 显示、陈列、炫耀、显示器；vt. 陈列、显示、表现、夸示",
+        "meaning": "v.陈列，展出，展示；显露，显示n.陈列，展览；展示，表演",
         "x": 32.455,
         "y": 71.635,
         "w": 7.165,
-        "h": 14.423
+        "h": 14.423,
+        "mnemonic": "dis（音似“弟死”）+play（玩）→弟弟死活要玩玩具，因为他想给客人“展示”一下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "inhibit",
-        "meaning": "vt. 禁止、抑制；vi. 起抑制作用",
+        "meaning": ".阻止，阻碍；抑制：使拘束",
         "x": 48.577,
         "y": 39.904,
         "w": 6.322,
-        "h": 11.538
+        "h": 11.538,
+        "mnemonic": "in（里面）+hibi（联想",
+        "mnemonicType": "联想"
       },
       {
         "word": "exhibit",
-        "meaning": "n. 显示、显现、展览品、陈列品、展览；vt. 展现、陈列、展览；vi. 开展览会",
+        "meaning": "n.展览品，陈列品v.展出，陈列",
         "x": 32.455,
         "y": 41.827,
         "w": 7.165,
-        "h": 12.5
+        "h": 12.5,
+        "mnemonic": "ex-（向外）+hibi（联想",
+        "mnemonicType": "联想"
       },
       {
         "word": "choke",
-        "meaning": "vt. 窒息、阻塞、噎、抑制；vi. 窒息、阻塞、噎；n. 窒息、噎、阻气门",
+        "meaning": ".（使）室息，卡住；（使）硬壹；堵塞n.室息；硬嘻",
         "x": 62.124,
         "y": 63.942,
         "w": 5.526,
-        "h": 11.058
+        "h": 11.058,
+        "mnemonic": "单词发音类似“撬开”→医生撬开婴儿的嘴，取出了“卡住”的鱼刺。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "array",
-        "meaning": "n. 排列、衣服、大批、军队；vt. 布署、打扮、排列",
+        "meaning": "n.大量；排列v.排列",
         "x": 32.561,
         "y": 15.385,
         "w": 5.479,
-        "h": 9.615
+        "h": 9.615,
+        "mnemonic": "ar-（一再）+ray（光线）→一再地将大量”珠宝“排列”在光线下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "prohibition",
-        "meaning": "n. 禁令、禁止",
+        "meaning": "n.（尤指通过法律的）禁止，阻止",
         "x": 59.167,
         "y": 48.558,
         "w": 12.171,
@@ -22535,13 +25395,17 @@ window.GROUPS = [
       },
       {
         "word": "embrace",
-        "meaning": "n. 拥抱；vt. 拥抱、互相拥抱、包含、收买；vi. 拥抱",
+        "meaning": ".拥抱；包括，包含；欣然接受",
         "x": 58.693,
         "y": 77.404,
         "w": 11.275,
-        "h": 11.058
+        "h": 11.058,
+        "mnemonic": "em-（使；进入）+brace（手臂）→使进入手臂→拥抱",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 1
   },
   {
     "id": 131,
@@ -22551,23 +25415,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "locomotive",
-        "meaning": "n. 火车头、机车；a. 运转的、火车头的、移动的",
+        "meaning": ".机车：火车头adj.移动的，运动的",
         "x": 49.062,
         "y": 82.154,
         "w": 10.729,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "loco（音似“劳嗑”）+mot（=move）+ -ive（后缀）→他们在“移动的”“火车头”里崂嗑。",
+        "mnemonicType": "联想"
       },
       {
         "word": "antagonism",
-        "meaning": "n. 对立、敌对、敌意",
+        "meaning": "n.对抗情绪；敌对；敌意",
         "x": 76.562,
         "y": 76.615,
         "w": 10.625,
-        "h": 6.462
+        "h": 6.462,
+        "mnemonic": "ant(i)-（对抗）+agon（联想agony，痛苦）+-ism（名词后缀）→痛苦源于“对抗情绪”",
+        "mnemonicType": "联想"
       },
       {
         "word": "motivation",
-        "meaning": "n. 动机、刺激、推动",
+        "meaning": "n.动机；动力",
         "x": 7.188,
         "y": 71.692,
         "w": 10.104,
@@ -22575,15 +25443,17 @@ window.GROUPS = [
       },
       {
         "word": "irrational",
-        "meaning": "n. 无理数；a. 无理性的、不合理的",
+        "meaning": "adj.不合理的，不理性的",
         "x": 18.333,
         "y": 55.385,
         "w": 8.542,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "ir-（否定前缀）+rational（合理的，理性的)→不合理的，不理性的",
+        "mnemonicType": "构词"
       },
       {
         "word": "agitation",
-        "meaning": "n. 激动、焦虑、煽动、搅动、摇动",
+        "meaning": "n.焦虑不安；煽动",
         "x": 68.125,
         "y": 63.692,
         "w": 8.438,
@@ -22591,7 +25461,7 @@ window.GROUPS = [
       },
       {
         "word": "impulsive",
-        "meaning": "a. 冲动的、受感情驱使的、任性的",
+        "meaning": "adj.凭冲动行事的；易冲动的",
         "x": 77.708,
         "y": 47.077,
         "w": 11.354,
@@ -22599,7 +25469,7 @@ window.GROUPS = [
       },
       {
         "word": "emotional",
-        "meaning": "a. 情绪的、情感的",
+        "meaning": "adj.情绪的；情绪激动的有感染力的",
         "x": 8.021,
         "y": 30.769,
         "w": 9.479,
@@ -22607,11 +25477,13 @@ window.GROUPS = [
       },
       {
         "word": "impromptu",
-        "meaning": "n. 即席演出、即兴曲；a. 即席的；adv. 即席",
+        "meaning": "adj.&adv.无准备的 地；即兴的 地",
         "x": 82.917,
         "y": 19.385,
         "w": 10.208,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "im-（不）+prompt（提示）+u（字母音同you)→不给你提示就让你自已做，你是“无准备的”。准备的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "promotion",
@@ -22623,19 +25495,23 @@ window.GROUPS = [
       },
       {
         "word": "motivate",
-        "meaning": "vt. 给与动机、刺激、提高...的学习欲望、促动",
+        "meaning": "v.成为·....·的动机；激发，激励",
         "x": 23.854,
         "y": 71.385,
         "w": 8.958,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "motiv（e）（动机）+-ate（动词后缀）→ 使有动机→成为·的动机；激发",
+        "mnemonicType": "构词"
       },
       {
         "word": "rational",
-        "meaning": "a. 理性的、合理的；n. 有理数",
+        "meaning": "adj.合理的，理性的；理智的",
         "x": 10.0,
         "y": 42.462,
         "w": 7.604,
-        "h": 8.308
+        "h": 8.308,
+        "mnemonic": "ratio（比率）+n（a）（联想“拿”）+-al（形容词后缀）→他总是拿比率作依据，是个很理性的”人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "mobilise",
@@ -22647,83 +25523,103 @@ window.GROUPS = [
       },
       {
         "word": "agitate",
-        "meaning": "vt. 使摇动、搅动、使激动、使不安；vi. 鼓动、煽动",
+        "meaning": "v.鼓动，煽动；使焦虑不安；搅动",
         "x": 54.792,
         "y": 64.0,
         "w": 6.979,
-        "h": 8.615
+        "h": 8.615,
+        "mnemonic": "单词发音类似“爱激他的”→你总是爱用话语激他→煽动",
+        "mnemonicType": "谐音"
       },
       {
         "word": "emotion",
-        "meaning": "n. 情绪、激动、强烈的情感",
+        "meaning": "n.情感，情绪",
         "x": 24.583,
         "y": 36.615,
         "w": 8.333,
-        "h": 8.308
+        "h": 8.308,
+        "mnemonic": "e-（向外）+motion（移动）→向外移动、流露出来的东西→情感，情绪",
+        "mnemonicType": "构词"
       },
       {
         "word": "impulse",
-        "meaning": "n. 冲动、驱使、刺激、推动、冲力、建议、脉冲；vt. 推动",
+        "meaning": ".冲动，心血来潮；推动力；刺激",
         "x": 83.75,
         "y": 34.154,
         "w": 7.812,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "im-（=in-，里面）+pul（联想“扑了”）+ se→内心的“冲动”让我想要扑过去。",
+        "mnemonicType": "联想"
       },
       {
         "word": "impetus",
-        "meaning": "n. 动力、推动力、动量",
+        "meaning": ".动力；推动",
         "x": 70.312,
         "y": 36.923,
         "w": 7.917,
-        "h": 9.846
+        "h": 9.846,
+        "mnemonic": "im-（=in-，里面）+pet（宠物）+us（我们）→在家里养宠物，可以“推动”我们责任感的培养。",
+        "mnemonicType": "联想"
       },
       {
         "word": "promote",
-        "meaning": "vt. 促进、晋升、创办、推销",
+        "meaning": "v.促进，推动；提升；推销",
         "x": 54.792,
         "y": 24.0,
         "w": 8.438,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "pro-（向前）+mot（=move）+e→向前移动→促进，推动",
+        "mnemonicType": "构词"
       },
       {
         "word": "remote",
-        "meaning": "a. 遥远的、偏僻的、疏远的、微少的",
+        "meaning": "adj.遥远的；疏远的；远程的",
         "x": 55.0,
         "y": 46.462,
         "w": 6.875,
-        "h": 5.846
+        "h": 5.846,
+        "mnemonic": "回+（o）+（回）- 移动，离目标越来越远→遥远的",
+        "mnemonicType": "构词"
       },
       {
         "word": "prompt",
-        "meaning": "n. 激励、提示、提醒物、提词、付款期限；a. 迅速的、敏捷的、立刻的、提词员的；vt. 激励、鼓动、提示；adv. 准时地",
+        "meaning": "adj.立即的v.促使；激励n.提示",
         "x": 70.208,
         "y": 23.077,
         "w": 6.875,
-        "h": 7.692
+        "h": 7.692,
+        "mnemonic": "pro-（在前）+m（联想“妹”）+pt（联想“扑他”）→妹妹看到面前的哥哥，立即扑向他→立即的",
+        "mnemonicType": "联想"
       },
       {
         "word": "mobile",
-        "meaning": "a. 移动的、易变的、机动的；n. 活动物体",
+        "meaning": "adj.可移动的",
         "x": 25.938,
         "y": 15.692,
         "w": 6.979,
-        "h": 7.385
+        "h": 7.385,
+        "mnemonic": "mob（=move）+-ile（形容词后缀）→ 可移动的",
+        "mnemonicType": "构词"
       },
       {
         "word": "motel",
-        "meaning": "n. 汽车旅馆",
+        "meaning": "n.汽车旅馆",
         "x": 35.833,
         "y": 82.154,
         "w": 5.938,
-        "h": 7.692
+        "h": 7.692,
+        "mnemonic": "mo（=motor，汽车）+tel（=hotel，旅馆）→汽车旅馆",
+        "mnemonicType": "构词"
       },
       {
         "word": "pulse",
-        "meaning": "n. 脉冲、脉搏、情绪、意向、拍子、豆类；vi. 跳动、脉跳；vt. 使跳动、用脉冲调制",
+        "meaning": "n.脉搏v.搏动，跳动",
         "x": 80.104,
         "y": 59.385,
         "w": 5.938,
-        "h": 9.231
+        "h": 9.231,
+        "mnemonic": "人在冲动（impulse）时，脉搏（pulse）跳得很快。",
+        "mnemonicType": "对照"
       },
       {
         "word": "move",
@@ -22733,7 +25629,9 @@ window.GROUPS = [
         "w": 6.25,
         "h": 8.923
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 1
   },
   {
     "id": 132,
@@ -22751,11 +25649,13 @@ window.GROUPS = [
       },
       {
         "word": "flourish",
-        "meaning": "vi. 繁荣、茂盛、活跃、手舞足蹈；vt. 挥舞、夸耀；n. 挥舞、炫耀、茂盛、兴旺、华丽词藻",
+        "meaning": "v.繁荣；兴旺；茁壮成长",
         "x": 26.327,
         "y": 66.667,
         "w": 7.284,
-        "h": 16.026
+        "h": 16.026,
+        "mnemonic": "flour（=flower）+-ish（动词后缀）→ 像开花一样→繁荣；茁壮成长",
+        "mnemonicType": "构词"
       },
       {
         "word": "baby boom",
@@ -22767,7 +25667,7 @@ window.GROUPS = [
       },
       {
         "word": "gloomy",
-        "meaning": "a. 抑沉的、忧闷的、黑暗的、悲观的",
+        "meaning": "adj.忧郁的；阴暗的",
         "x": 84.183,
         "y": 50.641,
         "w": 7.076,
@@ -22775,37 +25675,47 @@ window.GROUPS = [
       },
       {
         "word": "gloom",
-        "meaning": "n. 忧郁、暗处、幽暗；vi. 变忧沉、变黑暗；vt. 使忧郁、使黑暗",
+        "meaning": "n.忧郁，愁闷，无望；幽暗，黑暗，昏暗",
         "x": 72.425,
         "y": 51.923,
         "w": 6.243,
-        "h": 15.385
+        "h": 15.385,
+        "mnemonic": "g（联想“哥”）+loo（形似100）+m（联想“妹”）→哥哥和妹妹相距百里，无法相见，于是两人心情有些“忧郁”",
+        "mnemonicType": "联想"
       },
       {
         "word": "bloom",
-        "meaning": "n. 花、开花、青春、钢块；vi. 开花、焕发青春、茂盛；vt. 使茂盛、把...轧成钢坯",
+        "meaning": "v.开花；兴旺n.花朵",
         "x": 70.864,
         "y": 16.026,
         "w": 6.556,
-        "h": 16.026
+        "h": 16.026,
+        "mnemonic": "bloo（形似6，100）+m（联想“妹”）→ 花园里的6，100朵花在妹妹的精心照料下“开花”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "boom",
-        "meaning": "n. 繁荣、隆隆声；vi. 急速发展、发隆隆声；vt. 使兴旺、发隆隆声",
+        "meaning": "n.繁荣，激增；流行v.繁荣；隆隆作响",
         "x": 40.791,
         "y": 53.846,
         "w": 6.035,
-        "h": 18.59
+        "h": 18.59,
+        "mnemonic": "boo（形似600）+m（联想meter）→方圆600米内都是一派“繁荣”的景象。",
+        "mnemonicType": "联想"
       },
       {
         "word": "loom",
-        "meaning": "n. 织布机、若隐若现的景象；vi. 朦胧地出现、隐约可见、可怕地出现",
+        "meaning": "v.赫然耸现；（尤指）令人惊恐地隐现；显得突出；逼近n.织布机",
         "x": 39.646,
         "y": 16.667,
         "w": 5.515,
-        "h": 17.308
+        "h": 17.308,
+        "mnemonic": "loo（形似100）+m（联想“妹”）→100米外有个妹妹，在人群中“显得突出”。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 1
   },
   {
     "id": 133,
@@ -22815,23 +25725,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "collective",
-        "meaning": "a. 集体的、聚集的、共同的",
+        "meaning": "adj.集体的，共有的，共同的",
         "x": 13.305,
         "y": 76.786,
         "w": 9.504,
-        "h": 11.607
+        "h": 11.607,
+        "mnemonic": "collect（收集）+-ive（形容词后缀）→ 收集在一起的→集体的，共有的",
+        "mnemonicType": "构词"
       },
       {
         "word": "negligible",
-        "meaning": "a. 可以忽略的、不足取的、无用的",
+        "meaning": "adj.可以忽视的，微不足道的，不值一提的",
         "x": 65.153,
         "y": 13.393,
         "w": 9.82,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "neglect v.&n.忽视一negligible adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "neglectful",
-        "meaning": "a. 不小心的、疏忽的",
+        "meaning": "adj.马虎的；不重视的；忽视的",
         "x": 54.382,
         "y": 12.946,
         "w": 9.82,
@@ -22839,7 +25753,7 @@ window.GROUPS = [
       },
       {
         "word": "selective",
-        "meaning": "a. 选择的、选择性的",
+        "meaning": "adj.选择性的，有选择的",
         "x": 5.491,
         "y": 59.821,
         "w": 8.553,
@@ -22847,7 +25761,7 @@ window.GROUPS = [
       },
       {
         "word": "selection",
-        "meaning": "n. 选择、选文、精选品",
+        "meaning": "n.选择，挑选；选拔",
         "x": 5.491,
         "y": 42.411,
         "w": 8.553,
@@ -22863,7 +25777,7 @@ window.GROUPS = [
       },
       {
         "word": "negligent",
-        "meaning": "a. 疏忽的、粗心的、不在意的",
+        "meaning": "adj.疏忽的；放松的；漫不经心的",
         "x": 76.874,
         "y": 14.732,
         "w": 8.765,
@@ -22879,7 +25793,7 @@ window.GROUPS = [
       },
       {
         "word": "lecturer",
-        "meaning": "n. 演讲者、讲师",
+        "meaning": "n.讲课者，演讲者",
         "x": 55.649,
         "y": 59.375,
         "w": 7.709,
@@ -22887,7 +25801,7 @@ window.GROUPS = [
       },
       {
         "word": "ignorant",
-        "meaning": "a. 无知识的、不知道的、由无知产生的",
+        "meaning": "adj.无知的，愚昧的；很无礼的",
         "x": 67.371,
         "y": 27.679,
         "w": 8.131,
@@ -22911,11 +25825,13 @@ window.GROUPS = [
       },
       {
         "word": "dialect",
-        "meaning": "n. 方言、同源语",
+        "meaning": "n.方言，土话",
         "x": 30.729,
         "y": 75.0,
         "w": 6.969,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "dia（联想“嗲”）+lect（说）→他们说的“方言”听起来很嗲。",
+        "mnemonicType": "联想"
       },
       {
         "word": "lecture",
@@ -22927,43 +25843,53 @@ window.GROUPS = [
       },
       {
         "word": "neglect",
-        "meaning": "n. 疏忽、忽略、漏做；vt. 疏忽、忽视、不顾",
+        "meaning": "v.疏于照顾：忽视，不予重视；疏漏，疏忽n.忽略",
         "x": 41.499,
         "y": 28.125,
         "w": 7.286,
-        "h": 10.714
+        "h": 10.714,
+        "mnemonic": "annoy相关notion",
+        "mnemonicType": "音近"
       },
       {
         "word": "select",
-        "meaning": "a. 挑选出来的、极好的；v. 选择、挑选；n. 被挑选者、精萃",
+        "meaning": "v.选择；挑选",
         "x": 21.331,
         "y": 52.232,
         "w": 5.702,
-        "h": 9.821
+        "h": 9.821,
+        "mnemonic": "se-（分开）+lect（选择）→挑选",
+        "mnemonicType": "构词"
       },
       {
         "word": "notion",
-        "meaning": "n. 概念、观念、想法、打算、别致的小东西",
+        "meaning": "n.观念，想法",
         "x": 78.375,
         "y": 47.768,
         "w": 8.003,
-        "h": 9.375
+        "h": 9.375,
+        "mnemonic": "单词发音类似“闹心”→女儿错误的想法”使我很闹心。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "ignore",
-        "meaning": "vt. 不理睬、忽视、驳回、忽略",
+        "meaning": ".忽视，对·..·不予理会，不予理睬",
         "x": 56.389,
         "y": 41.518,
         "w": 6.125,
-        "h": 9.821
+        "h": 9.821,
+        "mnemonic": "单词发音类似“一个闹”→他面对一个吵闹的人所采取的行动就是“忽视”对方。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "annoy",
-        "meaning": "vt. 使恼怒、骚扰",
+        "meaning": "v.使恼怒，使生气；打扰",
         "x": 68.215,
         "y": 44.196,
         "w": 6.23,
-        "h": 9.821
+        "h": 9.821,
+        "mnemonic": "an（一个）+noy（音似“闹”）→这个小孩一个劲地闹，着实让家长生气→使生气",
+        "mnemonicType": "联想"
       },
       {
         "word": "elect",
@@ -22973,7 +25899,9 @@ window.GROUPS = [
         "w": 5.174,
         "h": 11.161
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 2
   },
   {
     "id": 134,
@@ -22983,7 +25911,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "disputable",
-        "meaning": "a. 有讨论余地的、未确定的",
+        "meaning": "adj.可质疑的；可商權的",
         "x": 17.134,
         "y": 21.788,
         "w": 9.034,
@@ -22991,7 +25919,7 @@ window.GROUPS = [
       },
       {
         "word": "combative",
-        "meaning": "a. 好斗的、好事的",
+        "meaning": "adj.好战的；好争论的",
         "x": 70.509,
         "y": 22.905,
         "w": 9.657,
@@ -22999,39 +25927,47 @@ window.GROUPS = [
       },
       {
         "word": "conflict",
-        "meaning": "n. 战斗、冲突、矛盾、争执；vi. 争执、战斗、冲突、抵触",
+        "meaning": "n.抵触，冲突，矛盾；战争",
         "x": 56.698,
         "y": 64.804,
         "w": 7.788,
-        "h": 13.966
+        "h": 13.966,
+        "mnemonic": "con-（所有）+flict（音似“飞来刺他”）→ con-（所有）+flict（音似“飞来刺他”）一所有人飞奔过来刺（打）他，因为发生了“冲突”",
+        "mnemonicType": "联想"
       },
       {
         "word": "dispute",
-        "meaning": "n. 争论；v. 争论",
+        "meaning": "n.争论，辩论；纠纷v.对..表示异议（或怀疑）",
         "x": 33.645,
         "y": 31.285,
         "w": 7.165,
-        "h": 12.849
+        "h": 12.849,
+        "mnemonic": "dis-（分开）+put（思考）+e→不同的思考，想法不一→争论",
+        "mnemonicType": "构词"
       },
       {
         "word": "debate",
-        "meaning": "n. 辩论、讨论；v. 争论、辩论",
+        "meaning": "n.&v.争论，辩论",
         "x": 19.834,
         "y": 41.341,
         "w": 6.542,
-        "h": 15.084
+        "h": 15.084,
+        "mnemonic": "lect（说，讲）+-ure（后缀）→讲座，讲课，演讲",
+        "mnemonicType": "构词"
       },
       {
         "word": "combat",
-        "meaning": "n. 争斗、战斗；vi. 战斗、争斗；vt. 与...战斗、与...斗争",
+        "meaning": "n.战斗，搏斗；打仗v.与.....搏斗，战斗",
         "x": 55.659,
         "y": 31.844,
         "w": 7.788,
-        "h": 13.966
+        "h": 13.966,
+        "mnemonic": "com-（一起）+bat（=beat）→战斗",
+        "mnemonicType": "构词"
       },
       {
         "word": "beat",
-        "meaning": "n. 心跳(声)、打、敲打声、拍子；v. 打、拍打、打败；a. 疲乏的、颓废的；beat的过去式。beat：n. 心跳(声)、打、敲打声、拍子；v. 打、拍打、打败；a. 疲乏的、颓废的；beat的过去式",
+        "meaning": "v.打败（某人）；敲打n.跳动（声）；击鼓声；振翅声",
         "x": 36.137,
         "y": 65.922,
         "w": 4.673,
@@ -23039,7 +25975,7 @@ window.GROUPS = [
       },
       {
         "word": "whip",
-        "meaning": "n. 鞭子、抽打、车夫、搅拌器；vt. 鞭打、搅拌、煽动、召集、仓促制成；vi. 拍击、急走、抽打",
+        "meaning": "n.鞭子v.鞭策;鞭打",
         "x": 25.234,
         "y": 65.922,
         "w": 4.777,
@@ -23047,21 +25983,27 @@ window.GROUPS = [
       },
       {
         "word": "bat",
-        "meaning": "n. 蝙蝠、球棒；v. 用球棒打、眨眼",
+        "meaning": "n.球棒，球拍，球板；蝙蝠v.用球板（棒）击（球）",
         "x": 70.197,
         "y": 41.899,
         "w": 3.946,
-        "h": 15.084
+        "h": 15.084,
+        "mnemonic": "不要用球拍（bat）击打蝙蝠（bat)",
+        "mnemonicType": "联想"
       },
       {
         "word": "battle",
-        "meaning": "n. 战役；v. 战斗",
+        "meaning": "战斗，战争；较量v.搏斗；奋斗；斗争",
         "x": 46.21,
         "y": 45.81,
         "w": 6.646,
-        "h": 17.877
+        "h": 17.877,
+        "mnemonic": "bat（=beat）+t+-le（后缀）→战斗",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 2
   },
   {
     "id": 135,
@@ -23079,35 +26021,43 @@ window.GROUPS = [
       },
       {
         "word": "compartment",
-        "meaning": "n. 分隔间、卧车包房、防水舱隔",
+        "meaning": ".（客车车厢内的）隔间；（家具等的）分隔间",
         "x": 61.146,
         "y": 83.489,
         "w": 13.376,
-        "h": 7.477
+        "h": 7.477,
+        "mnemonic": "com-（共同）+part（部分）+-ment（名词后缀）→共同把一个整体分割成的各个部分→隔间；分隔间",
+        "mnemonicType": "构词"
       },
       {
         "word": "department",
-        "meaning": "n. 部门、系、机关",
+        "meaning": "n.部；司；局；处；系；（医院的）科；部门",
         "x": 10.297,
         "y": 56.386,
         "w": 10.722,
-        "h": 8.723
+        "h": 8.723,
+        "mnemonic": "de-（分开）+part（部分）+-ment（名词后缀）→分开的各个部分→部门",
+        "mnemonicType": "构词"
       },
       {
         "word": "particular",
-        "meaning": "n. 一项(或条、点)、个别项目、详细说明；a. 特别的、独有的、挑剔的、详尽的",
+        "meaning": "adj.特别的；特定的；挑剔的n.细节",
         "x": 60.934,
         "y": 46.106,
         "w": 10.403,
-        "h": 9.034
+        "h": 9.034,
+        "mnemonic": "单词发音类似“怕踢哭了”→他怕自已“特别的”脚法把别人踢哭了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "partition",
-        "meaning": "n. 分割、隔离物、隔墙、财产分割；vt. 区分、瓜分、隔开、分割",
+        "meaning": ".隔断；分割v.将·...隔开；分割",
         "x": 80.042,
         "y": 82.866,
         "w": 8.386,
-        "h": 8.411
+        "h": 8.411,
+        "mnemonic": "part（部分，分开）+-ition（后缀）→隔断；分割",
+        "mnemonicType": "构词"
       },
       {
         "word": "partially",
@@ -23119,7 +26069,7 @@ window.GROUPS = [
       },
       {
         "word": "impartial",
-        "meaning": "a. 公平的、不偏不倚的",
+        "meaning": "adj.公正的，不偏不倚的",
         "x": 7.962,
         "y": 68.536,
         "w": 8.811,
@@ -23127,7 +26077,7 @@ window.GROUPS = [
       },
       {
         "word": "departure",
-        "meaning": "n. 离开、出发、违背、偏离",
+        "meaning": "n.离开；背离",
         "x": 13.27,
         "y": 32.71,
         "w": 9.13,
@@ -23143,15 +26093,17 @@ window.GROUPS = [
       },
       {
         "word": "apartment",
-        "meaning": "n. 房间、公寓",
+        "meaning": "n.公寓",
         "x": 60.934,
         "y": 10.903,
         "w": 10.934,
-        "h": 8.411
+        "h": 8.411,
+        "mnemonic": "a（一）+part（部分）+-ment（名词后缀）→一个个分开的部分（单间）就是“公寓”",
+        "mnemonicType": "联想"
       },
       {
         "word": "intuition",
-        "meaning": "n. 直觉、直觉的知识",
+        "meaning": "n.直觉力；（一种）直觉",
         "x": 6.688,
         "y": 8.1,
         "w": 8.85,
@@ -23159,67 +26111,83 @@ window.GROUPS = [
       },
       {
         "word": "particle",
-        "meaning": "n. 颗粒、粒子、质点、极小量",
+        "meaning": "n.颗粒，微粒；极小量",
         "x": 19.108,
         "y": 83.489,
         "w": 7.537,
-        "h": 9.969
+        "h": 9.969,
+        "mnemonic": "微粒（particle）是物质的重要组成部分（part）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "partial",
-        "meaning": "a. 部分的、偏袒的、偏爱的；n. 分音",
+        "meaning": "adj.部分的，局部的；偏的",
         "x": 33.652,
         "y": 77.57,
         "w": 7.431,
-        "h": 9.034
+        "h": 9.034,
+        "mnemonic": "part(部分）+-ial（形容词后缀）→部分的，局部的",
+        "mnemonicType": "构词"
       },
       {
         "word": "pasture",
-        "meaning": "n. 牧场、草地、牧草；vt. 放牧；vi. 吃草",
+        "meaning": "n.牧场v.放牧",
         "x": 61.04,
         "y": 28.972,
         "w": 7.856,
-        "h": 7.788
+        "h": 7.788,
+        "mnemonic": "坐车路过（pass）的牧场（pasture）如同画（picture）一般美丽。",
+        "mnemonicType": "对照"
       },
       {
         "word": "tuition",
-        "meaning": "n. 学费、讲授",
+        "meaning": "n.学费；教学",
         "x": 20.701,
         "y": 11.838,
         "w": 6.476,
-        "h": 6.542
+        "h": 6.542,
+        "mnemonic": "单词发音类似“吐一身”→他交“学费”的时候正好胃部不适，吐了一身。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "terrace",
-        "meaning": "n. 阶地、梯田、房屋之平顶、阳台、沿岸防地、露台；a. 叠层式的；vt. 使成梯田、使成有平台屋顶",
+        "meaning": "n.露天平台，阳台",
         "x": 85.396,
         "y": 8.411,
         "w": 7.067,
-        "h": 6.542
+        "h": 6.542,
+        "mnemonic": "ter（音似“特”）+race（比赛）→这个 “露天平台”特别大，能在上面举办跑步比赛。",
+        "mnemonicType": "联想"
       },
       {
         "word": "depart",
-        "meaning": "vi. 离开、出发、背离、违反、去世",
+        "meaning": "v.离开；出发，启程",
         "x": 29.618,
         "y": 43.925,
         "w": 7.325,
-        "h": 9.034
+        "h": 9.034,
+        "mnemonic": "单词发音类似“弟怕他”→弟弟因为怕他所以“离开”了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "impart",
-        "meaning": "vt. 给予、传授、告知",
+        "meaning": "v.传授；告知",
         "x": 33.97,
         "y": 10.592,
         "w": 7.431,
-        "h": 9.346
+        "h": 9.346,
+        "mnemonic": "i（我）+m（联想“妹”）+part（音似怕他”→我妹妹胆小，害怕那个“传授”知识的老师提问她。",
+        "mnemonicType": "联想"
       },
       {
         "word": "apart",
-        "meaning": "adv. 成零碎、成距离、分别地、分离着；a. 分离的",
+        "meaning": "adv.相隔，分开adj.分离的",
         "x": 61.04,
         "y": 65.732,
         "w": 5.945,
-        "h": 7.788
+        "h": 7.788,
+        "mnemonic": "a（一）+part（部分）→一个一个部分地→分开",
+        "mnemonicType": "联想"
       },
       {
         "word": "ranch",
@@ -23231,21 +26199,27 @@ window.GROUPS = [
       },
       {
         "word": "quit",
-        "meaning": "vi. 离开、辞职、停止；vt. 离开、放弃、使解除、停止；n. 离开",
+        "meaning": "v.停止，放弃；离职",
         "x": 17.834,
         "y": 43.925,
         "w": 4.777,
-        "h": 9.657
+        "h": 9.657,
+        "mnemonic": "qui(音似“快”）+t(联想“踢”)→快把他踢出去→放弃；离职",
+        "mnemonicType": "联想"
       },
       {
         "word": "flat",
-        "meaning": "a. 平坦的、单调的、无力的、浅的、萧条的、干脆的、无聊的；adv. 平直地、断然地；n. 扁平物、平面、平地、平原、平板车；v. (使)变平",
+        "meaning": "adj.平坦的，平的；无趣的n.公寓",
         "x": 77.282,
         "y": 11.215,
         "w": 3.715,
-        "h": 7.788
+        "h": 7.788,
+        "mnemonic": "fl（联想“飞来”）+at（在）→一只鸟飞fl（联想“飞来”）+at（在）一一只鸟飞来，落在一个“平坦的”地方。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 2
   },
   {
     "id": 136,
@@ -23255,23 +26229,27 @@ window.GROUPS = [
     "words": [
       {
         "word": "infrastructure",
-        "meaning": "n. 基础结构、基础设施",
+        "meaning": "n.基础设施；基础建设",
         "x": 42.54,
         "y": 81.908,
         "w": 14.18,
-        "h": 8.224
+        "h": 8.224,
+        "mnemonic": "assault相关counse attack consult condole形近tactful tactic conven tact形近contact intact reconciliation unanimous investr",
+        "mnemonicType": "形近"
       },
       {
         "word": "architecture",
-        "meaning": "n. 建筑学、建筑式样",
+        "meaning": "n.建筑学；建筑风格；结构",
         "x": 59.788,
         "y": 72.697,
         "w": 12.275,
-        "h": 7.566
+        "h": 7.566,
+        "mnemonic": "ar（联想art）+chi+tecture（联想structure）→“建筑学”是一种结构的艺术。",
+        "mnemonicType": "联想"
       },
       {
         "word": "construction",
-        "meaning": "n. 建筑、构造、建筑物",
+        "meaning": "n.建筑；建造",
         "x": 69.312,
         "y": 11.513,
         "w": 11.534,
@@ -23279,7 +26257,7 @@ window.GROUPS = [
       },
       {
         "word": "instructive",
-        "meaning": "a. 有益的、增进知识的",
+        "meaning": "adj.富有教益的；增长知识的",
         "x": 83.915,
         "y": 33.553,
         "w": 10.053,
@@ -23287,7 +26265,7 @@ window.GROUPS = [
       },
       {
         "word": "instruction",
-        "meaning": "n. 指令、教导、命令",
+        "meaning": "n.用法说明；命令，指示",
         "x": 83.81,
         "y": 14.474,
         "w": 10.37,
@@ -23295,7 +26273,7 @@ window.GROUPS = [
       },
       {
         "word": "structural",
-        "meaning": "a. 结构的、建筑的",
+        "meaning": "adj.结构（或构造）上的",
         "x": 8.466,
         "y": 82.895,
         "w": 8.889,
@@ -23303,7 +26281,7 @@ window.GROUPS = [
       },
       {
         "word": "ornamental",
-        "meaning": "n. 装饰物、观赏植物；a. 装饰性的、装饰的、观赏用的",
+        "meaning": "adj.装饰性的，点缀的",
         "x": 3.069,
         "y": 43.092,
         "w": 10.899,
@@ -23311,7 +26289,7 @@ window.GROUPS = [
       },
       {
         "word": "instructor",
-        "meaning": "n. 教员、讲师",
+        "meaning": "n.教练；导师",
         "x": 83.915,
         "y": 24.342,
         "w": 9.206,
@@ -23319,7 +26297,7 @@ window.GROUPS = [
       },
       {
         "word": "decorative",
-        "meaning": "a. 装饰性的",
+        "meaning": "adj.装饰性的，作装饰用的",
         "x": 3.175,
         "y": 18.75,
         "w": 9.841,
@@ -23327,7 +26305,7 @@ window.GROUPS = [
       },
       {
         "word": "decoration",
-        "meaning": "n. 装饰、装饰品",
+        "meaning": "n.装饰，装潢",
         "x": 3.175,
         "y": 7.895,
         "w": 9.841,
@@ -23335,15 +26313,17 @@ window.GROUPS = [
       },
       {
         "word": "structure",
-        "meaning": "n. 结构、构造、建筑物；vt. 构成、组织",
+        "meaning": "n.结构，构造v.系统安排；精心组织",
         "x": 24.339,
         "y": 81.908,
         "w": 9.524,
-        "h": 7.566
+        "h": 7.566,
+        "mnemonic": "单词发音类似“死抓可扯”→死抓着一个物品，可能会扯坏它的“结构”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "architect",
-        "meaning": "n. 建筑师、设计者、缔造者",
+        "meaning": "n.建筑师，设计师；创造者",
         "x": 78.836,
         "y": 72.368,
         "w": 8.466,
@@ -23351,79 +26331,97 @@ window.GROUPS = [
       },
       {
         "word": "establish",
-        "meaning": "vt. 建立、确立、制定；vi. 移植生长",
+        "meaning": "v.建立，创立，设立",
         "x": 70.265,
         "y": 44.079,
         "w": 8.571,
-        "h": 8.553
+        "h": 8.553,
+        "mnemonic": "e-（联想前缀en-，使）+stabl（联想stable）+-ish（动词后缀）→他的才能使他平稳地“创立”了该学校。",
+        "mnemonicType": "联想"
       },
       {
         "word": "construct",
-        "meaning": "vt. 构造、建造、对...进行构思、作图；n. 构成物",
+        "meaning": "v.修建；建造",
         "x": 52.487,
         "y": 29.276,
         "w": 9.418,
-        "h": 6.579
+        "h": 6.579,
+        "mnemonic": "con-（所有）+struct（联想structure）→ 所有建筑的结构都是工人“修建”的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cosmetic",
-        "meaning": "n. 化妆品；a. 化妆用的",
+        "meaning": "adj.表面的；装门面的；化妆用的；美容的n.化妆品，美容品",
         "x": 5.185,
         "y": 55.263,
         "w": 8.783,
-        "h": 8.553
+        "h": 8.553,
+        "mnemonic": "角色扮演（cosplay）需要用化妆品（cosmetic）化妆。",
+        "mnemonicType": "对照"
       },
       {
         "word": "ornament",
-        "meaning": "n. 装饰、点缀品、教堂用品；vt. 装饰、修饰",
+        "meaning": "n.装饰；装饰品v.装饰，点缀",
         "x": 21.058,
         "y": 49.013,
         "w": 10.159,
-        "h": 8.224
+        "h": 8.224,
+        "mnemonic": "单词发音类似“哦那美特”→哦，那座房子真美，“装饰”得特别豪华。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "instruct",
-        "meaning": "vt. 教、教育、命令、通知",
+        "meaning": "v.命令，指示；教授，传授（技能等）",
         "x": 70.159,
         "y": 26.645,
         "w": 7.513,
-        "h": 7.566
+        "h": 7.566,
+        "mnemonic": "in（里面）+struct（音似“死抓个他”）一他们在里面死死抓着他的衣领，“命令”他别再执迷不悟了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "decorate",
-        "meaning": "v. 装饰",
+        "meaning": "v.装饰，装修",
         "x": 21.799,
         "y": 22.368,
         "w": 8.995,
-        "h": 8.553
+        "h": 8.553,
+        "mnemonic": "de（音似“弟”）+cor（联想core）+ -ate(动词后缀）→弟弟的核心想法就是将新房子“装修”得漂漂亮亮的。",
+        "mnemonicType": "联想"
       },
       {
         "word": "make-up",
-        "meaning": "n. 捏造",
+        "meaning": "n.化妆品；组成，构成；性格特点",
         "x": 10.908,
         "y": 67.434,
         "w": 8.351,
-        "h": 8.224
+        "h": 8.224,
+        "mnemonic": "正确使用化妆品（make-up）能弥补（makeup）面部缺陷。",
+        "mnemonicType": "联想"
       },
       {
         "word": "erect",
-        "meaning": "a. 直立的、竖立的、笔直的；vt. 使竖立、使直立、树立、建立；vi. 勃起",
+        "meaning": ".建造；创立；竖立adj.垂直的；直立的",
         "x": 70.265,
         "y": 57.895,
         "w": 5.185,
-        "h": 7.895
+        "h": 7.895,
+        "mnemonic": "城市里建造（erect）很多路和桥是正确的（correct）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "core",
-        "meaning": "n. 核心、果心、要点；vt. 挖...的核",
+        "meaning": "n.核儿；核心adj.最重要的；主要的",
         "x": 10.053,
         "y": 30.592,
         "w": 4.444,
-        "h": 5.921
+        "h": 5.921,
+        "mnemonic": "单词发音类似“靠”→大家都依靠的那个人就是“核心”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "establishment",
-        "meaning": "n. 确立、制定、设施",
+        "meaning": "n.建立；企业",
         "x": 83.704,
         "y": 41.447,
         "w": 12.593,
@@ -23431,13 +26429,15 @@ window.GROUPS = [
       },
       {
         "word": "erection",
-        "meaning": "n. 直立、竖起、建筑物",
+        "meaning": "n.建造；竖立",
         "x": 82.751,
         "y": 54.276,
         "w": 7.831,
         "h": 7.566
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 2
   },
   {
     "id": 137,
@@ -23447,7 +26447,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "reconciliatory",
-        "meaning": "a. 和解的、调停的、调和的",
+        "meaning": "adj.调解的；和解的",
         "x": 11.64,
         "y": 87.822,
         "w": 13.016,
@@ -23455,7 +26455,7 @@ window.GROUPS = [
       },
       {
         "word": "reconciliation",
-        "meaning": "n. 和解、和好、复交、调解、调停、和谐、一致、甘愿、顺从",
+        "meaning": "n.和解；协调",
         "x": 11.852,
         "y": 80.094,
         "w": 12.698,
@@ -23471,15 +26471,17 @@ window.GROUPS = [
       },
       {
         "word": "investigator",
-        "meaning": "n. 调查者、审查者",
+        "meaning": "n.调查者，侦察员",
         "x": 51.217,
         "y": 68.15,
         "w": 11.111,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "investigat（e）（调查）+-or（表示人的后缀）→调查者",
+        "mnemonicType": "构词"
       },
       {
         "word": "conventional",
-        "meaning": "a. 传统的、习惯的、约定的",
+        "meaning": "adj.墨守成规的；传统的",
         "x": 61.481,
         "y": 50.82,
         "w": 11.852,
@@ -23487,7 +26489,7 @@ window.GROUPS = [
       },
       {
         "word": "consultation",
-        "meaning": "n. 请教、咨询、磋商会",
+        "meaning": "n.咨询；商讨",
         "x": 44.127,
         "y": 34.192,
         "w": 11.534,
@@ -23495,7 +26497,7 @@ window.GROUPS = [
       },
       {
         "word": "investigate",
-        "meaning": "v. 调查、审查",
+        "meaning": "v.调查，侦查；研究 .调查，侦查；研究",
         "x": 82.646,
         "y": 77.752,
         "w": 10.41,
@@ -23503,7 +26505,7 @@ window.GROUPS = [
       },
       {
         "word": "investment",
-        "meaning": "n. 投资",
+        "meaning": "n.投资",
         "x": 45.291,
         "y": 78.689,
         "w": 10.476,
@@ -23511,15 +26513,17 @@ window.GROUPS = [
       },
       {
         "word": "convention",
-        "meaning": "n. 大会、协定、惯例、约定",
+        "meaning": "n.习俗，惯例；大会",
         "x": 44.656,
         "y": 60.187,
         "w": 10.476,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "con-（所有）+vention（音似“文身”）一这里的所有人都文身，这是当地的“习俗”",
+        "mnemonicType": "联想"
       },
       {
         "word": "conveyance",
-        "meaning": "n. 运输、运输工具、财产转让",
+        "meaning": "n.传送，运送",
         "x": 86.032,
         "y": 54.333,
         "w": 10.899,
@@ -23527,39 +26531,47 @@ window.GROUPS = [
       },
       {
         "word": "condolence",
-        "meaning": "n. 哀悼、吊唁",
+        "meaning": "n.吊，哀悼",
         "x": 44.868,
         "y": 51.522,
         "w": 10.582,
-        "h": 4.918
+        "h": 4.918,
+        "mnemonic": "con-（所有）+do（做）+lence（音似 “愣死”→所有能做的都做了，他愣是死了，我们要去“吊”他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "consensus",
-        "meaning": "n. 合意、一致、同感",
+        "meaning": "n.共同意见，一致看法，共识",
         "x": 45.185,
         "y": 87.354,
         "w": 9.418,
-        "h": 3.981
+        "h": 3.981,
+        "mnemonic": "con-（共同）+sens（感觉）+-us（名词后缀）→共同的感觉→共同意见，共识",
+        "mnemonicType": "构词"
       },
       {
         "word": "reconcile",
-        "meaning": "vt. 使和解、调停、使和谐、使一致、使听从",
+        "meaning": "v.使和谐一致，协调；使和解，和好；将就，妥协",
         "x": 29.841,
         "y": 85.948,
         "w": 8.783,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "re（字母音似“阿姨”）+con（联想前缀，所有）+cile（联想“吃了”）→阿姨和所有人吃过饭就和解了→使和解，和好",
+        "mnemonicType": "联想"
       },
       {
         "word": "unanimous",
-        "meaning": "a. 意见一致的、无异议的",
+        "meaning": "adj.（决定或意见）一致的，一致同意的",
         "x": 29.312,
         "y": 77.986,
         "w": 10.37,
-        "h": 4.684
+        "h": 4.684,
+        "mnemonic": "u（音似you）+na（音似“奶”）+nim（联想“你妹”）+-ous（形容词后缀）→你奶奶和你妹妹的意见是“一致的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "militancy",
-        "meaning": "n. 战斗性",
+        "meaning": "n.战斗性，交战状态",
         "x": 70.37,
         "y": 12.881,
         "w": 9.206,
@@ -23567,7 +26579,7 @@ window.GROUPS = [
       },
       {
         "word": "investor",
-        "meaning": "n. 投资者",
+        "meaning": "n.投资者；投资机构",
         "x": 56.402,
         "y": 79.157,
         "w": 7.407,
@@ -23575,39 +26587,47 @@ window.GROUPS = [
       },
       {
         "word": "militant",
-        "meaning": "a. 好战的",
+        "meaning": "adj.好战的；激进的n.激进分子",
         "x": 54.803,
         "y": 14.988,
         "w": 10.065,
-        "h": 6.557
+        "h": 6.557,
+        "mnemonic": "单词发音类似“灭了他的”→这个常说“灭了他”的“激进分子”是“好战的”。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "military",
-        "meaning": "n. 军队；a. 军事的、军人的、适于战争的",
+        "meaning": "n.军人；军队；军方adj.军事的；武装的",
         "x": 44.127,
         "y": 13.817,
         "w": 7.407,
-        "h": 5.855
+        "h": 5.855,
+        "mnemonic": "mili（音似“没了”）+tary（音似tree） →敌人“军方”经过的地方，连树都没有留下。",
+        "mnemonicType": "联想"
       },
       {
         "word": "contact",
-        "meaning": "n. 联系、交际、熟人、接触；vi. 接触、联系；vt. 使接触",
+        "meaning": "v.联系，联络n.联系，联络；触摸，接触",
         "x": 21.587,
         "y": 69.555,
         "w": 7.09,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "con-（共同）+tact（=touch）→共同触碰→联系",
+        "mnemonicType": "构词"
       },
       {
         "word": "convene",
-        "meaning": "vt. 集合、召集、召唤；vi. 聚集、集合",
+        "meaning": ".聚集，集合；开会",
         "x": 61.481,
         "y": 61.124,
         "w": 7.937,
-        "h": 4.684
+        "h": 4.684,
+        "mnemonic": "con-（所有）+vene（音似went）→所有人都去“开会”了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "tactful",
-        "meaning": "a. 机智的、老练的",
+        "meaning": "adj.圆通的，得体的",
         "x": 21.481,
         "y": 60.187,
         "w": 6.243,
@@ -23615,47 +26635,57 @@ window.GROUPS = [
       },
       {
         "word": "consult",
-        "meaning": "vi. 商讨、商量、协商、会诊；vt. 向...请教、查阅、考虑",
+        "meaning": "v.咨询；请教；商议，商量；查阅",
         "x": 31.429,
         "y": 45.667,
         "w": 7.196,
-        "h": 6.323
+        "h": 6.323,
+        "mnemonic": "con-（所有的）+sult（联想result）一通过“咨询”，所有的问题都有了结果。",
+        "mnemonicType": "联想"
       },
       {
         "word": "counsel",
-        "meaning": "n. 商议、忠告、法律顾问；v. 商议、劝告",
+        "meaning": "n.律师：法律顾问可v.提供专业咨询；建议",
         "x": 44.366,
         "y": 42.389,
         "w": 7.698,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "coun-（=com-，所有）+sel（联想sell)→ 你最好找个“律师”寻求“建议”，别轻易把你所有的家产都变卖了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "assault",
-        "meaning": "n. 攻击、袭击；vt. 袭击、攻击；vi. 发动攻击",
+        "meaning": "v.猛烈攻击，袭击n.攻击，袭击",
         "x": 18.413,
         "y": 41.218,
         "w": 7.407,
-        "h": 6.323
+        "h": 6.323,
+        "mnemonic": "as-（一再地）+saul（音似“骚”）+t（联想“他”）→一再地骚扰他→攻击，袭击",
+        "mnemonicType": "联想"
       },
       {
         "word": "besiege",
-        "meaning": "vt. 围攻、包围",
+        "meaning": "v.围困；包围",
         "x": 50.899,
         "y": 24.356,
         "w": 7.725,
-        "h": 7.026
+        "h": 7.026,
+        "mnemonic": "be-（使处于某种状态）+siege（包围围困；包围",
+        "mnemonicType": "构词"
       },
       {
         "word": "retreat",
-        "meaning": "n. 休息寓所、撤退、隐居、退避；vi. 撤退、隐退、向后倾；vt. 退(棋)",
+        "meaning": "n.撤退；退却 ?记",
         "x": 26.349,
         "y": 25.293,
         "w": 7.407,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "re-（回）+treat（处理）→处理回去→ 撤退；退却",
+        "mnemonicType": "构词"
       },
       {
         "word": "census",
-        "meaning": "n. 户口普查；vt. 实施统计调查",
+        "meaning": "n.（官方的）统计，人口普查，人口调查",
         "x": 69.101,
         "y": 88.993,
         "w": 6.243,
@@ -23671,27 +26701,33 @@ window.GROUPS = [
       },
       {
         "word": "intact",
-        "meaning": "a. 尚未被人碰过的、原封不动的、完整的",
+        "meaning": "adj.完好无损的，完整的",
         "x": 31.64,
         "y": 70.258,
         "w": 5.608,
-        "h": 4.918
+        "h": 4.918,
+        "mnemonic": "in-（没有）+tact（=touch）→没有被触摸过的→完好无损的",
+        "mnemonicType": "构词"
       },
       {
         "word": "survey",
-        "meaning": "n. 纵览、视察、测量、俯瞰、调查；vt. 审视、视察、俯瞰、通盘考虑；vi. 测量土地",
+        "meaning": "n.调查；测量",
         "x": 86.984,
         "y": 62.763,
         "w": 6.455,
-        "h": 5.621
+        "h": 5.621,
+        "mnemonic": "sur-（上面）+vey（音似way）→他们正在路上“调查”真相。",
+        "mnemonicType": "联想"
       },
       {
         "word": "tactic",
-        "meaning": "n. 一项战术、一条策略；a. 战术的、顺序的、排列的",
+        "meaning": "n.策略，手段；战术",
         "x": 30.582,
         "y": 60.656,
         "w": 5.608,
-        "h": 4.918
+        "h": 4.918,
+        "mnemonic": "tac（音似tank）+tic→用坦克进攻需要“策略”",
+        "mnemonicType": "联想"
       },
       {
         "word": "convey",
@@ -23703,47 +26739,57 @@ window.GROUPS = [
       },
       {
         "word": "attack",
-        "meaning": "n. 攻击、抨击；vt. 攻击、抨击、动手干；vi. 攻击",
+        "meaning": "v.&n.袭击，攻击；批评",
         "x": 9.735,
         "y": 47.775,
         "w": 6.772,
-        "h": 5.855
+        "h": 5.855,
+        "mnemonic": "a（一个）+ttack（音似tank）→一辆坦克正在“袭击”敌人。",
+        "mnemonicType": "联想"
       },
       {
         "word": "insult",
-        "meaning": "n. 侮辱、无礼、损害；vt. 损害、侮辱、攻击",
+        "meaning": "n.辱骂；侮辱",
         "x": 32.169,
         "y": 35.831,
         "w": 5.82,
-        "h": 5.855
+        "h": 5.855,
+        "mnemonic": "in（音似“言”）+sult（联想result）→ 意见不合时不能用语言“辱骂”得到结果。",
+        "mnemonicType": "联想"
       },
       {
         "word": "bullet",
-        "meaning": "n. 子弹",
+        "meaning": "n.子弹，弹丸",
         "x": 23.069,
         "y": 5.386,
         "w": 5.714,
-        "h": 5.152
+        "h": 5.152,
+        "mnemonic": "单词发音类似“崩了他”→“子弹”已上膛，如果他再作恶，警察必会崩了他。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "siege",
-        "meaning": "n. 包围、围攻、再三的努力；vt. 包围、围攻",
+        "meaning": "n.包围，围攻；封锁",
         "x": 38.942,
         "y": 24.356,
         "w": 5.608,
-        "h": 7.026
+        "h": 7.026,
+        "mnemonic": "si（联想“四”）+e（联想“鹅”）+ge（联想“哥”→四只鹅“围攻”哥哥。",
+        "mnemonicType": "联想"
       },
       {
         "word": "corps",
-        "meaning": "n. 军、队、部队、兵种",
+        "meaning": "n.军，兵团；一群人",
         "x": 33.545,
         "y": 16.628,
         "w": 5.291,
-        "h": 4.215
+        "h": 4.215,
+        "mnemonic": "单词发音类似“靠”→他们靠着“一群人”赢得了战争。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "naval",
-        "meaning": "a. 海军的、军舰的、有舰队的",
+        "meaning": "adj.海军的",
         "x": 34.18,
         "y": 7.26,
         "w": 5.714,
@@ -23751,31 +26797,37 @@ window.GROUPS = [
       },
       {
         "word": "tact",
-        "meaning": "n. 机智、手法、老练",
+        "meaning": "n.（处事、言谈等）老练，圆通，得体；机敏",
         "x": 10.688,
         "y": 65.105,
         "w": 4.127,
-        "h": 4.684
+        "h": 4.684,
+        "mnemonic": "有策略（tactic）的人做事老练（tact)",
+        "mnemonicType": "对照"
       },
       {
         "word": "navy",
-        "meaning": "n. 海军、海军人员、海军军力、烟蒂",
+        "meaning": "n.海军；海军部队",
         "x": 22.857,
         "y": 14.988,
         "w": 5.079,
-        "h": 5.855
+        "h": 5.855,
+        "mnemonic": "单词发音类似“那位”→那位哥哥是一名“海军”军官一名“海军”军官。联想in（里面）+fra+structure（结构）→ 一定要重视房子里面的结构，搞好“基础设施的建设。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tank",
-        "meaning": "n. 槽、箱、柜、罐、池塘、储水池、坦克；vt. 储于箱中",
+        "meaning": "n.坦克：（贮放液体或气体的）箱v.彻底失败；破产",
         "x": 11.429,
         "y": 8.665,
         "w": 5.079,
-        "h": 6.323
+        "h": 6.323,
+        "mnemonic": "单词发音类似“坦克”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "consultative",
-        "meaning": "a. 商议的、协议的、咨询的",
+        "meaning": "adj.咨询的；顾问的",
         "x": 56.931,
         "y": 34.426,
         "w": 11.649,
@@ -23783,13 +26835,15 @@ window.GROUPS = [
       },
       {
         "word": "consultant",
-        "meaning": "n. 顾问、征询意见者",
+        "meaning": "n.顾问",
         "x": 69.551,
         "y": 34.426,
         "w": 9.708,
         "h": 4.684
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 2
   },
   {
     "id": 138,
@@ -23807,7 +26861,7 @@ window.GROUPS = [
       },
       {
         "word": "directory",
-        "meaning": "n. 目录、工商名录、指南",
+        "meaning": "n.名录；电话簿；（计算机的）目录",
         "x": 74.0,
         "y": 42.57,
         "w": 8.421,
@@ -23815,7 +26869,7 @@ window.GROUPS = [
       },
       {
         "word": "direction",
-        "meaning": "n. 方向、指导、趋势",
+        "meaning": "n.方向；方位",
         "x": 53.684,
         "y": 43.775,
         "w": 8.737,
@@ -23823,7 +26877,7 @@ window.GROUPS = [
       },
       {
         "word": "propeller",
-        "meaning": "n. 螺旋桨、推进器",
+        "meaning": "n.螺旋桨",
         "x": 43.474,
         "y": 29.719,
         "w": 8.632,
@@ -23831,7 +26885,7 @@ window.GROUPS = [
       },
       {
         "word": "director",
-        "meaning": "n. 主管、导演、董事",
+        "meaning": "n.董事：理事：经理",
         "x": 64.526,
         "y": 43.775,
         "w": 7.895,
@@ -23839,53 +26893,67 @@ window.GROUPS = [
       },
       {
         "word": "squeeze",
-        "meaning": "n. 紧握、挤、榨、榨取、佣金；vt. 紧握、挤、榨取；vi. 压榨、榨",
+        "meaning": "v.压，挤，捏",
         "x": 45.684,
         "y": 80.321,
         "w": 7.474,
-        "h": 8.835
+        "h": 8.835,
+        "mnemonic": "单词发音类似“死贵死”→这件衣服死（很）贵，你要死死地往下“压”价。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "compel",
-        "meaning": "vt. 强迫、迫使",
+        "meaning": "v.强迫，迫使；引起（反应）",
         "x": 30.842,
         "y": 71.486,
         "w": 7.368,
-        "h": 10.843
+        "h": 10.843,
+        "mnemonic": "com-（所有，一起）+pel（音似“迫”）→ 时间紧迫，他“迫使”所有人一起加快行动。compelling/",
+        "mnemonicType": "联想"
       },
       {
         "word": "direct",
-        "meaning": "a. 直接的、坦白的；vt. 指示、指挥、命令、导演；vi. 指导、指挥；adv. 直接地",
+        "meaning": ".指导，指挥军adj.笔直的；直接的",
         "x": 43.474,
         "y": 48.193,
         "w": 5.895,
-        "h": 9.639
+        "h": 9.639,
+        "mnemonic": "di（联想“弟”）+re（字母音似“阿姨”） +ct（音似“克他”）→弟弟试图“指挥”阿姨干这干那，气得阿姨伴装要刺（打）他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "propel",
-        "meaning": "vt. 推进、驱使",
+        "meaning": "v.推动，驱动；迫使，驱使",
         "x": 30.842,
         "y": 38.956,
         "w": 7.053,
-        "h": 12.45
+        "h": 12.45,
+        "mnemonic": "pro-（往前）+pel（音似“迫\"）→迫使·····往前走→推动，驱动",
+        "mnemonicType": "联想"
       },
       {
         "word": "expel",
-        "meaning": "vt. 驱逐、逐出、排出、开除",
+        "meaning": "v.把.....开除；驱逐出境；排出",
         "x": 38.737,
         "y": 11.647,
         "w": 5.263,
-        "h": 8.835
+        "h": 8.835,
+        "mnemonic": "ex-（往外）+pel（音似“迫”）→把压迫出去→驱逐出境；排出",
+        "mnemonicType": "联想"
       },
       {
         "word": "repel",
-        "meaning": "vt. 逐退、抵制、使厌恶、抗御；vi. 使厌恶、相互排斥",
+        "meaning": "v.击退，驱逐；推开，赶走，驱除",
         "x": 31.368,
         "y": 12.048,
         "w": 5.053,
-        "h": 8.835
+        "h": 8.835,
+        "mnemonic": "re-（重复）+pel（音似“迫”）→重复地压迫出去→驱逐；赶走",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 139,
@@ -23895,11 +26963,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "conjunction",
-        "meaning": "n. 连接词、联合、结合",
+        "meaning": "n.连词；结合，同时发生",
         "x": 13.361,
         "y": 79.699,
         "w": 10.647,
-        "h": 7.895
+        "h": 7.895,
+        "mnemonic": "conj.是conjunction的缩写。",
+        "mnemonicType": "联想"
       },
       {
         "word": "combination",
@@ -23911,15 +26981,17 @@ window.GROUPS = [
       },
       {
         "word": "association",
-        "meaning": "n. 协会",
+        "meaning": "n.协会，社团；关联",
         "x": 14.927,
         "y": 36.842,
         "w": 10.23,
-        "h": 7.519
+        "h": 7.519,
+        "mnemonic": "，联系",
+        "mnemonicType": "联想"
       },
       {
         "word": "connection",
-        "meaning": "n. 连接、关系、前后关系",
+        "meaning": "n.联系；联结",
         "x": 15.031,
         "y": 13.158,
         "w": 10.021,
@@ -23939,7 +27011,9 @@ window.GROUPS = [
         "x": 29.958,
         "y": 35.338,
         "w": 9.081,
-        "h": 10.526
+        "h": 10.526,
+        "mnemonic": "联系；交往联想as-（一再地）+so（如此）+ci（音似吸”）+-ate（后缀）→他们的优点如此吸引对方，于是他们开始“联系”",
+        "mnemonicType": "联想"
       },
       {
         "word": "junction",
@@ -23951,7 +27025,7 @@ window.GROUPS = [
       },
       {
         "word": "relevant",
-        "meaning": "a. 有关联的、有关系的、适当的、相应的",
+        "meaning": "adj.紧密相关的，切题的；有意义的",
         "x": 59.708,
         "y": 73.684,
         "w": 8.351,
@@ -23967,45 +27041,55 @@ window.GROUPS = [
       },
       {
         "word": "combine",
-        "meaning": "v. (使)联合、(使)结合；n. (企业的)联合、联合收割机",
+        "meaning": "v.（使）联合，（使）结合",
         "x": 58.873,
         "y": 35.338,
         "w": 8.351,
-        "h": 7.895
+        "h": 7.895,
+        "mnemonic": "com（联想company）+bine（联想 “并”）→公司合并就是指公司“联合” 并”)→公司合并就是指公司“联合”",
+        "mnemonicType": "联想"
       },
       {
         "word": "connect",
-        "meaning": "v. 连接、联合、联系",
+        "meaning": ".（使）连接；联结；接通",
         "x": 31.42,
         "y": 13.534,
         "w": 7.516,
-        "h": 7.143
+        "h": 7.143,
+        "mnemonic": "con-（所有）+ne（音似“奶”）+ct（音似“刺他”）→所有的奶奶都“联结”起来去刺（打）他。",
+        "mnemonicType": "联想"
       },
       {
         "word": "mingle",
-        "meaning": "v. (使)混合",
+        "meaning": "v.（使）与...结合；使混合；使联结",
         "x": 58.977,
         "y": 12.782,
         "w": 6.367,
-        "h": 7.143
+        "h": 7.143,
+        "mnemonic": "min（联想“敏”，人名）+g（联想“哥”） +le（联想“了”)→阿敏和朋友的哥哥结为夫妻了→与····…结合",
+        "mnemonicType": "联想"
       },
       {
         "word": "link",
-        "meaning": "n. 环、连结物、链接、火把；vt. 连结、联合、挽住；vi. 连接起来",
+        "meaning": "v.连接，联系n.环节",
         "x": 34.551,
         "y": 58.271,
         "w": 4.489,
-        "h": 10.15
+        "h": 10.15,
+        "mnemonic": "单词发音类似“拎个”→他拎出一条线索，“联系”起全文脉络。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tie",
-        "meaning": "n. 带子、线、鞋带、领带、领结、关系、束缚、平局、不分胜负；vt. 系、打结、扎、约束、与...成平局；vi. 结合、打结、不分胜负",
+        "meaning": "n.领带；联系v.系；使紧密结合",
         "x": 58.664,
         "y": 54.135,
         "w": 3.132,
         "h": 9.398
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 140,
@@ -24015,7 +27099,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "disintegration",
-        "meaning": "n. 瓦解",
+        "meaning": "n.分裂；瓦解",
         "x": 45.368,
         "y": 76.378,
         "w": 12.632,
@@ -24023,11 +27107,13 @@ window.GROUPS = [
       },
       {
         "word": "disintegrate",
-        "meaning": "vt. (使)分解、(使)碎裂",
+        "meaning": ".解体；分裂；瓦解",
         "x": 26.211,
         "y": 76.378,
         "w": 11.579,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "dis-（否定前缀）+integrate（使结合）→ 解体",
+        "mnemonicType": "构词"
       },
       {
         "word": "immigration",
@@ -24039,7 +27125,7 @@ window.GROUPS = [
       },
       {
         "word": "integration",
-        "meaning": "n. 综合、与环境协调的行为、集成",
+        "meaning": "n.结合；一体化",
         "x": 15.684,
         "y": 14.567,
         "w": 10.842,
@@ -24047,7 +27133,7 @@ window.GROUPS = [
       },
       {
         "word": "migration",
-        "meaning": "n. 移民、移往、移动",
+        "meaning": "n.迁徙；移居，迁移",
         "x": 59.579,
         "y": 56.693,
         "w": 9.368,
@@ -24055,27 +27141,33 @@ window.GROUPS = [
       },
       {
         "word": "immigrate",
-        "meaning": "vt. 使移居入境；vi. 移入",
+        "meaning": "v.（从外地）移居；移民",
         "x": 45.474,
         "y": 48.031,
         "w": 9.579,
-        "h": 9.449
+        "h": 9.449,
+        "mnemonic": "im-（=in-，入）+migrate（移居）→ （从外地）移居；移民",
+        "mnemonicType": "构词"
       },
       {
         "word": "immigrant",
-        "meaning": "n. 移民；a. 移入的、移民的",
+        "meaning": "n.（外来）移民；外侨",
         "x": 74.421,
         "y": 42.52,
         "w": 9.579,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "roll register registratio",
+        "mnemonicType": "形近"
       },
       {
         "word": "integrity",
-        "meaning": "n. 正直、廉正、完整",
+        "meaning": "n.诚实正直；完整，完好",
         "x": 50.316,
         "y": 13.386,
         "w": 8.842,
-        "h": 12.205
+        "h": 12.205,
+        "mnemonic": "re-（重复）+le（音似“了”）+vant（音似“问他”→人们重复地问了他，因为这件事跟他是“紧密相关的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "emigrate",
@@ -24095,15 +27187,17 @@ window.GROUPS = [
       },
       {
         "word": "integral",
-        "meaning": "n. 整体、积分、整数；a. 固有的、整体的、整数的、积分的",
+        "meaning": "adj.必需的；不可或缺的",
         "x": 35.053,
         "y": 14.567,
         "w": 8.316,
-        "h": 10.63
+        "h": 10.63,
+        "mnemonic": "integr（联想integrate）+-al（形容词后缀）→使成为一体的→必需的；不可或缺的",
+        "mnemonicType": "联想"
       },
       {
         "word": "migrate",
-        "meaning": "vi. 移动、移往、随季节而移居",
+        "meaning": "v.迁徙；移居，迁移",
         "x": 45.368,
         "y": 62.992,
         "w": 7.474,
@@ -24111,29 +27205,37 @@ window.GROUPS = [
       },
       {
         "word": "migrant",
-        "meaning": "n. 候鸟、移居者",
+        "meaning": "n.移居者，移民；候鸟；迁徙动物adj.迁移的，迁徙的",
         "x": 71.263,
         "y": 56.693,
         "w": 7.474,
-        "h": 9.843
+        "h": 9.843,
+        "mnemonic": "migrate v.迁徙；移居，迁移→migrant n.&adj.",
+        "mnemonicType": "对照"
       },
       {
         "word": "emigrant",
-        "meaning": "n. 移民、侨民；a. 移民的、移居的",
+        "meaning": "n.移居外国的人；移民",
         "x": 45.474,
         "y": 34.252,
         "w": 8.421,
-        "h": 8.268
+        "h": 8.268,
+        "mnemonic": "e-（出）+migrant（移民）→移民出去→ 移居外国的人；移民",
+        "mnemonicType": "构词"
       },
       {
         "word": "integrate",
-        "meaning": "vt. 综合、使完整、使成整体；vi. 成一体；a. 完整的、完全的",
+        "meaning": "v.（使）合并，（使）结合；（使）成为一体",
         "x": 15.474,
         "y": 44.094,
         "w": 10.316,
-        "h": 12.205
+        "h": 12.205,
+        "mnemonic": "inte（音似“音体”）+grate（音同great)→音乐、体育“结合”好，全面发展促成长",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 141,
@@ -24151,7 +27253,7 @@ window.GROUPS = [
       },
       {
         "word": "registration",
-        "meaning": "n. 登记、挂号、注册",
+        "meaning": "n.注册，登记",
         "x": 37.292,
         "y": 83.108,
         "w": 10.417,
@@ -24167,7 +27269,7 @@ window.GROUPS = [
       },
       {
         "word": "recruitment",
-        "meaning": "n. 新兵征召",
+        "meaning": "n.吸收（新成员）；征募(新兵",
         "x": 37.604,
         "y": 43.919,
         "w": 10.625,
@@ -24175,15 +27277,17 @@ window.GROUPS = [
       },
       {
         "word": "participate",
-        "meaning": "vi. 参加、分享、参与、带有；vt. 分享、分担",
+        "meaning": "参与，参加",
         "x": 40.521,
         "y": 31.081,
         "w": 9.792,
-        "h": 8.446
+        "h": 8.446,
+        "mnemonic": "parti（音似“怕他”）+ci（p）（抓）+ pate(音似“陪他”)→我怕他抓我去那个俱乐部，于是主动陪他“参加”该俱乐部的活动。",
+        "mnemonicType": "联想"
       },
       {
         "word": "participant",
-        "meaning": "n. 参加者、参与者；a. 有份的、参加的、参与的",
+        "meaning": "n.参与者",
         "x": 59.062,
         "y": 19.595,
         "w": 9.792,
@@ -24191,11 +27295,13 @@ window.GROUPS = [
       },
       {
         "word": "anticipate",
-        "meaning": "vt. 预期、占先、加速、提前使用",
+        "meaning": "预料，预期；预见；期望",
         "x": 57.917,
         "y": 37.5,
         "w": 9.375,
-        "h": 9.122
+        "h": 9.122,
+        "mnemonic": "单词发音类似“俺提吸陪她”→俺提着一兜可以吸的果冻去医院陪她，“期望”她会很高兴。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "registrar",
@@ -24215,11 +27321,13 @@ window.GROUPS = [
       },
       {
         "word": "candidate",
-        "meaning": "n. 候选人、投考者",
+        "meaning": "n.候选人；应试者",
         "x": 21.458,
         "y": 19.595,
         "w": 9.792,
-        "h": 9.459
+        "h": 9.459,
+        "mnemonic": "can（能够）+did（做）+ate（eat的过去式）→“候选人”太紧张了，他能做的就是先吃点东西缓解情绪。构词im-（=in-，入）+migrant（移民）→ （外来）移民；外侨",
+        "mnemonicType": "联想"
       },
       {
         "word": "candidacy",
@@ -24231,39 +27339,47 @@ window.GROUPS = [
       },
       {
         "word": "register",
-        "meaning": "n. 寄存器、记录、登记簿、注册；vt. 记录、注册、提示、表达、把...挂号；vi. 登记、注册、挂号",
+        "meaning": "n.名册，登记簿v.登记，注册",
         "x": 21.25,
         "y": 81.757,
         "w": 7.708,
-        "h": 8.108
+        "h": 8.108,
+        "mnemonic": "re-（重复，再）+g（联想“哥”）+ister（联想sister）→那个哥哥和那个姐姐再次“登记”结婚了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "ancient",
-        "meaning": "a. 古代的、古老的、年老的、旧的",
+        "meaning": "adj.古代的；古老的",
         "x": 87.116,
         "y": 45.27,
         "w": 7.363,
-        "h": 9.797
+        "h": 9.797,
+        "mnemonic": "单词发音类似“俺神他”→俺喜欢那个神仙，他经常出现在“古老的”神话里。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "antique",
-        "meaning": "n. 古董、古物；a. 古老的、古风的、旧式的、过时的",
+        "meaning": ".古物，古董adj.古老的；古董的",
         "x": 73.958,
         "y": 42.905,
         "w": 7.396,
-        "h": 8.446
+        "h": 8.446,
+        "mnemonic": "单词发音类似“俺提个”→俺提个“古董”去给行家看看。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "recruit",
-        "meaning": "n. 新兵、新手、新会员、补给品；vt. 恢复、补充、充实、征募；vi. 征募新兵、复原、得到补充",
+        "meaning": "n.新兵，新成员v.招募（新兵）；吸收（新成员）",
         "x": 22.5,
         "y": 42.23,
         "w": 6.875,
-        "h": 7.432
+        "h": 7.432,
+        "mnemonic": "re（字母音似“阿姨”）+cru（音似“可入”）+it（它）→阿姨可以加入这个俱乐部（它），即阿姨可以被“吸收”为“新成员”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "roller",
-        "meaning": "n. 滚筒、滚轴、压路机",
+        "meaning": "n.滚筒；巨浪",
         "x": 49.271,
         "y": 67.23,
         "w": 5.521,
@@ -24279,13 +27395,15 @@ window.GROUPS = [
       },
       {
         "word": "roll",
-        "meaning": "n. 卷、滚动、名单、案卷、压路机；vi. 滚、滚动、飘流、起伏、卷、绕；vt. 使滚动、卷、绕",
+        "meaning": "n.卷；名单v.滚动",
         "x": 38.542,
         "y": 69.595,
         "w": 4.062,
         "h": 9.122
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 142,
@@ -24295,7 +27413,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "exploration",
-        "meaning": "n. 探险、踏勘、探测",
+        "meaning": "n.探索，勘查",
         "x": 12.422,
         "y": 60.606,
         "w": 10.543,
@@ -24311,7 +27429,7 @@ window.GROUPS = [
       },
       {
         "word": "explosion",
-        "meaning": "n. 爆发、激增、爆炸(声)",
+        "meaning": "n.爆炸；激增",
         "x": 11.795,
         "y": 26.667,
         "w": 11.795,
@@ -24319,69 +27437,85 @@ window.GROUPS = [
       },
       {
         "word": "utility",
-        "meaning": "n. 功用、有用之物、实用、公用事业、实用程序；a. 实用的、有多种用途的",
+        "meaning": "n.公用事业；实用，效用；实用程序",
         "x": 84.969,
         "y": 65.455,
         "w": 6.159,
-        "h": 17.576
+        "h": 17.576,
+        "mnemonic": "utilise/-ize v.使用，利用→utility n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "utilise",
-        "meaning": "vt. 利用、运用、使用",
+        "meaning": "v.使用，利用",
         "x": 72.234,
         "y": 60.606,
         "w": 5.95,
-        "h": 15.758
+        "h": 15.758,
+        "mnemonic": "util（有用）+-ise/-ize（动词后缀）一使某物变得有用一使用，利用",
+        "mnemonicType": "构词"
       },
       {
         "word": "explore",
-        "meaning": "v. 探险、探测、探究",
+        "meaning": "v.勘查；探索；研究，探讨",
         "x": 30.898,
         "y": 60.0,
         "w": 7.516,
-        "h": 17.576
+        "h": 17.576,
+        "mnemonic": "ex-（向外）+plore（音似“扑姥”）→他朝外扑向来做客的姥姥，同她“探索”过去的事情。",
+        "mnemonicType": "联想"
       },
       {
         "word": "exploit",
-        "meaning": "n. 功绩、勋绩；vt. 开发、利用、开拓、剥削",
+        "meaning": "v.利用；开发，开采",
         "x": 57.203,
         "y": 40.606,
         "w": 7.098,
-        "h": 17.576
+        "h": 17.576,
+        "mnemonic": "ex-（向外）+plo（音似“扑落”）+it（它）→猫咪向外扑落杂物，“开发”了它的专属领地。",
+        "mnemonicType": "联想"
       },
       {
         "word": "explode",
-        "meaning": "vi. 爆炸、爆发、激增；vt. 使爆炸",
+        "meaning": "v.爆炸；激增",
         "x": 31.106,
         "y": 26.061,
         "w": 7.829,
-        "h": 16.97
+        "h": 16.97,
+        "mnemonic": "ex-（向外）+plo（联想爆炸的声音）+ de（联想前缀，往下）→烟花朝外“爆炸”后又坠落下来。",
+        "mnemonicType": "联想"
       },
       {
         "word": "tub",
-        "meaning": "n. 桶、浴盆；vt. 装入桶、洗澡；vi. 洗盆浴、被放在桶里洗",
+        "meaning": "n.盒；盆，缸；浴缸",
         "x": 82.046,
         "y": 21.818,
         "w": 3.758,
-        "h": 15.152
+        "h": 15.152,
+        "mnemonic": "单词发音类似“踏步”→他们拿着饭盒”踏步，排队打饭。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tap",
-        "meaning": "n. 轻打、水龙头；vt. 轻打、轻敲、敲打出、选择、装上嘴子、使流出、开发、分接、向...乞讨；vi. 轻叩、轻拍、啪塔啪塔地走",
+        "meaning": "n.水龙头；阀门；轻拍v.轻敲，轻拍；利用；开发",
         "x": 71.921,
         "y": 26.061,
         "w": 3.758,
-        "h": 16.97
+        "h": 16.97,
+        "mnemonic": "ta（联想“他”）+p（联想“拍”）→他轻拍”了一下我的肩。",
+        "mnemonicType": "联想"
       },
       {
         "word": "explosive",
-        "meaning": "n. 炸药、爆破音；a. 易爆发的、爆炸的、暴躁的",
+        "meaning": "n.爆炸物，炸药adj.能弓起爆炸的",
         "x": 3.653,
         "y": 26.667,
         "w": 9.29,
         "h": 15.152
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 143,
@@ -24399,7 +27533,7 @@ window.GROUPS = [
       },
       {
         "word": "employment",
-        "meaning": "n. 雇用、职业、工作",
+        "meaning": "n.工作；雇用",
         "x": 44.701,
         "y": 65.916,
         "w": 11.438,
@@ -24415,23 +27549,27 @@ window.GROUPS = [
       },
       {
         "word": "plausible",
-        "meaning": "a. 貌似真实的、貌似合理的、说得煞有其事的",
+        "meaning": "adj.似乎有道理的；似乎可信的",
         "x": 72.69,
         "y": 73.955,
         "w": 9.367,
-        "h": 9.325
+        "h": 9.325,
+        "mnemonic": "plaus（音似“扑老死”）+-ible（形容词后缀）→武松扑向老虎并把老虎打死了，这个故事是“似乎可信的”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "appliance",
-        "meaning": "n. 器械、用具、应用",
+        "meaning": "n.家用器具；家用电器",
         "x": 29.381,
         "y": 49.839,
         "w": 9.549,
-        "h": 7.717
+        "h": 7.717,
+        "mnemonic": "apply v.应用→y变i加ance→ appliance n. Don't turn on any electric appliance without permissio n.未经许可，不得擅自打开任何电器设备。",
+        "mnemonicType": "对照"
       },
       {
         "word": "equipment",
-        "meaning": "n. 装备、设备、才能",
+        "meaning": "n.设备，装备",
         "x": 61.49,
         "y": 19.293,
         "w": 10.283,
@@ -24455,7 +27593,7 @@ window.GROUPS = [
       },
       {
         "word": "employee",
-        "meaning": "n. 职员、员工、受雇人员",
+        "meaning": "n.受雇者；雇员",
         "x": 70.199,
         "y": 65.273,
         "w": 9.234,
@@ -24463,7 +27601,7 @@ window.GROUPS = [
       },
       {
         "word": "employer",
-        "meaning": "n. 雇主、老板",
+        "meaning": "n.雇主；老板",
         "x": 58.762,
         "y": 65.273,
         "w": 8.814,
@@ -24471,11 +27609,13 @@ window.GROUPS = [
       },
       {
         "word": "scrutiny",
-        "meaning": "n. 细看、仔细检查、监视、选票检查",
+        "meaning": ".仔细检查：认真彻底的审查",
         "x": 68.416,
         "y": 50.161,
         "w": 7.87,
-        "h": 8.682
+        "h": 8.682,
+        "mnemonic": "scru（音似“四个儒”）+tiny（微小的）→ 四个儒生“仔细检查”那些微小的物件。",
+        "mnemonicType": "联想"
       },
       {
         "word": "gadgetry",
@@ -24487,11 +27627,13 @@ window.GROUPS = [
       },
       {
         "word": "mechanic",
-        "meaning": "n. 机械工、技工；a. 手工的",
+        "meaning": "n.机械师；机械修理工；技工",
         "x": 29.591,
         "y": 23.151,
         "w": 9.444,
-        "h": 7.717
+        "h": 7.717,
+        "mnemonic": "他是一名机械修理工（mechanic），负责修理各种机器（machine）。I tookmycartothemechanictogetitfixed.我把车送到修理工那里修理。mechanical/",
+        "mnemonicType": "对照"
       },
       {
         "word": "install",
@@ -24503,15 +27645,17 @@ window.GROUPS = [
       },
       {
         "word": "deploy",
-        "meaning": "v. 展开、配置",
+        "meaning": "v.部署，调度（军队或武器）；有效地利用",
         "x": 44.386,
         "y": 81.994,
         "w": 6.716,
-        "h": 9.968
+        "h": 9.968,
+        "mnemonic": "单词发音类似“弟捕捞一”→弟弟要去大海里捕捞，一定要好好“部署” 19",
+        "mnemonicType": "谐音"
       },
       {
         "word": "employ",
-        "meaning": "n. 雇用；vt. 雇用、使用、使从事于",
+        "meaning": "v.雇用；应用，运用",
         "x": 29.486,
         "y": 74.277,
         "w": 7.03,
@@ -24519,29 +27663,37 @@ window.GROUPS = [
       },
       {
         "word": "gadget",
-        "meaning": "n. 小配件、小玩意、诡计",
+        "meaning": "n.小器具；小装置",
         "x": 49.843,
         "y": 36.334,
         "w": 6.821,
-        "h": 10.289
+        "h": 10.289,
+        "mnemonic": "单词发音类似“改进它”→大产品的升级离不开对一些“小装置”的改进。We'llobservehowstudentsusethegadgets.我门会观察学生们如何使用这些小装置。gadgetry/gaed3itri/n.小器具，小装置48 instal(i)/in'sto:l/ 安装，设置联想）+（，县）+（）u！的）→他在院里踩着一个四米高的梯子“安装设备。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "screw",
-        "meaning": "n. 螺旋、螺杆、螺钉、螺旋桨、吝啬鬼；vt. 调节、扭紧、旋、拧、加强、压榨、勒索；vi. 转动、旋、拧",
+        "meaning": ".螺丝(钉）v.用螺丝钉固定；拧紧",
         "x": 59.601,
         "y": 51.768,
         "w": 5.666,
-        "h": 6.752
+        "h": 6.752,
+        "mnemonic": "单词发音类似“四个儒”→四个儒雅的书生拧成一股绳，力量不可小→拧紧screwisstrongerthananail.螺丝钉比普通钉子更牢固。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "equip",
-        "meaning": "vt. 装备、配备",
+        "meaning": "v.配备；装备；使有所准备；使有能力",
         "x": 50.052,
         "y": 26.045,
         "w": 5.456,
-        "h": 6.752
+        "h": 6.752,
+        "mnemonic": "单词发音类似“一块布”→每个仆人都“配备”有一块布。",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 144,
@@ -24551,7 +27703,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "concentration",
-        "meaning": "n. 集中、专心",
+        "meaning": "n.专心，专注；重视；浓度",
         "x": 76.907,
         "y": 53.731,
         "w": 12.539,
@@ -24567,7 +27719,7 @@ window.GROUPS = [
       },
       {
         "word": "accumulation",
-        "meaning": "n. 积聚、累积、积聚物",
+        "meaning": "n.积累",
         "x": 77.534,
         "y": 8.582,
         "w": 12.121,
@@ -24575,7 +27727,7 @@ window.GROUPS = [
       },
       {
         "word": "contraction",
-        "meaning": "n. 收缩、缩写式、害病",
+        "meaning": "n.收缩；缩小",
         "x": 7.21,
         "y": 78.358,
         "w": 10.449,
@@ -24583,11 +27735,13 @@ window.GROUPS = [
       },
       {
         "word": "concentrate",
-        "meaning": "n. 浓缩、精选；v. 集中、专心",
+        "meaning": ".浓缩物刀v.集中，专心于",
         "x": 57.68,
         "y": 64.925,
         "w": 10.763,
-        "h": 7.836
+        "h": 7.836,
+        "mnemonic": "con-（共同）+centr（=centre）+-ate（动词后缀）→共同以…··为中心→集中",
+        "mnemonicType": "构词"
       },
       {
         "word": "distraction",
@@ -24599,15 +27753,17 @@ window.GROUPS = [
       },
       {
         "word": "centralise",
-        "meaning": "vt. 形成中心、把统治权集中于中央、把...集中起来、成为...的中心、集中",
+        "meaning": ".使.处于中央的控制之下，集权控制",
         "x": 77.116,
         "y": 69.403,
         "w": 8.882,
-        "h": 8.209
+        "h": 8.209,
+        "mnemonic": "central（中心的）+-ise/-ize（动词后缀）→使成为中心→使··处于中央的控制之下",
+        "mnemonicType": "构词"
       },
       {
         "word": "extraction",
-        "meaning": "n. 抽出、取出、拔出术、抽出物",
+        "meaning": "n.提取；拔出",
         "x": 3.344,
         "y": 45.149,
         "w": 9.404,
@@ -24615,7 +27771,7 @@ window.GROUPS = [
       },
       {
         "word": "cumulative",
-        "meaning": "a. 累积的",
+        "meaning": "adj.聚积的，积累的；累计的",
         "x": 78.37,
         "y": 39.179,
         "w": 10.345,
@@ -24639,35 +27795,43 @@ window.GROUPS = [
       },
       {
         "word": "accumulate",
-        "meaning": "v. 积聚、堆积",
+        "meaning": "积累，积聚；（数量）逐渐增加",
         "x": 59.457,
         "y": 18.657,
         "w": 10.658,
-        "h": 8.955
+        "h": 8.955,
+        "mnemonic": "ac-（一再地）+cumu（音似“可莫”）+ late（晚）→我一再强调，六级可莫准备晚了，要提前“积累”词汇。",
+        "mnemonicType": "联想"
       },
       {
         "word": "contract",
-        "meaning": "n. 合约、婚约、契约；vt. 使皱缩、使缩短、感染、订约、缔结；vi. 皱缩、订约、收缩",
+        "meaning": "n.合同，契约",
         "x": 24.974,
         "y": 79.104,
         "w": 8.464,
-        "h": 8.955
+        "h": 8.955,
+        "mnemonic": "con-（一起，相互）+tract（拽，拉）→ 拉到一起→合同，契约",
+        "mnemonicType": "构词"
       },
       {
         "word": "distract",
-        "meaning": "vt. 转移、分心、使发狂",
+        "meaning": ".转移（注意力）；使分心",
         "x": 41.902,
         "y": 57.463,
         "w": 7.941,
-        "h": 10.075
+        "h": 10.075,
+        "mnemonic": "dis-（分开，分散）+tract（拽，拉）一转移（注意力）；使分心You'redistractingmefrommywork.你使我不能专心工作。distraction/dr'straek∫n/n.使人分心的事物",
+        "mnemonicType": "构词"
       },
       {
         "word": "subtract",
-        "meaning": "vt. 减去、扣掉、减少；vi. 做减法",
+        "meaning": "v.减去，减掉",
         "x": 42.842,
         "y": 17.91,
         "w": 8.255,
-        "h": 8.209
+        "h": 8.209,
+        "mnemonic": "sub-（往下）+tract（拽，拉）→往下拽一减去，减掉",
+        "mnemonicType": "构词"
       },
       {
         "word": "abstract",
@@ -24679,15 +27843,17 @@ window.GROUPS = [
       },
       {
         "word": "extract",
-        "meaning": "n. 榨出物、精汁、摘录、选段；vt. (费力地)取出、采掘、榨取、摘录、吸取",
+        "meaning": "v.取出；提取",
         "x": 19.436,
         "y": 44.03,
         "w": 7.315,
-        "h": 9.328
+        "h": 9.328,
+        "mnemonic": "ex-（向外）+tract（拽，拉）→向外拽→ 取出",
+        "mnemonicType": "构词"
       },
       {
         "word": "attract",
-        "meaning": "vt. 吸引、诱惑；vi. 有吸引力",
+        "meaning": "v.吸引；引起",
         "x": 42.215,
         "y": 36.94,
         "w": 7.001,
@@ -24695,29 +27861,37 @@ window.GROUPS = [
       },
       {
         "word": "haul",
-        "meaning": "n. 用力拖拉、拖运、强拉、捕获量、拖运距离；vi. 拖、拉、改变方向、改变主意；vt. 拖拉、拖运",
+        "meaning": "v.拉，拖，拽；用力缓慢挪动到（某处）n.大批赃物；很高的得分；旅程；拉，拖，拽",
         "x": 60.293,
         "y": 78.731,
         "w": 4.493,
-        "h": 8.582
+        "h": 8.582,
+        "mnemonic": "单词发音类似“豪”→纤夫拉船时发出的声音像“豪”，拖得很长→拉，拖，拽",
+        "mnemonicType": "谐音"
       },
       {
         "word": "drag",
-        "meaning": "n. 拖、拖累；v. 拖累、拖拉、沉重缓慢地走、拖动",
+        "meaning": "v.拖，拉，拽n.累赘",
         "x": 41.797,
         "y": 77.985,
         "w": 5.225,
-        "h": 10.075
+        "h": 10.075,
+        "mnemonic": "单词发音类似“拽个”→拖，拉，拽",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tow",
-        "meaning": "n. 拖、拖绳、拖轮；vt. 拖、拉、牵引",
+        "meaning": "n.（车、船等的）牵引，拽v.（用绳索或链条）拖，拉，牵引",
         "x": 53.918,
         "y": 80.224,
         "w": 3.657,
-        "h": 7.09
+        "h": 7.09,
+        "mnemonic": "单词发音类似“拖”",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 3
   },
   {
     "id": 145,
@@ -24735,11 +27909,13 @@ window.GROUPS = [
       },
       {
         "word": "activate",
-        "meaning": "vt. 使活动、使激活、正式建成；vi. 有活力",
+        "meaning": "v.使活动；激活；使活化",
         "x": 60.92,
         "y": 64.516,
         "w": 8.046,
-        "h": 14.839
+        "h": 14.839,
+        "mnemonic": "act v.&n.行动→active adj.活跃的 →activate v.",
+        "mnemonicType": "对照"
       },
       {
         "word": "animated",
@@ -24751,7 +27927,7 @@ window.GROUPS = [
       },
       {
         "word": "dynamics",
-        "meaning": "n. 动力学",
+        "meaning": "n.动力学；力度",
         "x": 19.018,
         "y": 25.806,
         "w": 8.568,
@@ -24759,35 +27935,43 @@ window.GROUPS = [
       },
       {
         "word": "battery",
-        "meaning": "n. 电池、殴打",
+        "meaning": "n.电池",
         "x": 74.504,
         "y": 62.581,
         "w": 6.897,
-        "h": 19.355
+        "h": 19.355,
+        "mnemonic": "她试图在市面上寻找一款更好的（better）电池（battery），但结果让她大失所望。",
+        "mnemonicType": "对照"
       },
       {
         "word": "animate",
-        "meaning": "vt. 使有生气、赋予生命；a. 有生命的、有生气的",
+        "meaning": "v.使具活力，使生气勃勃",
         "x": 57.576,
         "y": 25.806,
         "w": 8.255,
-        "h": 14.839
+        "h": 14.839,
+        "mnemonic": "anim（联想animal）+-ate（动词后缀）→使成为动物（活的）→使具活力animation/",
+        "mnemonicType": "联想"
       },
       {
         "word": "dynamic",
-        "meaning": "a. 动态的、有活力的、有力的、动力的、不断变化的；n. 动力、动态",
+        "meaning": "n.动力adj.精力充沛的，充满活力的",
         "x": 33.229,
         "y": 25.161,
         "w": 8.464,
-        "h": 15.484
+        "h": 15.484,
+        "mnemonic": "dy（联想“大雁”）+na（联想“拿”）+ mic（音似“麦克”）一大雁是个内向的人，但只要拿起麦克风，她就充满活力→充满活力的",
+        "mnemonicType": "联想"
       },
       {
         "word": "energy",
-        "meaning": "n. 精力、精神、活力、能量",
+        "meaning": "n.精力；活力；干劲；力量；能量",
         "x": 33.96,
         "y": 64.516,
         "w": 6.688,
-        "h": 16.129
+        "h": 16.129,
+        "mnemonic": "单词发音类似“俺奶鸡”→俺奶奶还抓鸡呢，“精力”特别旺盛。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "energetically",
@@ -24799,13 +27983,15 @@ window.GROUPS = [
       },
       {
         "word": "energetic",
-        "meaning": "a. 精力充沛的、积极的",
+        "meaning": "adj.精力充沛的，充满活力的",
         "x": 19.54,
         "y": 63.871,
         "w": 8.673,
         "h": 16.774
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 146,
@@ -24815,7 +28001,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "differentiation",
-        "meaning": "n. 区别、分化、变异",
+        "meaning": "n.区分，区别",
         "x": 79.412,
         "y": 32.624,
         "w": 13.13,
@@ -24823,7 +28009,7 @@ window.GROUPS = [
       },
       {
         "word": "compatibility",
-        "meaning": "n. 兼容性",
+        "meaning": "n.和睦相处；并存；相容",
         "x": 73.845,
         "y": 64.184,
         "w": 12.29,
@@ -24839,15 +28025,17 @@ window.GROUPS = [
       },
       {
         "word": "differentiate",
-        "meaning": "v. 区别、区分",
+        "meaning": "v.区分，区别",
         "x": 61.765,
         "y": 37.589,
         "w": 11.345,
-        "h": 8.156
+        "h": 8.156,
+        "mnemonic": "他擅长区分（differentiate）不同的（different）事物，找出它们的不同（difference）",
+        "mnemonicType": "对照"
       },
       {
         "word": "indifference",
-        "meaning": "n. 不重视、无兴趣、漠不关心",
+        "meaning": "n.冷漠，漠不关心",
         "x": 61.66,
         "y": 25.532,
         "w": 11.345,
@@ -24855,7 +28043,7 @@ window.GROUPS = [
       },
       {
         "word": "enthusiastic",
-        "meaning": "a. 狂热的、热心的、热烈的",
+        "meaning": "adj.热心的，热情的",
         "x": 23.739,
         "y": 23.759,
         "w": 11.66,
@@ -24863,23 +28051,27 @@ window.GROUPS = [
       },
       {
         "word": "influential",
-        "meaning": "a. 有影响的、有势力的",
+        "meaning": "adj.有影响力的",
         "x": 84.979,
         "y": 47.163,
         "w": 9.874,
-        "h": 9.22
+        "h": 9.22,
+        "mnemonic": "influence n.&v.影响一influentialadj",
+        "mnemonicType": "对照"
       },
       {
         "word": "indifferent",
-        "meaning": "a. 漠不关心的、无重要性的、中立的",
+        "meaning": "adj.冷漠的，不关心的",
         "x": 43.592,
         "y": 33.688,
         "w": 10.189,
-        "h": 9.574
+        "h": 9.574,
+        "mnemonic": "in-（否定前缀）+different（不同的） →对于没有什么不同的事物，人们的态度通常是“冷漠的”",
+        "mnemonicType": "联想"
       },
       {
         "word": "passionate",
-        "meaning": "a. 热情的、热烈的、易怒的、热恋的",
+        "meaning": "adj.激情的，热情的",
         "x": 23.109,
         "y": 81.56,
         "w": 10.084,
@@ -24887,23 +28079,27 @@ window.GROUPS = [
       },
       {
         "word": "compatible",
-        "meaning": "a. 能共处的、可并立的、适合的",
+        "meaning": "adj.兼容的，可共用的；可共存的；（因思想、志趣等相投而）关系好的",
         "x": 56.933,
         "y": 68.794,
         "w": 10.504,
-        "h": 10.284
+        "h": 10.284,
+        "mnemonic": "com-（一起，相互）+pat（音似“拍打”）+-ible（形容词后缀）→那两个人可以相互拍打肩膀，他们是“关系好的”朋友。",
+        "mnemonicType": "联想"
       },
       {
         "word": "compassion",
-        "meaning": "n. 同情、怜悯",
+        "meaning": ".同情；怜悯",
         "x": 23.109,
         "y": 65.248,
         "w": 11.029,
-        "h": 8.865
+        "h": 8.865,
+        "mnemonic": "com-（所有，都）+passion（激情）→该事件使人们群情激愤，对受害者充满了“同情”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "enthusiast",
-        "meaning": "n. 热心家、狂热者、爱好者",
+        "meaning": "n.爱好者",
         "x": 44.433,
         "y": 12.411,
         "w": 9.769,
@@ -24911,27 +28107,33 @@ window.GROUPS = [
       },
       {
         "word": "influence",
-        "meaning": "n. 影响力、权力、势力；vt. 影响、改变",
+        "meaning": "n.影响（力），作用；有影响的人（或事物）v.影响，对·.·起作用",
         "x": 69.433,
         "y": 52.128,
         "w": 9.139,
-        "h": 7.092
+        "h": 7.092,
+        "mnemonic": "in-（入）+flu（=flow）+-ence（后缀）→ 流入某物（从而波及）→影响",
+        "mnemonicType": "构词"
       },
       {
         "word": "compass",
-        "meaning": "n. 指南针、范围、音域；vt. 包围、达到、图谋、理解",
+        "meaning": "n.指南针；范围",
         "x": 42.332,
         "y": 80.851,
         "w": 7.983,
-        "h": 7.092
+        "h": 7.092,
+        "mnemonic": "com（联想come）+pass（通过）→通过森林时容易迷路，需要用“指南针”才能确认方向。",
+        "mnemonicType": "联想"
       },
       {
         "word": "passion",
-        "meaning": "n. 激情、酷爱、热爱、强烈感情、耶稣受难(故事)",
+        "meaning": ".激情，热情",
         "x": 5.672,
         "y": 73.404,
         "w": 7.773,
-        "h": 10.638
+        "h": 10.638,
+        "mnemonic": "单词发音类似“拍心”→他说话的时候总是拍着心（胸脯），多么有“激情”啊！",
+        "mnemonicType": "谐音"
       },
       {
         "word": "compact",
@@ -24939,31 +28141,39 @@ window.GROUPS = [
         "x": 42.017,
         "y": 65.603,
         "w": 8.298,
-        "h": 9.22
+        "h": 9.22,
+        "mnemonic": "com-（所有，都）+pact（音似“拍个它”→做年糕时，所有人都过来拍它，把它 “压紧”。",
+        "mnemonicType": "联想"
       },
       {
         "word": "impact",
-        "meaning": "n. 冲击、冲突、影响、效果；vt. 挤入、撞击、压紧、对...发生影响",
+        "meaning": "n.作用；影响；冲击力",
         "x": 56.618,
         "y": 54.255,
         "w": 6.828,
-        "h": 9.574
+        "h": 9.574,
+        "mnemonic": "im-（=in-，进入）+pact（音似“拍个它”）→进入房间拍它会对其产生“影响” 22",
+        "mnemonicType": "联想"
       },
       {
         "word": "sober",
-        "meaning": "a. 未醉的、稳重的、节制的、严肃的、不夸大的、合理的、朴素的；vt. 使醒酒、使严肃；vi. 从醉里醒来、变严肃",
+        "meaning": "adj.未喝醉的，清醒的v.使清醒",
         "x": 14.916,
         "y": 45.035,
         "w": 6.197,
-        "h": 9.574
+        "h": 9.574,
+        "mnemonic": "喝完苏打水（soda）你会很清醒的 (sober）。",
+        "mnemonicType": "对照"
       },
       {
         "word": "soda",
-        "meaning": "n. 苏打、碳酸水",
+        "meaning": ".苏打汽水",
         "x": 28.992,
         "y": 46.454,
         "w": 4.727,
-        "h": 7.801
+        "h": 7.801,
+        "mnemonic": "单词发音类似“苏打”",
+        "mnemonicType": "谐音"
       },
       {
         "word": "enthusiastically",
@@ -24975,13 +28185,15 @@ window.GROUPS = [
       },
       {
         "word": "enthusiasm",
-        "meaning": "n. 巨大的热情、热心",
+        "meaning": "n.热情，热心",
         "x": 55.147,
         "y": 11.702,
         "w": 9.921,
         "h": 8.865
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 147,
@@ -24991,11 +28203,13 @@ window.GROUPS = [
     "words": [
       {
         "word": "arithmetic",
-        "meaning": "n. 算术、算术知识",
+        "meaning": ".算术；算术运算",
         "x": 73.361,
         "y": 73.377,
         "w": 9.99,
-        "h": 17.532
+        "h": 17.532,
+        "mnemonic": "单词发音类似“阿瑞斯没听课”→阿瑞斯没听“算术”课，所以“算术运算”得了零分。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "summarise",
@@ -25007,7 +28221,7 @@ window.GROUPS = [
       },
       {
         "word": "summary",
-        "meaning": "n. 摘要、概要；a. 摘要的、简略的",
+        "meaning": "总结；概括，概要adj.总结性的；概括的，概要的",
         "x": 44.537,
         "y": 53.896,
         "w": 9.157,
@@ -25015,19 +28229,23 @@ window.GROUPS = [
       },
       {
         "word": "routine",
-        "meaning": "n. 常规、日常工作、惯例、例行公事；a. 日常的、常规的",
+        "meaning": "n.常规，惯例；例行公事；例行程序，例程adj.常规的，例行公事的",
         "x": 18.522,
         "y": 53.896,
         "w": 7.7,
-        "h": 17.532
+        "h": 17.532,
+        "mnemonic": "单词发音类似“路听”→虽然老板比较忙，但也会按照“惯例”在路上听秘书汇报工作。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "tedious",
-        "meaning": "a. 沉闷的、冗长乏味的",
+        "meaning": "adj.枯燥乏味的；冗长的",
         "x": 18.522,
         "y": 18.831,
         "w": 7.596,
-        "h": 18.182
+        "h": 18.182,
+        "mnemonic": "tedi（联想“特地”）+o（形似甜甜圈）+ us（我们）→我们特地去到奶奶家和她一起做甜甜圈，以消解她“枯燥乏味的”情绪。",
+        "mnemonicType": "联想"
       },
       {
         "word": "agenda",
@@ -25039,23 +28257,27 @@ window.GROUPS = [
       },
       {
         "word": "audit",
-        "meaning": "n. 审计、查帐；vt. 查(帐)、旁听；vi. 查账",
+        "meaning": "审计，稽核；（质量或标准的）审查，检查v.审十，稽核",
         "x": 62.019,
         "y": 68.831,
         "w": 5.307,
-        "h": 15.584
+        "h": 15.584,
+        "mnemonic": "单词发音类似“奥迪它”→我把奥迪车送去保养，师傅细心“检查”它。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "dull",
-        "meaning": "a. 钝的、无趣的、呆滞的、阴暗的；vt. 使迟钝、使阴暗、缓和；vi. 变迟钝、减少",
+        "meaning": "v.减轻：（使）变麻木：使迟钝：使不活泼adj.枯燥无味的；无聊的；不明亮的；迟钝的，愚笨的",
         "x": 8.117,
         "y": 20.13,
         "w": 3.954,
-        "h": 14.286
+        "h": 14.286,
+        "mnemonic": "du（联想“读”）+1l（形似罗马数字2)→她今天读了两本“无聊的”书。",
+        "mnemonicType": "联想"
       },
       {
         "word": "sum",
-        "meaning": "n. 总数、总和、金额、概要、顶点；vt. 总计、概括；vi. 合计",
+        "meaning": "金额，款项；总数v.总结，概括",
         "x": 80.229,
         "y": 35.714,
         "w": 4.058,
@@ -25063,7 +28285,7 @@ window.GROUPS = [
       },
       {
         "word": "auditing",
-        "meaning": "[计] 审查、审计处理；[经] 查帐、审计学",
+        "meaning": "n.审计；检查",
         "x": 73.881,
         "y": 51.948,
         "w": 7.856,
@@ -25077,7 +28299,9 @@ window.GROUPS = [
         "w": 6.874,
         "h": 16.234
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 148,
@@ -25095,11 +28319,13 @@ window.GROUPS = [
       },
       {
         "word": "brochure",
-        "meaning": "n. 小册子、小册",
+        "meaning": "n.手册，小册子",
         "x": 15.684,
         "y": 55.346,
         "w": 9.474,
-        "h": 16.981
+        "h": 16.981,
+        "mnemonic": "bro（联想brother）+chu（联想“出”）+ 阿姨一个“小册子”",
+        "mnemonicType": "联想"
       },
       {
         "word": "graphic",
@@ -25111,15 +28337,17 @@ window.GROUPS = [
       },
       {
         "word": "leaflet",
-        "meaning": "n. 小叶、传单",
+        "meaning": "n.传单；小册子",
         "x": 45.789,
         "y": 19.497,
         "w": 6.316,
-        "h": 13.208
+        "h": 13.208,
+        "mnemonic": "leaf（叶→页）+-let（小）→传单；小册子",
+        "mnemonicType": "构词"
       },
       {
         "word": "graph",
-        "meaning": "n. 曲线图、图表、图形",
+        "meaning": "n.图，图表，曲线图",
         "x": 45.263,
         "y": 58.491,
         "w": 6.105,
@@ -25127,13 +28355,17 @@ window.GROUPS = [
       },
       {
         "word": "atlas",
-        "meaning": "n. 地图集、图表集",
+        "meaning": "n.地图册；地图集",
         "x": 19.474,
         "y": 20.755,
         "w": 4.947,
-        "h": 13.208
+        "h": 13.208,
+        "mnemonic": "at（在）+las（联想“拉丝”）→“地图册”里的路线是很多线条，像在拉丝一样。",
+        "mnemonicType": "联想"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 149,
@@ -25151,11 +28383,13 @@ window.GROUPS = [
       },
       {
         "word": "numerical",
-        "meaning": "a. 数字的、数值的、以数字表示的、擅长于计数的",
+        "meaning": "adj.数字的；用数字表示的",
         "x": 70.772,
         "y": 71.856,
         "w": 9.29,
-        "h": 13.174
+        "h": 13.174,
+        "mnemonic": "numer（=number）+-ical（形容词后缀）→数字的；用数字表示的",
+        "mnemonicType": "构词"
       },
       {
         "word": "carpenter",
@@ -25167,43 +28401,53 @@ window.GROUPS = [
       },
       {
         "word": "numerous",
-        "meaning": "a. 很多的、数目众多的、多数的",
+        "meaning": "adj.众多的；许多的",
         "x": 59.29,
         "y": 74.251,
         "w": 8.768,
-        "h": 8.982
+        "h": 8.982,
+        "mnemonic": "numer（=number）+-ous（形容词后缀）→数量多的→许多的",
+        "mnemonicType": "构词"
       },
       {
         "word": "carriage",
-        "meaning": "n. 马车、客车、举止、运输",
+        "meaning": "n.（火车的）客车厢；四轮马车；运输",
         "x": 51.566,
         "y": 35.928,
         "w": 8.142,
-        "h": 15.569
+        "h": 15.569,
+        "mnemonic": "carri（=carry）+-age（名词后缀）→ 与“运送”相关的事物→客车厢；四轮马车",
+        "mnemonicType": "构词"
       },
       {
         "word": "carrier",
-        "meaning": "n. 运送者、邮递员、带菌者",
+        "meaning": "n.运输工具；运载工具；携带者",
         "x": 68.163,
         "y": 26.347,
         "w": 6.159,
-        "h": 11.377
+        "h": 11.377,
+        "mnemonic": "carry v.运送；携带→carrier n.",
+        "mnemonicType": "对照"
       },
       {
         "word": "caravan",
-        "meaning": "n. 旅行队、有篷顶的大车",
+        "meaning": "n.旅行拖车；大篷车；（尤指穿越沙漠的）旅行队",
         "x": 81.211,
         "y": 19.162,
         "w": 7.307,
-        "h": 14.371
+        "h": 14.371,
+        "mnemonic": "car（汽车）+a（一）+van（音似“万”）→ 一万辆汽车→车队",
+        "mnemonicType": "联想"
       },
       {
         "word": "charge",
-        "meaning": "n. 指控、费用、冲锋、电荷、炸药、主管、被托管人、命令；vt. 控诉、加罪于、使充满、使充电、使承担；vi. 冲锋、要价、收费",
+        "meaning": "n.收费；控告；责任任v.收（费）；控告；起诉；充电",
         "x": 30.167,
         "y": 65.269,
         "w": 7.307,
-        "h": 18.563
+        "h": 18.563,
+        "mnemonic": "cha（联想“叉\"）+r（形似叉子）+ge（联想“哥”）→你用叉子叉到哥哥的手了，哥哥开玩笑说，你得负“责任”，否则就要“控告”你",
+        "mnemonicType": "联想"
       },
       {
         "word": "career",
@@ -25215,19 +28459,23 @@ window.GROUPS = [
       },
       {
         "word": "cargo",
-        "meaning": "n. 货物",
+        "meaning": "n.（船或飞机装载的）货物",
         "x": 75.365,
         "y": 52.096,
         "w": 5.637,
-        "h": 14.97
+        "h": 14.97,
+        "mnemonic": "car（车）+go（走了）→车装满“货物就走了。",
+        "mnemonicType": "联想"
       },
       {
         "word": "cart",
-        "meaning": "n. 二轮运货马车；vi. 驾运货马车；vt. 用车装载",
+        "meaning": "n.手推车；购物车；运货马车",
         "x": 68.58,
         "y": 52.695,
         "w": 4.071,
-        "h": 13.772
+        "h": 13.772,
+        "mnemonic": "单词发音类似“卡他”→他推“购物车”上扶梯时，车卡住了车”上扶梯时，车卡住了。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "car",
@@ -25237,7 +28485,9 @@ window.GROUPS = [
         "w": 4.28,
         "h": 19.76
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 150,
@@ -25247,53 +28497,67 @@ window.GROUPS = [
     "words": [
       {
         "word": "autobiography",
-        "meaning": "n. 自传",
+        "meaning": "n.自传",
         "x": 66.597,
         "y": 65.868,
         "w": 12.92,
-        "h": 14.97
+        "h": 14.97,
+        "mnemonic": "auto-（自己）+biography（传记）→自己的传记→自传",
+        "mnemonicType": "构词"
       },
       {
         "word": "biotechnology",
-        "meaning": "n. 生物工艺学；生物技术",
+        "meaning": "n.生物科技",
         "x": 66.597,
         "y": 20.359,
         "w": 13.445,
-        "h": 19.162
+        "h": 19.162,
+        "mnemonic": "bio-（生物）+technology（科学技术）→ 生物科技",
+        "mnemonicType": "构词"
       },
       {
         "word": "biochemistry",
-        "meaning": "n. 生物化学",
+        "meaning": "n.生物化学",
         "x": 49.685,
         "y": 21.557,
         "w": 12.605,
-        "h": 17.365
+        "h": 17.365,
+        "mnemonic": "bio-（生物）+chemistry（化学）→生物化学",
+        "mnemonicType": "构词"
       },
       {
         "word": "antibiotic",
-        "meaning": "n. 抗生素；a. 抗生的",
+        "meaning": ".抗生素adj.抗生的；抗菌的",
         "x": 18.067,
         "y": 65.868,
         "w": 9.454,
-        "h": 14.97
+        "h": 14.97,
+        "mnemonic": "anti-（对抗，反对）+bio（生物，生命）+ -tic（后缀）→对抗生物的→抗生素；抗生的",
+        "mnemonicType": "构词"
       },
       {
         "word": "biography",
-        "meaning": "n. 传记",
+        "meaning": "n.传记",
         "x": 49.37,
         "y": 64.671,
         "w": 10.084,
-        "h": 17.365
+        "h": 17.365,
+        "mnemonic": "bio-（生物，生命）+graph（写）+-y（名词后缀）→对生命的书写→传记",
+        "mnemonicType": "构词"
       },
       {
         "word": "biology",
-        "meaning": "n. 生物学",
+        "meaning": "n.生物学",
         "x": 18.382,
         "y": 22.754,
         "w": 7.248,
-        "h": 17.365
+        "h": 17.365,
+        "mnemonic": "bio（生物）+-logy（名词后缀，表学科）→有关生物的学科→生物学",
+        "mnemonicType": "构词"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 151,
@@ -25303,45 +28567,57 @@ window.GROUPS = [
     "words": [
       {
         "word": "expressway",
-        "meaning": "n. 高速公路",
+        "meaning": "n.（美国）高速公路",
         "x": 29.707,
         "y": 25.275,
         "w": 10.774,
-        "h": 9.89
+        "h": 9.89,
+        "mnemonic": "express（快速的）+way（路）→高速公路",
+        "mnemonicType": "构词"
       },
       {
         "word": "halfway",
-        "meaning": "a. 中途的、不彻底的、部分的；adv. 半路地、在中途、在半途",
+        "meaning": "adv.&adj.半途（的），中间（的）",
         "x": 34.414,
         "y": 67.582,
         "w": 8.159,
-        "h": 14.286
+        "h": 14.286,
+        "mnemonic": "half（一半）+way（道路）→半途（的），中间（的）",
+        "mnemonicType": "构词"
       },
       {
         "word": "subway",
-        "meaning": "n. 地铁、地道；vi. 乘地铁",
+        "meaning": "n.地铁；地下通道",
         "x": 23.536,
         "y": 67.582,
         "w": 7.741,
-        "h": 13.736
+        "h": 13.736,
+        "mnemonic": "sub-（在......下面）+way（路）→在地下的路→地铁；地下通道S",
+        "mnemonicType": "构词"
       },
       {
         "word": "convoy",
-        "meaning": "n. 护送、护卫；vt. 护航、护送",
+        "meaning": "n.（尤指有士兵护送的）车队，船队v.护送；护航",
         "x": 66.632,
         "y": 23.077,
         "w": 7.008,
-        "h": 12.637
+        "h": 12.637,
+        "mnemonic": "con-（共同，一起）+voy（音似“我”）→ 他们一起“护送”我到车站。",
+        "mnemonicType": "联想"
       },
       {
         "word": "envoy",
-        "meaning": "n. 外交使节、特使",
+        "meaning": "n.使者，使节；（谈判等的）代表",
         "x": 66.213,
         "y": 70.879,
         "w": 5.858,
-        "h": 10.989
+        "h": 10.989,
+        "mnemonic": "stitch tailor裁缝lipstick相关",
+        "mnemonicType": "形近"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 152,
@@ -25351,15 +28627,17 @@ window.GROUPS = [
     "words": [
       {
         "word": "lipstick",
-        "meaning": "n. 口红、唇膏",
+        "meaning": ".口红；唇膏",
         "x": 7.668,
         "y": 53.741,
         "w": 7.143,
-        "h": 18.367
+        "h": 18.367,
+        "mnemonic": "lip（嘴唇）+stick（棍，棒）→用于涂抹嘴唇的棒状物品→口红；唇膏",
+        "mnemonicType": "构词"
       },
       {
         "word": "detailed",
-        "meaning": "a. 详细的、复杂的",
+        "meaning": "adj.详细的；细致的",
         "x": 83.403,
         "y": 36.054,
         "w": 7.668,
@@ -25367,35 +28645,43 @@ window.GROUPS = [
       },
       {
         "word": "curtail",
-        "meaning": "vt. 缩减、剥夺、简略",
+        "meaning": "v.缩短；减缩",
         "x": 56.828,
         "y": 42.857,
         "w": 6.828,
-        "h": 14.966
+        "h": 14.966,
+        "mnemonic": "cur（联想cut）+tail（尾巴）一切掉一截尾巴→缩短；减缩",
+        "mnemonicType": "联想"
       },
       {
         "word": "tailor",
-        "meaning": "n. 裁缝、成衣匠；vt. 缝制、制作、使适应；vi. 做裁缝",
+        "meaning": "n.裁缝v.定做；调整",
         "x": 31.723,
         "y": 43.537,
         "w": 5.777,
-        "h": 14.286
+        "h": 14.286,
+        "mnemonic": "tail（切，剪）+-or（后缀）→进行切和剪的人→裁缝",
+        "mnemonicType": "构词"
       },
       {
         "word": "stitch",
-        "meaning": "n. 一针、疼痛、针法、碎布条、针脚；v. 缝、缝合、装订",
+        "meaning": "（缝纫的）一针，针脚；缝v.缝补",
         "x": 24.79,
         "y": 43.537,
         "w": 5.777,
-        "h": 14.286
+        "h": 14.286,
+        "mnemonic": "单词发音类似“撕地契”→地契被撕碎了，得“一针”一针地“缝”起来。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "detail",
-        "meaning": "n. 细节、详情；vt. 详述、选派；vi. 画详图",
+        "meaning": "n.细节，详情",
         "x": 71.113,
         "y": 41.497,
         "w": 5.672,
-        "h": 16.327
+        "h": 16.327,
+        "mnemonic": "de-（表加强）+tail（切）→切开（成很小的份）；切碎→细节",
+        "mnemonicType": "构词"
       },
       {
         "word": "stigma",
@@ -25405,7 +28691,9 @@ window.GROUPS = [
         "w": 6.618,
         "h": 18.367
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
   },
   {
     "id": 153,
@@ -25415,7 +28703,7 @@ window.GROUPS = [
     "words": [
       {
         "word": "metaphorical",
-        "meaning": "a. 隐喻性的、比喻性的",
+        "meaning": "adj.隐喻的；比喻性的",
         "x": 66.036,
         "y": 63.265,
         "w": 11.777,
@@ -25423,7 +28711,7 @@ window.GROUPS = [
       },
       {
         "word": "maternity",
-        "meaning": "n. 母性、怀孕、妇产科医院；a. 产妇的",
+        "meaning": "n.母性；母亲身份；怀孕",
         "x": 50.789,
         "y": 26.531,
         "w": 9.359,
@@ -25431,28 +28719,2232 @@ window.GROUPS = [
       },
       {
         "word": "metaphor",
-        "meaning": "n. 隐喻",
+        "meaning": "n.暗喻；隐喻",
         "x": 51.104,
         "y": 65.306,
         "w": 9.148,
-        "h": 12.925
+        "h": 12.925,
+        "mnemonic": "单词发音类似“没头发”→人们常用 “地中海”这一说法“隐喻”一个人头顶中间没头发。",
+        "mnemonicType": "谐音"
       },
       {
         "word": "maternal",
-        "meaning": "a. 母亲的、母系的、母方的",
+        "meaning": "adj.母亲的；母系的",
         "x": 20.189,
         "y": 63.946,
         "w": 9.359,
-        "h": 16.327
+        "h": 16.327,
+        "mnemonic": "mater（=mother）+n+-al（形容词后缀）→母亲的；母系的",
+        "mnemonicType": "构词"
       },
       {
         "word": "matter",
-        "meaning": "n. 事件、物质、原因、素材、实体、重要；vi. 有关系",
+        "meaning": "n.物质；问题v.重要",
         "x": 21.556,
         "y": 27.211,
         "w": 6.73,
-        "h": 12.925
+        "h": 12.925,
+        "mnemonic": "单词发音类似“买它”→这种“物质很“重要”，买下它吧。",
+        "mnemonicType": "谐音"
       }
-    ]
+    ],
+    "unit": 10,
+    "lesson": 4
+  },
+  {
+    "id": 156,
+    "page": 106,
+    "source": "书 第 106–107 页",
+    "title": "alter/修改、变化相关",
+    "words": [
+      {
+        "word": "alter",
+        "meaning": "v. 改变，改动，变更",
+        "mnemonic": "all（所有）+ ter（特）→“所有都很特别”。哪有完美的人，衣服都很特别，只有发型一点点需要改变，所以 alter 是改变、修改。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "alteration",
+        "meaning": "n. 改变，改动，变更"
+      },
+      {
+        "word": "alternate",
+        "meaning": "v. 交替，轮流 adj. 交替的，轮流的",
+        "mnemonic": "alter（改变）+ -ate（动词后缀），所以 alternate 是使交替、使轮换；当名词是“代替者”——这两天我当局长，下次就是你了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "alternation",
+        "meaning": "n. 交替，轮流"
+      },
+      {
+        "word": "alternately",
+        "meaning": "adv. 交替地，轮流地"
+      },
+      {
+        "word": "alternative",
+        "meaning": "n. 可供选择的事物 adj. 供选择的，可替代的"
+      },
+      {
+        "word": "alternatively",
+        "meaning": "adv. 或者，二选一"
+      },
+      {
+        "word": "vary",
+        "meaning": "v. 变化，改变；不同"
+      },
+      {
+        "word": "variation",
+        "meaning": "n. 变化，变动；变体"
+      },
+      {
+        "word": "variant",
+        "meaning": "n. 变体，变种 adj. 不同的"
+      },
+      {
+        "word": "variable",
+        "meaning": "adj. 易变的，可变的 n. 变量"
+      },
+      {
+        "word": "modify",
+        "meaning": "v. 修改，调整；缓和",
+        "mnemonic": "mod 表示“模式”（模特穿衣服就是用他的标准来要求），-ify 表示“使…化”，合起来是“使模式化”。人到了社会上入乡随俗，被社会改变得和别人一样，就是 modify（修改、改变）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "modification",
+        "meaning": "n. 修改，修正；缓和"
+      },
+      {
+        "word": "amend",
+        "meaning": "v. 修正，修订，改良",
+        "mnemonic": "a- 表示“一再”，mend 是修补，合起来是“一再地缝补、修补”，所以 amend 是修正、修订（法律）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "amendment",
+        "meaning": "n. 修正案，修改，修订",
+        "mnemonic": "amend 的名词。联想我自己的六级词汇书：第一版写得不够好，就修改一下、调整单词顺序，出了第二版，这就是 amendment。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "mend",
+        "meaning": "v. 修理，修补；改善",
+        "mnemonic": "m 想成“妈妈”，end 是“最后”：妈妈上了年纪，在灯光下为我缝补衣服，到人生最后依然在为我缝补，所以 mend 是修补、缝补。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "draft",
+        "meaning": "n. 草稿，草案 v. 起草",
+        "mnemonic": "draft 拆成“抓 + 福特”：抓人要有法律依据，法律还没通过时只能先有个草稿，所以 draft 是草稿、草案。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bill",
+        "meaning": "n. 法案，账单；钞票",
+        "mnemonic": "bi 表示“两个”，ll 想成“两张纸”，两张纸就是账单——去餐馆点菜、去超市买东西，我老公总说“你看你买的东西多多，两页账单”。法律先有草案（draft），再到议会讨论能不能通过，就成了议案（bill）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "recommend",
+        "meaning": "v. 建议，推荐，劝告",
+        "mnemonic": "recommend 谐音“阿姨可闷的”：阿姨不爱说话、很闷，三十多岁了还没有男朋友，给她推荐一个，所以 recommend 是推荐、建议。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "commend",
+        "meaning": "v. 称赞，表扬；推荐",
+        "mnemonic": "commend 谐音“可闷的”：那些很闷、极其内向不爱说话的人，就在公开场合多表扬他——“小样你那衣服好漂亮”，所以 commend 是表扬、赞扬。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "commendation",
+        "meaning": "n. 称赞，表扬；嘉奖"
+      },
+      {
+        "word": "shift",
+        "meaning": "v. 转移，转变 n. 转变；班次",
+        "mnemonic": "shift 谐音“福特”，福特是车，福特帮我们转移物资，所以 shift 是转移、转变。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 1
+  },
+  {
+    "id": 157,
+    "page": 108,
+    "source": "书 第 108 页",
+    "title": "unite/统一、联合相关",
+    "words": [
+      {
+        "word": "unite",
+        "meaning": "v. 联合，统一，团结",
+        "mnemonic": "联想 the United States（美国），词根 uni 是“统一、结合”，所以 unite 是结合、联合。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "unity",
+        "meaning": "n. 团结，统一，一致"
+      },
+      {
+        "word": "unify",
+        "meaning": "v. 使统一，使一致",
+        "mnemonic": "词根 uni 表示“统一、结合”，-ify 是动词后缀，联想 the United States，所以 unify 是统一、结合。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "unification",
+        "meaning": "n. 统一，一致"
+      },
+      {
+        "word": "reunite",
+        "meaning": "v. 使重聚，使重新结合",
+        "mnemonic": "re-（重新）+ unite（结合），就是重新结合、再结合。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "reunion",
+        "meaning": "n. 重聚，团聚；同学会"
+      },
+      {
+        "word": "reunification",
+        "meaning": "n. 重新统一"
+      },
+      {
+        "word": "qualify",
+        "meaning": "v. 使合格，取得资格",
+        "mnemonic": "quality（质量）+ -ify（使…），qualify 就是“使你达到质量”，所以是有资格、使合格。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "qualification",
+        "meaning": "n. 资格，资历；限定"
+      },
+      {
+        "word": "quantify",
+        "meaning": "v. 量化，用数量表示",
+        "mnemonic": "来自 quantity（数量），-ify 是动词后缀，所以 quantify 是量化——吃黄焖鸡、喝奶茶对健康的危害已经融入血液，无法衡量。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "quantification",
+        "meaning": "n. 量化，数量化"
+      },
+      {
+        "word": "amplify",
+        "meaning": "v. 放大，增强；详述",
+        "mnemonic": "前面是 ample（充足的、大量的，长得像 apple），加上 -ify（使…），amplify 就是“使它变得很大”，也就是放大、增强。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "amplification",
+        "meaning": "n. 放大，增强；详述"
+      },
+      {
+        "word": "specify",
+        "meaning": "v. 明确说明，指定",
+        "mnemonic": "specific（具体的）加 -ify 变成动词，就是“具体化”，也就是详细说明。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 1
+  },
+  {
+    "id": 158,
+    "page": 109,
+    "source": "书 第 109 页",
+    "title": "special/特殊相关",
+    "words": [
+      {
+        "word": "special",
+        "meaning": "adj. 特别的，特殊的；专门的"
+      },
+      {
+        "word": "specialist",
+        "meaning": "n. 专家，专职人员"
+      },
+      {
+        "word": "speciality",
+        "meaning": "n. 专业，特长；特产",
+        "mnemonic": "special（特别）的名词：我特别的东西就是教英语，不会唱歌、衣服也洗不干净，俺们河南的特长是烩面胡辣汤，所以 speciality 是特长、专长。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "specific",
+        "meaning": "adj. 具体的，明确的；特定的",
+        "mnemonic": "前面长得像 special（特别的），记成“特别的东西，非得不可，具体地说一下”，所以 specific 是具体的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "specifically",
+        "meaning": "adv. 具体地，明确地；特别地"
+      },
+      {
+        "word": "specification",
+        "meaning": "n. 规格，说明书；详述",
+        "mnemonic": "具体化的东西就叫说明书——你买个吹风机，说明书上写的啥都看不懂，这就是 specification。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "specimen",
+        "meaning": "n. 标本，样本，样品",
+        "mnemonic": "还是 special（特别的）：特别的人拿来干嘛？做标本、样本。它还特别像 sample（很多的蛇做样本），所以 specimen 是标本、样本。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "especially",
+        "meaning": "adv. 尤其，特别",
+        "mnemonic": "用句子记：I love teachers, especially 大雁；I love fruits, especially 榴莲，所以 especially 是尤其、特别。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 1
+  },
+  {
+    "id": 159,
+    "page": 109,
+    "source": "书 第 109–110 页",
+    "title": "burst/爆裂相关",
+    "words": [
+      {
+        "word": "burst",
+        "meaning": "v. 爆裂，爆发 n. 爆发",
+        "mnemonic": "b 后面是“不、没有”（否定），r 想成一朵花，st 想成街道：街上没有花——人家都有花，就我没有，于是打电话质问老公为什么不给我买花，没有花就爆发，所以 burst 是爆发、爆炸。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bust",
+        "meaning": "v. 破产，打碎 n. 半身像",
+        "mnemonic": "bust 拆成“爸爸在街上”：爸爸在街上打碎了别人的玻璃，所以 bust 是打碎、打破，等于 break。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "blast",
+        "meaning": "n. 爆炸，冲击波 v. 炸毁",
+        "mnemonic": "b + last（持续）：农村放炮，捻子长就能持续，捻子特别短、不持续就“咚”地炸了，所以 blast 是爆炸，引申为一阵疾风。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 1
+  },
+  {
+    "id": 160,
+    "page": 110,
+    "source": "书 第 110 页",
+    "title": "tort/扭曲相关",
+    "words": [
+      {
+        "word": "distort",
+        "meaning": "v. 扭曲，歪曲，变形",
+        "mnemonic": "distort 谐音“地死逃脱”：把身体扭曲成各种样子，从圈里钻出去逃脱，所以 distort 是扭曲、弯曲。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "distorted",
+        "meaning": "adj. 扭曲的，歪曲的"
+      },
+      {
+        "word": "distortion",
+        "meaning": "n. 扭曲，歪曲，失真"
+      },
+      {
+        "word": "retort",
+        "meaning": "v. 反驳，回嘴 n. 反驳",
+        "mnemonic": "retort 谐音“淘汰”：我说“你们队会被淘汰”，你回来说“我被淘汰”，这就是反驳；跟女儿打牌也一样，“你要输了”“你才输呢妈妈”。所以 retort 是反驳、回嘴。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "torture",
+        "meaning": "n. 折磨，拷问 v. 折磨"
+      }
+    ],
+    "unit": 5,
+    "lesson": 1
+  },
+  {
+    "id": 161,
+    "page": 110,
+    "source": "书 第 110 页",
+    "title": "flect/弯曲、弹性相关",
+    "words": [
+      {
+        "word": "flexible",
+        "meaning": "adj. 灵活的，可弯曲的",
+        "mnemonic": "fl 想成“飞”，ex 是“往外”，-ible 是“可…的”：可以飞出去的——想到孙悟空变成一股青烟从金角大王的金箔里钻出去，所以 flexible 是弯曲的、灵活的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "flexibility",
+        "meaning": "n. 灵活性，弹性"
+      },
+      {
+        "word": "reflect",
+        "meaning": "v. 反射，反映；反思",
+        "mnemonic": "re- 表示“往回”，flect 表示“弯曲”：光照在平面镜上弯曲回去，所以 reflect 是反射、反应。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "reflection",
+        "meaning": "n. 反射，反映；反思"
+      },
+      {
+        "word": "reflective",
+        "meaning": "adj. 反射的；沉思的"
+      },
+      {
+        "word": "elastic",
+        "meaning": "adj. 有弹性的；灵活的",
+        "mnemonic": "e- 表示“往外”，last 是“持续”，-ic 是形容词后缀：能持续往外拉，所以 elastic 是有弹性的；当名词是弹力材料，就是女生扎头发的皮筋。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "elasticity",
+        "meaning": "n. 弹性，弹性力"
+      },
+      {
+        "word": "plastic",
+        "meaning": "adj. 可塑的；塑料的 n. 塑料",
+        "mnemonic": "last（持续）+ IC（IC 卡）：IC 卡是塑料做的，加热以后能拉得很长，所以 plastic 是塑料。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "robust",
+        "meaning": "adj. 强壮的，坚固的；稳健的",
+        "mnemonic": "robust 谐音“乐百士”（小时候喝的矿泉水），喝完乐百士就变得强壮，所以 robust 是强壮的、强健的。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 1
+  },
+  {
+    "id": 162,
+    "page": 111,
+    "source": "书 第 111–112 页",
+    "title": "rupt/中断、破裂相关",
+    "words": [
+      {
+        "word": "abrupt",
+        "meaning": "adj. 突然的，意外的；唐突的",
+        "mnemonic": "ab 表示一再，rupt 表示断，一再地断就是突然的，abruptly 就等于 suddenly。胳膊才给你绑好，你又去打篮球，医生说别动，结果一再地断了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bankrupt",
+        "meaning": "adj. 破产的 v. 使破产 n. 破产者",
+        "mnemonic": "bank 是银行，rupt 是破，银行如果破了就是破产。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bankruptcy",
+        "meaning": "n. 破产"
+      },
+      {
+        "word": "corrupt",
+        "meaning": "adj. 腐败的，贪污的 v. 使腐败",
+        "mnemonic": "cor 等于 com、con，表示所有一起，rupt 表示断：肋骨骨折了，心、肺、胳膊、手指甲都断了，哪都断了，就是腐败、腐烂。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "corruption",
+        "meaning": "n. 腐败，贪污",
+        "mnemonic": "corrupt 是所有都断了，所以是腐败、腐烂；corruption 是它的名词形式。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "disrupt",
+        "meaning": "v. 扰乱，打断，中断",
+        "mnemonic": "dis 表示往下，rupt 表示断裂，咔嚓往下断了，就是扰乱、打扰；特别像 interrupt 从中间打断。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "disruption",
+        "meaning": "n. 扰乱，中断"
+      },
+      {
+        "word": "disruptive",
+        "meaning": "adj. 破坏性的，扰乱的"
+      },
+      {
+        "word": "erupt",
+        "meaning": "v. 爆发，喷发",
+        "mnemonic": "e 表示往外，rupt 表示断裂，断裂了还得往外喷出去，有一种火山爆发的感觉。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "eruption",
+        "meaning": "n. 爆发，喷发",
+        "mnemonic": "岩石的表面啪地断裂了以后还得喷出去，就是喷发、爆发；eruption 是 erupt 的名词。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "interrupt",
+        "meaning": "v. 打断，中断，插话",
+        "mnemonic": "rupt 是破，inter 表示在中间，在中间给破了，就是打断、打扰。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "interruption",
+        "meaning": "n. 打断，中断"
+      },
+      {
+        "word": "breakdown",
+        "meaning": "n. 故障，崩溃；分解",
+        "mnemonic": "break 是打碎，down 是往下，往下打碎了就是故障、损坏。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 163,
+    "page": 111,
+    "source": "书 第 111–112 页",
+    "title": "debt/债务、贿赂相关",
+    "words": [
+      {
+        "word": "debt",
+        "meaning": "n. 债务，欠款"
+      },
+      {
+        "word": "debtor",
+        "meaning": "n. 债务人"
+      },
+      {
+        "word": "indebted",
+        "meaning": "adj. 负债的；感激的"
+      },
+      {
+        "word": "deficit",
+        "meaning": "n. 赤字，亏损，不足",
+        "mnemonic": "deficit 谐音“弟弟非得死”：弟弟非得死（要自杀），因为他的公司出现了亏损、赤字。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bribe",
+        "meaning": "n. 贿赂 v. 行贿",
+        "mnemonic": "bribe 特别像 bride（新娘）：要把新娘娶到手，你不得先贿赂丈母娘吗？所以 bride 是新娘，bribe 是贿赂。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bribery",
+        "meaning": "n. 贿赂，行贿",
+        "mnemonic": "贿赂丈母娘才能娶到新娘；bribery 是 bribe 的名词形式，行贿。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 164,
+    "page": 112,
+    "source": "书 第 112 页",
+    "title": "rot/腐烂、侵蚀相关",
+    "words": [
+      {
+        "word": "rot",
+        "meaning": "v. 腐烂，腐朽 n. 腐烂",
+        "mnemonic": "rot 里有个“肉”，肉一般买回来都要放冰箱，因为它容易腐烂、腐败。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "rotten",
+        "meaning": "adj. 腐烂的，腐朽的"
+      },
+      {
+        "word": "rotate",
+        "meaning": "v. 旋转，转动；轮流",
+        "mnemonic": "rot 是腐烂，-ate 是动词后缀（使……），使它不腐烂就要让它动起来——流水不腐，所以是使旋转、使转动。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "rotation",
+        "meaning": "n. 旋转，转动；轮流",
+        "mnemonic": "rotate 是使它不腐烂、旋转转动，rotation 是它的名词形式。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "decay",
+        "meaning": "v. 腐烂，衰败 n. 腐烂，衰败"
+      },
+      {
+        "word": "erode",
+        "meaning": "v. 侵蚀，腐蚀；削弱",
+        "mnemonic": "erode 里的 rod 谐音“肉”：重庆阿姨冬天做腊肉，抹上盐、晾两天、再熏一下，然后挂在外边风干，就是风化、腐蚀。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 165,
+    "page": 113,
+    "source": "书 第 113 页",
+    "title": "lev/举起、膨胀相关",
+    "words": [
+      {
+        "word": "lever",
+        "meaning": "n. 杠杆；手段 v. 撬动"
+      },
+      {
+        "word": "leverage",
+        "meaning": "n. 杠杆作用；影响力 v. 利用",
+        "mnemonic": "lever 是方法、手段，leverage 就是把这些方法手段充分用起来，即充分利用、充分使用。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "levy",
+        "meaning": "v. 征收，征（税） n. 征税",
+        "mnemonic": "levy 听起来像“来为”：来是为了什么？来收税、征税的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "inflate",
+        "meaning": "v. 膨胀，充气；抬高",
+        "mnemonic": "把 in 去掉，flate 就是 flat（平的），in- 是反义前缀，使它不平，气球一吹就膨胀。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "inflation",
+        "meaning": "n. 通货膨胀；膨胀",
+        "mnemonic": "in- 否定 + flate（flat，平的），使它不平就是膨胀。通货膨胀和破产一样，都是经济不景气的标志。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 166,
+    "page": 113,
+    "source": "书 第 113 页",
+    "title": "shrink/收缩、削减相关",
+    "words": [
+      {
+        "word": "shrink",
+        "meaning": "v. 收缩，缩水；减少",
+        "mnemonic": "shrink 谐音“洗（我的）花毛衣”：花毛衣上弄了墨水，洗了之后就缩水了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "shred",
+        "meaning": "n. 碎片，细条 v. 撕碎",
+        "mnemonic": "shred 谐音“洗 red（红色）”：白色衣服上弄了一点红色，得把红色洗掉，洗下来的只是一丁点碎片、细条。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "sheet",
+        "meaning": "n. 薄片，纸张；床单",
+        "mnemonic": "sheet 谐音“洗它”：洗什么？洗床单、被单。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "shell",
+        "meaning": "n. 壳，外壳；炮弹",
+        "mnemonic": "shell 和 sell 发音很像：妈妈吓唬小孩“再不乖就把你卖了”，sell shell 就是卖贝壳，shell 就是贝壳。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "fade",
+        "meaning": "v. 褪色，衰退，逐渐消失"
+      },
+      {
+        "word": "coast",
+        "meaning": "n. 海岸，海滨",
+        "mnemonic": "coast 谐音“靠死它”：靠山吃山、靠海吃海，海边的人靠它生活，所以是海岸、海滨。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "coastal",
+        "meaning": "adj. 海岸的，沿海的"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 167,
+    "page": 114,
+    "source": "书 第 114–115 页",
+    "title": "pose/放置、提出相关",
+    "words": [
+      {
+        "word": "pose",
+        "meaning": "v. 摆姿势；造成，提出 n. 姿势"
+      },
+      {
+        "word": "position",
+        "meaning": "n. 位置，职位；立场",
+        "mnemonic": "pose 表示放，position 是“放”的名词：放到哪就是位置、地方；我站在这个位置就是我的立场。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "posture",
+        "meaning": "n. 姿势，姿态；态度",
+        "mnemonic": "pose 是摆放，posture 是摆放出来的姿势；你的姿势就是你的态度。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "compose",
+        "meaning": "v. 组成，构成；创作",
+        "mnemonic": "com 表示所有一起，pose 表示放，所有放到一起就是组成、构成。把 Do Re Mi Fa Sol La Si 都放到一起就是作曲。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "composition",
+        "meaning": "n. 作品，作文；构成"
+      },
+      {
+        "word": "composite",
+        "meaning": "adj. 复合的 n. 合成物",
+        "mnemonic": "com 表示所有一起，pose 表示放，所有放在一起的东西就是组成物、混合物。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "composer",
+        "meaning": "n. 作曲家",
+        "mnemonic": "compose 是把所有放到一起组成、作曲，composer 就是作曲的那个人——作曲家。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "compile",
+        "meaning": "v. 汇编，编纂；编译",
+        "mnemonic": "pile 是一堆，com 表示所有，compile 就是把一堆一堆都放到一起，编辑、编撰。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "compilation",
+        "meaning": "n. 汇编，编纂；汇编物"
+      },
+      {
+        "word": "deposit",
+        "meaning": "v. 放置，存放；存款 n. 存款；沉淀",
+        "mnemonic": "de 表示往下，pose 表示放，-it 表示“它”，往下放个它，就是存款、沉积物、沉淀物。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "dispose",
+        "meaning": "v. 布置，安排；处理",
+        "mnemonic": "dis 表示往下，pose 表示放，不要的旧衣服往下放、扔掉，就是处理、解决（dispose of）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "disposal",
+        "meaning": "n. 处理，处置；布置"
+      },
+      {
+        "word": "disposition",
+        "meaning": "n. 性情；处置，安排"
+      },
+      {
+        "word": "expose",
+        "meaning": "v. 暴露，揭露；使接触",
+        "mnemonic": "ex 表示往外，pose 表示放，往外放就是暴露、曝光。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "exposure",
+        "meaning": "n. 暴露，揭露；曝光"
+      },
+      {
+        "word": "exposition",
+        "meaning": "n. 博览会；阐述，说明",
+        "mnemonic": "ex 表示往外、pose 表示放：把商品往外拿出来展示就是博览会，把思想往外说出来就是解释说明。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "impose",
+        "meaning": "v. 强加，征收",
+        "mnemonic": "im 等于 in，往里放：把我的思想使劲放到你脑子里，就是强加于；征税也是强加于人的东西。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "imposing",
+        "meaning": "adj. 壮观的，宏伟的"
+      },
+      {
+        "word": "imposition",
+        "meaning": "n. 颁布，实施；征收"
+      },
+      {
+        "word": "propose",
+        "meaning": "v. 提议，建议；求婚",
+        "mnemonic": "pro 表示提前，pose 表示放，提前放出一个东西就是求婚；求婚不就是“你愿意嫁给我吗”，所以引申为建议。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "proposal",
+        "meaning": "n. 提议，建议；求婚",
+        "mnemonic": "pro 是提前、pose 是放，提前放出建议，proposal 是 propose 的名词形式。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "proposition",
+        "meaning": "n. 提议，命题；主张",
+        "mnemonic": "pro 表示提前、pose 表示放，提前放出建议，proposition 就是提议、建议。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "file",
+        "meaning": "n. 文件，档案 v. 归档",
+        "mnemonic": "file 谐音“飞了”：谍战片里地下党的档案，第二天找的时候没了、飞了，所以是档案、卷宗。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "pile",
+        "meaning": "n. 堆 v. 堆放，堆积"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 168,
+    "page": 116,
+    "source": "书 第 116 页",
+    "title": "oppose/反对、竞争相关",
+    "words": [
+      {
+        "word": "oppose",
+        "meaning": "v. 反对，对抗",
+        "mnemonic": "op 表示朝着、对面，pose 表示放，朝着一个方向对着放就是反对。吃饭时不要用筷子、脚尖指着人。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "opposite",
+        "meaning": "adj. 相反的，对面的 n. 对立面",
+        "mnemonic": "oppose 是反对，反对就是相反，所以 opposite 是相反的、相对的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "opposition",
+        "meaning": "n. 反对，对抗；反对派"
+      },
+      {
+        "word": "opponent",
+        "meaning": "n. 对手，反对者",
+        "mnemonic": "oppose 是反对，加 -ent 就是“反对你的人”，也就是对手。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "component",
+        "meaning": "n. 组成部分，零件",
+        "mnemonic": "com 等于 con，表示所有一起；ponent 可以想成 pose（放），想象所有都泡在一起，泡在一起的就是组成部分、成分。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "exponent",
+        "meaning": "n. 指数；代表人物",
+        "mnemonic": "ex 表示往外、pose 表示放，把自己的观点主张往外放、展示出来的人，就是鼓吹者、倡导者。文艺复兴时很多科学家被烧死，就是因为他们不鼓吹神了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "rival",
+        "meaning": "n. 对手，竞争者 v. 与…竞争",
+        "mnemonic": "riv 想成 river（河），al 想成一个小胖人：河左边一个小矮胖，河右边一个高大的人，两人隔着河叫嚣，就是对手。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "rivalry",
+        "meaning": "n. 竞争，对抗"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 169,
+    "page": 117,
+    "source": "书 第 117 页",
+    "title": "attitude/态度相关",
+    "words": [
+      {
+        "word": "attitude",
+        "meaning": "n. 态度，看法；姿势",
+        "mnemonic": "attitude 谐音“踢、吐”：见到谁就踢人家屁股、吐人家一下，这种态度可不好，所以是态度、看法。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "aptitude",
+        "meaning": "n. 天资，天赋；倾向",
+        "mnemonic": "aptitude 谐音“爱扑他”：小孩总是爱扑向爸爸，爱扑他就是倾向于他。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "latitude",
+        "meaning": "n. 纬度；回旋余地",
+        "mnemonic": "latitude 谐音“来踢吐的”：想踢谁踢谁、想吐谁吐谁，想在哪踢在哪踢，就是选择的自由；也可以表示纬度。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "positive",
+        "meaning": "adj. 积极的，正面的；确定的",
+        "mnemonic": "pose 是摆放，positive 是形容词：事情还没开始，你姿态都已经摆出来了，就是积极的、乐观的，等于 active。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "negative",
+        "meaning": "adj. 消极的，负面的；否定的",
+        "mnemonic": "negative 谐音“奶奶哥哥提到我”：奶奶说这个孙女不能提，一提到我就消极、悲观。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "passive",
+        "meaning": "adj. 被动的，消极的",
+        "mnemonic": "passive 谐音“怕媳妇”：怕媳妇啥都不敢干，媳妇一说就消极、被动的，跟 negative 有一拼。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "optimism",
+        "meaning": "n. 乐观，乐观主义"
+      },
+      {
+        "word": "optimist",
+        "meaning": "n. 乐观主义者",
+        "mnemonic": "optimist 谐音“提到我死了”：相对于 negative 的“奶奶哥哥提到我”，提到我死了就变积极、乐观了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "optimistic",
+        "meaning": "adj. 乐观的",
+        "mnemonic": "optimistic 谐音“提到我死了”：奶奶哥哥提到我是消极悲观的，那提到我死了就乐观了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "reluctant",
+        "meaning": "adj. 不情愿的，勉强的",
+        "mnemonic": "reluctant 拆成“阿姨拉客忐忑”：阿姨开了个小面馆却从来不来客人，只好在门口喊“我们的小面很好吃，十块钱一碗”，阿姨拉客很忐忑，就是不情愿的、勉强的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "reluctance",
+        "meaning": "n. 不情愿，勉强"
+      }
+    ],
+    "unit": 5,
+    "lesson": 2
+  },
+  {
+    "id": 170,
+    "page": 118,
+    "source": "书 第 118–119 页",
+    "title": "port/运输、港口相关",
+    "words": [
+      {
+        "word": "port",
+        "meaning": "n. 港口；舱门"
+      },
+      {
+        "word": "porter",
+        "meaning": "n. 搬运工；门房",
+        "mnemonic": "port（港口）加 -er 表示人：在港口工作的人一般是搬运工，很辛苦，联想《上海滩》里的许文强。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "export",
+        "meaning": "v. 出口 n. 出口，输出",
+        "mnemonic": "ex- 表示往外，port 是港口：从港口往外运，就是出口、输出。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "exportation",
+        "meaning": "n. 出口，输出"
+      },
+      {
+        "word": "import",
+        "meaning": "v. 进口 n. 进口，输入",
+        "mnemonic": "im- 就等于 in，port 是港口：往港口里边运就是进口；和 export（从港口往外）对着记。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "importation",
+        "meaning": "n. 进口，输入"
+      },
+      {
+        "word": "transport",
+        "meaning": "v. 运输 n. 运输，交通",
+        "mnemonic": "trans- 表示从这到那，port 是港口：从一个港口到另外一个港口，就是运输、运送。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "transportation",
+        "meaning": "n. 运输，交通"
+      },
+      {
+        "word": "deport",
+        "meaning": "v. 驱逐出境",
+        "mnemonic": "de- 表示往下或分开，port 是港口：让你和港口分开、离开港口，就是驱逐出境。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "deportation",
+        "meaning": "n. 驱逐出境"
+      },
+      {
+        "word": "support",
+        "meaning": "v. 支持，支撑 n. 支持",
+        "mnemonic": "sup- 相当于 sub，表示下面，port 是港口：港口下面有很多木桩支撑着，工人在上面搬运东西，所以是支持、支撑。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "supporter",
+        "meaning": "n. 支持者，拥护者"
+      },
+      {
+        "word": "supportive",
+        "meaning": "adj. 支持的，拥护的"
+      },
+      {
+        "word": "endorse",
+        "meaning": "v. 赞同，支持；背书",
+        "mnemonic": "en- 表示使…进入，dorse 联想 doors（门）：把你拉进门里边、让你进到屋子里面，就是认同、支持、赞同。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "endorsement",
+        "meaning": "n. 赞同，支持；背书"
+      },
+      {
+        "word": "portfolio",
+        "meaning": "n. 文件夹；作品集；投资组合",
+        "mnemonic": "这里的 port 不要记成港口，要记成 portable（便携的）；folio 联想“数”（河南话数钱叫“佛佛”）：拿着便携的东西数数里边有几张纸，就是文件夹、公文包。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "porch",
+        "meaning": "n. 门廊，阳台"
+      },
+      {
+        "word": "opportunity",
+        "meaning": "n. 机会，机遇"
+      },
+      {
+        "word": "portion",
+        "meaning": "n. 部分，份额 v. 分配",
+        "mnemonic": "谐音“抛心”：比干为了证明对君主的忠心把心脏都抛出来了，所以是部分。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "proportion",
+        "meaning": "n. 比例，比率；部分",
+        "mnemonic": "pro- 表示提前，portion 是“抛心”：提前把心剖出来，人更少了，所以是小部分、部分、比率。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "proportional",
+        "meaning": "adj. 成比例的，相称的"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 171,
+    "page": 120,
+    "source": "书 第 120–121 页",
+    "title": "claim/宣称、断言相关",
+    "words": [
+      {
+        "word": "claim",
+        "meaning": "v. 声称，要求 n. 索赔，主张",
+        "mnemonic": "谐音“可拉住妹妹了”：妹妹跑得快，今天终于逮住她了，就要大声地说，所以是宣称、声称，当词根讲是大声地说。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "acclaim",
+        "meaning": "v. 称赞，欢呼 n. 喝彩",
+        "mnemonic": "ac- 表示重复、一再，claim 是大声地说：一再地大声说同样的话，比如领导视察时喊“欢迎欢迎”、打篮球时喊“加油加油”，所以是欢呼、喝彩。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "exclaim",
+        "meaning": "v. 惊呼，大喊"
+      },
+      {
+        "word": "exclamation",
+        "meaning": "n. 惊呼，感叹"
+      },
+      {
+        "word": "exclamatory",
+        "meaning": "adj. 感叹的"
+      },
+      {
+        "word": "proclaim",
+        "meaning": "v. 宣布，宣告",
+        "mnemonic": "pro- 表示在前面，claim 是大声地说：在前面大声地说，就像老师在台上宣读寒假规则，所以是宣布。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "proclamation",
+        "meaning": "n. 公告，宣告"
+      },
+      {
+        "word": "declare",
+        "meaning": "v. 宣布，声明；申报",
+        "mnemonic": "谐音“弟弟可拉住阿姨了”：我宣布我终于拉住阿姨了，宣布、公布给每个人听，等于 proclaim。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "declaration",
+        "meaning": "n. 宣布，声明；申报"
+      },
+      {
+        "word": "declarative",
+        "meaning": "adj. 宣言的，陈述的"
+      },
+      {
+        "word": "assert",
+        "meaning": "v. 断言，声称；维护",
+        "mnemonic": "as- 表示一再，sert 当词根是插入、加入（谐音“塞它”，往里边塞）：一再地插入，就像你老插嘴说自己的观点，所以是主张、断言。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "assertion",
+        "meaning": "n. 断言，主张"
+      },
+      {
+        "word": "assertive",
+        "meaning": "adj. 果断的，自信的"
+      },
+      {
+        "word": "allege",
+        "meaning": "v. 断言，宣称，指控",
+        "mnemonic": "al- 表示一再，leg 是大腿，-e 表示伸出来：一再把大腿伸出来——设想一个穿红色晚礼服的美女把大长腿伸出来，宣称自己是个美女，所以是宣称、指控。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "allegation",
+        "meaning": "n. 指控，说法"
+      },
+      {
+        "word": "alleged",
+        "meaning": "adj. 所谓的，被指控的"
+      },
+      {
+        "word": "allegedly",
+        "meaning": "adv. 据称，据指控"
+      },
+      {
+        "word": "deem",
+        "meaning": "v. 认为，视为",
+        "mnemonic": "谐音“弟妹”：弟弟妹妹都是最亲的人，可以相信他们，所以 deem 是相信、认为。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "insert",
+        "meaning": "v. 插入，嵌入",
+        "mnemonic": "in- 表示往里边，sert 是“塞”：往里边塞，就是插入、加入。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "insertion",
+        "meaning": "n. 插入，嵌入"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 172,
+    "page": 121,
+    "source": "书 第 121 页",
+    "title": "sure/保证、说服相关",
+    "words": [
+      {
+        "word": "assure",
+        "meaning": "v. 使确信，向…保证",
+        "mnemonic": "as- 表示一再，sure 是确定：一再地确定，一再跟你说“我能让你通过六级考试”，就是保证、确保。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "assurance",
+        "meaning": "n. 保证，担保；信心"
+      },
+      {
+        "word": "ensure",
+        "meaning": "v. 确保，保证",
+        "mnemonic": "en- 表示使…，sure 是确定：使确定，真的能让你通过六级考试，就是保证、确保。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "insure",
+        "meaning": "v. 给…保险；保证",
+        "mnemonic": "in- 表示里边、内心，sure 是确定：使内心确定，所以是保险（给车上保险就是让心里踏实）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "insurance",
+        "meaning": "n. 保险；保障",
+        "mnemonic": "insure（使内心确定→保险）的名词形式，保险公司是 insurance company。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "reassure",
+        "meaning": "v. 使安心，使放心",
+        "mnemonic": "re- 表示重复，一再向你保证、让你相信我的话，就像卖保险的一再保证“大病一定给你治”，所以是使安心、打消顾虑。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "reassurance",
+        "meaning": "n. 安心，安慰"
+      },
+      {
+        "word": "guarantee",
+        "meaning": "v. 保证，担保 n. 保证",
+        "mnemonic": "guar- 联想 guard（哨兵）：葫芦娃里的蚂蚁哨兵瞪着两个小眼睛说“大王请放心，我一定看好大娃，保证完成任务”。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "pledge",
+        "meaning": "n. 保证，誓言 v. 保证",
+        "mnemonic": "谐音“扑过来一只鸡”：你正在写作业，一只鸡扑到你头上、把你头发都弄乱了，你很生气，发誓一定要把它逮住。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "swear",
+        "meaning": "v. 发誓，宣誓",
+        "mnemonic": "拆成 s + wear：想着一个美女 wear（穿衣服）穿得很正式，西装打着领带，她要去宣誓发誓。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "vow",
+        "meaning": "v. 发誓 n. 誓言"
+      },
+      {
+        "word": "persuade",
+        "meaning": "v. 说服，劝说",
+        "mnemonic": "per- 表示每一天都，-suade 谐音“碎碎念”：每天都碎碎念地劝你（像妈妈劝你好好学习），所以是劝说、劝告。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "persuasion",
+        "meaning": "n. 说服，劝说"
+      },
+      {
+        "word": "persuasive",
+        "meaning": "adj. 有说服力的"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 173,
+    "page": 122,
+    "source": "书 第 122 页",
+    "title": "mise/承诺、妥协相关",
+    "words": [
+      {
+        "word": "promise",
+        "meaning": "n. 承诺，诺言 v. 承诺"
+      },
+      {
+        "word": "promising",
+        "meaning": "adj. 有希望的，有前途的",
+        "mnemonic": "promise（承诺）来的：男朋友向你承诺说他爱你，你就觉得有希望，所以 promising 是有希望的、有前途的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "premise",
+        "meaning": "n. 前提，假定",
+        "mnemonic": "和 promise（承诺）长得特别像：承诺一定有前提，所以 premise 是前提。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "compromise",
+        "meaning": "n. 妥协，折中 v. 妥协",
+        "mnemonic": "promise（承诺）前面加 com-（所有）：所有都承诺送给你，最后就是折中、妥协。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 174,
+    "page": 122,
+    "source": "书 第 122–123 页",
+    "title": "fine/限定、定义相关",
+    "words": [
+      {
+        "word": "finite",
+        "meaning": "adj. 有限的",
+        "mnemonic": "infinite 去掉 in-（否定）就是 finite：有限的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "infinite",
+        "meaning": "adj. 无限的，无穷的",
+        "mnemonic": "谐音“英菲尼迪”（Infiniti 是丰田的一款高端车）：你对车的无限需求——座位舒适、空间大、外形好看——它都能满足你，所以是无限的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "infinitive",
+        "meaning": "n. 不定式"
+      },
+      {
+        "word": "infinity",
+        "meaning": "n. 无限，无穷大"
+      },
+      {
+        "word": "definite",
+        "meaning": "adj. 明确的，确定的",
+        "mnemonic": "字面意思是“下定义的”：一个东西一旦被下过定义、解释过了，就是明确的、确定的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "define",
+        "meaning": "v. 给…下定义；阐明",
+        "mnemonic": "de- 表示分开，fin 当词根是限制、范围：把不同的范围分开（这是男人、这是女人、这是水杯），就是解释说明、下定义。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "definitely",
+        "meaning": "adv. 明确地，肯定地"
+      },
+      {
+        "word": "definition",
+        "meaning": "n. 定义，释义"
+      },
+      {
+        "word": "indefinite",
+        "meaning": "adj. 不明确的，不确定的",
+        "mnemonic": "in- 表示否定，definite 是明确的：所以是不确定的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "refine",
+        "meaning": "v. 提炼，精炼；改进",
+        "mnemonic": "re- 表示再次、重复，fine 是限制：再次限制、反复把你放到一个范围里锤炼（像少林寺里师父重复地让你练马步、挑水），让你变得更好，所以是提炼、精炼。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "refinement",
+        "meaning": "n. 精炼，改进；文雅"
+      },
+      {
+        "word": "refinery",
+        "meaning": "n. 精炼厂，炼油厂",
+        "mnemonic": "refine（提炼、精炼）变来的：提炼、精炼的地方，就是炼油厂。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 175,
+    "page": 123,
+    "source": "书 第 123–124 页",
+    "title": "strain/拉紧、限制相关",
+    "words": [
+      {
+        "word": "strain",
+        "meaning": "n.焦虑，紧张：负担；拉力v.拉伤；竭力；用力（或拉），拉紧；使过劳",
+        "mnemonic": "st 联想街道，rain 是雨：深秋初冬在街上的雨中走，会把衣服领子卷起来，所以是收紧、拉紧。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "constrain",
+        "meaning": "v. 约束，限制，迫使",
+        "mnemonic": "con- 表示所有，strain 是“死在火车上”：所有人都要死在火车上（电影《釜山行》），必须阻止，所以是阻止、限制。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "constraint",
+        "meaning": "n. 约束，限制"
+      },
+      {
+        "word": "restrain",
+        "meaning": "v. 抑制，制止，约束",
+        "mnemonic": "谐音故事“阿姨要死在火车上”：阿姨要自杀死在火车上，怎么能允许这件事发生，所以要阻止、制止。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "restraint",
+        "meaning": "n. 抑制，约束；克制"
+      },
+      {
+        "word": "confine",
+        "meaning": "v. 限制，局限于",
+        "mnemonic": "con- 表示所有，fine 是限制：所有都限制你，不准出去玩、每天待在家里哪也不能去，所以是约束、限制。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "confinement",
+        "meaning": "n. 限制，监禁"
+      },
+      {
+        "word": "stifle",
+        "meaning": "v.阻止，抑制，压抑（感情）；（使）感到室息",
+        "mnemonic": "谐音“死大夫”：大夫为了阻止病人死去做了很多努力，所以是阻止、抑制。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 176,
+    "page": 124,
+    "source": "书 第 124 页",
+    "title": "冷、热相关",
+    "words": [
+      {
+        "word": "chill",
+        "meaning": "adj.寒冷的，冷的n.寒冷；寒意",
+        "mnemonic": "把两个 L 想成“吃了两个冰棍”：吃了俩冰棍那么冷，所以是寒冷的；也可以想成打喷嚏 chill。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "chilly",
+        "meaning": "adj. 寒冷的，冷飕飕的"
+      },
+      {
+        "word": "thermal",
+        "meaning": "adj.热的，保暖的，温暖的亚",
+        "mnemonic": "单词发音类似“塞毛”→天冷了，往衣服里面塞些毛可起到“保暖的”作用。推",
+        "mnemonicType": "谐音"
+      }
+    ],
+    "unit": 5,
+    "lesson": 3
+  },
+  {
+    "id": 177,
+    "page": 235,
+    "source": "书 第 235–236 页",
+    "title": "cult/崇拜、起源相关",
+    "words": [
+      {
+        "word": "cult",
+        "meaning": "n. 狂热崇拜，异端；adj. 狂热的"
+      },
+      {
+        "word": "sacred",
+        "meaning": "adj. 神圣的，宗教的"
+      },
+      {
+        "word": "worship",
+        "meaning": "n. 崇拜，敬仰 v. 崇拜"
+      },
+      {
+        "word": "idol",
+        "meaning": "n. 偶像，崇拜对象"
+      },
+      {
+        "word": "athlete",
+        "meaning": "n. 运动员"
+      },
+      {
+        "word": "athletic",
+        "meaning": "adj. 运动的，体育的；健壮的"
+      },
+      {
+        "word": "original",
+        "meaning": "adj. 最初的，原始的；独创的"
+      },
+      {
+        "word": "originality",
+        "meaning": "n. 独创性，创意"
+      },
+      {
+        "word": "originate",
+        "meaning": "v. 起源于，产生；创始"
+      },
+      {
+        "word": "region",
+        "meaning": "n. 地区，区域"
+      },
+      {
+        "word": "regional",
+        "meaning": "adj. 地区的，区域的"
+      }
+    ],
+    "unit": 9,
+    "lesson": 3
+  },
+  {
+    "id": 178,
+    "page": 236,
+    "source": "书 第 236 页",
+    "title": "derive/获得、起源相关",
+    "words": [
+      {
+        "word": "derive",
+        "meaning": "v. 源于，起源于；获得"
+      },
+      {
+        "word": "derivation",
+        "meaning": "n. 起源，派生；词源"
+      },
+      {
+        "word": "derivative",
+        "meaning": "n. 派生词 adj. 派生的"
+      },
+      {
+        "word": "deprive",
+        "meaning": "v. 剥夺，使丧失"
+      },
+      {
+        "word": "retrieve",
+        "meaning": "v. 找回，取回；检索"
+      },
+      {
+        "word": "retrieval",
+        "meaning": "n. 找回，取回；检索"
+      },
+      {
+        "word": "contrive",
+        "meaning": "v. 设法做到，策划"
+      },
+      {
+        "word": "strive",
+        "meaning": "v. 努力，奋斗"
+      },
+      {
+        "word": "thrive",
+        "meaning": "v. 繁荣，茁壮成长"
+      }
+    ],
+    "unit": 9,
+    "lesson": 3
+  },
+  {
+    "id": 179,
+    "page": 237,
+    "source": "书 第 237 页",
+    "title": "alien/陌生、隔离相关",
+    "words": [
+      {
+        "word": "alien",
+        "meaning": "adj. 陌生的，外国的 n. 外国人"
+      },
+      {
+        "word": "alienate",
+        "meaning": "v. 使疏远，离间"
+      },
+      {
+        "word": "alienation",
+        "meaning": "n. 疏远，离间"
+      },
+      {
+        "word": "isolate",
+        "meaning": "v. 隔离，使孤立"
+      },
+      {
+        "word": "isolation",
+        "meaning": "n. 隔离，孤立"
+      },
+      {
+        "word": "exotic",
+        "meaning": "adj. 异国情调的，奇异的"
+      },
+      {
+        "word": "peculiar",
+        "meaning": "adj. 奇怪的，古怪的；特有的"
+      },
+      {
+        "word": "peculiarity",
+        "meaning": "n. 特性，怪癖"
+      },
+      {
+        "word": "weird",
+        "meaning": "adj. 怪异的，不可思议的"
+      },
+      {
+        "word": "acquaint",
+        "meaning": "v. 使熟悉，使了解"
+      },
+      {
+        "word": "acquaintance",
+        "meaning": "n. 熟人；了解"
+      }
+    ],
+    "unit": 9,
+    "lesson": 3
+  },
+  {
+    "id": 180,
+    "page": 238,
+    "source": "书 第 238 页",
+    "title": "drama/戏剧、灾难相关",
+    "words": [
+      {
+        "word": "drama",
+        "meaning": "n. 戏剧，剧本；戏剧性事件"
+      },
+      {
+        "word": "dramatic",
+        "meaning": "adj. 戏剧性的，显著的"
+      },
+      {
+        "word": "dramatically",
+        "meaning": "adv. 急剧地，显著地"
+      },
+      {
+        "word": "comedy",
+        "meaning": "n. 喜剧"
+      },
+      {
+        "word": "tragedy",
+        "meaning": "n. 悲剧，惨事"
+      },
+      {
+        "word": "tragic",
+        "meaning": "adj. 悲剧的，悲惨的"
+      },
+      {
+        "word": "tragically",
+        "meaning": "adv. 悲惨地"
+      },
+      {
+        "word": "disaster",
+        "meaning": "n. 灾难，灾祸"
+      },
+      {
+        "word": "disastrous",
+        "meaning": "adj. 灾难性的"
+      },
+      {
+        "word": "feeble",
+        "meaning": "adj. 虚弱的，薄弱的"
+      },
+      {
+        "word": "lean",
+        "meaning": "adj. 瘦的，贫乏的 v. 倾斜"
+      }
+    ],
+    "unit": 9,
+    "lesson": 3
+  },
+  {
+    "id": 181,
+    "page": 239,
+    "source": "书 第 239 页",
+    "title": "trait/特征、颤抖相关",
+    "words": [
+      {
+        "word": "trait",
+        "meaning": "n. 特征，特质"
+      },
+      {
+        "word": "feature",
+        "meaning": "n. 特征，特色 v. 以…为特色"
+      },
+      {
+        "word": "tender",
+        "meaning": "adj. 温柔的，柔嫩的"
+      },
+      {
+        "word": "shiver",
+        "meaning": "v. 颤抖，发抖 n. 颤抖"
+      },
+      {
+        "word": "tremble",
+        "meaning": "v. 颤抖，发抖"
+      },
+      {
+        "word": "vulnerable",
+        "meaning": "adj. 脆弱的，易受伤害的"
+      },
+      {
+        "word": "vulnerability",
+        "meaning": "n. 脆弱性，弱点"
+      }
+    ],
+    "unit": 9,
+    "lesson": 3
+  },
+  {
+    "id": 182,
+    "page": 240,
+    "source": "书 第 240 页",
+    "title": "chemical/化学、微生物相关",
+    "words": [
+      {
+        "word": "chemical",
+        "meaning": "adj. 化学的 n. 化学品",
+        "mnemonic": "谐音“开媒”：化学物质在山里面埋了好多年，经过这个变化、那个变化，最后就成了 chemical（化学的）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "chemist",
+        "meaning": "n. 化学家；药剂师"
+      },
+      {
+        "word": "chemistry",
+        "meaning": "n. 化学"
+      },
+      {
+        "word": "germ",
+        "meaning": "n. 微生物，细菌；萌芽",
+        "mnemonic": "谐音“这么多”：你看酸奶里乳酸菌的含量是十亿多个，我每次拿起酸奶都想“这么多呀”，所以 germ 是细菌、微生物。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "bacteria",
+        "meaning": "n. 细菌",
+        "mnemonic": "拆成 back（背后）+ te（特别的“特”）+ ri（日、太阳）：背后特别没有太阳的地方就是背阴处，背阴处容易滋生细菌。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "virus",
+        "meaning": "n. 病毒",
+        "mnemonic": "vi 想成“六”，r 想成“花”，us 想成“美国”：六朵花在美国。花和水果都不能带上飞机，六朵花从美国带回来有可能带病毒，所以 virus 是病毒。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "allergic",
+        "meaning": "adj. 过敏的",
+        "mnemonic": "al- 表示一再，leg 是勒紧：一再地勒紧。你看我戴的手表链子如果很紧，或者很多女生把皮筋勒在胳膊上，勒紧后取下来手上会留下一个印，那个印还会痒，就是过敏的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "allergy",
+        "meaning": "n. 过敏，过敏反应"
+      }
+    ],
+    "unit": 9,
+    "lesson": 4
+  },
+  {
+    "id": 183,
+    "page": 240,
+    "source": "书 第 240–241 页",
+    "title": "initial/开始、发起相关",
+    "words": [
+      {
+        "word": "initial",
+        "meaning": "adj. 最初的，开始的 n. 首字母",
+        "mnemonic": "initial 就等于 original（起源的、开始的）：我最初的名字叫铁锤——My initial name is 铁锤，My origin name is 铁锤。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "initiate",
+        "meaning": "v. 开始，发起；使入门",
+        "mnemonic": "谐音“我你提吃”，就是俩吃货：我跟我老公刚来重庆的时候经常搜河南烩面都找不到，后来干脆自己开始、发起，开始发起了重庆河南烩面的新时代。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "initiation",
+        "meaning": "n. 开始，发起；入会"
+      },
+      {
+        "word": "initiative",
+        "meaning": "n. 倡议，主动性",
+        "mnemonic": "在 initiate（开始、发起）后面加 -ive：开始、发起的人就有主动性、积极性。比如“他们就要采取主动措施了”“他们就要采取主动性了”。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "embark",
+        "meaning": "v. 着手，开始；上船",
+        "mnemonic": "em- 表示使…进入，bark 联想电影《野性的呼唤》里那条狗“巴克”：使巴克上船，就是开始着手。巴克本来是律师家的宠物狗，被偷走运到南极拉雪橇，最后逆袭成了头狗。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "launch",
+        "meaning": "v. 发起，推出；发射 n. 发射",
+        "mnemonic": "launch 特别像 lunch（午饭）：咱们中国的火箭发射一般都是吃完午饭以后，吃完午饭就发射、发起了；而且航天员一般都喜欢吃包子，“包你成功”，预示着非常好的吉兆。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 9,
+    "lesson": 4
+  },
+  {
+    "id": 184,
+    "page": 241,
+    "source": "书 第 241–242 页",
+    "title": "major/大小、多数相关",
+    "words": [
+      {
+        "word": "major",
+        "meaning": "adj. 主要的，重大的 n. 主修",
+        "mnemonic": "谐音“麻将”：麻将在中国的西南部（重庆和四川）可是个主要的娱乐活动，相当主要。你在学校主学的那门课就是你的主修专业——What's your major?",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "majority",
+        "meaning": "n. 大多数，多数",
+        "mnemonic": "major 是主要的，-ity 变名词：主要的人就是大多数，所以 majority 是大多数（少数是 minority）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "maximal",
+        "meaning": "adj. 最大的，最大限度的"
+      },
+      {
+        "word": "maximize",
+        "meaning": "v. 使增加到最大限度；充分利用",
+        "mnemonic": "max 是最大，-ize 表示“使…”：使它变大、最大化。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "maximum",
+        "meaning": "n. 最大值 adj. 最大的",
+        "mnemonic": "max 表示最大：苹果手机加大版叫 iPhone Pro Max，是最大的手机，所以 maximum 是最大量、最大值。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "minimal",
+        "meaning": "adj. 最小的，最低限度的",
+        "mnemonic": "mini 是小的，以 -al 结尾一看就是形容词，所以 minimal 是小的、微小的；它和 miniature 意思一样，不用区别那么准确。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "minimize",
+        "meaning": "v. 使减少到最低限度；轻视，小看",
+        "mnemonic": "mini 是小的，-ize 表示“使…”：使它变小，就是减小、缩小。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "minimum",
+        "meaning": "n. 最小值 adj. 最低的",
+        "mnemonic": "mini 是小的（mini skirt 迷你裙、mini cooper 是宝马的一款车），所以 minimum 是最小量、最小值。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "miniature",
+        "meaning": "adj. 微型的 n. 微缩模型",
+        "mnemonic": "mini 是小的，所以 miniature 也是小的；它和 minimal 一样，不用区分那么准确，考试也不考这两个单词。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "minority",
+        "meaning": "n. 少数，少数民族",
+        "mnemonic": "这不还是 mini 吗——小的、少的，所以 minority 是少数派、少数民族。比如苗族人少，汉族人多，它只占一个非常小的部分。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "tiny",
+        "meaning": "adj. 极小的，微小的"
+      },
+      {
+        "word": "mass",
+        "meaning": "n. 大量；质量 adj. 大规模的",
+        "mnemonic": "谐音“马死”：我们家的马在生小马驹的时候真可能会死掉，马死的时候很多小伙伴都会去看——好多人、许多人，所以 mass 是大量、许多。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "massive",
+        "meaning": "adj. 巨大的，大量的",
+        "mnemonic": "mass（大量、许多）加 -ive 变成形容词：许多的、大量的，也就是巨大的。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 9,
+    "lesson": 4
+  },
+  {
+    "id": 185,
+    "page": 242,
+    "source": "书 第 242–243 页",
+    "title": "meter/测量、几何相关",
+    "words": [
+      {
+        "word": "metric",
+        "meaning": "adj. 公制的，度量的",
+        "mnemonic": "meter 是米，-ic 不用看：米不就用度量工具吗（一米、两米），所以 metric 是度量工具。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "parameter",
+        "meaning": "n. 参数，界限",
+        "mnemonic": "para- 表示旁边，meter 是米：旁边那一米。我跟我儿子说你要出去玩不能跑太远，就在门口那一米的地方玩——旁边那一米就是范围、界限，不能走出那个圈（孙悟空跟他师父也画了个圈）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "diameter",
+        "meaning": "n. 直径",
+        "mnemonic": "dia- 是两个，meter 是米：半径是一米，两个一米就是直径。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "thermometer",
+        "meaning": "n. 温度计",
+        "mnemonic": "谐音“塞毛的那一米”：多塞点毛就很温暖，所以是暖和、热的；加上 meter（米、刻度）就是温度计。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "geometric",
+        "meaning": "adj. 几何的，几何学的"
+      },
+      {
+        "word": "geometry",
+        "meaning": "n. 几何学",
+        "mnemonic": "和“米”那一组一起记：geometry 读作 Gi-o-ma-try（吉欧-麦踹），和 metric、symmetry 里的 metry 是一个音，不用会写，见到认识就行。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "geometrically",
+        "meaning": "adv. 几何上地"
+      },
+      {
+        "word": "symmetric(al)",
+        "meaning": "adj. 对称的",
+        "mnemonic": "拆成 same + tree（同样的树）：鲁迅说“我们家门前有两棵树，一棵是枣树，还有一棵也是枣树”，门两边对称，所以 symmetric(al) 是对称的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "symmetry",
+        "meaning": "n. 对称，匀称",
+        "mnemonic": "symmetry 读起来像 cemetery（墓地）：墓地是“塞得一米就一个”，塞得满满的；它也带“米”（metry），前面是“同样的”，所以是对称。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "cemetery",
+        "meaning": "n. 墓地，公墓",
+        "mnemonic": "联想“塞得（很满）一米就一个”：公墓、墓地就是一米埋一个，塞得满满的。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 9,
+    "lesson": 4
+  },
+  {
+    "id": 186,
+    "page": 243,
+    "source": "书 第 243 页",
+    "title": "par-/para-前缀相关",
+    "words": [
+      {
+        "word": "parade",
+        "meaning": "n. 游行，检阅 v. 游行",
+        "mnemonic": "para- 是旁边，-rade 联想“炫耀”：炫耀都是跟旁边的人、跟熟人炫耀，所以熟人特别烦你；阅兵、游行不就是炫耀吗，所以 parade 是游行、阅兵。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "paradise",
+        "meaning": "n. 天堂，乐园",
+        "mnemonic": "para- 是旁边，-dise 联想“色”（美女）：旁边那个美女。你总觉得旁边的人过得比你好、比你开心幸福快乐，所以旁边的人就是天堂乐土——这就是沈腾要演《夏洛特烦恼》的原因。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "paradox",
+        "meaning": "n. 悖论，自相矛盾",
+        "mnemonic": "para- 是旁边，dox 联想“捣乱”：旁边那个捣乱的人，你做什么他都给你捣乱，所以 paradox 是悖论、矛盾。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "paradoxical",
+        "meaning": "adj. 自相矛盾的，荒谬的",
+        "mnemonic": "paradox 的形容词形式：旁边那个捣乱的人，所以是矛盾的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "parasite",
+        "meaning": "n. 寄生虫；寄生者",
+        "mnemonic": "para- 表示旁边，site 是地点，sit 还可以当“坐”：旁边那个地方坐了一个人——你无论走到哪，旁边总是坐着同样一个人（刘晓燕总是跟你阴魂不散），所以 parasite 是寄生虫、靠别人为生的人。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "orthodox",
+        "meaning": "adj. 正统的，传统的",
+        "mnemonic": "ortho 谐音“或许”，dox 还是那个捣乱的人：或许那个捣乱的人——他无法忍受你现在的叛逆，无法忍受你 cosplay 穿成那样，所以 orthodox 是传统的、正统的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "patrol",
+        "meaning": "v. 巡逻 n. 巡逻",
+        "mnemonic": "谐音“派出”：派出一个队去巡逻、巡查。过年过节你来重庆旅游，会发现这些警察真的很忙碌。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "patriot",
+        "meaning": "n. 爱国者",
+        "mnemonic": "pat 就是打、拍：拍谁？打日本国的人啊，那不就是爱国者。你看《地道战》《地雷战》里农民打日本人，把日本人打得娃娃叫——patriot 拍日的，爱国者。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "patriotic",
+        "meaning": "adj. 爱国的",
+        "mnemonic": "patriot（拍日的）加 -ic 变成形容词：爱国的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "patriotism",
+        "meaning": "n. 爱国主义"
+      },
+      {
+        "word": "cruise",
+        "meaning": "v. 巡航，航行 n. 巡航",
+        "mnemonic": "丰田有一款车叫 Land Cruiser（陆地巡洋舰），所以 cruise 是巡洋、巡游：比如国王在巡游——The king is cruising through our country；也可以是开着车到处看。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "cruiser",
+        "meaning": "n. 巡洋舰；巡逻车",
+        "mnemonic": "cruise（巡洋、巡游）加 -er：巡洋、巡游的东西叫巡洋舰，你就记 Land Cruiser 陆地巡洋舰。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 9,
+    "lesson": 4
+  },
+  {
+    "id": 187,
+    "page": 245,
+    "source": "书 第 245–246 页",
+    "title": "cap/cab 相关（补全）",
+    "words": [
+      {
+        "word": "capital",
+        "meaning": "n. 资本；首都 adj. 资本的",
+        "mnemonic": "为什么首都也是资本、资金？因为有钱人一般都住在首都，首都有钱人特别多，首都就是资本、资金的聚集地。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "capitalism",
+        "meaning": "n. 资本主义"
+      },
+      {
+        "word": "capitalist",
+        "meaning": "n. 资本家 adj. 资本主义的"
+      },
+      {
+        "word": "capability",
+        "meaning": "n. 能力，性能",
+        "mnemonic": "capability 就等于 capacity，这两个单词都是能力。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "capable",
+        "meaning": "adj. 有能力的，能干的",
+        "mnemonic": "capacity（能力）的形容词：有能力的。比如 He is a capable teacher（他是一个有能力的老师）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "capacity",
+        "meaning": "n. 容量；能力；职位",
+        "mnemonic": "词根 cap 是帽子，帽子戴在头上，所以 cap 当词根讲就是头：capacity 是头脑的能力——手有能力、腿有能力，头脑很有能力，所以是能力。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "captive",
+        "meaning": "n. 俘虏 adj. 被俘的",
+        "mnemonic": "cap 还是“抓住”：captive 就是 capture 的形容词，抓住的、被监禁的、受控制的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "capture",
+        "meaning": "v. 捕获，夺取 n. 捕获",
+        "mnemonic": "cap 不要想着头，想着河南话的“开住”（抓住）：capture 就是“开住了一只猫”；-ture 联想 true（真的），真的开住了，那不就是捕获、抓住。河南话说“我昨天开住了一个老鼠”。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "capsule",
+        "meaning": "n. 胶囊；太空舱",
+        "mnemonic": "cap 是帽子，-sule 联想“输了”：帽子都输了。帽子也是个容器，连帽子都输了，说明这个容器比帽子更能装，所以 capsule 是个容器——胶囊、太空舱、航天舱。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "caption",
+        "meaning": "n. 标题，字幕",
+        "mnemonic": "cap 还是“抓住”：抓住你的心。你看漫画或图片下面的说明文字有时候很感人（“我命由我不由天”），抓住了你的心，所以 caption 是说明文字。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "cabin",
+        "meaning": "n. 小木屋；机舱",
+        "mnemonic": "还是河南话的“开住”，开住以后放到里边去了：猎人开住了一只猿猴、一只大猩猩、一条狗、一头野猪，把它放到小木屋里面去了。小木屋就是一个小空间，所以 cabin 是小木屋、机舱。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "cabinet",
+        "meaning": "n. 内阁；橱柜",
+        "mnemonic": "cabin 加 -et，谐音“开杯奶茶”：奶茶放在哪了？储物柜里面，从储物柜里拿出一杯奶茶打开。储物柜里面有很多小阁架，所以 cabinet 也是内阁、储藏柜。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "cable",
+        "meaning": "n. 电缆，缆绳",
+        "mnemonic": "拆成 c + able：c 还想着 capture 的“抓住”，able 是“可以的”，连到一块就是“可以抓住的”——你爬华山、爬泰山，在特别陡峭的地方一定要抓住旁边的缆绳、电缆往上揪着爬。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "cape",
+        "meaning": "n. 海角；披肩",
+        "mnemonic": "cap 想着河南话的“开住”：ape 是猿猴，那就是“开住一个猿猴”，用什么开住的？用披风、披肩。想象一个猎人前面有只猿猴在吃东西，他拿斗篷盖住那个大猩猩的头，把它给开住了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "clutch",
+        "meaning": "v. 紧握，抓住 n. 离合器",
+        "mnemonic": "clutch 谐音“可拉扯”：当你想拉扯我的时候，你得先紧握、紧抓，所以 clutch 是紧握、紧抓。还记得 grip 吗？rip 是撕扯，grip 是“哥哥要撕扯”，你要撕扯衣服也得先紧握紧抓。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "escape",
+        "meaning": "v. 逃跑，逃脱 n. 逃跑",
+        "mnemonic": "es- 就等于 ex，表示往外；cape 是“开住一个猿猴”：你开住的那个猿猴它又往外了，逃跑了。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 9,
+    "lesson": 4
+  },
+  {
+    "id": 188,
+    "page": 247,
+    "source": "书 第 247 页",
+    "title": "碰撞、粉碎相关",
+    "words": [
+      {
+        "word": "clash",
+        "meaning": "v. 冲突，碰撞 n. 冲突",
+        "mnemonic": "和 collide 一样谐音“可来了”，但 clash 里面还有 ash（灰尘、灰烬）——可来了变成了灰：你看美国大片里恐怖分子开着飞机撞到塔楼上，可来了就变成灰了，所以 clash 是冲撞、撞击。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "collide",
+        "meaning": "v. 碰撞，冲突",
+        "mnemonic": "谐音“可来的”：玩过碰碰车吗？我开一辆碰碰车，你开一辆碰碰车，我说“刘晓燕可来了”，可来的就是碰撞、撞击。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "collision",
+        "meaning": "n. 碰撞，冲突"
+      },
+      {
+        "word": "crash",
+        "meaning": "v. 碰撞，坠毁 n. 碰撞",
+        "mnemonic": "把 cra 想成 car，crash 就是“汽车变成了灰”：哇塞，这撞得挺狠啊，车都变成灰了，所以是碰撞、撞击（还可以当坠毁）。crash 不是一般的碰撞，它不是小的交通事故（不是 accident），car crash 指大的交通事故，车都撞毁了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "crumble",
+        "meaning": "v. 崩溃，粉碎",
+        "mnemonic": "谐音“可让妹妹抱（爆）”：妹妹抱着个碗，“妈妈我也端碗，我也端碗”，碎了吧——可让妹妹爆了，就碎了，所以 crumble 是粉碎、碎裂，就等于 shatter。她配的图是“村门口情报站”：一群老太婆在那儿聊天，在她们嘴里没有一个好人，名誉就坍塌了。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "crush",
+        "meaning": "v. 压碎，粉碎",
+        "mnemonic": "谐音“可压死”：压死你，就是碾碎、压碎。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "shatter",
+        "meaning": "v. 粉碎，打碎",
+        "mnemonic": "谐音“杀他”：杀他那个人，你恨一个人，就把他的照片撕碎、撕成碎片、化成灰——“我都认识他，根本不需要照片”。所以 shatter 是粉碎、破碎、撕碎。例：The mirror shattered into a thousand pieces（镜子碎成了很多片）。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "smash",
+        "meaning": "v. 粉碎，猛击",
+        "mnemonic": "把 sma 想成 small，smash 就是 small + ash——变成“小灰”：哇塞，这才碎呢，都变成小灰了，所以是碾碎、压碎、打碎，和 crush（可压死）是一个意思。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 10,
+    "lesson": 1
+  },
+  {
+    "id": 189,
+    "page": 248,
+    "source": "书 第 248–249 页",
+    "title": "dome 相关（补全）",
+    "words": [
+      {
+        "word": "dome",
+        "meaning": "n. 圆屋顶，穹顶",
+        "mnemonic": "dome 长得特别像 home（家）：这个家一定不是中国人的家，不是中式建筑（青砖红瓦），它是国外的建筑——欧式建筑的家一般就是圆屋顶、圆顶建筑物，所以 dome 是穹顶、圆屋顶。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "domestic",
+        "meaning": "adj. 国内的；家庭的",
+        "mnemonic": "domestic 里还是那个“家”（home）：家庭的不就是小国吗，小家庭、大家庭不就是国家吗；-ic 是形容词后缀，所以 domestic 是家庭的、本国的、国内的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "dominate",
+        "meaning": "v. 支配，主宰，占优势",
+        "mnemonic": "dom 可以想成“家”（home）：你在外面工作也是为了维护一个和谐的家庭，所以家庭在一个家里占统治、支配地位。也可以把 dom 想成圆顶建筑物（dome），比如教堂——教堂以前在人们的生活中可是起着支配控制地位的，是统治人民的工具。所以 dominate 是统治、支配、控制、占优势。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "domination",
+        "meaning": "n. 支配，统治"
+      },
+      {
+        "word": "dominance",
+        "meaning": "n.优势；支配，控制"
+      },
+      {
+        "word": "predominate",
+        "meaning": "v. 占主导地位，占优势",
+        "mnemonic": "pre- 表示“提前”，加上 dominate（统治、支配）：提前就占统治地位、提前控制住局面，所以 predominate 是占主导地位、占优势。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "predominant",
+        "meaning": "adj.显著的；盛行的；占优势的，主导的折",
+        "mnemonic": "predominate 以 -ate 结尾是动词，predominant 是它的形容词：占统治地位的、占优势地位的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "predominance",
+        "meaning": "n. 优势，主导地位"
+      },
+      {
+        "word": "control",
+        "meaning": "指挥；控制，支配n.管理，控制，支配"
+      },
+      {
+        "word": "manipulate",
+        "meaning": "操纵，控制；（熟练地）操作，使用",
+        "mnemonic": "谐音“摸你扑了它”：手和脚都不够用，摸摸这、扣扣那，还得扑了这。每次讲到这个单词我都想到玖月奇迹：那个男的负责唱，那个女的各种乐器，上面敲鼓弹奏，脚底下蹬蹬这、蹬蹬那，摸你扑了它，一起唱——所以 manipulate 是操纵、（熟练地）操作。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "manipulation",
+        "meaning": "n.操纵，（暗中）空制"
+      },
+      {
+        "word": "manipulative",
+        "meaning": "adj. 善于操纵的"
+      },
+      {
+        "word": "chapel",
+        "meaning": "n. 小教堂",
+        "mnemonic": "谐音“胁迫”：小时候一般不去教堂做礼拜，父母胁迫人去，所以 chapel 是小教堂、祈祷室。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "collapse",
+        "meaning": "v. 倒塌，崩溃 n. 倒塌",
+        "mnemonic": "col- 就等于 con-（都），谐音“都来扑塞”（就是太乙真人说的“你打我塞”）：一个床“都来扑塞”，扑腾一下，床腿断裂了——所以 collapse 是坍塌、倒下、崩溃。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "elapse",
+        "meaning": "v. 消逝，过去",
+        "mnemonic": "谐音“伊莱普塞”：“伊”就是阿姨，“扑”就是扑住——我们想扑住时光、想让时光停止是不可能的，谁也扑不住时光的流逝。时间一天一天过去，阿姨脸上也长出了皱纹（岁月不柔软），所以 elapse 是（时间）消逝、流逝。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "ashamed",
+        "meaning": "adj. 羞愧的，惭愧的",
+        "mnemonic": "ash 是“灰尘”，ashamed 就是“脸上有灰”：我的脸上有灰——“刘润润的脸上有灰”，脸上有灰不就羞愧吗？你爸爸说“如果你考上大学，我脸上可有灰了”，你可把我脸上弄灰了，所以 ashamed 是羞愧的、惭愧的。",
+        "mnemonicType": "视频讲解"
+      },
+      {
+        "word": "Catholic",
+        "meaning": "adj. 天主教的 n. 天主教徒",
+        "mnemonic": "谐音“开斯立克”（开撕）：你知道哥白尼是怎么烧死的吗？文艺复兴之前，统治人们精神的是天主教；伽利略、哥白尼、开普勒这帮人出来说地球不是宇宙的中心、地球是绕着太阳转的，天主教就跟他们“开撕”，所以哥白尼最后被活活烧死——Catholic 就是天主教（的）。",
+        "mnemonicType": "视频讲解"
+      }
+    ],
+    "unit": 10,
+    "lesson": 1
   }
 ];

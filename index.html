@@ -10,10 +10,10 @@
 </head>
 <body>
   <header class="top"><div class="bar">
-    <a class="brand" href="./">六级词群复习 <span class="version">v3.0.0</span></a>
+    <a class="brand" href="./">六级词群复习 <span class="version">v3.2.0</span></a>
     <nav class="top-actions" aria-label="复习工具">
       <button id="browse" class="button">词群目录</button>
-      <button id="openNotebook" class="button">圈词清单 <span id="markedCount">0</span></button>
+      <button id="toggleNotebook" class="button" aria-pressed="false">小本本 <span id="markedCount">0</span></button>
     </nav>
   </div></header>
   <main>
@@ -21,10 +21,10 @@
     <p id="storageWarning" class="notice" role="status" hidden>浏览器无法保存记录，本次圈词暂时保留在当前页面。</p>
     <div id="app" hidden>
       <div class="heading">
-        <div><div class="meta"><span id="progress"></span><span id="source"></span></div><h1 id="title"></h1></div>
+        <div><div class="meta"><span id="progress"></span><span id="unit"></span><span id="source"></span></div><h1 id="title"></h1></div>
         <nav class="pager" aria-label="切换词群"><button class="button" id="prev">上一组</button><button class="button primary" id="next">下一组</button></nav>
       </div>
-      <section class="card" aria-label="词群导图">
+      <section id="mapView" class="card" aria-label="词群导图">
         <div class="toolbar">
           <button id="circleMode" class="button circle-mode" aria-pressed="false"><span class="circle-symbol" aria-hidden="true"></span>圈词模式</button>
           <div class="zoom-controls" aria-label="导图缩放">
@@ -37,6 +37,13 @@
         <p id="hint" class="hint">点击图中单词查看释义；开启圈词模式后，点词即可打圈。</p>
         <p id="partialNote" class="partial-note" hidden>原 PDF 此处仅保留部分导图，已重建可辨认内容。</p>
       </section>
+      <section id="notebookView" class="card notebook-view" aria-label="小本本" hidden>
+        <div class="toolbar">
+          <p id="notebookStats" class="notebook-stats"></p>
+          <input id="markedQuery" class="search" type="search" placeholder="搜索已圈单词或释义" aria-label="搜索已圈单词">
+        </div>
+        <div id="markedList" class="marked-list"></div>
+      </section>
     </div>
     <footer>
       <p>左右键切换词群。圈词与复习位置保存在当前浏览器，各设备分别记录。</p>
@@ -46,20 +53,17 @@
   <aside id="pop" class="pop" aria-label="单词释义" hidden>
     <button id="closePop" class="close" aria-label="关闭释义">×</button>
     <strong id="term"></strong><p id="meaning"></p>
+    <div id="mnemonicBox" class="mnemonic" hidden><span id="mnemonicType" class="mnemonic-type"></span><p id="mnemonic"></p></div>
     <button id="markWord" class="button" aria-pressed="false">圈起这个词</button>
   </aside>
   <dialog id="catalog" aria-labelledby="catalogTitle">
     <header><h2 id="catalogTitle">词群目录</h2><button id="closeCatalog" class="close" aria-label="关闭目录">×</button><input id="query" class="search" type="search" placeholder="搜索词群、英文单词或组序号" aria-label="搜索词群"></header>
     <div id="results" class="results"></div>
   </dialog>
-  <dialog id="notebook" class="notebook" aria-labelledby="notebookTitle">
-    <header><h2 id="notebookTitle">圈词清单</h2><button id="closeNotebook" class="close" aria-label="关闭圈词清单">×</button><p id="notebookStats" class="notebook-stats"></p><input id="markedQuery" class="search" type="search" placeholder="搜索已圈单词或释义" aria-label="搜索已圈单词"></header>
-    <div id="markedList" class="results"></div>
-  </dialog>
   <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
-  <script src="data.js?v=2.0.0"></script>
-  <script src="graph-data.js?v=2.0.0"></script>
-  <script src="map-layout.js?v=3.0.0"></script>
-  <script src="app.js?v=2.0.0"></script>
+  <script src="data.js?v=3.2.0"></script>
+  <script src="graph-data.js?v=3.2.0"></script>
+  <script src="map-layout.js?v=3.2.0"></script>
+  <script src="app.js?v=3.2.0"></script>
 </body>
 </html>

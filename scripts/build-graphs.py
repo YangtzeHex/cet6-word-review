@@ -15,6 +15,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 
 
+HAND_BUILT_MIN_ID = 156
+
 VERIFIED_EDGES = {
     1: [
         ('@', 'ambition'),
@@ -1020,11 +1022,26 @@ def validate(parents):
             current = parents[current]
 
 
+def existing_graphs():
+    path = ROOT / "graph-data.js"
+    if not path.exists():
+        return {}
+    text = path.read_text("utf8").strip()
+    return json.loads(text[len("window.WORD_GRAPHS = "):].rstrip(";"))
+
+
 def main():
     groups = read_groups()
+    preserved = existing_graphs()
     graphs = {}
     unresolved = {}
     for group in groups:
+        if group["id"] >= HAND_BUILT_MIN_ID:
+            entry = preserved.get(str(group["id"]))
+            if not entry or len(entry["parents"]) != len(group["words"]):
+                raise SystemExit("Missing hand-built graph for group " + str(group["id"]))
+            graphs[str(group["id"])] = entry
+            continue
         parents = verified_parents(group)
         missing = 0
         if parents is None:

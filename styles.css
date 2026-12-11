@@ -62,6 +62,9 @@ footer a { color: inherit; }
 .pop { position: fixed; width: min(350px, calc(100vw - 24px)); max-height: 65vh; overflow: auto; z-index: 4; padding: 19px; background: #123f37; color: white; border-radius: 13px; box-shadow: 0 8px 32px #0d362d40; }
 .pop strong { display: block; padding-right: 23px; font: 600 24px Georgia, serif; overflow-wrap: anywhere; }
 .pop p { font-size: 16px; line-height: 1.65; margin: 10px 0 16px; white-space: pre-line; }
+.pop .mnemonic { margin: 0 0 16px; padding: 11px 13px; background: #ffffff14; border-left: 3px solid #f0b354; border-radius: 6px; }
+.pop .mnemonic p { margin: 6px 0 0; font-size: 15px; line-height: 1.7; }
+.mnemonic-type { display: inline-block; padding: 1px 8px; border-radius: 4px; background: #f0b354; color: #3b2a05; font-size: 13px; font-weight: 600; }
 .pop .button { width: 100%; background: #e5f0df; color: #173e32; border-color: transparent; }
 .pop .button[aria-pressed="true"] { background: #ffe5dd; color: #8d362e; }
 .close { position: absolute; top: 10px; right: 10px; border: 0; background: transparent; color: inherit; border-radius: 5px; width: 32px; height: 32px; font: 26px Arial, sans-serif; }
@@ -78,14 +81,14 @@ dialog h2 { margin: 0 32px 16px 0; font-size: 23px; }
 .rsub { display: block; font-size: 14px; color: var(--muted); font-weight: 400; margin-top: 3px; }
 .num, .page { font-size: 14px; color: var(--muted); white-space: nowrap; }
 .notebook { width: min(680px, calc(100% - 24px)); }
-.notebook-stats { margin: -3px 0 16px; font-size: 15px; color: var(--muted); line-height: 1.6; }
+.notebook-stats { margin: 0; font-size: 15px; color: var(--muted); line-height: 1.6; }
+.notebook-view .toolbar { flex-wrap: wrap; }
+.notebook-view .search { flex: 1 1 260px; max-width: 420px; }
+.marked-list { display: flex; flex-wrap: wrap; gap: 10px; padding: 22px; min-height: 220px; align-content: flex-start; }
+.chip { padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: white; font: 500 17px Georgia, serif; }
+.chip:hover, .chip.active { background: #e9f4ed; border-color: var(--green); }
+.chip.marked { border-color: #d27a70; background: #fff0ec; color: #9e362f; }
 .marked-row { padding: 16px 8px; border-top: 1px solid #e6eee9; }
-.marked-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.marked-head strong { font: 600 23px Georgia, serif; overflow-wrap: anywhere; }
-.remove-mark { border: 0; padding: 6px 10px; border-radius: 6px; background: #fff0ec; color: #9d3b31; font-size: 14px; flex-shrink: 0; }
-.marked-meaning { font-size: 16px; line-height: 1.65; margin: 10px 0; }
-.locations { display: flex; flex-wrap: wrap; gap: 6px; }
-.location { text-align: left; color: var(--green); font-size: 14px; background: #edf5ef; border: 1px solid #dbe8df; border-radius: 6px; padding: 6px 9px; }
 .empty { margin: 20px 10px; font-size: 16px; line-height: 1.7; color: var(--muted); }
 .notice { padding: 14px 18px; background: #fff3db; color: #72501e; border-radius: 10px; line-height: 1.65; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

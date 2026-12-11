@@ -9,9 +9,10 @@ const progressKey = 'cet6-word-map-current-v1';
 const marksKey = 'cet6-circled-words-v1';
 const dictionary = new Map();
 let current = 0;
-let activeWord = -1;
+let activeEntry = null;
 let anchor = null;
 let circleMode = false;
+let notebookOpen = false;
 let scale = 1;
 let fitToWindow = false;
 
@@ -23,9 +24,17 @@ groups.forEach((group, groupIndex) => {
   group.words.forEach((word, wordIndex) => {
     const key = wordKey(word.word);
     if (!dictionary.has(key)) {
-      dictionary.set(key, { word: word.word, meaning: word.meaning, locations: [] });
+      dictionary.set(key, {
+        word: word.word, meaning: word.meaning,
+        mnemonic: word.mnemonic || '', mnemonicType: word.mnemonicType || '',
+        locations: []
+      });
     }
     const entry = dictionary.get(key);
+    if (word.mnemonic && (!entry.mnemonic || word.mnemonicType === '视频讲解')) {
+      entry.mnemonic = word.mnemonic;
+      entry.mnemonicType = word.mnemonicType || '';
+    }
     if (!entry.locations.some(location => location.groupIndex === groupIndex)) {
       entry.locations.push({ groupIndex, wordIndex });
     }
@@ -62,7 +71,7 @@ function hideMeaning(restoreFocus = false) {
   if (restoreFocus && anchor?.isConnected) anchor.focus({ preventScroll: true });
   if (anchor) anchor.classList.remove('active');
   anchor = null;
-  activeWord = -1;
+  activeEntry = null;
   $('pop').hidden = true;
 }
 
@@ -78,24 +87,27 @@ function placeMeaning() {
 }
 
 function updateMarkButton() {
-  if (activeWord < 0) return;
-  const isMarked = marked.has(wordKey(groups[current].words[activeWord].word));
+  if (!activeEntry) return;
+  const isMarked = marked.has(wordKey(activeEntry.word));
   $('markWord').textContent = isMarked ? '取消圈选' : '圈起这个词';
   $('markWord').setAttribute('aria-pressed', String(isMarked));
 }
 
-function reveal(wordIndex, node) {
+function reveal(entry, node) {
   if (anchor === node) {
     hideMeaning();
     return;
   }
   hideMeaning();
-  activeWord = wordIndex;
+  activeEntry = entry;
   anchor = node;
   anchor.classList.add('active');
-  const word = groups[current].words[wordIndex];
-  $('term').textContent = word.word;
-  $('meaning').textContent = word.meaning;
+  $('term').textContent = entry.word;
+  $('meaning').textContent = entry.meaning;
+  $('mnemonicBox').hidden = !entry.mnemonic;
+  $('mnemonicType').textContent = entry.mnemonicType || '助记';
+  $('mnemonicType').hidden = !entry.mnemonicType;
+  $('mnemonic').textContent = entry.mnemonic || '';
   updateMarkButton();
   $('pop').hidden = false;
   placeMeaning();
@@ -107,6 +119,9 @@ function refreshMarks() {
     const isMarked = marked.has(node.dataset.key);
     node.querySelector('.word-ring').setAttribute('visibility', isMarked ? 'visible' : 'hidden');
     node.setAttribute('aria-label', node.dataset.term + (isMarked ? '，已圈选' : '') + '，查看释义');
+  });
+  document.querySelectorAll('.chip').forEach(chip => {
+    chip.classList.toggle('marked', marked.has(chip.dataset.key));
   });
   updateMarkButton();
 }
@@ -123,15 +138,15 @@ function toggleMark(key) {
     $('storageWarning').hidden = false;
   }
   refreshMarks();
-  if ($('notebook').open) renderNotebook();
-  $('announcement').textContent = dictionary.get(key).word + (removing ? ' 已取消圈选' : ' 已加入圈词清单');
+  if (notebookOpen) renderNotebook();
+  $('announcement').textContent = dictionary.get(key).word + (removing ? ' 已取消圈选' : ' 已加入小本本');
 }
 
 function activateWord(wordIndex, node) {
   if (circleMode) {
     hideMeaning();
     toggleMark(node.dataset.key);
-  } else reveal(wordIndex, node);
+  } else reveal(groups[current].words[wordIndex], node);
 }
 
 function getMap(group) {
@@ -261,7 +276,9 @@ function show(index) {
   const group = groups[current];
   $('title').textContent = group.title;
   $('progress').textContent = '词群 ' + (current + 1) + ' / ' + groups.length;
-  $('source').textContent = 'PDF 第 ' + group.page + ' 页';
+  $('unit').textContent = group.unit ? 'Unit ' + group.unit + ' · Lesson ' + group.lesson : '';
+  $('unit').hidden = !group.unit;
+  $('source').textContent = group.source || 'PDF 第 ' + group.page + ' 页';
   $('prev').disabled = current === 0;
   $('next').disabled = current === groups.length - 1;
   drawMap(group);
@@ -286,6 +303,10 @@ function show(index) {
   }
 }
 
+function unitLabel(group) {
+  return group.unit ? 'U' + group.unit + ' L' + group.lesson : '';
+}
+
 function renderCatalog() {
   const query = $('query').value.trim().toLowerCase();
   const box = $('results');
@@ -297,9 +318,10 @@ function renderCatalog() {
     const title = textElement('span', 'rtitle', group.title);
     if (hit) title.append(textElement('span', 'rsub', hit.word));
     button.append(textElement('span', 'num', String(groupIndex + 1).padStart(2, '0')),
-      title, textElement('span', 'page', '第 ' + group.page + ' 页'));
+      title, textElement('span', 'page', unitLabel(group) || group.source || '第 ' + group.page + ' 页'));
     button.addEventListener('click', () => {
       $('catalog').close();
+      setNotebook(false);
       show(groupIndex);
       if (hit) focusWord(group.words.indexOf(hit));
     });
@@ -318,7 +340,7 @@ function focusWord(wordIndex) {
   node.scrollIntoView({ block: 'nearest', inline: 'center' });
   node.focus({ preventScroll: true });
   requestAnimationFrame(() => {
-    if (node.isConnected) reveal(wordIndex, node);
+    if (node.isConnected) reveal(groups[current].words[wordIndex], node);
   });
 }
 
@@ -327,40 +349,40 @@ function renderNotebook() {
   for (const key of marked) {
     dictionary.get(key).locations.forEach(location => groupIndices.add(location.groupIndex));
   }
-  $('notebookStats').textContent = '已圈 ' + marked.size + ' 个单词 · 分布在 ' + groupIndices.size + ' 个词群，同词合并统计。';
+  $('notebookStats').textContent = '已圈 ' + marked.size + ' 个单词 · 分布在 ' + groupIndices.size +
+    ' 个词群，点词查看释义和助记法。';
   const query = $('markedQuery').value.trim().toLowerCase();
   const list = $('markedList');
   list.replaceChildren();
   for (const key of marked) {
     const entry = dictionary.get(key);
-    if (query && !(entry.word + ' ' + entry.meaning).toLowerCase().includes(query)) continue;
-    const row = textElement('article', 'marked-row', '');
-    const header = textElement('div', 'marked-head', '');
-    const remove = textElement('button', 'remove-mark', '取消圈选');
-    remove.setAttribute('aria-label', '取消圈选 ' + entry.word);
-    remove.addEventListener('click', () => {
-      toggleMark(key);
-      const nextButton = $('markedList').querySelector('.remove-mark');
-      (nextButton || $('markedQuery')).focus();
-    });
-    header.append(textElement('strong', '', entry.word), remove);
-    const locations = textElement('div', 'locations', '');
-    for (const location of entry.locations) {
-      const button = textElement('button', 'location', groups[location.groupIndex].title);
-      button.addEventListener('click', () => {
-        $('notebook').close();
-        show(location.groupIndex);
-        focusWord(location.wordIndex);
-      });
-      locations.append(button);
-    }
-    row.append(header, textElement('p', 'marked-meaning', entry.meaning), locations);
-    list.append(row);
+    if (query && !(entry.word + ' ' + entry.meaning + ' ' + entry.mnemonic).toLowerCase().includes(query)) continue;
+    const chip = textElement('button', 'chip', entry.word);
+    chip.dataset.key = key;
+    chip.addEventListener('click', () => reveal(entry, chip));
+    list.append(chip);
   }
   if (!list.childElementCount) {
     list.append(textElement('p', 'empty', marked.size
       ? '没有匹配的圈词。'
       : '还没有圈词。点击导图中的单词后选择“圈起这个词”，或开启圈词模式直接点选。'));
+  }
+  refreshMarks();
+}
+
+function setNotebook(open) {
+  if (notebookOpen === open) return;
+  notebookOpen = open;
+  hideMeaning();
+  $('toggleNotebook').setAttribute('aria-pressed', String(open));
+  $('toggleNotebook').firstChild.textContent = open ? '返回导图 ' : '小本本 ';
+  document.querySelector('.heading').hidden = open;
+  $('mapView').hidden = open;
+  $('notebookView').hidden = !open;
+  if (open) {
+    $('markedQuery').value = '';
+    renderNotebook();
+    $('markedQuery').focus();
   }
 }
 
@@ -384,7 +406,7 @@ $('circleMode').onclick = () => {
     : '点击图中单词查看释义；开启圈词模式后，点词即可打圈。';
 };
 $('markWord').onclick = () => {
-  if (activeWord >= 0) toggleMark(wordKey(groups[current].words[activeWord].word));
+  if (activeEntry) toggleMark(wordKey(activeEntry.word));
 };
 $('closePop').onclick = () => hideMeaning(true);
 $('browse').onclick = () => {
@@ -395,41 +417,31 @@ $('browse').onclick = () => {
   $('results').querySelector('.current')?.scrollIntoView({ block: 'nearest' });
   $('query').focus();
 };
-$('openNotebook').onclick = () => {
-  hideMeaning();
-  $('markedQuery').value = '';
-  renderNotebook();
-  $('notebook').showModal();
-  $('markedQuery').focus();
-};
+$('toggleNotebook').onclick = () => setNotebook(!notebookOpen);
 $('query').oninput = renderCatalog;
 $('markedQuery').oninput = renderNotebook;
 $('closeCatalog').onclick = () => $('catalog').close();
-$('closeNotebook').onclick = () => $('notebook').close();
 
-for (const dialog of [$('catalog'), $('notebook')]) {
-  dialog.addEventListener('click', event => {
-    if (event.target !== dialog) return;
-    const rect = dialog.getBoundingClientRect();
-    if (event.clientX < rect.left || event.clientX > rect.right ||
-        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
-  });
-}
+$('catalog').addEventListener('click', event => {
+  if (event.target !== $('catalog')) return;
+  const rect = $('catalog').getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom) $('catalog').close();
+});
 document.addEventListener('click', event => {
-  if (anchor && !event.target.closest('.word-node, #pop')) hideMeaning();
+  if (anchor && !event.target.closest('.word-node, .chip, #pop')) hideMeaning();
 });
 document.addEventListener('keydown', event => {
-  if ($('catalog').open || $('notebook').open || !groups.length ||
-      event.altKey || event.ctrlKey || event.metaKey) return;
+  if ($('catalog').open || !groups.length || event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.key === 'Escape') hideMeaning(true);
-  if (event.target === $('board') || /INPUT|TEXTAREA/.test(event.target.tagName)) return;
+  if (notebookOpen || event.target === $('board') || /INPUT|TEXTAREA/.test(event.target.tagName)) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
     show(current + (event.key === 'ArrowRight' ? 1 : -1));
   }
 });
 $('board').addEventListener('scroll', () => {
-  if (!anchor) return;
+  if (!anchor || !$('board').contains(anchor)) return;
   const word = anchor.getBoundingClientRect();
   const board = $('board').getBoundingClientRect();
   if (word.right < board.left || word.left > board.right || word.bottom < board.top || word.top > board.bottom) {
@@ -445,7 +457,7 @@ window.addEventListener('storage', event => {
   if (event.key === marksKey || event.key === null) {
     marked = readMarks() || marked;
     refreshMarks();
-    if ($('notebook').open) renderNotebook();
+    if (notebookOpen) renderNotebook();
   }
 });
 
@@ -461,5 +473,5 @@ if (groups.length && groups.every(group => wordGraphs[group.id]?.parents.length 
 } else {
   $('error').hidden = false;
   $('browse').disabled = true;
-  $('openNotebook').disabled = true;
+  $('toggleNotebook').disabled = true;
 }
